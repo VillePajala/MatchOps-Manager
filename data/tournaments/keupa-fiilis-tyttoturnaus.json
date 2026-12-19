@@ -3,7 +3,7 @@
   "name": "Fiilis Tyttöturnaus",
   "organizer": {
     "name": "Keuruun Pallo (KeuPa)",
-    "website": null
+    "website": "https://www.gameresultsonline.com/keuruun-pallo"
   },
   "city": "Keuruu",
   "region": "Keski-Suomi",
@@ -64,18 +64,37 @@
       "end_date": "2027-04-18",
       "registration_opens": null,
       "registration_deadline": null,
-      "categories": [],
-      "categories_text": null,
-      "fee_text": null,
-      "fee_min_eur": null,
-      "fee_max_eur": null,
-      "packages_text": null,
+      "categories": [
+        {
+          "gender": "T",
+          "birth_year": 2015,
+          "level": "haaste",
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2014,
+          "level": "haaste",
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": "haaste",
+          "format": null
+        }
+      ],
+      "categories_text": "La 17.4.2027: T12 haastesarja (2015). Su 18.4.2027: T13 haastesarja (2014) ja T10 haastesarja (2017). 8 joukkuetta/sarja, 2 lohkoa + sijoitusottelut.",
+      "fee_text": "150 € / joukkue",
+      "fee_min_eur": 150,
+      "fee_max_eur": 150,
+      "packages_text": "Turnausruokailu Bistro Fiiliksessä, Burger Buffet 12 €/hlö (ennakkoilmoittautuminen)",
       "team_count_text": "24 joukkuetta",
-      "registration_url": null,
-      "official_url": "https://www.gameresultsonline.com/keuruun-pallo/fiilis-tyttoturnaus",
-      "status": "announced",
-      "confidence": "medium",
-      "notes": "Tyttöturnaus Keuruulla, majoitussivu olemassa. 2027 venue ei vahvistettu (2026 Tervan tekonurmi).",
+      "registration_url": "https://www.gameresultsonline.com/keuruun-pallo/fiilis-tyttoturnaus-2027/join",
+      "official_url": "https://www.gameresultsonline.com/keuruun-pallo/fiilis-tyttoturnaus-2027",
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "Maksuton peruutus 28.2.2027 mennessä. Yhteys tuija.alapiha@keuruunpallo.fi. Pelipaikka Tervan tekonurmi vahvistettu 2027.",
       "sources": [
         {
           "url": "https://www.gameresultsonline.com/upcoming",
@@ -97,6 +116,29 @@
           "accessed": "2026-12-19",
           "supports": [
             "participation"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/keuruun-pallo/fiilis-tyttoturnaus-2027",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/keuruun-pallo/fiilis-tyttoturnaus-2027/pages/sarjat-ja-turnausmaksu",
+          "accessed": "2026-12-19",
+          "supports": [
+            "categories",
+            "fee",
+            "venues"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/keuruun-pallo/fiilis-tyttoturnaus-2027/pages/ruokailu",
+          "accessed": "2026-12-19",
+          "supports": [
+            "packages"
           ]
         }
       ]

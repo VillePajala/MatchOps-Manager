@@ -1,0 +1,69 @@
+{
+  "id": "mipk-halliturnaus-2014-2015",
+  "name": "MiPK Halliturnaus 2015–2014 syntyneet",
+  "organizer": {
+    "name": "Mikkelin Pallo-Kissat (MiPK)",
+    "website": "https://mikkelinpallokissat.fi/"
+  },
+  "city": "Mikkeli",
+  "region": "Etelä-Savo",
+  "venues": [
+    "Mikkelin jalkapallohalli, Raviradantie 24, Mikkeli"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-03-28",
+      "end_date": "2027-03-28",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "S",
+          "birth_year": 2015,
+          "level": "haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "S",
+          "birth_year": 2014,
+          "level": "haaste",
+          "format": "8v8"
+        }
+      ],
+      "categories_text": "Haastesarja 2015 (8 joukkuetta, klo 9–13) ja Haastesarja 2014 (8 joukkuetta, klo 13–17); 8v8, 4 ottelua (1x25)",
+      "fee_text": "Turnausmaksu 180 €/joukkue",
+      "fee_min_eur": 180,
+      "fee_max_eur": 180,
+      "packages_text": null,
+      "team_count_text": "16 joukkuetta",
+      "registration_url": "https://www.gameresultsonline.com/mikkelin-pallo-kissat/mipk-halliturnaus-2015-2015-syntyneet/join",
+      "official_url": "https://www.gameresultsonline.com/mikkelin-pallo-kissat/mipk-halliturnaus-2015-2015-syntyneet",
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "Lähtökohtaisesti 1 joukkue / seura / sarja. Turnausvastaava Taru Mikkonen.",
+      "sources": [
+        {
+          "url": "https://www.gameresultsonline.com/mikkelin-pallo-kissat/mipk-halliturnaus-2015-2015-syntyneet",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "categories"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/mikkelin-pallo-kissat/mipk-halliturnaus-2015-2015-syntyneet/pages/info-ilmoittautuminen",
+          "accessed": "2026-12-19",
+          "supports": [
+            "fee",
+            "categories"
+          ]
+        }
+      ]
+    }
+  ]
+}

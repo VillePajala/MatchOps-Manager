@@ -1,0 +1,75 @@
+{
+  "id": "jps-junior-cup",
+  "name": "JPS Junior Cup",
+  "organizer": {
+    "name": "JPS Juniorit (Jyväskylän Seudun Palloseura)",
+    "website": "https://www.gameresultsonline.com/jps-juniorit"
+  },
+  "city": "Jyväskylä",
+  "region": "Keski-Suomi",
+  "venues": [
+    "Huhtahalli"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-01-03",
+      "end_date": "2026-01-03",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.gameresultsonline.com/jps-juniorit/jps-junior-cup-2026",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past edition 2026"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "Vuoden alun yksipäiväinen halliturnaus. 2026: 3.1.2026 Huhtahalli, P2017 (vähemmän/enemmän pelanneet) ja P2018. 2027 painosta ei löytynyt 19.12.2026.",
+      "sources": [
+        {
+          "url": "https://www.gameresultsonline.com/jps-juniorit/jps-junior-cup-2026",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past edition 2026"
+          ]
+        }
+      ]
+    }
+  ]
+}

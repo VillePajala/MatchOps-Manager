@@ -1,0 +1,63 @@
+{
+  "id": "stps-tammi-elite-cup",
+  "name": "Tammi Elite Cup (P2014)",
+  "organizer": {
+    "name": "Juniori-STPS (P2014-joukkue)",
+    "website": "https://www.gameresultsonline.com/stps-2014"
+  },
+  "city": "Savonlinna",
+  "region": "Etelä-Savo",
+  "venues": [
+    "Tanhuvaaran jalkapallohalli"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-01-09",
+      "end_date": "2027-01-09",
+      "registration_opens": null,
+      "registration_deadline": "2026-12-16",
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": "elite/kilpa",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": "haaste/harraste",
+          "format": "8v8"
+        }
+      ],
+      "categories_text": "2014 syntyneet: ELITE/KILPA 8 joukkuetta (kutsu), HAASTE/HARRASTE 10 joukkuetta; 8v8, 1x25 min, 4–5 ottelua",
+      "fee_text": "Osallistumismaksu 250 € / joukkue",
+      "fee_min_eur": 250,
+      "fee_max_eur": 250,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": "https://www.gameresultsonline.com/stps-2014/tammi-elite-cup/join",
+      "official_url": "https://www.gameresultsonline.com/stps-2014/tammi-elite-cup",
+      "status": "registration_closed",
+      "confidence": "high",
+      "notes": "Viimeinen ilmoittautumis- ja perumispäivä oli 16.12.2026.",
+      "sources": [
+        {
+          "url": "https://www.gameresultsonline.com/stps-2014/tammi-elite-cup",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "fee",
+            "categories",
+            "registration_deadline"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "kups-p2017-vesileppis-kevatturnaus",
+  "name": "KuPS P2017 Vesileppis-kevätturnaus",
+  "organizer": {
+    "name": "KuPS (P2017-joukkue) ja Sport & Spa Hotel Vesileppis",
+    "website": "https://www.juniorikups.fi/"
+  },
+  "city": "Leppävirta",
+  "region": "Pohjois-Savo",
+  "venues": [
+    "Vesileppis, Vokkolantie 1, Leppävirta"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-05-15",
+      "end_date": "2027-05-16",
+      "registration_opens": null,
+      "registration_deadline": "2027-04-15",
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "kilpa",
+          "format": "7v7"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "haaste",
+          "format": "7v7"
+        }
+      ],
+      "categories_text": "Kilpa 2017 7v7; Haaste 2017 7v7. Vähintään 8 joukkuetta/sarja, täysissä sarjoissa vähintään 6 peliä.",
+      "fee_text": "290 € / joukkue; 250 € / joukkue, kun samasta seurasta useampia joukkueita",
+      "fee_min_eur": 250,
+      "fee_max_eur": 290,
+      "packages_text": "Vesileppiksen täysihoitopaketit, alkaen 63–124 €/hlö/vrk huonekoon ja iän mukaan (voimassa 30.6.2027 asti)",
+      "team_count_text": null,
+      "registration_url": "https://www.gameresultsonline.com/juniorikups/kups-p10-2017-vesileppis-kevatturnaus/join",
+      "official_url": "https://www.gameresultsonline.com/juniorikups/kups-p10-2017-vesileppis-kevatturnaus",
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "Luonnonnurmi ja tekonurmi, hotelli, kylpylä ja kentät samassa paikassa. Ilmoittautuminen päättyy 15.4.2027; sen jälkeen peruttaessa maksua ei palauteta. Yhteys kups.p2017@gmail.com.",
+      "sources": [
+        {
+          "url": "https://www.gameresultsonline.com/juniorikups/kups-p10-2017-vesileppis-kevatturnaus",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "fee",
+            "categories",
+            "registration_deadline"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/juniorikups/kups-p10-2017-vesileppis-kevatturnaus/pages/ruokailu-ja-majoitus",
+          "accessed": "2026-12-19",
+          "supports": [
+            "packages"
+          ]
+        }
+      ]
+    }
+  ]
+}

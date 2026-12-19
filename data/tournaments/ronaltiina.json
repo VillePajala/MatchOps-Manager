@@ -2,8 +2,8 @@
   "id": "ronaltiina",
   "name": "Ronaltiina",
   "organizer": {
-    "name": "KuPS ry (juniorit)",
-    "website": "https://www.juniorikups.fi/"
+    "name": "KuPS ry (Kuopion Palloseura, juniorit)",
+    "website": "https://www.jalkapallokuopio.fi/"
   },
   "city": "Kuopio",
   "region": "Pohjois-Savo",
@@ -59,17 +59,17 @@
           "format": "5v5"
         }
       ],
-      "categories_text": "D13 8v8 (2014), D12 8v8 (2015), E11 8v8 (2016), E10 5v5 (2017), F9 5v5 (2018), F8 5v5 (2019)",
-      "fee_text": null,
-      "fee_min_eur": null,
-      "fee_max_eur": null,
-      "packages_text": "Original Sokos Hotel Puijonsarvi, varauskoodi BRONALTIINA27; koulumajoitus kaksi yötä (pe–su) ja osa ruokailuista",
+      "categories_text": "Tytöt D13 (2014) 8v8 la–su; D12 (2015) 8v8; E11 (2016) 8v8; E10 (2017) 5v5; F9 (2018) 5v5 la; F8 (2019) 5v5 su. E10–D13 5 ottelua, F8–F9 4 ottelua.",
+      "fee_text": "T8–T9 (2019–2018) 199 €; T10–T13 (2017–2014) 319 € / joukkue",
+      "fee_min_eur": 199,
+      "fee_max_eur": 319,
+      "packages_text": "Koulumajoitus Kuopion klassillinen lukio 2 yötä (pe–su) + ruokailut 119 €/hlö; Kylpylähotelli Rauhalahti (koodi RONALTIINA) ja Original Sokos Hotel Puijonsarvi 94–119 €/vrk (koodi BRONALTIINA27).",
       "team_count_text": null,
-      "registration_url": "https://ronaltiina.torneopal.fi/",
-      "official_url": "https://ronaltiina.torneopal.fi/",
-      "status": "announced",
+      "registration_url": "https://ronaltiina.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=%C2%A72963_0034",
+      "official_url": "https://www.jalkapallokuopio.fi/tapahtumat/ronaltiina/",
+      "status": "registration_closed",
       "confidence": "high",
-      "notes": "Perinteinen tyttöturnaus, joka avaa futisvuoden Kuopiossa. Joukkuepaikkoja rajoitetusti, ilmoittaudu ajoissa. Yksi Savon Sanomien juttu mainitsee 'La 23.1.' – ei vastaa muita lähteitä. Turnausmaksu ei löytynyt.",
+      "notes": "Perinteinen tyttöturnaus, joka avaa futisvuoden Kuopio-hallissa. Torneopal 19.12.2026: 'Turnaukseen ei voi enää ilmoittautua'. Palloliiton rekisteri samat päivät 9.–10.1.2027. Turnausinfo 2027 PDF järjestäjän sivulla.",
       "sources": [
         {
           "url": "https://ronaltiina.torneopal.fi/",
@@ -94,6 +94,35 @@
           "accessed": "2026-12-19",
           "supports": [
             "packages"
+          ]
+        },
+        {
+          "url": "https://www.jalkapallokuopio.fi/tapahtumat/ronaltiina/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates"
+          ]
+        },
+        {
+          "url": "https://www.jalkapallokuopio.fi/tapahtumat/ronaltiina/ilmoittautuminen-ja-maksut-2/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "fee",
+            "registration_url"
+          ]
+        },
+        {
+          "url": "https://www.jalkapallokuopio.fi/tapahtumat/ronaltiina/turnaus/sarjat/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "categories"
+          ]
+        },
+        {
+          "url": "https://ronaltiina.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=%C2%A72963_0034",
+          "accessed": "2026-12-19",
+          "supports": [
+            "status"
           ]
         }
       ]

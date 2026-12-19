@@ -1,0 +1,48 @@
+{
+  "id": "palloliitto-ita-u11-kyky-turnaus",
+  "name": "U11 KYKY-turnaus (Itäinen alue)",
+  "organizer": {
+    "name": "Palloliitto, Itäinen alue",
+    "website": "https://www.palloliitto.fi/"
+  },
+  "city": "Mikkeli",
+  "region": "Etelä-Savo",
+  "venues": [
+    "Mikkeli kupla"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-03-22",
+      "end_date": "2027-03-23",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "status": "announced",
+      "confidence": "low",
+      "notes": "Vain Palloliiton turnausrekisteristä (22.–23.3.2027 Mikkeli kupla, järjestäjä Itäinen alue). Nimen perusteella (päätelty) Palloliiton alueellisen kykytoiminnan tapahtuma eikä avoimesti ilmoittauduttava seuraturnaus; omaa sivua ei löytynyt. Huom: SOURCES.md:n hakutuloksessa mainittiin 21.–22.3.",
+      "sources": [
+        {
+          "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "organizer"
+          ]
+        }
+      ]
+    }
+  ]
+}

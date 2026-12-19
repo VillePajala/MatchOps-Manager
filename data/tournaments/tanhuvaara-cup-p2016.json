@@ -2,23 +2,23 @@
   "id": "tanhuvaara-cup-p2016",
   "name": "Pojat 2016 Tanhuvaara CUP",
   "organizer": {
-    "name": null,
-    "website": null
+    "name": "Warkauden Jalkapalloklubi (WJK), pojat 2011 -joukkue",
+    "website": "https://www.gameresultsonline.com/wjk-pojat-2011"
   },
   "city": "Savonlinna",
   "region": "Etelä-Savo",
   "venues": [
-    "Tanhuvaaran jalkapallohalli"
+    "Tanhuvaara"
   ],
   "surface": "indoor",
-  "recurring": null,
+  "recurring": true,
   "first_held_year": null,
   "notes": null,
   "editions": [
     {
       "year": 2027,
-      "start_date": "2027-03-13",
-      "end_date": "2027-03-14",
+      "start_date": "2027-03-20",
+      "end_date": "2027-03-21",
       "registration_opens": null,
       "registration_deadline": null,
       "categories": [
@@ -35,11 +35,11 @@
       "fee_max_eur": null,
       "packages_text": null,
       "team_count_text": "12 joukkuetta",
-      "registration_url": null,
-      "official_url": null,
-      "status": "announced",
-      "confidence": "low",
-      "notes": "Vain aggregaattorilistaus; päivät voivat olla myös 20.–21.3.2027 (ristiriitaiset listaukset).",
+      "registration_url": "https://www.gameresultsonline.com/wjk-pojat-2011/pojat-2016-tanhuvaara-cup/join",
+      "official_url": "https://www.gameresultsonline.com/wjk-pojat-2011/pojat-2016-tanhuvaara-cup",
+      "status": "registration_open",
+      "confidence": "medium",
+      "notes": "Korjaus: päivät 20.–21.3.2027 (aiemmin 13.–14.3.). Julkaistu WJK pojat 2011 -tilillä GameResultsOnlinessa; sivulla ei muuta turnausinfoa.",
       "sources": [
         {
           "url": "https://www.gameresultsonline.com/tournaments?query=4",
@@ -48,6 +48,14 @@
             "dates",
             "category",
             "team count"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/wjk-pojat-2011/pojat-2016-tanhuvaara-cup",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "organizer"
           ]
         }
       ]

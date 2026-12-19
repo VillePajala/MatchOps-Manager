@@ -1,0 +1,84 @@
+{
+  "id": "jippo-spring-cup-2015",
+  "name": "Jippo Spring Cup (2015) HARRASTE",
+  "organizer": {
+    "name": "Jippo (P15 musta -joukkue)",
+    "website": "https://jippo.fi/"
+  },
+  "city": "Joensuu",
+  "region": "Pohjois-Karjala",
+  "venues": [],
+  "surface": "unknown",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-03-08",
+      "end_date": "2026-03-08",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "status": "finished",
+      "confidence": "high",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.gameresultsonline.com/jippo-juniorit-p15-musta/jippo-spring-cup-2015-harraste",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "fee",
+            "categories"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": "2027-04-18",
+      "end_date": "2027-04-18",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "harraste",
+          "format": "8v8"
+        }
+      ],
+      "categories_text": "2015 syntyneet harrastesarja (max 8 joukkuetta, 14 pelaajaa/joukkue); 8v8, 1x25 min, 4 peliä",
+      "fee_text": "120€/joukkue",
+      "fee_min_eur": 120,
+      "fee_max_eur": 120,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.gameresultsonline.com/jippo-juniorit-p15-musta/jippo-spring-cup-2015-harraste",
+      "status": "announced",
+      "confidence": "high",
+      "notes": "18.4.2027 klo 12–16. Ilmoittautumispainiketta ei näkynyt 19.12.2026. Edellinen Jippo Spring Cup (2015) 8.3.2026.",
+      "sources": [
+        {
+          "url": "https://www.gameresultsonline.com/jippo-juniorit-p15-musta/jippo-spring-cup-2015-harraste",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "fee",
+            "categories"
+          ]
+        }
+      ]
+    }
+  ]
+}

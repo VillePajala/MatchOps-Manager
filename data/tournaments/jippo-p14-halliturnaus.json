@@ -1,15 +1,15 @@
 {
   "id": "jippo-p14-halliturnaus",
-  "name": "Jippo P14 halliturnaus",
+  "name": "Jippo P14 mustan HelmiCup",
   "organizer": {
-    "name": "Jippo (juniorit)",
+    "name": "Jippo (P14 musta -joukkue)",
     "website": "https://jippo.fi/"
   },
   "city": "Joensuu",
   "region": "Pohjois-Karjala",
   "venues": [],
   "surface": "indoor",
-  "recurring": null,
+  "recurring": true,
   "first_held_year": null,
   "notes": null,
   "editions": [
@@ -48,7 +48,14 @@
       "end_date": "2027-02-21",
       "registration_opens": null,
       "registration_deadline": null,
-      "categories": [],
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2013,
+          "level": null,
+          "format": null
+        }
+      ],
       "categories_text": "Jippo P14",
       "fee_text": null,
       "fee_min_eur": null,
@@ -56,10 +63,10 @@
       "packages_text": null,
       "team_count_text": "8 joukkuetta",
       "registration_url": null,
-      "official_url": null,
+      "official_url": "https://www.gameresultsonline.com/jippo-p14-musta/jippo-p14-mustan-helmicup",
       "status": "announced",
-      "confidence": "low",
-      "notes": "Vain aggregaattorilistaus; nimi ja ikäluokka epätarkkoja.",
+      "confidence": "medium",
+      "notes": "GameResultsOnline-sivulla vain nimi, päivä 21.2.2027 ja paikka Joensuu; ei ilmoittautumispainiketta eikä sarjatietoja 19.12.2026. Ikäluokka P14 = todennäköisesti 2013 syntyneet.",
       "sources": [
         {
           "url": "https://www.gameresultsonline.com/upcoming",
@@ -67,6 +74,13 @@
           "supports": [
             "date",
             "team count"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/jippo-p14-musta/jippo-p14-mustan-helmicup",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates"
           ]
         }
       ]

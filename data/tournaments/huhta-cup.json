@@ -1,0 +1,55 @@
+{
+  "id": "huhta-cup",
+  "name": "Huhta Cup",
+  "organizer": {
+    "name": "Jyväskylän Pallokerho (JyPK)",
+    "website": "https://jypk.fi/"
+  },
+  "city": "Jyväskylä",
+  "region": "Keski-Suomi",
+  "venues": [
+    "Huhtasuo, Jyväskylä"
+  ],
+  "surface": "unknown",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-01-02",
+      "end_date": "2027-01-03",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "Löytyy vain Palloliiton turnausrekisteristä (2.–3.1.2027 Huhtasuo, Jyväskylän Pallokerho). Omaa turnaussivua tai ilmoittautumislinkkiä ei löytynyt JyPK:n sivuilta eikä Torneopalista. JyPK ilmoitti 15.12.2026 ajavansa toimintansa alas ja kaupunki perui seuran harjoitusvuorot – turnauksen toteutuminen epävarma.",
+      "sources": [
+        {
+          "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "organizer"
+          ]
+        },
+        {
+          "url": "https://jypk.fi/2026/12/15/jyvaskylan-pallokerho-ry-ajaa-toimintansa-alas-edustusjoukkueen-toiminta-paattyy/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "organizer status"
+          ]
+        }
+      ]
+    }
+  ]
+}

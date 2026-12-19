@@ -8,7 +8,7 @@
   "city": "Iisalmi",
   "region": "Pohjois-Savo",
   "venues": [
-    "Iisalmen jalkapallohalli"
+    "Iisalmen jalkapallohalli, Ratapellonkatu 22"
   ],
   "surface": "indoor",
   "recurring": true,
@@ -17,8 +17,8 @@
   "editions": [
     {
       "year": 2026,
-      "start_date": null,
-      "end_date": null,
+      "start_date": "2026-03-28",
+      "end_date": "2026-04-26",
       "registration_opens": null,
       "registration_deadline": null,
       "categories": [],
@@ -69,7 +69,7 @@
       "official_url": "https://www.pk-37.fi/uutiset/148244/pk-37n-joukkueiden-jarjestamat-peeassa-kevatturnaukset-kutsu",
       "status": "unknown",
       "confidence": "low",
-      "notes": "Sarja yksittäisiä ikäluokkaturnauksia PK-37:n joukkueilta keväällä.",
+      "notes": "PK-37:n joukkueiden järjestämät ikäluokittaiset yksipäiväiset kevätturnaukset Iisalmen jalkapallohallissa (n. +10 astetta). 2026: 28.3. T15–14, 29.3. T13–12, 11.4. T11, 12.4. T10, 18.4. P11, 19.4. P12, 25.4. P9, 26.4. T9; ilmoittautuminen 1.3. mennessä GameResultsOnlinessa; turnausmaksu 170 €. Useimmat sarjat täyttyivät. 2027 tietoja ei vielä julkaistu.",
       "sources": [
         {
           "url": "https://www.pk-37.fi/uutiset/148244/pk-37n-joukkueiden-jarjestamat-peeassa-kevatturnaukset-kutsu",

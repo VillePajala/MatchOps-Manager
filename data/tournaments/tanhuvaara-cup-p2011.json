@@ -2,16 +2,16 @@
   "id": "tanhuvaara-cup-p2011",
   "name": "Tanhuvaara Cup 27 (pojat 2011)",
   "organizer": {
-    "name": null,
-    "website": null
+    "name": "Warkauden Jalkapalloklubi (WJK), pojat 2011 -joukkue",
+    "website": "https://www.gameresultsonline.com/wjk-pojat-2011"
   },
   "city": "Savonlinna",
   "region": "Etelä-Savo",
   "venues": [
-    "Tanhuvaaran jalkapallohalli"
+    "Tanhuvaara"
   ],
   "surface": "indoor",
-  "recurring": null,
+  "recurring": true,
   "first_held_year": null,
   "notes": null,
   "editions": [
@@ -35,11 +35,11 @@
       "fee_max_eur": null,
       "packages_text": null,
       "team_count_text": "8 joukkuetta",
-      "registration_url": null,
-      "official_url": null,
-      "status": "announced",
-      "confidence": "low",
-      "notes": "Vain aggregaattorilistaus. Toinen listaus näyttää 'Tanhuvaara CUP' 20.–21.3.2027, 12 joukkuetta – voi olla eri turnaus.",
+      "registration_url": "https://www.gameresultsonline.com/wjk-pojat-2011/tanhuvaara-cup-27/join",
+      "official_url": "https://www.gameresultsonline.com/wjk-pojat-2011/tanhuvaara-cup-27",
+      "status": "registration_open",
+      "confidence": "medium",
+      "notes": "Järjestäjänä WJK:n pojat 2011 -joukkue (GameResultsOnline). Sivulla ei muuta turnausinfoa.",
       "sources": [
         {
           "url": "https://www.gameresultsonline.com/upcoming",
@@ -48,6 +48,14 @@
             "dates",
             "category",
             "team count"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/wjk-pojat-2011/tanhuvaara-cup-27",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "organizer"
           ]
         }
       ]

@@ -1,14 +1,17 @@
 {
   "id": "huima-timantti-turnaukset",
-  "name": "Huima AS-Timantti turnaus / Timantti-turnaukset (halli)",
+  "name": "Huima AS-Timantti turnaus",
   "organizer": {
-    "name": "Huima Juniorijalkapallo",
+    "name": "Äänekosken Huima (Huima Juniorijalkapallo)",
     "website": "https://www.huimajuniorijalkapallo.fi/"
   },
-  "city": "Kuopio",
-  "region": "Pohjois-Savo",
-  "venues": [],
-  "surface": "indoor",
+  "city": "Äänekoski",
+  "region": "Keski-Suomi",
+  "venues": [
+    "Äänekosken liikuntapuisto",
+    "Suolahden urheilukenttä"
+  ],
+  "surface": "outdoor",
   "recurring": true,
   "first_held_year": null,
   "notes": null,
@@ -58,22 +61,125 @@
     },
     {
       "year": 2027,
-      "start_date": null,
-      "end_date": null,
+      "start_date": "2027-06-19",
+      "end_date": "2027-06-20",
       "registration_opens": null,
       "registration_deadline": null,
-      "categories": [],
-      "categories_text": null,
-      "fee_text": null,
-      "fee_min_eur": null,
-      "fee_max_eur": null,
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2011,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2012,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2013,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2012,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2013,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2014,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2015,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2019,
+          "level": null,
+          "format": null
+        }
+      ],
+      "categories_text": "Lauantaina T9 (2018–2019), T10 (2017), T11 (2016), T13 (2014–2015), T15 (2012–2013), P13 (2014), P8 (2019) ja P15 (2012). Sunnuntaina P9 (2018), P10 (2017), P11 (2016), P12 (2015), P14 (2013) ja P16 (2011).",
+      "fee_text": "5v5 ja 8v8 sarjat 140 €/joukkue ja 11v11 sarjat 160 €/joukkue",
+      "fee_min_eur": 140,
+      "fee_max_eur": 160,
       "packages_text": null,
       "team_count_text": null,
-      "registration_url": "https://huimaastimantti.torneopal.fi/",
-      "official_url": "https://www.huimajuniorijalkapallo.fi/seura/1347/timantti-turnaukset-2026-2027-halli",
-      "status": "unknown",
-      "confidence": "low",
-      "notes": "Talven 2026–2027 Timantti-halliturnaukset alkavat marraskuun lopussa lauantaisin; aikataulut seuran sivulla. Tarkkoja 2027 päiviä ei saatu.",
+      "registration_url": "https://huimaastimantti.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=%C2%A73017_0006",
+      "official_url": "https://huimaastimantti.torneopal.fi/",
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "Korjaus: turnaus pelataan Äänekoskella (Keski-Suomi), ei Kuopiossa. Nurmi- ja tekonurmikentät. Palloliiton rekisteri samat päivät 19.–20.6.2027. Seuran talven Timantti-halliturnaukset on erotettu omaksi tietueekseen (huima-timantti-halliturnaukset).",
       "sources": [
         {
           "url": "https://www.huimajuniorijalkapallo.fi/seura/1347/timantti-turnaukset-2026-2027-halli",
@@ -95,6 +201,22 @@
           "accessed": "2026-12-19",
           "supports": [
             "registration"
+          ]
+        },
+        {
+          "url": "https://huimaastimantti.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=%C2%A73017_0006",
+          "accessed": "2026-12-19",
+          "supports": [
+            "fee",
+            "categories",
+            "registration_url"
+          ]
+        },
+        {
+          "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates"
           ]
         }
       ]

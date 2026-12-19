@@ -1,0 +1,104 @@
+{
+  "id": "keupa-megacup",
+  "name": "MegaCup",
+  "organizer": {
+    "name": "Keuruun Pallo (KeuPa)",
+    "website": "https://www.gameresultsonline.com/keuruun-pallo"
+  },
+  "city": "Keuruu",
+  "region": "Keski-Suomi",
+  "venues": [],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2025,
+      "start_date": "2025-07-26",
+      "end_date": "2025-07-27",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.gameresultsonline.com/keuruun-pallo",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past editions 2023–2026",
+            "categories 2026"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2026,
+      "start_date": "2026-07-25",
+      "end_date": "2026-07-26",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.gameresultsonline.com/keuruun-pallo",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past editions 2023–2026",
+            "categories 2026"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "Poikien kesäturnaus heinäkuun lopussa. 2026: 25.–26.7.2026, sarjat P14–P8 haaste ja P7 vähemmän pelanneet. Pidetty ainakin 2023–2026. 2027 painosta ei vielä julkaistu. KeuPa järjestää myös Markkinaturnauksen (11.7.2026).",
+      "sources": [
+        {
+          "url": "https://www.gameresultsonline.com/keuruun-pallo",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past editions 2023–2026",
+            "categories 2026"
+          ]
+        }
+      ]
+    }
+  ]
+}

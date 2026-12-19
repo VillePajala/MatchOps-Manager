@@ -42,6 +42,13 @@
             "age groups",
             "venue"
           ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/kuopion-elo",
+          "accessed": "2026-12-19",
+          "supports": [
+            "no 2026/2027 edition listed"
+          ]
         }
       ]
     },
@@ -62,7 +69,7 @@
       "official_url": "https://gameresultsonline.com/kuopion-elo/kuopion-elo-syysturnaus",
       "status": "unknown",
       "confidence": "low",
-      "notes": "Perinteinen syysturnaus. Vuoden 2026 painosta ei löytynyt varmistettuna.",
+      "notes": "Perinteinen syysturnaus U10–U12 (2025: 2013–2015 syntyneet, kilpa/haaste/harraste), yksipäiväiset sarjat Kuopio-hallissa, ruokailu 10 €/hlö. Vuoden 2026 tai 2027 painosta ei löytynyt Elon GameResultsOnline-sivulta. Elo järjesti myös joulukuun halliturnauksen 12.–13.12.2026.",
       "sources": [
         {
           "url": "https://gameresultsonline.com/kuopion-elo/kuopion-elo-syysturnaus",
@@ -71,6 +78,13 @@
             "2025 dates",
             "age groups",
             "venue"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/kuopion-elo",
+          "accessed": "2026-12-19",
+          "supports": [
+            "no 2026/2027 edition listed"
           ]
         }
       ]

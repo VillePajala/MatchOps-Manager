@@ -1,6 +1,6 @@
 {
   "id": "jypk-winter-girls-elite-cup",
-  "name": "JyPK Winter Girls' Elite Cup",
+  "name": "JyPK Winter Girls' Elite Cup (U18 tyttöjen kansainvälinen turnaus)",
   "organizer": {
     "name": "Jyväskylän Pallokerho (JyPK)",
     "website": "https://winterjkl.com/"
@@ -8,7 +8,7 @@
   "city": "Jyväskylä",
   "region": "Keski-Suomi",
   "venues": [
-    "Huhtahalli"
+    "Huhtahalli, Kangasvuorentie 18, Jyväskylä"
   ],
   "surface": "indoor",
   "recurring": true,
@@ -27,11 +27,11 @@
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
-      "team_count_text": "12 joukkuetta (U15), mm. NSU (Norja) ja FC Flora (Viro)",
+      "team_count_text": "U15 tyttöjen kansainvälinen kutsuturnaus",
       "registration_url": null,
       "official_url": null,
       "status": "finished",
-      "confidence": "medium",
+      "confidence": "high",
       "notes": null,
       "sources": [
         {
@@ -56,34 +56,52 @@
           "supports": [
             "2026 edition"
           ]
+        },
+        {
+          "url": "https://winterjkl.com/international2027_fi.html",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "fee",
+            "categories",
+            "status",
+            "packages"
+          ]
+        },
+        {
+          "url": "https://jypk.fi/2026/12/15/jyvaskylan-pallokerho-ry-ajaa-toimintansa-alas-edustusjoukkueen-toiminta-paattyy/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "organizer status"
+          ]
         }
       ]
     },
     {
       "year": 2027,
-      "start_date": null,
+      "start_date": "2027-02-05",
       "end_date": "2027-02-07",
       "registration_opens": null,
       "registration_deadline": null,
       "categories": [
         {
           "gender": "T",
-          "birth_year": null,
-          "level": "kutsuturnaus",
-          "format": null
+          "birth_year": 2009,
+          "level": "kv/liiga/ykkönen",
+          "format": "11v11"
         }
       ],
-      "categories_text": "Kansainvälinen U18-tyttöjen kutsuturnaus (liiga-, Ykkönen- ja Kakkonen-tason joukkueet), 8 joukkuetta, 4 ottelua / joukkue",
-      "fee_text": null,
-      "fee_min_eur": null,
-      "fee_max_eur": null,
-      "packages_text": "Majoitus ja ruokailut Laajavuoressa",
-      "team_count_text": "8 joukkuetta",
-      "registration_url": null,
-      "official_url": "https://winterjkl.com/",
-      "status": "announced",
-      "confidence": "medium",
-      "notes": "Kutsuturnaus, ei avointa ilmoittautumista. Alkupäivä ristiriitainen: JyPK:n sivu 5.–7.2.2027, kaupungin tapahtumalista 6.–7.2. 2026 ikäluokka U15, 2027 U18.",
+      "categories_text": "U18 tytöt (1.1.2009 ja myöhemmin syntyneet, max 2 yli-ikäistä 2008), kv-, liiga- ja ykköstason kutsujoukkueet; 8 joukkuetta, 4 peliä/joukkue, 11v11",
+      "fee_text": "Osallistumismaksu 390 € / joukkue",
+      "fee_min_eur": 390,
+      "fee_max_eur": 390,
+      "packages_text": "Hostel Laajis tai Hotelli Scandic Laajavuori; järjestäjä hoitaa huonevaraukset",
+      "team_count_text": "8 joukkuetta (JyPK, Juniori STPS YJ, Valtti, F.C. Heimo, AIK, Ilves, HJS, Honka)",
+      "registration_url": "https://winterjkl.com/international2027_fi.html",
+      "official_url": "https://winterjkl.com/international2027_fi.html",
+      "status": "full",
+      "confidence": "high",
+      "notes": "Kutsuturnaus, ei avointa ilmoittautumista; 8 joukkueen otteluohjelma jo julkaistu. Päivät vahvistettu: pe–su 5.–7.2.2027 (ristiriita ratkesi). Ottelut Veo-kuvattuina livenä. HUOM: JyPK ilmoitti 15.12.2026 ajavansa toimintansa alas – turnauksen toteutuminen kannattaa varmistaa. JyPK järjesti myös U18 tyttöjen kansallisen kutsuturnauksen 11.–13.12.2026.",
       "sources": [
         {
           "url": "https://winterjkl.com/",
@@ -106,6 +124,24 @@
           "accessed": "2026-12-19",
           "supports": [
             "2026 edition"
+          ]
+        },
+        {
+          "url": "https://winterjkl.com/international2027_fi.html",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "fee",
+            "categories",
+            "status",
+            "packages"
+          ]
+        },
+        {
+          "url": "https://jypk.fi/2026/12/15/jyvaskylan-pallokerho-ry-ajaa-toimintansa-alas-edustusjoukkueen-toiminta-paattyy/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "organizer status"
           ]
         }
       ]

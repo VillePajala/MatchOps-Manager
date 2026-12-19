@@ -1,0 +1,63 @@
+{
+  "id": "kups-p12-tammiturnaus",
+  "name": "Tammiturnaus KuPS P12",
+  "organizer": {
+    "name": "KuPS (P2015-joukkue)",
+    "website": "https://www.juniorikups.fi/"
+  },
+  "city": "Kuopio",
+  "region": "Pohjois-Savo",
+  "venues": [
+    "Kuopio-halli"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-01-17",
+      "end_date": "2027-01-17",
+      "registration_opens": null,
+      "registration_deadline": "2026-12-20",
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "kilpa",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "haaste",
+          "format": "8v8"
+        }
+      ],
+      "categories_text": "P12 (2015) kilpa- ja haastesarja, 8v8 (kilpasarjassa 7/8 joukkuetta ilmoittautunut 19.12.2026)",
+      "fee_text": "Kilpasarja 220 € / joukkue",
+      "fee_min_eur": 220,
+      "fee_max_eur": 220,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": "https://www.gameresultsonline.com/kuopion-palloseura-p2015/tammiturnaus-kups-p12/join",
+      "official_url": "https://www.gameresultsonline.com/kuopion-palloseura-p2015/tammiturnaus-kups-p12",
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "Ilmoittautuminen päättyy 20.12.2026. Kuopio-halli (Opistotie 4), ennakkoon tilattava ruokailu.",
+      "sources": [
+        {
+          "url": "https://www.gameresultsonline.com/kuopion-palloseura-p2015/tammiturnaus-kups-p12",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "registration_deadline",
+            "categories",
+            "fee"
+          ]
+        }
+      ]
+    }
+  ]
+}

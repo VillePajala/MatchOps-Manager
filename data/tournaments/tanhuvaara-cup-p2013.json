@@ -2,8 +2,8 @@
   "id": "tanhuvaara-cup-p2013",
   "name": "2013 Tanhuvaara Cup",
   "organizer": {
-    "name": null,
-    "website": null
+    "name": "Juniori-STPS (P2014-joukkue)",
+    "website": "https://www.gameresultsonline.com/stps-2014"
   },
   "city": "Savonlinna",
   "region": "Etelä-Savo",
@@ -11,7 +11,7 @@
     "Tanhuvaaran jalkapallohalli"
   ],
   "surface": "indoor",
-  "recurring": null,
+  "recurring": true,
   "first_held_year": null,
   "notes": null,
   "editions": [
@@ -20,19 +20,26 @@
       "start_date": "2027-01-23",
       "end_date": "2027-01-23",
       "registration_opens": null,
-      "registration_deadline": null,
-      "categories": [],
-      "categories_text": "2013",
-      "fee_text": null,
-      "fee_min_eur": null,
-      "fee_max_eur": null,
+      "registration_deadline": "2026-12-19",
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2013,
+          "level": "haaste",
+          "format": "11v11"
+        }
+      ],
+      "categories_text": "2013 syntyneet, HAASTE-taso, 11v11, ottelun kesto 1x45 min",
+      "fee_text": "Turnausmaksu 285 € / joukkue",
+      "fee_min_eur": 285,
+      "fee_max_eur": 285,
       "packages_text": null,
       "team_count_text": "6 joukkuetta",
-      "registration_url": null,
-      "official_url": null,
-      "status": "announced",
-      "confidence": "low",
-      "notes": "Vain aggregaattorilistaus.",
+      "registration_url": "https://www.gameresultsonline.com/stps-2014/2013-tanhuvaara-cup/join",
+      "official_url": "https://www.gameresultsonline.com/stps-2014/2013-tanhuvaara-cup",
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "Järjestäjä Juniori-STPS. La 23.1.2027 klo 9–19. Viimeinen ilmoittautumis- ja perumispäivä 19.12.2026.",
       "sources": [
         {
           "url": "https://www.gameresultsonline.com/upcoming",
@@ -40,6 +47,17 @@
           "supports": [
             "date",
             "team count"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/stps-2014/2013-tanhuvaara-cup",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "fee",
+            "categories",
+            "registration_deadline",
+            "organizer"
           ]
         }
       ]

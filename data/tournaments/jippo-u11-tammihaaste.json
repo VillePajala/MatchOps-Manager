@@ -1,0 +1,56 @@
+{
+  "id": "jippo-u11-tammihaaste",
+  "name": "Jippo U11 Tammihaaste",
+  "organizer": {
+    "name": "Jippo (P16 musta -joukkue)",
+    "website": "https://jippo.fi/"
+  },
+  "city": "Joensuu",
+  "region": "Pohjois-Karjala",
+  "venues": [
+    "Joensuu Hope Areena, Pataluodonkatu 11"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-01-10",
+      "end_date": "2027-01-10",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "haaste",
+          "format": "8v8"
+        }
+      ],
+      "categories_text": "2016 syntyneet, haastesarja, 8 joukkuetta; 8v8, 25 min, 4 ottelua",
+      "fee_text": "160 €/joukkue",
+      "fee_min_eur": 160,
+      "fee_max_eur": 160,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": "https://www.gameresultsonline.com/jippo-juniorit-ry/jippo-u11-tammihaaste/join",
+      "official_url": "https://www.gameresultsonline.com/jippo-juniorit-ry/jippo-u11-tammihaaste",
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "Su 10.1.2027 klo 12–16. Maksua ei palauteta, jos peruu alle 3 vko ennen.",
+      "sources": [
+        {
+          "url": "https://www.gameresultsonline.com/jippo-juniorit-ry/jippo-u11-tammihaaste",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "fee",
+            "categories"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,8 +1,8 @@
 {
   "id": "kuopion-elo-kevatturnaus",
-  "name": "Kuopion Elon kevätturnaus",
+  "name": "Kuopion Elon kevätturnaus (halliturnaus)",
   "organizer": {
-    "name": "Kuopion Elo",
+    "name": "Kuopion Elo (Palloliiton rekisterissä Männistön Elo)",
     "website": "https://www.kuopionelo.fi/"
   },
   "city": "Kuopio",
@@ -27,11 +27,11 @@
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
-      "team_count_text": "59 joukkuetta; P11–P13 (synt. 2013–2015)",
+      "team_count_text": "n. 59 joukkuetta (sarjakoot)",
       "registration_url": null,
       "official_url": null,
       "status": "finished",
-      "confidence": "low",
+      "confidence": "medium",
       "notes": null,
       "sources": [
         {
@@ -56,13 +56,20 @@
             "team count",
             "age groups"
           ]
+        },
+        {
+          "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates"
+          ]
         }
       ]
     },
     {
       "year": 2027,
-      "start_date": null,
-      "end_date": null,
+      "start_date": "2027-03-06",
+      "end_date": "2027-03-07",
       "registration_opens": null,
       "registration_deadline": null,
       "categories": [],
@@ -74,9 +81,9 @@
       "team_count_text": null,
       "registration_url": null,
       "official_url": "https://gameresultsonline.com/kuopion-elo/kuopion-elon-kevatturnaus",
-      "status": "unknown",
-      "confidence": "low",
-      "notes": "Joukkueita Savosta ja Pohjois-Karjalasta. Elo järjestää myös syysturnauksen (U10–U12, 1.–2.11.2025) ja joulukuun halliturnauksen (12.–13.12.2026) Kuopio-hallissa.",
+      "status": "announced",
+      "confidence": "medium",
+      "notes": "2027: Palloliiton turnausrekisterissä 'Kuopion Elon halliturnaus' 6.–7.3.2027 Kuopio-halli (järjestäjä Männistön Elo). Järjestäjän oma 2027-sivu ei vielä julkaistu (19.12.2026); oletettu samaksi kevään halliturnaukseksi. 2026: 21.–22.3.2026, P11–P13 (2015–2013), yksipäiväiset sarjat: P13 haaste 12 ja harraste 10 joukkuetta, P11 kilpa ja haaste 8/taso, P12 haaste 12 ja harraste 9. Ruohomatto, ennakkotilattava ruokailu.",
       "sources": [
         {
           "url": "https://www.kuopionelo.fi/joukkueet/16927/uutiset/149404/tervetuloa-junnufutisturnaukseen-21-2232026-kuopio-halliin-k",
@@ -99,6 +106,13 @@
           "supports": [
             "team count",
             "age groups"
+          ]
+        },
+        {
+          "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates"
           ]
         }
       ]

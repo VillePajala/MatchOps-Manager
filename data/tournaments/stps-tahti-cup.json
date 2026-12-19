@@ -2,13 +2,13 @@
   "id": "stps-tahti-cup",
   "name": "Tähti Cup",
   "organizer": {
-    "name": "STPS (P2014-joukkue)",
-    "website": null
+    "name": "Juniori-STPS (P2014-joukkue)",
+    "website": "https://www.gameresultsonline.com/stps-2014"
   },
   "city": "Savonlinna",
   "region": "Etelä-Savo",
   "venues": [
-    "Tanhuvaaran jalkapallohalli"
+    "Tanhuvaaran urheiluopiston jalkapallohalli"
   ],
   "surface": "indoor",
   "recurring": true,
@@ -62,7 +62,7 @@
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
-      "team_count_text": "P2014, 170 € / joukkue",
+      "team_count_text": "max 8",
       "registration_url": null,
       "official_url": null,
       "status": "finished",
@@ -81,6 +81,13 @@
           "accessed": "2026-12-19",
           "supports": [
             "fee"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/stps-2014",
+          "accessed": "2026-12-19",
+          "supports": [
+            "no 2027 edition"
           ]
         }
       ]
@@ -102,7 +109,7 @@
       "official_url": "https://www.gameresultsonline.com/stps-2014/tahti-cup-2025",
       "status": "unknown",
       "confidence": "low",
-      "notes": "Joukkueen järjestämä yksipäiväinen halliturnaus; ikäluokka seuraa järjestäjäjoukkuetta.",
+      "notes": "2026: la 3.1.2026, 2014 syntyneet haastesarja (max 8), 8v8, 170 €/joukkue. 2027 painosta ei löytynyt; joukkue järjestää tammikuussa 2027 Tammi Elite Cupin (9.1.).",
       "sources": [
         {
           "url": "https://www.gameresultsonline.com/stps-2014/tahti-cup-2025",
@@ -116,6 +123,13 @@
           "accessed": "2026-12-19",
           "supports": [
             "fee"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/stps-2014",
+          "accessed": "2026-12-19",
+          "supports": [
+            "no 2027 edition"
           ]
         }
       ]

@@ -2,7 +2,7 @@
   "id": "kups-p2016-talviturnaus",
   "name": "KuPS P2016 Talviturnaus",
   "organizer": {
-    "name": "KuPS (P2016-joukkue)",
+    "name": "KuPS (P2016-joukkue, KuPS Duunarit)",
     "website": "https://www.juniorikups.fi/"
   },
   "city": "Kuopio",
@@ -11,7 +11,7 @@
     "Kuopio-halli"
   ],
   "surface": "indoor",
-  "recurring": false,
+  "recurring": true,
   "first_held_year": null,
   "notes": null,
   "editions": [
@@ -26,26 +26,26 @@
           "gender": "P",
           "birth_year": 2016,
           "level": "kilpa",
-          "format": null
+          "format": "7v7"
         },
         {
           "gender": "P",
           "birth_year": 2016,
           "level": "haaste",
-          "format": null
+          "format": "7v7"
         }
       ],
-      "categories_text": "P2016: kilpasarja 12 joukkuetta ja haastesarja 12 joukkuetta, 7 ottelua / joukkue",
-      "fee_text": "330 € / joukkue, 280 € / joukkue kun seuralta useampi joukkue",
+      "categories_text": "P2016 kilpasarja 20 joukkuetta ja haastesarja 12 joukkuetta; 7v7, 1x25 min, 7 ottelua/joukkue",
+      "fee_text": "330 € / joukkue ja 280 € / joukkue, jos samasta seurasta useampi joukkue",
       "fee_min_eur": 280,
       "fee_max_eur": 330,
-      "packages_text": null,
-      "team_count_text": "24 joukkuetta (muissa listauksissa 28 tai 32)",
+      "packages_text": "Kylpylähotelli Rauhalahden majoitustarjous; ruokailu järjestetään (tiedot myöhemmin)",
+      "team_count_text": "32 joukkuetta",
       "registration_url": "https://gameresultsonline.com/kups-duunarit/kups-p2016-talviturnaus/join",
       "official_url": "https://gameresultsonline.com/kups-duunarit/kups-p2016-talviturnaus",
-      "status": "announced",
-      "confidence": "medium",
-      "notes": "Lämmitetty Kuopio-halli, uusittu tekonurmi. Alustava aikataulu la 10–19, su 9–16.30.",
+      "status": "full",
+      "confidence": "high",
+      "notes": "Molemmat sarjat täynnä (kilpa 20/20, haaste 12/12), varasijalle voi ilmoittautua. Korjaus: kilpasarjassa 20 joukkuetta (aiemmin merkitty 12). Alustava aikataulu la 10–19, su 9–16.30.",
       "sources": [
         {
           "url": "https://gameresultsonline.com/kups-duunarit/kups-p2016-talviturnaus",
@@ -63,6 +63,13 @@
           "supports": [
             "fee",
             "team count"
+          ]
+        },
+        {
+          "url": "https://gameresultsonline.com/kups-duunarit/kups-p2016-talviturnaus/pages/pelitapa-ja-saannot",
+          "accessed": "2026-12-19",
+          "supports": [
+            "categories"
           ]
         }
       ]

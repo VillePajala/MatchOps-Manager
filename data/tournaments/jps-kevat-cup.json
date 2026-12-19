@@ -2,35 +2,81 @@
   "id": "jps-kevat-cup",
   "name": "JPS Kevät Cup",
   "organizer": {
-    "name": "Jyväskylän Seudun Palloseura (JPS)",
-    "website": null
+    "name": "JPS Juniorit (Jyväskylän Seudun Palloseura)",
+    "website": "https://www.gameresultsonline.com/jps-juniorit"
   },
   "city": "Jyväskylä",
   "region": "Keski-Suomi",
-  "venues": [],
-  "surface": "unknown",
-  "recurring": null,
-  "first_held_year": null,
+  "venues": [
+    "Huhtahalli, Kangasvuorentie 18, Jyväskylä"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": 2026,
   "notes": null,
   "editions": [
     {
-      "year": 2027,
+      "year": 2026,
       "start_date": null,
       "end_date": null,
       "registration_opens": null,
       "registration_deadline": null,
       "categories": [],
-      "categories_text": "JPS Kevät Cup 2027 (2017), kilpasarja (listauksen mukaan)",
+      "categories_text": null,
       "fee_text": null,
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
-      "team_count_text": "12 joukkuetta (epävarma)",
+      "team_count_text": null,
       "registration_url": null,
       "official_url": null,
-      "status": "announced",
-      "confidence": "low",
-      "notes": "Ristiriitaiset päivät hakutuloksissa (15.5.2027 tai 24.–25.4.2027) – jätetty tyhjäksi. Ainoa lähde aggregaattorilistaus; tarkista JPS:ltä.",
+      "status": "finished",
+      "confidence": "high",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.gameresultsonline.com/jps-juniorit/jps-kevat-cup-2027-2017-syntyneet",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "categories",
+            "fee",
+            "packages"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": "2027-05-15",
+      "end_date": "2027-05-15",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "kilpa",
+          "format": "8v8"
+        }
+      ],
+      "categories_text": "Pojat 2017 HAASTE 5v5 (max 10 joukkuetta, 5 ottelua, klo 9–12.30); Pojat 2017 KILPA 8v8 (max 8 joukkuetta, 4–5 ottelua, klo 13–18). Peliaika 1x25 min.",
+      "fee_text": "Haaste 150 € / joukkue, Kilpa 180 € / joukkue; 10 % alennus, jos seurasta useampi joukkue",
+      "fee_min_eur": 150,
+      "fee_max_eur": 180,
+      "packages_text": "Ruokapaketti 10 €/lapsi, 12 €/aikuinen (Huhtahalli)",
+      "team_count_text": "12 joukkuetta (epävarma)",
+      "registration_url": "https://www.gameresultsonline.com/jps-juniorit/jps-kevat-cup-2027-2017-syntyneet/join",
+      "official_url": "https://www.gameresultsonline.com/jps-juniorit/jps-kevat-cup-2027-2017-syntyneet",
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "Ristiriita ratkesi: järjestäjän sivu vahvistaa la 15.5.2027 (ei 24.–25.4.). Toinen kerta (ensimmäinen keväällä 2026). Peruutus 30.4. jälkeen: maksua ei palauteta. JPS järjesti myös JPS Junior Cupin 3.1.2026 (P2017–2018).",
       "sources": [
         {
           "url": "https://www.gameresultsonline.com/football",
@@ -38,6 +84,16 @@
           "supports": [
             "existence",
             "category"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/jps-juniorit/jps-kevat-cup-2027-2017-syntyneet",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "categories",
+            "fee",
+            "packages"
           ]
         }
       ]

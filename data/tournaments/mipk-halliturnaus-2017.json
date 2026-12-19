@@ -8,7 +8,7 @@
   "city": "Mikkeli",
   "region": "Etelä-Savo",
   "venues": [
-    "Mikkelin jalkapallohalli"
+    "Mikkelin jalkapallohalli, Raviradantie 24, Mikkeli"
   ],
   "surface": "indoor",
   "recurring": true,
@@ -21,18 +21,31 @@
       "end_date": "2027-04-25",
       "registration_opens": null,
       "registration_deadline": null,
-      "categories": [],
-      "categories_text": "2017 syntyneet, Palloliiton Kaikki pelaa -säännöt",
-      "fee_text": "120 € / joukkue",
+      "categories": [
+        {
+          "gender": "S",
+          "birth_year": 2017,
+          "level": "kilpa",
+          "format": "5v5"
+        },
+        {
+          "gender": "S",
+          "birth_year": 2017,
+          "level": "haaste",
+          "format": "5v5"
+        }
+      ],
+      "categories_text": "2017 ikäluokan kilpa- ja haastesarja, 8 joukkuetta/sarja, 5v5, 4 ottelua (1x25)",
+      "fee_text": "Turnausmaksu 120 €/joukkue",
       "fee_min_eur": 120,
       "fee_max_eur": 120,
       "packages_text": null,
-      "team_count_text": null,
-      "registration_url": null,
-      "official_url": "https://gameresultsonline.com/mikkelin-pallo-kissat/mipk-halliturnaus-2017-syntyneet",
-      "status": "announced",
-      "confidence": "medium",
-      "notes": "Sunnuntai klo 9.30–17.",
+      "team_count_text": "16 joukkuetta",
+      "registration_url": "https://www.gameresultsonline.com/mikkelin-pallo-kissat/mipk-halliturnaus-2017-syntyneet/join",
+      "official_url": "https://www.gameresultsonline.com/mikkelin-pallo-kissat/mipk-halliturnaus-2017-syntyneet",
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "Sunnuntai klo 9.30–17. Palloliiton 'Kaikki pelaa' -säännöt.",
       "sources": [
         {
           "url": "https://gameresultsonline.com/mikkelin-pallo-kissat/mipk-halliturnaus-2017-syntyneet",
@@ -41,6 +54,15 @@
             "date",
             "fee",
             "rules"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/mikkelin-pallo-kissat/mipk-halliturnaus-2017-syntyneet",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "fee",
+            "categories"
           ]
         }
       ]

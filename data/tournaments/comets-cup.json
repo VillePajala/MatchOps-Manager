@@ -12,8 +12,9 @@
     "Huhtasuon liikuntapuisto",
     "Palokan liikuntapuisto",
     "Jyskän tekonurmi",
-    "Vehkalammen tekonurmi",
-    "Huhtahalli"
+    "Vehkalammen kenttä",
+    "Pohjanlampi (Kuokkala)",
+    "Leppäveden tekonurmi (Laukaa)"
   ],
   "surface": "outdoor",
   "recurring": true,
@@ -77,7 +78,7 @@
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
-      "team_count_text": "Pojat 2008–2019; 15. turnaus; maksut 11v11 310 €, 8v8 260 €, 5v5 150 € / joukkue",
+      "team_count_text": "250 joukkuetta vuonna 2025",
       "registration_url": null,
       "official_url": null,
       "status": "finished",
@@ -107,6 +108,13 @@
           "supports": [
             "history"
           ]
+        },
+        {
+          "url": "https://www.komeetat.fi/turnaukset",
+          "accessed": "2026-12-19",
+          "supports": [
+            "no 2027 page yet"
+          ]
         }
       ]
     },
@@ -127,7 +135,7 @@
       "official_url": "https://www.komeetat.fi/turnaukset",
       "status": "unknown",
       "confidence": "low",
-      "notes": "Poikien turnaus elokuussa, pääosin kaksipäiväinen; nuorimmat ikäluokat yksipäiväisiä. 2026 ilmoittautuminen avattiin joulukuussa 2025 – 2027 ilmoittautuminen todennäköisesti pian, mutta ei vahvistettu. Yhteys cometscup@komeetat.fi.",
+      "notes": "Poikien turnaus elokuussa. 2027 painosta ei vielä julkaistu (19.12.2026); 2026 ilmoittautuminen avattiin 10.12.2025. 2026: 15.–16.8.2026, ikäluokat 2008–2019; B18, B16, C15, C14 ja D13 Kilpa 11v11; D13 Haaste/Harraste, D12, E11, E10 8v8; F9, F8, G7 5v5. Maksut 2026: 11v11 310 €, 8v8 260 €, 5v5 150 € / joukkue. Vuonna 2025 250 joukkuetta. Yhteys cometscup@komeetat.fi.",
       "sources": [
         {
           "url": "https://www.komeetat.fi/turnaukset/comets-cup-2026---15.-16.8.2026",
@@ -151,6 +159,13 @@
           "accessed": "2026-12-19",
           "supports": [
             "history"
+          ]
+        },
+        {
+          "url": "https://www.komeetat.fi/turnaukset",
+          "accessed": "2026-12-19",
+          "supports": [
+            "no 2027 page yet"
           ]
         }
       ]

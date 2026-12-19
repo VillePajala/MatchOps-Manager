@@ -1,15 +1,14 @@
 {
   "id": "hippo-turnaus",
-  "name": "Hippo-turnaus (tyttöjen)",
+  "name": "Hippoturnaus (tyttöjen)",
   "organizer": {
     "name": "Jyväskylän Pallokerho (JyPK)",
-    "website": "https://www.jypk.fi/"
+    "website": "https://jypk.fi/"
   },
   "city": "Jyväskylä",
   "region": "Keski-Suomi",
   "venues": [
-    "Nurmi- ja tekonurmikentät ympäri Jyväskylää",
-    "Huhtasuo"
+    "Huhtasuo, Jyväskylä"
   ],
   "surface": "outdoor",
   "recurring": true,
@@ -22,18 +21,91 @@
       "end_date": "2027-09-12",
       "registration_opens": "2026-11-18",
       "registration_deadline": "2027-05-17",
-      "categories": [],
-      "categories_text": "Tyttöjen junioriturnaus (ikäluokat eivät näkyneet lähteissä)",
-      "fee_text": "Porrastettu: Green Heart Friday -tarjous, joulutarjous 18.12.2026 asti, normaalihinta 19.12.2026 alkaen (summat eivät näkyneet)",
-      "fee_min_eur": null,
-      "fee_max_eur": null,
-      "packages_text": "Järjestäjä hoitaa majoitukset ja ruokailut; koulu- ja hotellimajoitusta. Majoitustiedot julkaistaan 31.1.2027, vahvistus 31.5.2027 mennessä.",
+      "categories": [
+        {
+          "gender": "T",
+          "birth_year": 2013,
+          "level": "yleis",
+          "format": "11v11"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2014,
+          "level": "kilpa",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2014,
+          "level": "haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2015,
+          "level": "kilpa",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2015,
+          "level": "haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": "kilpa",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": "haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": "kilpa",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": "kokeneemmat",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": "aloittelevat",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2019,
+          "level": null,
+          "format": "5v5"
+        }
+      ],
+      "categories_text": "Tytöt T14 (2013) 11v11 Yleis – ei kilpajoukkueille; T13 (2014), T12 (2015), T11 (2016) 8v8 Kilpa ja Haaste; T10 (2017) 5v5 Kilpa ja Haaste; T9 (2018) 5v5 Kokeneemmat ja Aloittelevat; T8 (2019) 5v5",
+      "fee_text": "Normaalihinta 19.12.2026 alkaen: T8–T9 299 €, T10–T13 329 €, T14 359 € / joukkue (joulutarjous 18.12.2026 asti 279/299/329 €). Peruutustapauksissa ilmoittautumismaksua ei palauteta.",
+      "fee_min_eur": 299,
+      "fee_max_eur": 359,
+      "packages_text": "Majoituspaketit valitaan ilmoittautumisen yhteydessä Torneopalissa; tarkemmat majoitustiedot julkaistaan 31.1.2027. Ei la–su-majoitusvaihtoehtoa; joukkueet hoitavat omat kuljetukset.",
       "team_count_text": "Lähes 150 joukkuetta viime vuosina",
-      "registration_url": "https://hippoturnaus.torneopal.fi/",
-      "official_url": "https://hippoturnaus.sporttisaitti.com/",
+      "registration_url": "https://hippoturnaus.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=jypk_0012",
+      "official_url": "https://hippoturnaus.torneopal.fi/",
       "status": "registration_open",
       "confidence": "high",
-      "notes": "Perinteinen syksyn tyttöturnaus. Palloliiton listaus näyttää JyPK:n tapahtuman 10.–11.9.2027 Huhtasuolla – virallinen sivu sanoo 11.–12.9.2027. Muut määräajat: erityisruokavaliot 15.8.2027, pelaajaluettelot ja yli-ikäiset 31.8.2027. Yhteys hippoturnausjypk@gmail.com.",
+      "notes": "HUOM: JyPK:n hallitus tiedotti 15.12.2026, että seuran toiminta ajetaan alas; 'tiedotus jatkuu Hippoturnauksen tulevaisuuden osalta lähiaikoina'. Ilmoittautuminen oli silti auki 19.12.2026 – seuraa tiedotusta ennen sitoutumista. Palloliiton rekisteri (19.12.2026) näyttää nyt samat päivät 11.–12.9.2027 (aiempi 10.–11.9. ristiriita poistunut). Määräajat: ilmoittautuminen ja majoitusvahvistus 17.5.2027, erityisruokavaliot 15.8.2027, pelaajaluettelot 31.8.2027. Paikat täytetään ilmoittautumisjärjestyksessä. Yhteys hippoturnausjypk@gmail.com.",
       "sources": [
         {
           "url": "https://hippoturnaus.torneopal.fi/",
@@ -65,6 +137,22 @@
           "accessed": "2026-12-19",
           "supports": [
             "dates (conflicting 10.–11.9.2027 Huhtasuo)"
+          ]
+        },
+        {
+          "url": "https://hippoturnaus.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=jypk_0012",
+          "accessed": "2026-12-19",
+          "supports": [
+            "fee",
+            "categories",
+            "registration_url"
+          ]
+        },
+        {
+          "url": "https://jypk.fi/2026/12/15/jyvaskylan-pallokerho-ry-ajaa-toimintansa-alas-edustusjoukkueen-toiminta-paattyy/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "organizer status"
           ]
         }
       ]

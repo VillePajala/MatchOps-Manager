@@ -1,0 +1,146 @@
+{
+  "id": "mp-halliturnaukset",
+  "name": "MP halliturnaukset (talvi–kevät 2027)",
+  "organizer": {
+    "name": "Mikkelin Palloilijat (MP)",
+    "website": "https://mikkelinpalloilijat.fi/"
+  },
+  "city": "Mikkeli",
+  "region": "Etelä-Savo",
+  "venues": [
+    "Mikkelin jalkapallohalli"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-01-03",
+      "end_date": "2027-04-18",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": null,
+          "format": null
+        }
+      ],
+      "categories_text": "Yksipäiväiset poikien halliturnaukset: 3.1. P9 (2018); 10.1. P11 ja P10 (2016 & 2017); 31.1. P12 (2015); 14.2. P13 (2014); 7.3. P12 (2015); 14.3. P11 (2016); 21.3. P10 (2017); 4.4. P9 (2018); 18.4. P7 ja P8 (2019 & 2020)",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": "https://www.gameresultsonline.com/mikkelin-palloilijat",
+      "official_url": "https://www.gameresultsonline.com/mikkelin-palloilijat",
+      "status": "registration_open",
+      "confidence": "medium",
+      "notes": "Sarja MP-joukkueiden järjestämiä yksipäiväisiä halliturnauksia; jokaisella oma GameResultsOnline-sivu ja ilmoittautumispainike (MP:n GRO-sivulta). Maksuja ja pelimuotoja ei näkynyt pääsivuilla.",
+      "sources": [
+        {
+          "url": "https://www.gameresultsonline.com/mikkelin-palloilijat/mp-halliturnaus-2027-2018",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/mikkelin-palloilijat/mp-halliturnaus-2027-2016-2017",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/mikkelin-palloilijat/mp-halliturnaus-2027-2015",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/mikkelin-palloilijat/mp-halliturnaus-2027-2014",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/mikkelin-palloilijat/mp-halliturnaus-2027-2015synt",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/mikkelin-palloilijat/mp-halliturnaus-2027-2016",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/mikkelin-palloilijat/mp-halliturnaus-2027-2017",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/mikkelin-palloilijat/mp-halliturnaus-2027-2018synt",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/mikkelin-palloilijat/mp-halliturnaus-2027-2019-2020",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates"
+          ]
+        }
+      ]
+    }
+  ]
+}

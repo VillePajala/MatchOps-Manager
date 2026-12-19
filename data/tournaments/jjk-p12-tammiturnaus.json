@@ -1,0 +1,62 @@
+{
+  "id": "jjk-p12-tammiturnaus",
+  "name": "JJK P12 (2015) Tammiturnaus",
+  "organizer": {
+    "name": "JJK (P2015-joukkue)",
+    "website": "https://juniorit.jjk.fi/"
+  },
+  "city": "Jyväskylä",
+  "region": "Keski-Suomi",
+  "venues": [
+    "Huhtahalli, Kangasvuorentie 18, Jyväskylä"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-01-09",
+      "end_date": "2027-01-09",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "kilpa",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "haaste",
+          "format": null
+        }
+      ],
+      "categories_text": "2015 ikäluokan kilpa- ja haastejoukkueet",
+      "fee_text": "Turnaushinta 250 €/joukkue",
+      "fee_min_eur": 250,
+      "fee_max_eur": 250,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.gameresultsonline.com/jjk/jjk-tammiturnaus",
+      "status": "unknown",
+      "confidence": "medium",
+      "notes": "La 9.1.2027 Huhtahallissa. Ilmoittautumispainiketta ei näkynyt sivulla 19.12.2026 (mahdollisesti suljettu).",
+      "sources": [
+        {
+          "url": "https://www.gameresultsonline.com/jjk/jjk-tammiturnaus",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "categories",
+            "fee"
+          ]
+        }
+      ]
+    }
+  ]
+}

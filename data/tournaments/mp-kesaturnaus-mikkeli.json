@@ -1,6 +1,6 @@
 {
   "id": "mp-kesaturnaus-mikkeli",
-  "name": "Länsi-Savo-turnaus (MP:n kesäturnaus, aiemmin Go On turnaus)",
+  "name": "MP x Länsi-Savo -turnaus (MP:n kesäturnaus, aiemmin Go On -turnaus)",
   "organizer": {
     "name": "Mikkelin Palloilijat (MP)",
     "website": "https://mikkelinpalloilijat.fi/"
@@ -8,7 +8,7 @@
   "city": "Mikkeli",
   "region": "Etelä-Savo",
   "venues": [
-    "Mikkelin Raviradan nurmikentät"
+    "Mikkelin Raviradan luonnonnurmikentät"
   ],
   "surface": "outdoor",
   "recurring": true,
@@ -82,7 +82,7 @@
       "registration_url": null,
       "official_url": null,
       "status": "finished",
-      "confidence": "medium",
+      "confidence": "high",
       "notes": null,
       "sources": [
         {
@@ -113,6 +113,31 @@
           "accessed": "2026-12-19",
           "supports": [
             "team count 114 (vuosi epäselvä)"
+          ]
+        },
+        {
+          "url": "https://mikkelinpalloilijat.fi/juniorit-ilmoittautuminen-lansi-savo-turnaukseen-on-avattu/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "status",
+            "series continuity"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/mikkelin-palloilijat/lansi-savo-turnaus-mikkelissa",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "categories"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/mikkelin-palloilijat/lansi-savo-turnaus-mikkelissa/pages/info-ilmoittautuminen",
+          "accessed": "2026-12-19",
+          "supports": [
+            "fee",
+            "categories"
           ]
         }
       ]
@@ -174,18 +199,97 @@
       "end_date": "2027-06-20",
       "registration_opens": null,
       "registration_deadline": null,
-      "categories": [],
-      "categories_text": "P7–P13, kaikki sarjat yksipäiväisiä",
-      "fee_text": null,
-      "fee_min_eur": null,
-      "fee_max_eur": null,
-      "packages_text": null,
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "kilpa",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": "kilpa",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "kilpa",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "kilpa",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "kilpa",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": "harraste/haaste",
+          "format": "8v8"
+        }
+      ],
+      "categories_text": "La 19.6.: P7 (2020) 5v5 (max 16); P9 (2018) 5v5 haaste ja kilpa (max 30); P11 (2016) 8v8 haaste ja kilpa (max 16); P13 (2014) 8v8 haaste/harraste (max 8). Su 20.6.: P8 (2019) 5v5 haaste ja kilpa (max 30); P10 (2017) 5v5 haaste ja kilpa (max 30); P12 (2015) 8v8 harraste, haaste ja kilpa (max 24). Kaikki sarjat yksipäiväisiä; tyttöjoukkueet voivat ilmoittautua vuotta nuorempien sarjaan.",
+      "fee_text": "P7 70 € / joukkue; P8–P10 120 € / joukkue; P11–P13 140 € / joukkue",
+      "fee_min_eur": 70,
+      "fee_max_eur": 140,
+      "packages_text": "Ennakkoon tilattava lounas 10,50 € (Saimaa Stadiumin Bistro Sisu)",
       "team_count_text": null,
-      "registration_url": null,
-      "official_url": "https://mikkelinpalloilijat.fi/",
-      "status": "announced",
-      "confidence": "medium",
-      "notes": "Sama MP:n kesäturnaus vaihtaa nimeä pääyhteistyökumppanin mukaan (Go On 2024–2025, MP kesäturnaus 2026, Länsi-Savo-turnaus 2027) – yhdistetty sarjaksi päättelyn perusteella. Kuudennella kerralla 114 joukkuetta (vuosi epäselvä). Mikkelissä samalla Raviradalla myös MiPK:n Mikkeliturnaus heinäkuussa.",
+      "registration_url": "https://www.gameresultsonline.com/mikkelin-palloilijat/lansi-savo-turnaus-mikkelissa/join",
+      "official_url": "https://www.gameresultsonline.com/mikkelin-palloilijat/lansi-savo-turnaus-mikkelissa",
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "Sarjayhteys vahvistettu: MP:n oma uutinen kutsuu turnausta 'perinteiseksi Länsi-Savo-turnaukseksi', ja Go On -turnaus 2025 (14.–15.6.2025) oli sama MP:n U7–U13 yksipäiväinen turnaus Raviradan luonnonnurmilla – nimi vaihtuu yhteistyökumppanin mukaan. Maksua ei palauteta, jos peruu myöhemmin kuin 4 viikkoa ennen. Palloliiton 'Kaikki pelaa' -säännöt. Huom: GRO-tekstissä virheellisesti '19.6.–20.6.2026', otsikko ja MP:n uutinen 2027.",
       "sources": [
         {
           "url": "https://mikkelinpalloilijat.fi/",
@@ -215,6 +319,31 @@
           "accessed": "2026-12-19",
           "supports": [
             "team count 114 (vuosi epäselvä)"
+          ]
+        },
+        {
+          "url": "https://mikkelinpalloilijat.fi/juniorit-ilmoittautuminen-lansi-savo-turnaukseen-on-avattu/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "status",
+            "series continuity"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/mikkelin-palloilijat/lansi-savo-turnaus-mikkelissa",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "categories"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/mikkelin-palloilijat/lansi-savo-turnaus-mikkelissa/pages/info-ilmoittautuminen",
+          "accessed": "2026-12-19",
+          "supports": [
+            "fee",
+            "categories"
           ]
         }
       ]

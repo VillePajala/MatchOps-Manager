@@ -1,0 +1,74 @@
+{
+  "id": "pu-62-helmiturnaus",
+  "name": "PU-62 Helmiturnaus T13 & T14",
+  "organizer": {
+    "name": "PU-62",
+    "website": "https://www.gameresultsonline.com/pu-62"
+  },
+  "city": "Mikkeli",
+  "region": "Etelä-Savo",
+  "venues": [
+    "Mikkelin jalkapallohalli, Raviradantie 24, Mikkeli"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-02-07",
+      "end_date": "2027-02-07",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "T",
+          "birth_year": 2013,
+          "level": "kilpa",
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2014,
+          "level": "kilpa",
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2013,
+          "level": "haaste",
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2014,
+          "level": "haaste",
+          "format": null
+        }
+      ],
+      "categories_text": "T13 & T14 (2014 ja 2013 syntyneet tytöt) kilpa- ja haastejoukkueet, yksinkertainen sarja",
+      "fee_text": "Turnausmaksu 150 €/joukkue",
+      "fee_min_eur": 150,
+      "fee_max_eur": 150,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": "https://www.gameresultsonline.com/pu-62/helmiturnaus-t14-kilpa-haaste/join",
+      "official_url": "https://www.gameresultsonline.com/pu-62/helmiturnaus-t14-kilpa-haaste",
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "Su 7.2.2027 klo 9–17 Mikkelin jalkapallohallissa.",
+      "sources": [
+        {
+          "url": "https://www.gameresultsonline.com/pu-62/helmiturnaus-t14-kilpa-haaste",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "fee",
+            "categories"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -8,7 +8,7 @@
   "city": "Mikkeli",
   "region": "Etelä-Savo",
   "venues": [
-    "Mikkelin jalkapallohalli"
+    "Mikkelin jalkapallohalli, Raviradantie 24, Mikkeli"
   ],
   "surface": "indoor",
   "recurring": true,
@@ -21,18 +21,25 @@
       "end_date": "2027-01-17",
       "registration_opens": null,
       "registration_deadline": null,
-      "categories": [],
-      "categories_text": "2016 syntyneet 8v8, haastetaso",
-      "fee_text": null,
-      "fee_min_eur": null,
-      "fee_max_eur": null,
+      "categories": [
+        {
+          "gender": "S",
+          "birth_year": 2016,
+          "level": "haaste",
+          "format": "8v8"
+        }
+      ],
+      "categories_text": "V. 2016 syntyneiden haastetason sarja, 10 joukkuetta, 8v8, 5 peliä (1x25 min)",
+      "fee_text": "Turnausmaksu 180 €/joukkue",
+      "fee_min_eur": 180,
+      "fee_max_eur": 180,
       "packages_text": null,
       "team_count_text": "10 joukkuetta",
-      "registration_url": "https://gameresultsonline.com/mikkelin-pallo-kissat/mipk-halliturnaus-2016-synt-8v8/join",
-      "official_url": "https://gameresultsonline.com/mikkelin-pallo-kissat/mipk-halliturnaus-2016-synt-8v8",
+      "registration_url": "https://www.gameresultsonline.com/mikkelin-pallo-kissat/mipk-halliturnaus-2016-synt-8v8/join",
+      "official_url": "https://www.gameresultsonline.com/mikkelin-pallo-kissat/mipk-halliturnaus-2016-synt-8v8",
       "status": "full",
-      "confidence": "medium",
-      "notes": "Turnaus täynnä, jonotuslista käytössä. Sukupuoli ei selvinnyt (MiPK on tyttö- ja poikaseura).",
+      "confidence": "high",
+      "notes": "Turnaus täynnä, varasijalle voi ilmoittautua. Su klo 9–17. Palloliiton 'Kaikki pelaa' -säännöt. Sukupuolta ei mainita (merkitty sekajoukkueeksi S).",
       "sources": [
         {
           "url": "https://gameresultsonline.com/mikkelin-pallo-kissat/mipk-halliturnaus-2016-synt-8v8",
@@ -48,6 +55,16 @@
           "accessed": "2026-12-19",
           "supports": [
             "series"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/mikkelin-pallo-kissat/mipk-halliturnaus-2016-synt-8v8",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "fee",
+            "categories",
+            "status"
           ]
         }
       ]

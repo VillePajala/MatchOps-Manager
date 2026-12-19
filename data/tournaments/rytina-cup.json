@@ -2,7 +2,7 @@
   "id": "rytina-cup",
   "name": "Rytinä Cup",
   "organizer": {
-    "name": "KuPS (juniorit)",
+    "name": "KuPS (P2017-joukkue)",
     "website": "https://www.juniorikups.fi/"
   },
   "city": "Kuopio",
@@ -27,7 +27,7 @@
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
-      "team_count_text": "26 joukkuetta; sarjat 12 joukkuetta; 250 € / joukkue; ilmoittautuminen päättyi 14.2.2026",
+      "team_count_text": "max 36 (3 x 12)",
       "registration_url": null,
       "official_url": null,
       "status": "finished",
@@ -63,7 +63,7 @@
       "official_url": "https://gameresultsonline.com/juniorikups/rytina-cup",
       "status": "unknown",
       "confidence": "low",
-      "notes": "2026: hotellipaketti Kylpylähotelli Rauhalahti ja ruokailut Kuopio-hallilla. 2027 painosta ei löytynyt.",
+      "notes": "2026: 14.–15.3.2026 Kuopio-halli, 2017–2018 syntyneet: Kilpa 2017 7v7, Haaste 2017 5v5, Harraste 2017 / Haaste 2018 5v5; 12 joukkuetta/sarja, 7 peliä. Ruokailu 10 €/hlö, majoitus Kylpylähotelli Rauhalahti alk. 38 €/junnu. 2027 painosta ei löytynyt (19.12.2026); sama joukkue järjestää 2027 Talviturnauksen 24.1. ja Vesileppis-kevätturnauksen 15.–16.5.",
       "sources": [
         {
           "url": "https://gameresultsonline.com/juniorikups/rytina-cup",

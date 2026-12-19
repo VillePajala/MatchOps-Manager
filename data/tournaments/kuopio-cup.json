@@ -3,13 +3,13 @@
   "name": "Kuopio Cup",
   "organizer": {
     "name": "KuPS ry (Kuopion Palloseura, juniorit)",
-    "website": "https://www.juniorikups.fi/"
+    "website": "https://www.jalkapallokuopio.fi/"
   },
   "city": "Kuopio",
   "region": "Pohjois-Savo",
   "venues": [
     "Kuopion keskuskenttä",
-    "noin 10 kenttää ympäri Kuopiota"
+    "noin 10 kenttäaluetta ympäri Kuopiota"
   ],
   "surface": "outdoor",
   "recurring": true,
@@ -148,11 +148,11 @@
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
-      "team_count_text": "noin 209 joukkuetta (Savon Sanomat, vuosi ei täysin varma)",
+      "team_count_text": "209 junnufutisjoukkuetta",
       "registration_url": null,
       "official_url": null,
       "status": "finished",
-      "confidence": "medium",
+      "confidence": "high",
       "notes": null,
       "sources": [
         {
@@ -193,6 +193,28 @@
           "supports": [
             "past fees"
           ]
+        },
+        {
+          "url": "https://www.jalkapallokuopio.fi/tapahtumat/kuopio-cup/turnaus/sarjat/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "categories"
+          ]
+        },
+        {
+          "url": "https://www.jalkapallokuopio.fi/tapahtumat/kuopio-cup/majoitus/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "packages"
+          ]
+        },
+        {
+          "url": "https://kuopiocup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=%C2%A72963_0030",
+          "accessed": "2026-12-19",
+          "supports": [
+            "registration_url",
+            "status"
+          ]
         }
       ]
     },
@@ -202,18 +224,151 @@
       "end_date": "2027-08-08",
       "registration_opens": null,
       "registration_deadline": null,
-      "categories": [],
-      "categories_text": "Sarjoja on tarjolla kattavasti niin tytöille kuin pojille (tarkkoja 2027 sarjoja ei löytynyt)",
-      "fee_text": null,
-      "fee_min_eur": null,
-      "fee_max_eur": null,
-      "packages_text": null,
-      "team_count_text": null,
-      "registration_url": null,
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": "taso 1",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": "taso 2",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "taso 1",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "taso 2",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "taso 3",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "taso 1",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "taso 2",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "taso 3",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "taso 1",
+          "format": "7v7"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "taso 2",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "taso 3",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "taso 1",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "taso 2",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2014,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2015,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2019,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2020,
+          "level": null,
+          "format": "5v5"
+        }
+      ],
+      "categories_text": "Pojat: D13 taso 1–2 (2014) 8v8 pe–la; D12 taso 1–3 (2015) 8v8; E11 taso 1–3 (2016) 8v8; E10 taso 1 (2017) 7v7, taso 2–3 5v5; F9 taso 1–2 (2018) 5v5; F8 (2019–2020) 5v5 su. Tytöt: D13 (2014) 8v8 pe–la; D12 (2015) 8v8; E11 (2016) 8v8; E10 (2017) 5v5; F9 (2018) 5v5; F8 (2019–2020) 5v5. 5 ottelua/joukkue (F8 yksipäiväinen 4).",
+      "fee_text": "Tytöt/Pojat F8 (2019–2020) 209 € (Early Bird 139 € 14.1. klo 14 asti); F9 (2018) 299 € (EB 229 €); E10–E11 (2017–2016) 319 € (EB 249 €); D12–D13 (2015–2014) 339 € (EB 269 €). Maksu sisältää turnauspasseja (5v5 14 kpl, 8v8/7v7 17 kpl). Peruutus 28.5.2027 asti.",
+      "fee_min_eur": 139,
+      "fee_max_eur": 339,
+      "packages_text": "Koulumajoitus (valvottu, majoitus pe–su + turnausruokailut); Kylpylähotelli Rauhalahti 100–210 €/vrk huone (tarjoushinnat 31.5.2027 asti); Original Sokos Hotel Puijonsarvi 123–163 €/vrk (2.7.2027 asti). Turnauspassilla ilmainen Vilkku-bussiliikenne (A- ja B-vyöhykkeet).",
+      "team_count_text": "209 joukkuetta vuonna 2026",
+      "registration_url": "https://kuopiocup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=%C2%A72963_0030",
       "official_url": "https://www.jalkapallokuopio.fi/tapahtumat/kuopio-cup/",
-      "status": "announced",
-      "confidence": "medium",
-      "notes": "Järjestäjän sivu: 2027 pelataan 6.8.–8.8.; Palloliiton turnauslistaus näyttää 5.–7.8.2027 Kuopion keskuskenttä – päivämäärät tarkistettava. Sivulla 'Ilmoittautuminen aukeaa 24.9.' ilman vuotta (todennäköisesti 2026). Ilmoittautuminen aiemmin Torneopalissa (kuopiocup.torneopal.fi). Aiemmat hinnat (lähde mahdollisesti vanhentunut): F8 209 €, F9 299 €, E10–E11 319 €, D12–D13 339 € / joukkue, sis. turnauspassit; Early Bird -hinnat. Tiedot haettu hakukoneen otteista, sivuja ei voitu avata suoraan.",
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "Ilmoittautuminen auki, Early Bird -hinnat 14.1.2027 klo 14 asti. Järjestäjän sivu ja Palloliiton turnausrekisteri (19.12.2026) ovat nyt yhtä mieltä: 6.–8.8.2027 (aiempi ristiriita 5.–7.8. ratkesi). Turnausjohtajat Jouni Pitkänen ja Jari Koistinen (@juniorikups.fi). Turnauspassilla ilmainen bussiliikenne, disco ja oheisohjelmaa.",
       "sources": [
         {
           "url": "https://www.jalkapallokuopio.fi/tapahtumat/kuopio-cup/",
@@ -252,6 +407,28 @@
           "accessed": "2026-12-19",
           "supports": [
             "past fees"
+          ]
+        },
+        {
+          "url": "https://www.jalkapallokuopio.fi/tapahtumat/kuopio-cup/turnaus/sarjat/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "categories"
+          ]
+        },
+        {
+          "url": "https://www.jalkapallokuopio.fi/tapahtumat/kuopio-cup/majoitus/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "packages"
+          ]
+        },
+        {
+          "url": "https://kuopiocup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=%C2%A72963_0030",
+          "accessed": "2026-12-19",
+          "supports": [
+            "registration_url",
+            "status"
           ]
         }
       ]

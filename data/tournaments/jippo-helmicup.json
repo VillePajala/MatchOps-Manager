@@ -2,13 +2,13 @@
   "id": "jippo-helmicup",
   "name": "Jippo P17 HelmiCup",
   "organizer": {
-    "name": "Jippo (juniorit)",
+    "name": "Jippo (P2017-joukkue)",
     "website": "https://jippo.fi/"
   },
   "city": "Joensuu",
   "region": "Pohjois-Karjala",
   "venues": [
-    "Joensuu Hope Areena (Rantakylän jalkapallohalli)"
+    "Joensuu Hope Areena, Pataluodonkatu 11"
   ],
   "surface": "indoor",
   "recurring": true,
@@ -58,19 +58,38 @@
       "start_date": "2027-02-07",
       "end_date": "2027-02-07",
       "registration_opens": null,
-      "registration_deadline": null,
-      "categories": [],
-      "categories_text": "Jippo P17 HelmiCup; kilpa-, haaste- ja harrastesarjat",
-      "fee_text": null,
-      "fee_min_eur": null,
-      "fee_max_eur": null,
+      "registration_deadline": "2027-01-24",
+      "categories": [
+        {
+          "gender": "S",
+          "birth_year": 2017,
+          "level": "kilpa",
+          "format": "5v5"
+        },
+        {
+          "gender": "S",
+          "birth_year": 2017,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "S",
+          "birth_year": 2017,
+          "level": "harraste",
+          "format": "5v5"
+        }
+      ],
+      "categories_text": "2017 syntyneet, kilpa-, haaste- ja harrastesarja; 5v5, 1x25 min",
+      "fee_text": "Osallistumismaksu 120 €/joukkue (sitova)",
+      "fee_min_eur": 120,
+      "fee_max_eur": 120,
       "packages_text": null,
       "team_count_text": "24 joukkuetta",
-      "registration_url": null,
-      "official_url": null,
-      "status": "announced",
-      "confidence": "low",
-      "notes": "Yksi listaus antaa 6.–7.2.2027. 'P17' tarkoittaa todennäköisesti järjestäjäjoukkuetta (ikäluokka/sukupuoli ei varmistettu). Hope Areena: Pataluodonkatu 11, Joensuu.",
+      "registration_url": "https://www.gameresultsonline.com/jippo-p17/jippo-p17-helmicup-2027/join",
+      "official_url": "https://www.gameresultsonline.com/jippo-p17/jippo-p17-helmicup-2027",
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "Korjaus: yksipäiväinen su 7.2.2027 klo 12–16 (ei 6.–7.2.). 'P17' = järjestäjäjoukkue, ikäluokka 2017. Viimeinen ilmoittautumispäivä 24.1.2027. Halli vähintään +3 astetta.",
       "sources": [
         {
           "url": "https://www.gameresultsonline.com/upcoming/football",
@@ -87,6 +106,16 @@
           "accessed": "2026-12-19",
           "supports": [
             "venue"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/jippo-p17/jippo-p17-helmicup-2027",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "fee",
+            "categories",
+            "registration_deadline"
           ]
         }
       ]
