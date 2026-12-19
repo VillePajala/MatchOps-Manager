@@ -29,7 +29,8 @@ export function toRows(tournaments: Tournament[], today: string): TournamentRow[
   const rows: TournamentRow[] = [];
   for (const s of tournaments) {
     const upcoming = s.editions
-      .filter((e) => !e.end_date || e.end_date >= today)
+      // An undated edition counts only if it isn't marked finished and isn't from a past year.
+      .filter((e) => (e.end_date ? e.end_date >= today : e.status !== "finished" && e.year >= Number(today.slice(0, 4))))
       .sort((a, b) => a.year - b.year)[0];
     if (!upcoming) continue;
     const { editions: _editions, ...rest } = s;

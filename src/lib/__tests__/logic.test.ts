@@ -105,3 +105,13 @@ describe("contacts", () => {
     expect(bad.success).toBe(false);
   });
 });
+
+describe("toRows edition choice", () => {
+  it("skips a finished undated edition in favour of the next dated one", () => {
+    const t = TournamentSchema.parse({ id: "a", name: "A", organizer: {}, editions: [
+      { year: 2026, status: "finished", sources: src },
+      { year: 2027, start_date: "2027-02-13", end_date: "2027-02-14", status: "registration_open", sources: src },
+    ] });
+    expect(toRows([t], "2026-12-19")[0].edition.year).toBe(2027);
+  });
+});
