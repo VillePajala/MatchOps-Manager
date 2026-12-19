@@ -42,12 +42,13 @@
       "name": "Gamlakarleby Bollklubb (GBK)",
       "town": "Kokkola",
       "website": "https://www.gbk.fi/",
-      "tournaments_page": null,
+      "tournaments_page": "https://www.gbk.fi/seura/206/tapahtumat",
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [
         "jussin-cup"
-      ]
+      ],
+      "note": "Runs Kokkola Cup (kokkolacup.fi)."
     },
     {
       "name": "Gamlakarleby Bollklubb (GBK) / Kokkola Cup",
@@ -83,7 +84,7 @@
       "website": null,
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [
         "kalajoen-talviliiga"
       ],
@@ -107,11 +108,14 @@
       "town": "Oulu",
       "website": "https://www.onssi.fi/turnaukset/kaleva-cup/",
       "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
+      "platforms": [
+        "palloliitto"
+      ],
+      "last_checked": "2026-12-20",
       "tournament_ids": [
         "kaleva-cup"
-      ]
+      ],
+      "note": "Kaleva Cup 2026 played; 2027 organiser ONS. Oulu Girls Cup in data; 5v5 Cup is adult-only."
     },
     {
       "name": "Oulun Naisfutis ry (ONS)",
@@ -146,7 +150,7 @@
       "website": "https://www.asmoon.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "350"
     },
@@ -157,7 +161,7 @@
       "website": "https://ajaxsarkkiranta.fi/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "2922"
     },
@@ -168,9 +172,10 @@
       "website": "https://fi-fi.facebook.com/pages/category/Community/FC-Kurenpojat-501670573295570/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
-      "palloliitto_id": "2923"
+      "palloliitto_id": "2923",
+      "note": "Facebook-only; not checked."
     },
     {
       "name": "FC Santa Claus Juniorit",
@@ -179,9 +184,10 @@
       "website": "https://www.fcsantaclausjuniorit.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
-      "palloliitto_id": "2943"
+      "palloliitto_id": "2943",
+      "note": "Santa Claus Liiga is a low-threshold winter activity (no results), not a tournament; camps only."
     },
     {
       "name": "FC Wimma Kajaani",
@@ -190,7 +196,7 @@
       "website": "https://fcwimma.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "2924"
     },
@@ -201,19 +207,25 @@
       "website": "https://www.gbk.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
-      "palloliitto_id": "2992"
+      "palloliitto_id": "2992",
+      "note": "Same club as GBK; Kokkola Cup, Jussin Cup in data."
     },
     {
       "name": "Haukiputaan Pallo",
       "short": "HauPa",
       "town": "Oulu",
       "website": "https://www.haupa.fi/",
-      "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
-      "tournament_ids": [],
+      "tournaments_page": "https://www.haupa.fi/kesäpudas",
+      "platforms": [
+        "google-sites"
+      ],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [
+        "kesapudas",
+        "talvipudas"
+      ],
       "palloliitto_id": "2925"
     },
     {
@@ -221,10 +233,15 @@
       "short": "Hercules-j",
       "town": "Oulu",
       "website": "https://www.herculesjuniorit.fi",
-      "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
-      "tournament_ids": [],
+      "tournaments_page": "https://www.herculesjuniorit.fi/seura/3979/herculescup-2027",
+      "platforms": [
+        "jopox"
+      ],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [
+        "herculescup",
+        "hercules-loppiaiscup"
+      ],
       "palloliitto_id": "5783"
     },
     {
@@ -234,7 +251,7 @@
       "website": null,
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "5932"
     },
@@ -242,12 +259,13 @@
       "name": "KEMINMAAN PALLO",
       "short": "KemPa",
       "town": "Keminmaa",
-      "website": "https://kemimaanpallo.fi",
+      "website": null,
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
-      "palloliitto_id": "2929"
+      "palloliitto_id": "2929",
+      "note": "Listed domain now hosts an unrelated casino-spam site; real site unknown."
     },
     {
       "name": "KPV Juniorit",
@@ -256,7 +274,7 @@
       "website": "https://www.kpv.fi/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "3004"
     },
@@ -267,7 +285,7 @@
       "website": "https://kainuunarjy.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "5192"
     },
@@ -276,11 +294,16 @@
       "short": "KajHa",
       "town": "Kajaani",
       "website": "https://www.kajaaninhaka.fi/",
-      "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
-      "tournament_ids": [],
-      "palloliitto_id": "330"
+      "tournaments_page": "https://www.kajaaninhaka.fi/seura/4893/kajaanin-talvicup-2026-p7-p11",
+      "platforms": [
+        "jopox"
+      ],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [
+        "kajaanin-talvicup"
+      ],
+      "palloliitto_id": "330",
+      "note": "Syyscup and Joulupukkiturnaus not held 2026 (hall closed); to return 2027, no dates yet."
     },
     {
       "name": "Kajaanin Palloilijat",
@@ -289,7 +312,7 @@
       "website": "https://kajaaninpalloilijat.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "3530"
     },
@@ -300,7 +323,7 @@
       "website": "https://kp55.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "2927"
     },
@@ -309,10 +332,12 @@
       "short": "KePS",
       "town": "Kemi",
       "website": "https://www.keps.fi",
-      "tournaments_page": null,
+      "tournaments_page": "https://www.keps.fi/ruskacup2027/",
       "platforms": [],
-      "last_checked": null,
-      "tournament_ids": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [
+        "ruska-cup"
+      ],
       "palloliitto_id": "2928"
     },
     {
@@ -322,7 +347,7 @@
       "website": "https://www.kkpjuniorit.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "3975"
     },
@@ -333,7 +358,7 @@
       "website": "https://www.kips.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "2930"
     },
@@ -344,9 +369,10 @@
       "website": "https://www.kokkolanpalloseura.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
-      "palloliitto_id": "3003"
+      "palloliitto_id": "3003",
+      "note": "Site did not open (no response)."
     },
     {
       "name": "Kolarin Kontio",
@@ -355,7 +381,7 @@
       "website": "https://www.kolarinkontio.com/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "2931"
     },
@@ -366,7 +392,7 @@
       "website": "https://www.fcpaka.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "3492"
     },
@@ -377,7 +403,7 @@
       "website": "https://www.kalviantarmo.fi/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "3000"
     },
@@ -388,7 +414,7 @@
       "website": "https://www.limingankiekko.net/jalkapallo",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "3534"
     },
@@ -399,7 +425,7 @@
       "website": null,
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "3006"
     },
@@ -410,9 +436,10 @@
       "website": "https://www.merilappiunited.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
-      "palloliitto_id": "193"
+      "palloliitto_id": "193",
+      "note": "Site did not respond with content."
     },
     {
       "name": "Oulun HarrasteFutis",
@@ -421,9 +448,10 @@
       "website": "https://www.oulunharrastefutis.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
-      "palloliitto_id": "3655"
+      "palloliitto_id": "3655",
+      "note": "Site did not open."
     },
     {
       "name": "Oulun Luistinseura",
@@ -432,7 +460,7 @@
       "website": "https://ols.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "2935"
     },
@@ -443,9 +471,10 @@
       "website": "https://www.onssi.fi/seura",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
-      "palloliitto_id": "2936"
+      "palloliitto_id": "2936",
+      "note": "Site blocks automated access (403); club covered via onssi.fi turnaukset pages."
     },
     {
       "name": "Oulun työväen palloilijat juniorit",
@@ -454,7 +483,7 @@
       "website": "https://www.otp.fi/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "5589"
     },
@@ -463,11 +492,14 @@
       "short": "OsPa",
       "town": "Oulu",
       "website": "https://www.oulunsalonpallo.fi",
-      "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
+      "tournaments_page": "https://www.oulunsalonpallo.fi/seura/2636/tapahtumat",
+      "platforms": [
+        "jopox"
+      ],
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
-      "palloliitto_id": "2939"
+      "palloliitto_id": "2939",
+      "note": "Events page shows only Talviliiga match listings."
     },
     {
       "name": "Pellon Ponsi",
@@ -476,7 +508,7 @@
       "website": "https://pellonponsi.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "4229"
     },
@@ -487,7 +519,7 @@
       "website": null,
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "7634"
     },
@@ -498,7 +530,7 @@
       "website": "https://www.ponkilanpantterit.com",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "3442"
     },
@@ -509,7 +541,7 @@
       "website": "https://rops.fi/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "2942"
     },
@@ -520,7 +552,7 @@
       "website": "https://sodankylanpallo.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "2944"
     },
@@ -531,7 +563,7 @@
       "website": "https://sups-nappulat.blogspot.com",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "3904"
     },
@@ -540,22 +572,35 @@
       "short": "Tervarit-J",
       "town": "Oulu",
       "website": "https://www.tervaritjuniorit.fi/",
-      "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
-      "tournament_ids": [],
-      "palloliitto_id": "2945"
+      "tournaments_page": "https://www.tervaritjuniorit.fi/seura/1954/terwaturnaus-2027",
+      "platforms": [
+        "jopox"
+      ],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [
+        "terwaturnaus",
+        "marrascup"
+      ],
+      "palloliitto_id": "2945",
+      "note": "Also Talviliiga, Miniliiga, Junnuliiga, Jouluterwa (league-like or past; not added)."
     },
     {
       "name": "Tornion Pallo-47",
       "short": "TP-47",
       "town": "Tornio",
       "website": "https://www.tp47.com",
-      "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
-      "tournament_ids": [],
-      "palloliitto_id": "2948"
+      "tournaments_page": "https://www.tp47.com/",
+      "platforms": [
+        "jopox"
+      ],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [
+        "outokumpu-tornio-cup",
+        "tp-47-syysturnaus",
+        "tp-47-jouluturnaus"
+      ],
+      "palloliitto_id": "2948",
+      "note": "Also Marrasturnaus and Meri-Lapin puulaakiturnaus (2026, past; not added)."
     },
     {
       "name": "Tornion jalkapalloklubi",
@@ -564,9 +609,10 @@
       "website": "https://www.tojk.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
-      "palloliitto_id": "2947"
+      "palloliitto_id": "2947",
+      "note": "Only futsal series listings."
     },
     {
       "name": "Vuokatti Team Sport",
@@ -575,9 +621,10 @@
       "website": "https://www.vuokattiteamsport.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
-      "palloliitto_id": "5390"
+      "palloliitto_id": "5390",
+      "note": "Camps (leirit) only; no tournament found."
     }
   ]
 }

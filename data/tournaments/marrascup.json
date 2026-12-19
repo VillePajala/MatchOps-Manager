@@ -1,0 +1,53 @@
+{
+  "id": "marrascup",
+  "name": "Marrascup",
+  "organizer": {
+    "name": "Tervarit Juniorit ry",
+    "website": "https://www.tervaritjuniorit.fi/"
+  },
+  "city": "Oulu",
+  "region": "Pohjois-Pohjanmaa",
+  "venues": [
+    "Heinäpään halli"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": "P15 (2012) Kilpa/Haaste 11v11; P13 (2014) Kilpa/Haaste 8v8",
+      "fee_text": "11v11 350 €/joukkue; 8v8 250 €/joukkue",
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": "8v8: kolme 1 × 25 min ottelua ja sijoitusottelut 1–4; 11v11: noin 2 × 18 min",
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.tervaritjuniorit.fi/seura/4117/marrascup-21-22112026",
+      "contacts": [],
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "Sivun otsikko ja sisältö mainitsevat eri vuosia (21.–22.11.2026 / 2025), joten päivämääriä ei ole kirjattu.",
+      "sources": [
+        {
+          "url": "https://www.tervaritjuniorit.fi/seura/4117/marrascup-21-22112026",
+          "accessed": "2026-12-20",
+          "supports": [
+            "categories",
+            "fee"
+          ]
+        }
+      ]
+    }
+  ]
+}

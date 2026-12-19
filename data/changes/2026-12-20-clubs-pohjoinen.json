@@ -6,5 +6,61 @@
     "kind": "new",
     "year": 2026,
     "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "kesapudas",
+    "name": "KesäPudas 2027",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "talvipudas",
+    "name": "Talvipudas (futsal)",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "terwaturnaus",
+    "name": "Terwaturnaus 2027",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "marrascup",
+    "name": "Marrascup",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "kajaanin-talvicup",
+    "name": "Kajaanin Talvicup (P7–P11)",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "tp-47-syysturnaus",
+    "name": "TP-47 Syysturnaus",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "tp-47-jouluturnaus",
+    "name": "TP-47 Jouluturnaus",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
   }
 ]

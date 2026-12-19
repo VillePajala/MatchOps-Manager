@@ -1,0 +1,74 @@
+{
+  "id": "kesapudas",
+  "name": "KesäPudas 2027",
+  "organizer": {
+    "name": "Haukiputaan Pallo ry",
+    "website": "https://www.haupa.fi/"
+  },
+  "city": "Oulu",
+  "region": "Pohjois-Pohjanmaa",
+  "venues": [
+    "Haukiputaan keskuskenttä",
+    "Länsituulen tekonurmi",
+    "Talvikkipuiston tekonurmi",
+    "Virpiniemen tekonurmi",
+    "Ritaharjun tekonurmi",
+    "HauPa-halli"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": "2027-05-15",
+      "categories": [],
+      "categories_text": "Pojat ja tytöt 5–13-vuotiaat: P/T13–10 sarjataulukoilla ja finaaleilla; P9–7 ja T9–8 ilman sarjataulukoita; P6–5 ja T7–5 5v5",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": "P9–7 ja T9–8: kaksi tasolohkoa",
+      "games_text": "P6–5 ja T7–5: 5v5, 1 × 25 min, vähintään 3 ottelua; P9–7 ja T9–8: 3 ottelua/päivä",
+      "results_text": "P/T13–10: sarjataulukot ja finaalit; P9–7 ja T9–8: tulokseton",
+      "terms_text": "Maksu viimeistään 30.5.2027; peruutus 15.5.2027 jälkeen: maksua ei palauteta; protestimaksu 100 €",
+      "team_count_text": null,
+      "registration_url": "https://www.haupa.fi/kesäpudas",
+      "official_url": "https://www.haupa.fi/kesäpudas",
+      "contacts": [
+        {
+          "name": "Kari Puranen",
+          "role": "Turnauspäällikkö",
+          "email": "kari.puranen@haupa.fi",
+          "phone": "044 0500981"
+        }
+      ],
+      "status": "registration_open",
+      "confidence": "medium",
+      "notes": "Turnauksen päivämäärää ei ole julkaistu.",
+      "sources": [
+        {
+          "url": "https://www.haupa.fi/kesäpudas",
+          "accessed": "2026-12-20",
+          "supports": [
+            "registration",
+            "contacts"
+          ]
+        },
+        {
+          "url": "https://www.haupa.fi/kesäpudas/säännöt",
+          "accessed": "2026-12-20",
+          "supports": [
+            "deadline",
+            "terms",
+            "categories"
+          ]
+        }
+      ]
+    }
+  ]
+}
