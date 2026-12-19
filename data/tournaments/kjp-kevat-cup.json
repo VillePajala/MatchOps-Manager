@@ -30,9 +30,14 @@
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
       "team_count_text": null,
       "registration_url": null,
       "official_url": null,
+      "contacts": [],
       "status": "finished",
       "confidence": "high",
       "notes": null,
@@ -136,13 +141,25 @@
       "fee_text": "Osallistumismaksu 230 euroa/joukkue.",
       "fee_min_eur": 230,
       "fee_max_eur": 230,
-      "packages_text": "Torneopal-sivulla 'Pakettien tilaaminen' -osio.",
+      "packages_text": "Majoitus-, ruokailu- ja muut paketit varataan ilmoittautumisen yhteydessä tai joukkuetunnuksella; tilaukset vahvistettava 14.3.2027 mennessä",
+      "level_text": "P11–P13: Kilpa / Haaste / Harraste; T13: Haaste / Harraste; Kilpa: Palloliiton sarjatasot 1–2; Haaste: tasot 2–4; Harraste: tasot 4–5. Joukkueet arvioivat itse tason, jolle ilmoittautuvat",
+      "games_text": "8v8; 2 × 20 min; 5–6 ottelua/joukkue",
+      "results_text": "Pisteet lasketaan ja sijoitusottelut pelataan; voitosta 3 pistettä, tasapelistä 1 piste; kolme parasta joukkuetta palkitaan mitalein ja voittaja pokaalilla",
+      "terms_text": "Kuluton peruutus 14.3.2027 asti kirjallisesti; sen jälkeen osallistumismaksua ei palauteta; Lasku ilmoittautumisen jälkeen, eräpäivä 21 vrk; Laskun maksamatta jättäminen ei ole peruutus",
       "team_count_text": null,
       "registration_url": "https://kevatcup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=kjp_0028",
       "official_url": "https://kevatcup.torneopal.fi/",
+      "contacts": [
+        {
+          "name": null,
+          "role": "Turnauksen sähköposti",
+          "email": "turnaukset@kouvolanjalkapallo.fi",
+          "phone": null
+        }
+      ],
       "status": "registration_open",
       "confidence": "high",
-      "notes": "Kaksipäiväinen turnaus KSOY Stadionin, Sarkolan, Lehtomäen ja Valkealan tekonurmilla. Tyttöjoukkueet voivat pelata myös vuotta nuorempien poikien sarjassa. Viimeinen ilmoittautumispäivä 14.3.2027. Yhteys turnaukset@kouvolanjalkapallo.fi.",
+      "notes": "Kaksipäiväinen turnaus KSOY Stadionin, Sarkolan, Lehtomäen ja Valkealan tekonurmilla. Tyttöjoukkueet voivat pelata myös vuotta nuorempien poikien sarjassa. Järjestäjä voi yhdistää sarjoja. Pakettien hintoja ei ole sivuilla.",
       "sources": [
         {
           "url": "https://www.kouvolanjalkapallo.fi/post/kev%C3%A4t-cup-17-18-4-2027",
@@ -161,6 +178,33 @@
           "accessed": "2026-12-19",
           "supports": [
             "past_edition"
+          ]
+        },
+        {
+          "url": "https://kevatcup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=kjp_0028",
+          "accessed": "2026-12-19",
+          "supports": [
+            "fee",
+            "terms",
+            "packages",
+            "registration_deadline",
+            "contacts"
+          ]
+        },
+        {
+          "url": "https://kevatcup.torneopal.fi/taso/saannot.php",
+          "accessed": "2026-12-19",
+          "supports": [
+            "level",
+            "games",
+            "results"
+          ]
+        },
+        {
+          "url": "https://kevatcup.torneopal.fi/taso/infot.php?info=663",
+          "accessed": "2026-12-19",
+          "supports": [
+            "packages"
           ]
         }
       ]

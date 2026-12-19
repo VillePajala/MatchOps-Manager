@@ -214,13 +214,43 @@
       "fee_text": "Early Bird 31.12.2026 asti: G7 4v4 240 € (EB 220 €); G8–10 5v5 415 € (EB 315 €); G10 7v7 Trophy 450 € (EB 350 €); G11–G13 460 € (EB 360 €); G14–G18 500 € (EB 400 €); B7 4v4 240 € (EB 220 €); B8–B10 5v5 415 € (EB 395 €); B10 Trophy 7v7 450 € (EB 430 €); B11–B13 & B11H–B15H 8v8 485 € (EB 465 €); B14–B16 11v11 & B14H–15H 545 € (EB 525 €).",
       "fee_min_eur": 220,
       "fee_max_eur": 545,
-      "packages_text": "Turnauspaketit ja hotellivaihtoehdot: https://helsinkicup.fi/turnauspaketti-ja-majoitus/turnauspaketit/",
-      "team_count_text": "2026: 1 729 joukkuetta 18 maasta.",
+      "packages_text": "Turnauspaketti: hotellimajoitus aamiaisella (Scandic ja Holiday Inn), ruokailut 11.7. päivällisestä 17.7. lounaaseen, HSL-matkakortit turnausviikoksi, turnausoppaan palvelut ja turnaustunnisteet. Hintoja ei ole sivulla.",
+      "level_text": "B7–B10: Kilpa (liiton tasot 1–2), Yleis (3–4), Harraste (5); G7–G10: Kilpa (enemmän pelanneet), Yleis (vähemmän pelanneet), Harraste (vasta aloittaneet); G11–G13: kilpa sekä yleis ja harraste; Erilliset harrastesarjat B11H–B15H ja G14H–G18H",
+      "games_text": "B7–B10 ja G7–G10: 6 ottelua oman tasolohkon joukkueita vastaan, 2 × 15 min; B11–B16 ja G11–G18: alkulohkot 5–6 joukkueen lohkoissa ja jatko-ottelut; Peliaika B11 ja G11 2 × 15 min, B12–B14 ja G12–G14 2 × 20 min, B15–B16 ja G15–G18 2 × 25 min; B11H–B15H: 6 ottelua, 2 ottelua päivässä",
+      "results_text": "B7–B10 ja G7–G9: pisteitä ja sarjataulukoita ei lasketa, kaikki pelaajat saavat osallistumismitalin ja diplomin; Trophy-sarjat pelataan finaaleihin asti; B11–B16 ja G11–G18: alkulohkojen jälkeen A-, B- ja C-finaalit (tytöillä A- ja B-finaalit), A-finaalin neljä parasta saa mitalit; B11H–B15H: ei jatko-otteluita, osallistujamitalit ja diplomit",
+      "terms_text": "Ilmoittautuminen on voimassa vasta, kun osallistumismaksu on maksettu; Lasku lähetetään automaattisesti ilmoittautumisen yhteydessä; Ilmoittautumisen voi peruuttaa kuluitta 30.4.2027 asti sähköpostilla helsinkicup@helsinkicup.fi; Tasolohkon voi muuttaa 30.4.2027 asti",
+      "team_count_text": "2026: 1 729 joukkuetta",
       "registration_url": "https://helsinkicup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=hc2027",
       "official_url": "https://helsinkicup.fi/",
+      "contacts": [
+        {
+          "name": null,
+          "role": "Helsinki Cupin toimisto",
+          "email": "helsinkicup@helsinkicup.fi",
+          "phone": "+358 40 6408 750"
+        },
+        {
+          "name": "Mikko Savolainen",
+          "role": "Turnauspäällikkö",
+          "email": "mikko.savolainen@helsinkicup.fi",
+          "phone": "+358 44 023 7663"
+        },
+        {
+          "name": "Jarkko Paloniemi",
+          "role": "Majoitusmyynti",
+          "email": "sales@helsinkicup.fi",
+          "phone": "+358 40 680 4006"
+        },
+        {
+          "name": "Samu Suoninen",
+          "role": "Majoitusmyynti",
+          "email": "sales@helsinkicup.fi",
+          "phone": "+358 40 680 4006"
+        }
+      ],
       "status": "registration_open",
       "confidence": "high",
-      "notes": "Yksi maailman tunnetuimmista juniorijalkapalloturnauksista, järjestetty vuodesta 1976. Ilmoittautuminen auki 15.9.2026–30.4.2027 ja voimassa vasta, kun maksu on maksettu. B7–B10: kuusi ottelua, ei sarjataulukoita (paitsi Trophy-sarjat). Tyttöjen early bird -alennus on suurempi kuin poikien.",
+      "notes": "Yksi maailman tunnetuimmista juniorijalkapalloturnauksista, järjestetty vuodesta 1976. Ilmoittautuminen auki 15.9.2026–30.4.2027. Early Bird -hinnat voimassa 31.12.2026 asti. Osallistumismaksuun sisältyy turnauspasseja: 5v5 10 kpl, 8v8 ja 7v7 15 kpl, 11v11 25 kpl.",
       "sources": [
         {
           "url": "https://helsinkicup.fi/en/helsinki-cup-2027-gets-an-update-changes-to-playing-formats-and-age-groups/",
@@ -272,6 +302,28 @@
           "supports": [
             "dates",
             "status"
+          ]
+        },
+        {
+          "url": "https://helsinkicup.fi/turnausinfo/turnauksen-saannot/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "games",
+            "results"
+          ]
+        },
+        {
+          "url": "https://helsinkicup.fi/turnauspaketti-ja-majoitus/turnauspaketit/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "packages"
+          ]
+        },
+        {
+          "url": "https://helsinkicup.fi/yhteystiedot/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "contacts"
           ]
         }
       ]

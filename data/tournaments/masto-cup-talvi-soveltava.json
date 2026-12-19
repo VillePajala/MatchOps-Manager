@@ -35,17 +35,35 @@
           "format": "8v8"
         }
       ],
-      "categories_text": "Soveltava jalkapallo; alustavasti neljä sarjatasoa A, B/C, D/E, F/E (SM-sarjan luokittelu). Torneopalissa sarjat Lohko 1 (A taso) ja Lohko 3 (D ja E taso). 8 v 8, 2 x 15 min, 5 peliä / joukkue.",
+      "categories_text": "Soveltava jalkapallo, alustavasti neljä sarjatasoa: A, B/C, D/E, F/E (SM-sarjan luokittelu). Torneopalissa sarjat Lohko 1 (A taso) ja Lohko 3 (D ja E taso)",
       "fee_text": "Osallistumismaksu 190 € per joukkue.",
       "fee_min_eur": 190,
       "fee_max_eur": 190,
-      "packages_text": "Osallistuminen edellyttää majoittumista Pajulahdessa: PE–SU 179 €/hlö (alle 16-v) tai 189 €/hlö (yli 16-v); LA–SU 111 €/hlö tai 124 €/hlö.",
+      "packages_text": "Opistotasoinen majoitus 2–6 hh huoneissa, osallistuminen edellyttää majoittumista Pajulahdessa: PE–SU 179 €/hlö (alle 16-v); PE–SU 189 €/hlö (yli 16-v); LA–SU 111 €/hlö (alle 16-v); LA–SU 124 €/hlö (yli 16-v). Paketit sisältävät ruokailut; majoituspaketit laskutetaan turnauksen jälkeen toteutuneen majoittujamäärän mukaan",
+      "level_text": "Alustavasti A; B/C; D/E; F/E (SM-sarjan luokittelun mukaan)",
+      "games_text": "8v8; 2 × 15 min; 5 ottelua/joukkue (tavoite 3 la, 2 su)",
+      "results_text": null,
+      "terms_text": "Osallistuminen vahvistuu maksamalla osallistumismaksu eräpäivään mennessä; Osallistumismaksuja ei palauteta peruutustapauksissa; Maksu palautetaan, jos turnausta ei pystytä pelaamaan viranomaispäätöksen takia",
       "team_count_text": null,
       "registration_url": "https://mastocup2027talvi-soveltavajalkapallo.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=fclahti_0034",
       "official_url": "https://mastocup2027talvi-soveltavajalkapallo.torneopal.fi/",
+      "contacts": [
+        {
+          "name": "Teemu Saares",
+          "role": null,
+          "email": "teemu.saares@fclahtijuniorit.fi",
+          "phone": "044 242 3069"
+        },
+        {
+          "name": "Markus Saarikivi",
+          "role": "Erityisliikuntavastaava",
+          "email": "markus.saarikivi@fclahtijuniorit.fi",
+          "phone": "045 842 7681"
+        }
+      ],
       "status": "registration_closed",
       "confidence": "high",
-      "notes": "Soveltavan jalkapallon (erityisryhmät) talviturnaus. Ilmoittautuminen päättyi 30.11.2026. Seuran sivulla 23.–24.1.2027, turnaussivulla 22.–24.1.2027 (pe saapuville treenivuoro). Lauantaina maksuton Palloliiton valmentajakoulutus. Ei Palloliiton tulospalvelun turnauslistalla.",
+      "notes": "Soveltavan jalkapallon (erityisryhmät) talviturnaus Pajulahti-hallin tekonurmella (n. +19 °C). Ilmoittautuminen päättyi 30.11.2026, ilmoittautumissivu: turnaukseen ei voi enää ilmoittautua. Lauantaina maksuton Palloliiton valmentajakoulutus; perjantaina saapuville treenivuoro. Turnaussivu 22.–24.1.2027, seuran sivu 23.–24.1.2027.",
       "sources": [
         {
           "url": "https://mastocup2027talvi-soveltavajalkapallo.torneopal.fi/",
@@ -63,6 +81,13 @@
           "accessed": "2026-12-19",
           "supports": [
             "dates"
+          ]
+        },
+        {
+          "url": "https://mastocup2027talvi-soveltavajalkapallo.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=fclahti_0034",
+          "accessed": "2026-12-19",
+          "supports": [
+            "status"
           ]
         }
       ]

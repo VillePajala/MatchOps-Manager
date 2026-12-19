@@ -71,17 +71,29 @@
           "format": "5v5"
         }
       ],
-      "categories_text": "Sarjat T2014–T2017 Haaste / Harraste. 5v5 ikäluokka 2017, 8v8 ikäluokat 2014–2016.",
-      "fee_text": "5v5 180 €, Early Bird 120 € 31.12.2026 asti; 8v8 210 €, Early Bird 180 € 31.12.2026 asti.",
+      "categories_text": "T2014–T2016 haaste ja harraste 8v8; T2017 haaste ja harraste 5v5; 22.–23.5. kaksipäiväinen tapahtuma, pelit klo 8–20",
+      "fee_text": "5v5 (T2017): 180 €, Early Bird 120 € 31.12.2026 asti; 8v8 (T2014–T2016): 210 €, Early Bird 180 € 31.12.2026 asti",
       "fee_min_eur": 120,
       "fee_max_eur": 210,
       "packages_text": null,
+      "level_text": "Haaste; Harraste",
+      "games_text": "5v5 (T2017): 4 alkusarjan ottelua, ei jatkopelejä; 8v8 (T2014–T2016): 3 alkusarjan ottelua; Peliaika 1 × 20 min",
+      "results_text": "5v5: ei jatkopelejä; 8v8: sarjan 1. ja 2. pelaavat finaalin, 3. ja 4. pronssiottelun; Tasapisteissä ratkaisevat keskinäisten otteluiden pisteet, maaliero ja tehdyt maalit, sitten kaikkien otteluiden maaliero ja tehdyt maalit, lopuksi arpa",
+      "terms_text": "Peruutus sähköpostilla porvoocup@fcfj.fi; Peruutus ilman kuluja viimeistään 10 viikkoa ennen tapahtumaa, sen jälkeen veloitus täysimääräisenä; Jos turnaus perutaan poikkeusoloihin vedoten, maksut palautetaan täysimääräisinä",
       "team_count_text": null,
       "registration_url": "https://porvoocuptytot.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=%C2%A7110_0011",
       "official_url": "https://porvoocuptytot.torneopal.fi/",
+      "contacts": [
+        {
+          "name": null,
+          "role": "Turnauksen yhteystiedot",
+          "email": "porvoocup@fcfj.fi",
+          "phone": "040 149 0330"
+        }
+      ],
       "status": "registration_open",
       "confidence": "high",
-      "notes": "Tyttöjoukkueiden Porvoo Cup. Tulospalvelun listassa 22.–23.5.2027 (sama). Yhteys porvoocup@fcfj.fi.",
+      "notes": "Tyttöjoukkueiden Porvoo Cup. Muutokset pelipäiviin ja -aikoihin ovat mahdollisia, joten varaa koko viikonloppu.",
       "sources": [
         {
           "url": "https://www.fcfj.fi/%F0%9F%8F%86-porvoo-cup-2027-ilmoittautuminen-on-nyt-avoinna/",
@@ -108,6 +120,23 @@
             "categories",
             "registration_url",
             "status"
+          ]
+        },
+        {
+          "url": "https://porvoocuptytot.torneopal.fi/taso/saannot.php",
+          "accessed": "2026-12-19",
+          "supports": [
+            "level",
+            "games",
+            "results",
+            "terms"
+          ]
+        },
+        {
+          "url": "https://porvoocuptytot.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=%C2%A7110_0011",
+          "accessed": "2026-12-19",
+          "supports": [
+            "registration_url"
           ]
         }
       ]

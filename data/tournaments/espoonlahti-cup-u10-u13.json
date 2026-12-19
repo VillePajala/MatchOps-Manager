@@ -84,17 +84,29 @@
           "format": "5v5"
         }
       ],
-      "categories_text": "Pojat U10 (2017): Kilpa 7v7, Haaste ja Harraste 5v5; Pojat U11–U13 (2016–2014) 8v8 Haaste ja Harraste ; Tytöt U10 (2017) 5v5 Haaste. 1 x 25 min, 5 ottelua / joukkue.",
-      "fee_text": "U10–U13 7v7–8v8 sarjat: Early Bird 200 €/joukkue (norm. 230 €/joukkue); U10 5v5 sarjat: Early Bird 150 €/joukkue (norm. 180 €/joukkue). Early Bird 31.12.2026 asti.",
+      "categories_text": "Pojat U10 (2017): Kilpa 7v7, Haaste ja Harraste 5v5; Pojat U11–U13 (2016–2014): Haaste ja Harraste 8v8; Tytöt U10 (2017): Haaste 5v5",
+      "fee_text": "Early Bird 31.12.2026 asti: U10–U13 7v7–8v8 sarjat 200 €/joukkue (norm. 230 €/joukkue); U10 5v5 sarjat 150 €/joukkue (norm. 180 €/joukkue)",
       "fee_min_eur": 150,
       "fee_max_eur": 230,
       "packages_text": null,
+      "level_text": "Pojat U10: Kilpa, Haaste, Harraste; Pojat U11–U13: Haaste, Harraste; Tytöt U10: Haaste",
+      "games_text": "Kaikissa sarjoissa 1 × 25 min; 5 ottelua/joukkue",
+      "results_text": "Kunkin sarjan kolme parasta joukkuetta palkitaan mitalein (enintään 16 kpl/joukkue), voittaja pokaalilla",
+      "terms_text": "Kuluton peruutus 28.2.2027 asti; Sen jälkeen tehdyistä peruutuksista peritään 100 % osallistumismaksusta; Ilmoittautuminen sulkeutuu 11.4.2027",
       "team_count_text": null,
       "registration_url": "https://espoonlahticupu10_u13.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=eps_0049",
       "official_url": "https://espoonlahticupu10_u13.torneopal.fi/",
+      "contacts": [
+        {
+          "name": null,
+          "role": "Yhteydenotot",
+          "email": "tapahtumat@espoonpalloseura.fi",
+          "phone": null
+        }
+      ],
       "status": "registration_open",
       "confidence": "high",
-      "notes": "Ilmoittautumiset peruttavissa kuluitta 28.2.2027 saakka, sen jälkeen 100 % maksusta. Ilmoittautuminen sulkeutuu 11.4.2027. Kentille pääsee metrolla (Espoonlahti). Yhteys tapahtumat@espoonpalloseura.fi.",
+      "notes": "Kaksipäiväinen turnaus Espoonlahden urheilupuiston tekonurmilla (Espoonlahdentie 2); Kentille pääsee metrolla (Espoonlahden metropysäkki).",
       "sources": [
         {
           "url": "https://espoonlahticupu10_u13.torneopal.fi/",

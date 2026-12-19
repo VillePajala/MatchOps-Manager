@@ -20,7 +20,7 @@
       "start_date": "2027-05-08",
       "end_date": "2027-05-09",
       "registration_opens": null,
-      "registration_deadline": null,
+      "registration_deadline": "2027-04-25",
       "categories": [
         {
           "gender": "T",
@@ -41,17 +41,41 @@
           "format": "8v8"
         }
       ],
-      "categories_text": "2014-syntyneiden tyttöjen turnaus: T2014 Kilpa, Haaste ja Harraste, 8v8, 1 x 25 min, 6 peliä, la–su.",
-      "fee_text": "Early Bird hinta 200 € (30.11.2026 asti), minkä jälkeen 240 €",
+      "categories_text": "8.–9.5. T2014 kilpa, haaste ja harraste 8v8",
+      "fee_text": "200 € 30.11.2026 asti (Early Bird); 240 € sen jälkeen",
       "fee_min_eur": 200,
       "fee_max_eur": 240,
-      "packages_text": "Torneopal-sivulla osio 'Majoitus ja ruokailut'.",
-      "team_count_text": "Viime vuonna lähes 50 joukkuetta.",
+      "packages_text": "Koulumajoitus pe–su: 95 €/hlö (pe iltapala; la aamupala, lounas, päivällinen ja iltapala; su aamupala ja lounas; ei patjoja); Ateriapaketti: 30 € (la lounas ja päivällinen, su lounas; tilattuna etukäteen, jos ei majoitusta); Lounas tai päivällinen: 10 € (tilattuna etukäteen, jos ei majoitusta)",
+      "level_text": "Kilpa; Haaste; Harraste",
+      "games_text": "T2014: vähintään 6 ottelua; Pelimuoto 8v8, peliaika 1 × 25 min",
+      "results_text": "Alkulohkot ja sijoitusottelut; Pelataan kaikista sijoista loppuotteluun asti; Kolme parasta joukkuetta palkitaan mitalein (enintään 15 mitalia/joukkue) ja voittaja pokaalilla; Jokaiselle joukkueelle tsempparipalkinto",
+      "terms_text": "Ilmoittautuminen päättyy 25.4.2027; Peruutus veloituksetta 1.2.2027 asti, sen jälkeen maksua ei palauteta; Jos turnaus perutaan, maksu palautetaan; Koulumajoitus varattava 1.3. mennessä ja osallistumismaksun oltava maksettu ennen varauksen hyväksymistä; Pelaajaluettelot ja yli-ikäisilmoitukset 1.4. mennessä",
+      "team_count_text": "Viime vuonna lähes 50 joukkuetta",
       "registration_url": "https://nurmijarvicup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=njs_0045",
       "official_url": "https://nurmijarvicup.torneopal.fi/",
+      "contacts": [
+        {
+          "name": "Samu Pirinen",
+          "role": null,
+          "email": null,
+          "phone": "+358 50 543 5301"
+        },
+        {
+          "name": "Tytti Lindberg",
+          "role": null,
+          "email": null,
+          "phone": "+358 50 342 6172"
+        },
+        {
+          "name": null,
+          "role": "Turnauksen sähköposti",
+          "email": "t2014@njs.fi",
+          "phone": null
+        }
+      ],
       "status": "registration_open",
       "confidence": "high",
-      "notes": "Ajoitettu Eteläisen alueen sarjapelivapaalle viikonlopulle. Kaikista sijoista pelataan loppuun asti. Yhteys t2014@njs.fi. Tulospalvelun listassa 8.–9.5.2027 (sama).",
+      "notes": "Ajoitettu Eteläisen alueen sarjapelivapaalle viikonlopulle; ottelut pelataan Klaukkalan Urheilupuistossa (Kisatie 9); tuomareina Palloliiton viralliset tuomarit. Early Bird -hinta 200 € päättyi 30.11.2026, nykyinen hinta 240 €.",
       "sources": [
         {
           "url": "https://tulospalvelu.palloliitto.fi/tournaments",
@@ -67,6 +91,31 @@
             "dates",
             "fee",
             "categories",
+            "registration_url"
+          ]
+        },
+        {
+          "url": "https://nurmijarvicup.torneopal.fi/taso/infot.php?info=645",
+          "accessed": "2026-12-19",
+          "supports": [
+            "games",
+            "results",
+            "level"
+          ]
+        },
+        {
+          "url": "https://nurmijarvicup.torneopal.fi/taso/infot.php?info=646",
+          "accessed": "2026-12-19",
+          "supports": [
+            "packages"
+          ]
+        },
+        {
+          "url": "https://nurmijarvicup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=njs_0045",
+          "accessed": "2026-12-19",
+          "supports": [
+            "registration_deadline",
+            "terms",
             "registration_url"
           ]
         }

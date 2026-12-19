@@ -72,17 +72,35 @@
           "format": "4v4"
         }
       ],
-      "categories_text": "Kolme turnausta: Su 10.1.2027 futsalturnaus 5v5 (massalattia), La 24.4.2027 futisturnaus 5v5 (tekonurmi), La 7.8.2027 beachfutisturnaus 4v4 (hiekka). Sarjat: Naiset ja Miehet, vähemmän pelanneet / enemmän pelanneet.",
-      "fee_text": "Turnausmaksu jokaisessa turnauksessa 150 €/joukkue.",
+      "categories_text": "Naiset ja Miehet, vähemmän pelanneet ja enemmän pelanneet: 10.1. futsal 5v5 (massalattia); 24.4. futis 5v5 (tekonurmi); 7.8. beachfutis 4v4 (hiekka)",
+      "fee_text": "150 €/joukkue jokaisessa turnauksessa",
       "fee_min_eur": 150,
       "fee_max_eur": 150,
       "packages_text": null,
-      "team_count_text": "4 teams per series",
+      "level_text": "Vähemmän pelanneet (alkuvaiheessa olevat, aloittelijat, kuntofutaajat, työporukat); Enemmän pelanneet (usean vuoden tai vuosikymmenten pelitausta)",
+      "games_text": "Kaikille vähintään 4 ottelua; 10.1. futsal 5v5: 17 min/peli suoraa aikaa; 24.4. futis 5v5: 20 min/peli suoraa aikaa; 7.8. beachfutis 4v4: 17 min/peli suoraa aikaa",
+      "results_text": "Pisteytys: voitosta 2, tasapelistä 1, tappiosta 0; Tasapisteissä ratkaisevat keskinäinen ottelu, maaliero, tehdyt maalit ja arpa; Menestynein joukkue jokaisesta sarjatasosta palkitaan kultamitalein; Jokaisesta joukkueesta palkitaan tsempparipelaaja pienellä pokaalilla",
+      "terms_text": "Ilmoittautuminen päättyy kuukautta ennen turnauspäivää; Peruutus veloituksetta ilmoittautumisen päättymiseen asti, sen jälkeen veloitetaan täysi hinta; Turnausmaksu lähetetään noin kuukautta ennen turnausta; Pelaajia ei ole vakuutettu järjestäjän toimesta",
+      "team_count_text": "4 joukkuetta/sarja",
       "registration_url": "https://ripscup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=rips_0077",
       "official_url": "https://ripscup.torneopal.fi/",
+      "contacts": [
+        {
+          "name": "Nina Ahola",
+          "role": "Lisätiedot",
+          "email": "nina.ahola@riihimaenpalloseura.fi",
+          "phone": "0505178781"
+        },
+        {
+          "name": "Lauri Salovaara",
+          "role": "Laskutus",
+          "email": "lauri.salovaara@riihimaenpalloseura.fi",
+          "phone": "0452130880"
+        }
+      ],
       "status": "registration_open",
       "confidence": "high",
-      "notes": "Aikuisten harraste-/kuntofutisturnaukset (myös futsal ja beachfutis), ei junioriturnaus. Ilmoittautuminen päättyy kuukautta ennen kunkin turnauksen päivää. Tulospalvelussa erikseen RiPS Cup Futsal 10.1., RiPS Cup Futis 5v5 24.4. ja RiPS Cup Beachfutis 7.8.2027. Pelaajia ei ole vakuutettu järjestäjän toimesta.",
+      "notes": "Aikuisten harraste-/kuntofutisturnaukset (futsal, futis ja beachfutis), ei junioriturnaus. Ilmoittautuminen päättyy kuukautta ennen kunkin turnauksen päivää. Turnauspaikat: Cocks Areena (futsal ja beachfutis, Hj. Elomaan katu 4) ja Riihimäen tekonurmi (futis, Pohjolankatu 2). Joukkuemäärää (4/sarja) ei tarkistettu uudelleen.",
       "sources": [
         {
           "url": "https://www.riihimaenpalloseura.fi/turnaukset-ja-leirit/rips-cup/",
@@ -99,6 +117,13 @@
           "supports": [
             "categories",
             "registration_url"
+          ]
+        },
+        {
+          "url": "https://ripscup.torneopal.fi/taso/saannot.php",
+          "accessed": "2026-12-19",
+          "supports": [
+            "games"
           ]
         }
       ]

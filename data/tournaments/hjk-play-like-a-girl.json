@@ -27,18 +27,38 @@
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
       "team_count_text": null,
       "registration_url": null,
       "official_url": "https://www.hjk-j.fi/palvelut/turnaukset-ja-sarjat/play-like-a-girl-turnaus/",
+      "contacts": [
+        {
+          "name": "Mikko Taivassalo",
+          "role": "Lisätietoa Play Like A Girl -turnauksesta (kehityspäällikkö)",
+          "email": "mikko.taivassalo@hjk.fi",
+          "phone": "+358 50 522 0027"
+        }
+      ],
       "status": "announced",
       "confidence": "low",
-      "notes": "Tyttöjen kansainvälinen kärkiturnaus (2026: T2013–T2016 8v8, mukana mm. Hammarby, Djurgården, Brommapojkarna, FC Flora). Vuoden 2027 päivät Palloliiton tulospalvelun listasta; HJK:n sivulla vielä vuoden 2026 tiedot.",
+      "notes": "Tyttöjen kansainvälinen kärkiturnaus, ensimmäisen kerran 2016 (nimellä PLG vuodesta 2019). 2026: T2013–T2016, 16 joukkuetta per ikäluokka, mukana mm. Hammarby, Djurgården, Brommapojkarna ja FC Flora. HJK:n sivulla ei vielä vuoden 2027 tietoja; päivät Palloliiton tulospalvelun listasta. Yhteystieto on sivun alatunnisteesta.",
       "sources": [
         {
           "url": "https://tulospalvelu.palloliitto.fi/tournaments",
           "accessed": "2026-12-19",
           "supports": [
             "dates"
+          ]
+        },
+        {
+          "url": "https://www.hjk-j.fi/palvelut/turnaukset-ja-sarjat/play-like-a-girl-turnaus/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "contacts",
+            "past_edition"
           ]
         }
       ]

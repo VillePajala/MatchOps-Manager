@@ -19,54 +19,54 @@
       "year": 2027,
       "start_date": "2027-06-09",
       "end_date": "2027-06-13",
-      "registration_opens": null,
-      "registration_deadline": null,
+      "registration_opens": "2026-11-02",
+      "registration_deadline": "2027-03-31",
       "categories": [
         {
           "gender": "T",
-          "birth_year": null,
+          "birth_year": 2020,
           "level": "T7",
           "format": "4v4"
         },
         {
           "gender": "T",
-          "birth_year": null,
+          "birth_year": 2019,
           "level": "T8",
           "format": "5v5"
         },
         {
           "gender": "T",
-          "birth_year": null,
+          "birth_year": 2018,
           "level": "T9",
           "format": "5v5"
         },
         {
           "gender": "T",
-          "birth_year": null,
+          "birth_year": 2017,
           "level": "T10 harraste/haaste",
           "format": "5v5"
         },
         {
           "gender": "T",
-          "birth_year": null,
+          "birth_year": 2017,
           "level": "T10 kilpa",
           "format": "7v7"
         },
         {
           "gender": "T",
-          "birth_year": null,
+          "birth_year": 2016,
           "level": "T11",
           "format": "8v8"
         },
         {
           "gender": "T",
-          "birth_year": null,
+          "birth_year": 2015,
           "level": "T12",
           "format": "8v8"
         },
         {
           "gender": "T",
-          "birth_year": null,
+          "birth_year": 2014,
           "level": "T13",
           "format": "8v8"
         },
@@ -93,13 +93,25 @@
       "fee_text": "Early Bird 31.12.2026 asti / normaali: T7 199 € / 259 €; T8–T9 225 € / 285 €; T10 Harraste ja Haaste 239 € / 299 €; T10 Kilpa, T11–T18 ja Naiset 278 € / 338 € per joukkue.",
       "fee_min_eur": 199,
       "fee_max_eur": 338,
-      "packages_text": null,
+      "packages_text": "Koulumajoitus (luokkahuoneet tai liikuntasali, paikka vahvistuu maaliskuussa 2027): 125 €/hlö, sisältää aamiaisen, ke 9.6.–su 13.6.; Ilmoitus majoitukseen 18.4.2027 mennessä info@stadicup.fi; Maksu viimeistään 23.4.2027; Maksuton peruutus laskun eräpäivään asti, 24.4.–5.5. peruutuksista 50 %, 6.5. jälkeen ei palautusta; Siivousmaksu 150 € jos tilat jäävät siivoamatta",
+      "level_text": "T7–T9: lohkot pelikokemuksen mukaan (vähemmän/enemmän pelanneet); T10, T11, T13: Harraste, Haaste, Kilpa; T12: Harraste tai yhteinen sarja, jonka 1. päivän karsintasarja jakaa Haaste- ja Kilpa-sarjoihin; T14–T15: Haaste, Kilpa tai yhteinen T14–T15 Harraste; T18: Haaste; Naiset 11v11: Harraste, Kilpa; Naiset 7v7: Harraste, Haaste",
+      "games_text": "Peliaika T7–T11 2 × 15 min; T12–T13 2 × 20 min (T12 karsintasarja 1. päivänä 1 × 15 min); T14–T15 Harraste 2 × 15 min; T14–T18 2 × 20 min; Naiset 11v11 2 × 20 min; Naiset 7v7 2 × 15 min. Otteluohjelma julkaistaan toukokuun alussa.",
+      "results_text": "T7–T9: ei jatkopelejä, osallistujamitalit kaikille (15 kpl/joukkue); T10 ja vanhemmat: jokaisessa sarjassa oma finaali, voittajille pokaali, A-finaalijoukkueille mitalit (20 kpl/joukkue); Voitosta 3 p, tasapelistä 1 p; Sähköinen tulospalvelu",
+      "terms_text": "Early Bird -hinnat voimassa 31.12.2026 asti; Ilmoittautuminen päättyy 31.3.2027, peruutuskulu sen jälkeen 100 €; Peruutus ennen ilmoittautumisajan loppua: 30 € käsittelykulu maksetun maksun palautuksesta; Otteluohjelman julkaisun jälkeen (toukokuun alku) osallistumista ei voi perua eikä maksua palauteta; Turnauksen keskeyttävälle tai luovuttavalle joukkueelle 200 € sakko",
       "team_count_text": "2025: ennätykselliset 463 joukkuetta.",
       "registration_url": "https://stadicup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=sc2027",
       "official_url": "https://stadicup.fi/fi/turnausinfo/",
+      "contacts": [
+        {
+          "name": null,
+          "role": "Turnauksen yhteystiedot",
+          "email": "info@stadicup.fi",
+          "phone": "+358 40 762 8381"
+        }
+      ],
       "status": "registration_open",
       "confidence": "high",
-      "notes": "Maailman suurin tyttöjen ja naisten jalkapalloturnaus, järjestetty vuodesta 1986. 2027 ke–su 9.–13.6., finaalit su 13.6. T7–T9 pelipäivät torstaista lauantaihin. Ikäluokkien syntymävuosia ei ilmoitettu sivulla.",
+      "notes": "Maailman suurin tyttöjen ja naisten jalkapalloturnaus, järjestetty vuodesta 1986. 2027 ke–su 9.–13.6., finaalit su 13.6. T7–T9 pelipäivät torstaista lauantaihin. Ikärajat (säännöt): T7 1.1.2020 ja sen jälkeen syntyneet, T8 2019, T9 2018, T10 2017, T11 2016, T12 2015, T13 2014, T14 2013, T15 2012, T18 2009. Ottelumäärää ei ilmoiteta; pelitavat tarkentuvat joukkuemäärän varmistuttua. Majoittuvalla ryhmällä oltava vähintään kaksi aikuista. Stadi Cup ei vakuuta pelaajia.",
       "sources": [
         {
           "url": "https://stadicup.torneopal.fi/",
@@ -115,6 +127,35 @@
           "supports": [
             "fee",
             "categories"
+          ]
+        },
+        {
+          "url": "https://stadicup.fi/fi/turnausinfo/majoitus",
+          "accessed": "2026-12-19",
+          "supports": [
+            "packages"
+          ]
+        },
+        {
+          "url": "https://stadicup.fi/fi/turnausinfo/saannot",
+          "accessed": "2026-12-19",
+          "supports": [
+            "games",
+            "results",
+            "categories",
+            "level"
+          ]
+        },
+        {
+          "url": "https://stadicup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=sc2027",
+          "accessed": "2026-12-19",
+          "supports": [
+            "fee",
+            "registration_opens",
+            "registration_deadline",
+            "terms",
+            "dates",
+            "status"
           ]
         }
       ]

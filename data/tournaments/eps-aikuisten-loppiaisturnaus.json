@@ -25,27 +25,39 @@
         {
           "gender": "N",
           "birth_year": null,
-          "level": "harraste (taso 2)",
+          "level": "harraste",
           "format": "5v5"
         },
         {
           "gender": "M",
           "birth_year": null,
-          "level": "harraste (taso 2)",
+          "level": "harraste",
           "format": "5v5"
         }
       ],
-      "categories_text": "Naiset (5v5) ja Miehet (5v5): kuntofutisryhmät, kaveri- ja firmaporukat sekä alimpien harrastesarjojen joukkueet (mm. Kotikenttäsarjan tasot 4–5, Etelän 7v7 harraste tasot 5–6, futsal harraste Nelonen ja Vitonen).",
+      "categories_text": "Yli 18-vuotiaat; Naiset: 5v5; Miehet: 5v5. Kuntofutisryhmille, kaveri- ja firmaporukoille sekä alimpien harrastesarjojen joukkueille.",
       "fee_text": "5v5 sarjat 195 €/joukkue",
       "fee_min_eur": 195,
       "fee_max_eur": 195,
       "packages_text": null,
-      "team_count_text": null,
+      "level_text": "Naiset (5v5): Kotikenttäsarjan tasot 4–5, Etelän 7v7 harraste tasot 5–6, futsal harraste Nelonen ja Vitonen; Miehet (5v5): Etelän 7v7 harraste taso 6, futsal harraste Nelonen ja Vitonen. Ei 11v11-nelosdivaria tai ylempiä (naiset).",
+      "games_text": "5v5; 1 × 20 min; 4 ottelua/joukkue; Naiset klo 8.30–12, miehet klo 12–16",
+      "results_text": "Sarjojen voittajat palkitaan pokaalilla",
+      "terms_text": "Ilmoittautumiset ovat sitovia; Ilmoittautuminen päättyy 10.12. tai kun sarjat ovat täynnä",
+      "team_count_text": "Sarjoihin mahtuu enintään 8 joukkuetta",
       "registration_url": "https://epsloppiasturnaus.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=eps_0048",
       "official_url": "https://epsloppiasturnaus.torneopal.fi/",
+      "contacts": [
+        {
+          "name": null,
+          "role": "Yhteydenotot",
+          "email": "tapahtumat@espoonpalloseura.fi",
+          "phone": null
+        }
+      ],
       "status": "registration_closed",
       "confidence": "high",
-      "notes": "Aikuisten harrasteturnaus. Naiset klo 8.30–12, miehet klo 12–16. Ilmoittautuminen päättyi 10.12. tai kun sarjat täynnä; otteluohjelma on jo julkaistu. Ilmoittautumiset sitovia. Järjestäjä ei vakuuta pelaajia.",
+      "notes": "Aikuisten harrasteturnaus Myntinsyrjän jalkapallohallissa (kaksi 5v5-kenttää samaan aikaan); Pelaajat ja toimihenkilöt eivät ole järjestäjän vakuuttamia; Otteluohjelma on julkaistu.",
       "sources": [
         {
           "url": "https://tulospalvelu.palloliitto.fi/tournaments",

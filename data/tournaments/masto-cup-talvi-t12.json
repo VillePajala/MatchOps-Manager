@@ -45,13 +45,25 @@
       "fee_text": "Osallistumismaksu 249 € per joukkue",
       "fee_min_eur": 249,
       "fee_max_eur": 249,
-      "packages_text": "Osallistuminen edellyttää majoittumista Liikuntakeskus Pajulahdessa. Opistotason majoitus (2–6 hh): PE–SU 179 €/hlö (alle 16-v) tai 189 €/hlö (yli 16-v), sis. pe päivällinen ja iltapala, la täysihoito, su aamupala ja lounas; LA–SU 111 €/hlö (alle 16-v) tai 124 €/hlö (yli 16-v).",
+      "packages_text": "Opistotasoinen majoitus 2–6 hh huoneissa, osallistuminen edellyttää majoittumista Pajulahdessa: PE–SU 179 €/hlö (alle 16-v); PE–SU 189 €/hlö (yli 16-v); LA–SU 111 €/hlö (alle 16-v); LA–SU 124 €/hlö (yli 16-v). Paketit sisältävät ruokailut; majoituspaketit laskutetaan turnauksen jälkeen toteutuneen majoittujamäärän mukaan",
+      "level_text": "Kilpa; Haaste; Harraste",
+      "games_text": "8v8; 1 × 30 min; 5 ottelua/joukkue (tavoite 3 la, 2 su)",
+      "results_text": "Pisteet lasketaan (voitosta 3 pistettä, tasapelistä 1 piste); kolme parasta joukkuetta palkitaan mitalein ja sarjan voittaja pokaalilla",
+      "terms_text": "Osallistuminen vahvistuu maksamalla osallistumismaksu eräpäivään mennessä; Osallistumismaksuja ei palauteta peruutustapauksissa; Maksu palautetaan, jos turnausta ei pystytä pelaamaan viranomaispäätöksen takia",
       "team_count_text": null,
       "registration_url": "https://mastocup2027talvi-t12.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=fclahti_0031",
       "official_url": "https://mastocup2027talvi-t12.torneopal.fi/",
+      "contacts": [
+        {
+          "name": "Teemu Saares",
+          "role": null,
+          "email": "teemu.saares@fclahtijuniorit.fi",
+          "phone": "+358 44 242 3069"
+        }
+      ],
       "status": "registration_open",
       "confidence": "high",
-      "notes": "Pajulahti-hallin tekonurmi (n. +19 °C). Ilmoittautuminen päättyy 27.12.2026. Osallistumismaksuja ei palauteta peruutustapauksissa. Mukana veloituksetta opiston oheistoimintaa ja perjantaina saapuville treenivuoro. Aiempi 125 € ennakkohinta (syyskuu 2026) ei enää voimassa.",
+      "notes": "Pajulahti-hallin tekonurmi (n. +19 °C). Ilmoittautuminen päättyy 27.12.2026. Veloituksetta mukana 1–2 × 30 min opiston oheistoimintaa/joukkue ja kokoustilat; perjantaina saapuville treenivuoro. Ottelut alkavat la noin klo 9, su pelit päättyvät klo 17 mennessä.",
       "sources": [
         {
           "url": "https://fclahtijuniorit.fi/seura/4182/talvi-masto-cupit",
@@ -73,6 +85,14 @@
           "accessed": "2026-12-19",
           "supports": [
             "fee"
+          ]
+        },
+        {
+          "url": "https://mastocup2027talvi-t12.torneopal.fi/taso/saannot.php",
+          "accessed": "2026-12-19",
+          "supports": [
+            "results",
+            "games"
           ]
         }
       ]

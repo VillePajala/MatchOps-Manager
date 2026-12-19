@@ -158,17 +158,35 @@
           "format": "7v7"
         }
       ],
-      "categories_text": "Osa 1, 19.–20.6.2027, 4v4- ja 5v5-sarjat U6–U10 (U6, U8 ja U10 la, U7 ja U9 su; U9 kutsusarja molempina päivinä). Taso 1 U6–U9 (etelän tasot 1–2), Taso 2 U8–U9 (etelän taso 3), Taso 3 U6–U10 (etelän tasot 4–5). Osa 2, 2.–4.7.2027, 7v7- ja 8v8-sarjat: Kilpa/Kutsu U10 7v7, Kutsu U11–U13 (Etelän Liiga ja taso 1), Avoin U10–U13 (tasot 2–3), Harraste U11–U13.",
+      "categories_text": "Osa 1, 19.–20.6.2027, 4v4- ja 5v5-sarjat U6–U10: U6, U8 ja U10 la, U7 ja U9 su, U9 kutsusarja molempina päivinä; U6–U7 4v4, U8–U10 5v5. Osa 2, 2.–4.7.2027, 7v7- ja 8v8-sarjat: Kilpa U10 (7v7) ja Kutsu U11–U13 (8v8); Avoin U10–U13; Harraste U11–U13",
       "fee_text": "4v4 99 €/peliryhmä; 5v5 119 €/peliryhmä; U9 kutsusarja 169 €/peliryhmä (kaksipäiväinen); Kilpa U10 ja Kutsu U11–U13 325 €/peliryhmä; Avoin U10–13 285 €/peliryhmä; Harraste U11–U13 185 €/peliryhmä.",
       "fee_min_eur": 99,
       "fee_max_eur": 325,
-      "packages_text": "Kauttamme majoituksen varaavat joukkueet saavat osallistumismaksun kokonaan maksutta. Majoituspaketit ilmoittautumissivulla.",
+      "packages_text": "Kauttamme majoituksen varaavat joukkueet saavat osallistumismaksun kokonaan maksutta; Sokos Hotel Flamingo pe–su 2 yötä 1–2 hh 225 €/hlö; 3–4 hh 210 €/hlö (sisältää pe illallisen, la aamiaisen, lounaan ja illallisen, su aamiaisen ja lounaan); la–su 1 yö 1–2 hh 155 €/hlö; 3–4 hh 140 €/hlö (sisältää la illallisen, su aamiaisen ja lounaan); La- ja su-lounas 11,50 € kumpikin",
+      "level_text": "19.–20.6.: Taso 1 U6–U9 (etelän tasot 1–2); Taso 2 U8–U9 (etelän taso 3); Taso 3 U6–U10 (etelän tasot 4–5); U9 kutsusarja; 2.–4.7.: Kutsu (etelän tasot 1–2); Avoin (etelän tasot 2–3); Harraste (etelän tasot 4+)",
+      "games_text": "19.–20.6.: 4 ottelua; 1 × 25 min; 2.–4.7.: Kilpa, Kutsu ja Avoin 6 ottelua; 2 × 20 min; Harraste U11–U13 5 ottelua; 2 × 15 min",
+      "results_text": null,
+      "terms_text": "Maksuton peruutus 16.5.2027 asti, sen jälkeen täysi maksu; Ilmoittautumiset 16.5.2027 jälkeen sitovia; Ilmoittautuminen voimassa vasta maksun jälkeen, lasku lähtee automaattisesti sähköpostiin; Maksamaton rekisteröinti voidaan poistaa 5 arkipäivän jälkeen eräpäivästä; Peruutus sähköpostilla vantaacup.turnaukset@vjs.fi",
       "team_count_text": null,
       "registration_url": "https://vantaacup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=VJS_0028",
       "official_url": "https://vjs.fi/vantaacup/",
+      "contacts": [
+        {
+          "name": null,
+          "role": "Turnauksen sähköposti",
+          "email": "vantaacup.turnaukset@vjs.fi",
+          "phone": null
+        },
+        {
+          "name": null,
+          "role": "Laskutus",
+          "email": "vjs@vjs.fi",
+          "phone": null
+        }
+      ],
       "status": "registration_open",
       "confidence": "high",
-      "notes": "Kaksi osaa: pienpelit 19.–20.6. ja 7v7/8v8 2.–4.7.2027. Sarjat torneopalissa ilman sukupuolijakoa (U-ikäluokat). Tulospalvelun listassa 19.6.–4.7.2027 (sama). Lisätietoja vantaacup.turnaukset@vjs.fi.",
+      "notes": "Kaksi osaa: pienpelit 19.–20.6. ja 7v7/8v8 2.–4.7.2027. Kutsusarjoihin ilmoittaudutaan kutsulinkin kautta, vapaita paikkoja voi tiedustella vantaacup.turnaukset@vjs.fi. Avoin sarja: turnaussivulla U10–U13, Torneopalissa U11–U13. Turnaussivun majoitusteksti mainitsee Talvi Vantaa Cupin ja hotelli-paketin 210–225 €/hlö; paketit ja hinnat otettu Torneopalin ilmoittautumissivulta. Tulospalvelun listassa 19.6.–4.7.2027.",
       "sources": [
         {
           "url": "https://vjs.fi/vantaacup/vantaa-cup-the-high-level-junior-tournament-in-vantaa/",
@@ -193,6 +211,18 @@
             "dates",
             "categories",
             "packages"
+          ]
+        },
+        {
+          "url": "https://vantaacup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=VJS_0028",
+          "accessed": "2026-12-19",
+          "supports": [
+            "fee",
+            "terms",
+            "games",
+            "level",
+            "packages",
+            "categories"
           ]
         }
       ]

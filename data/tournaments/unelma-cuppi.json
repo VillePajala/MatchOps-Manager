@@ -47,17 +47,22 @@
           "format": null
         }
       ],
-      "categories_text": "Aikuisten naisten tapahtuma (vähintään 18 v). A-Cup: vähäisen pelikokemuksen harrastajat; B-Cup: ylemmän harrastetason naiset; C-Cup: kaikki pelitaustasta riippumatta; D-Cup: elämänkokemusta omaavat naiset.",
-      "fee_text": "Hinta 246 €",
+      "categories_text": "Aikuisten naisten tapahtuma, kaikkien pelaajien oltava vähintään 18-vuotiaita; A-Cup: vähäisen pelikokemuksen harrastajat; B-Cup: ylemmän harrastetason naiset; C-Cup: kaikki pelitaustasta riippumatta; D-Cup: elämänkokemusta omaavat naiset; E-Cup: vähintään 50 vuotta täyttävät (vain ilmoittautumissivulla)",
+      "fee_text": "246 € (turnaussivu); 258 € (ilmoittautumissivu)",
       "fee_min_eur": 246,
-      "fee_max_eur": 246,
+      "fee_max_eur": 258,
       "packages_text": null,
+      "level_text": "A-Cup: vähäisen pelikokemuksen harrastajat; B-Cup: ylemmän harrastetason naiset; C-Cup: kaikki pelitaustasta riippumatta; D-Cup: elämänkokemusta omaavat naiset; E-Cup: vähintään 50 vuotta kuluvana vuonna täyttävät (ilmoittautumissivu)",
+      "games_text": null,
+      "results_text": null,
+      "terms_text": "Osallistumismaksu laskutetaan ilmoittautumisajan päättymisen jälkeen; Maksuton peruutus ennen ilmoittautumisajan päättymistä; Ilmoittautumisajan päättymisen jälkeen maksuja ei palauteta; Maksamaton joukkue ei pääse mukaan turnaukseen",
       "team_count_text": null,
       "registration_url": "https://taso.palloliitto.fi/taso/ilmoitajoukkue.php?turnaus=UC2027",
       "official_url": "https://www.palloliitto.fi/tapahtumat/unelma-cuppi-2027",
+      "contacts": [],
       "status": "announced",
       "confidence": "high",
-      "notes": "Naisten harrasteturnaus, ei junioriturnaus. Ilmoittautuminen käynnistyy keväällä 2027 ja päättyy 28.8.2027 (seurajoukkueet Tasossa, kaverijoukkueet linkistä). Sivun otsikossa vielä 'Unelma Cuppi 2025'.",
+      "notes": "Naisten harrasteturnaus, ei junioriturnaus. Ilmoittautuminen käynnistyy keväällä 2027 ja päättyy 28.8.2027 (turnaussivu). Hinta eroaa lähteissä: turnaussivu 246 €, Tason ilmoittautumissivu 258 €; E-Cup mainitaan vain ilmoittautumissivulla. Turnaussivun otsikossa vielä 'Unelma Cuppi 2025'. Ei yhteyshenkilöä turnaukselle.",
       "sources": [
         {
           "url": "https://www.palloliitto.fi/tapahtumat/unelma-cuppi-2027",
@@ -68,6 +73,16 @@
             "categories",
             "registration_deadline",
             "registration_url"
+          ]
+        },
+        {
+          "url": "https://taso.palloliitto.fi/taso/ilmoitajoukkue.php?turnaus=UC2027",
+          "accessed": "2026-12-19",
+          "supports": [
+            "fee",
+            "terms",
+            "level",
+            "categories"
           ]
         }
       ]

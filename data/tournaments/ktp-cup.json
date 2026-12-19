@@ -124,12 +124,30 @@
       "fee_min_eur": 75,
       "fee_max_eur": 199,
       "packages_text": null,
+      "level_text": "P10–P13: Kilpa / Haaste / Harraste; P9: vähemmän pelanneet / enemmän pelanneet",
+      "games_text": "P7–P10 5v5: 1 × 20 min, vähintään 4 ottelua/joukkue; P11–P13 8v8: 1 × 30 min, vähintään 5 ottelua/joukkue",
+      "results_text": "P7–P10: pelkät lohkopelit, osallistumismitalit; P11–P13: lohkot ja sijoituspelit (sijat kaikille), kolme parasta palkitaan mitalein ja pokaalein",
+      "terms_text": "Kuluton peruutus 14.6.2027 klo 23.59 asti; Ilmoittautuminen vahvistuu, kun turnausmaksu on maksettu; Lasku lähetetään myöhemmin, maksu tilisiirtolla",
       "team_count_text": "12 joukkuetta / sarja.",
       "registration_url": "https://turnauspolku.fi/ktp-cup-2027",
       "official_url": "https://fcktpjuniorit.fi/turnaukset/ktp-cup/",
+      "contacts": [
+        {
+          "name": "Åke Söderström",
+          "role": "Otteluohjelmat ja pelilliset asiat",
+          "email": "ake.soderstrom@fcktp.fi",
+          "phone": "040 072 7657"
+        },
+        {
+          "name": "Sara Rosendahl",
+          "role": "Yleiset tiedot",
+          "email": "sara.rosendahl@fcktp.fi",
+          "phone": "050 462 7817"
+        }
+      ],
       "status": "registration_open",
       "confidence": "high",
-      "notes": "Syysturnaus osana FC KTP:n 100-vuotisjuhlavuotta, poikien P7–P13 ikäluokille. Ilmoittautuminen Turnauspolku-palvelussa, sulkeutuu 14.6.2027. Ei (vielä) Palloliiton tulospalvelun turnauslistalla.",
+      "notes": "Syysturnaus osana FC KTP:n 100-vuotisjuhlavuotta, poikien P7–P13. Ilmoittautuminen Turnauspolku-palvelussa, sulkeutuu 14.6.2027. Kenttätiedot päivittyvät myöhemmin. Ei (vielä) Palloliiton tulospalvelun turnauslistalla. Sääntösivu mainitsee 10–13-vuotiaiden pelaavan 8v8, mutta sarjalistassa P10 on 5v5.",
       "sources": [
         {
           "url": "https://fcktpjuniorit.fi/turnaukset/ktp-cup/",
@@ -153,6 +171,17 @@
             "fee",
             "categories",
             "status"
+          ]
+        },
+        {
+          "url": "https://turnauspolku.fi/ktp-cup-2027?tab=info",
+          "accessed": "2026-12-19",
+          "supports": [
+            "terms",
+            "games",
+            "results",
+            "level",
+            "fee"
           ]
         }
       ]

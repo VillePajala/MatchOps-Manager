@@ -27,9 +27,14 @@
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
       "team_count_text": null,
       "registration_url": null,
       "official_url": null,
+      "contacts": [],
       "status": "finished",
       "confidence": "low",
       "notes": null,
@@ -131,17 +136,29 @@
           "format": "5v5"
         }
       ],
-      "categories_text": "Poikien ikäluokat F8–D13 (2014–2019-syntyneet), jokaisessa harraste- ja kilpasarjat. Tyttöjoukkueet voivat ilmoittautua vuotta nuorempien tai oman ikäisten poikien sarjaan. F-ikäluokissa yksipäiväinen (2018 la 19.6., 2019 su 20.6.), muissa kaksipäiväinen.",
-      "fee_text": "F8–F9 (2018–2019) 125 €; E10 (2017) 195 €; E11 (2016) 225 €; D12 (2015) 275 €; D13 (2014) 275 €. Sisältää Stadium-treenipaketin (10 liiviä, merkkikartiosetti, varustekassi, arvo n. 70 €).",
+      "categories_text": "Poikien sarjat F8–D13 (2014–2019), jokaisessa ikäluokassa harraste- ja kilpasarjat: 19.6. P2018 (F9); 20.6. P2019 (F8); 19.–20.6. P2014–P2017 (D13–E10). Tyttöjoukkueet voivat ilmoittautua vuotta nuorempien tai oman ikäisten poikien sarjaan.",
+      "fee_text": "F8–F9 (2018–2019): 125 €/joukkue; E10 (2017): 195 €/joukkue; E11 (2016): 225 €/joukkue; D12 (2015): 275 €/joukkue; D13 (2014): 275 €/joukkue. Hintaan sisältyy Stadium-treenipaketti (10 liiviä, merkkikartiosetti ja varustekassi, arvo n. 70 €).",
       "fee_min_eur": 125,
       "fee_max_eur": 275,
-      "packages_text": "Turnausruokailu 11 €/hlö/ruokailu. Koulumajoitus Kaurialan koululla 32 €/hlö/yö sis. iltapala ja aamupala (pe–la ja la–su). Varaukset 24.5.2027 mennessä.",
+      "packages_text": "Turnausruokailu 11 €/hlö/ruokailu (la ja su); Koulumajoitus Kaurialan koululla 32 €/hlö/yö sisältäen iltapalan ja aamupalan (pe–la ja la–su). Tilaukset 24.5.2027 mennessä.",
+      "level_text": "Jokaisessa ikäluokassa harraste- ja kilpasarjat",
+      "games_text": "F8–F9 (2018–2019): 4 ottelua, 1 × 25 min; E10–D13 (2014–2017): 5 ottelua, 2 × 20 min",
+      "results_text": null,
+      "terms_text": "Ilmoittautuminen on sitova; Kuluton peruutus 2 kk ennen turnausta; Sen jälkeen peritään sarjan osallistumismaksu",
       "team_count_text": null,
       "registration_url": "https://kevatturnaus.hjs.fi/taso/ilmoitajoukkue.php?turnaus=hjs_0038",
       "official_url": "https://kevatturnaus.hjs.fi/",
+      "contacts": [
+        {
+          "name": "Jaana Koskinen-Kankare",
+          "role": "Lisätiedot",
+          "email": "jaana.koskinen-kankare@hjs.fi",
+          "phone": "044 0411 688"
+        }
+      ],
       "status": "registration_open",
       "confidence": "high",
-      "notes": "Peliaika F8–F9 1 x 25 min (4 ottelua), E10–D13 2 x 20 min (5 ottelua). Ilmoittautuminen sitova; kuluton peruutus 2 kk ennen turnausta. Ilmoittautuminen sekä majoitus- ja ruokailutilaukset 24.5.2027 mennessä. Ei Palloliiton tulospalvelun turnauslistalla (tarkistettu 19.12.2026). Ilmoittautumislinkki päätelty Torneopalin vakiomuodosta turnauskoodilla hjs_0038.",
+      "notes": "Ilmoittautuminen sekä majoitus- ja ruokailutilaukset 24.5.2027 mennessä. Koulumajoitus aukeaa pe klo 18 ja sulkeutuu su klo 12; matkaa kentille n. 1 km.",
       "sources": [
         {
           "url": "https://www.hjs.fi/",
@@ -156,6 +173,16 @@
           "accessed": "2026-12-19",
           "supports": [
             "past_edition"
+          ]
+        },
+        {
+          "url": "https://kevatturnaus.hjs.fi/taso/ilmoitajoukkue.php?turnaus=hjs_0038",
+          "accessed": "2026-12-19",
+          "supports": [
+            "registration_url",
+            "fee",
+            "packages",
+            "contacts"
           ]
         }
       ]

@@ -20,7 +20,7 @@
       "start_date": "2027-07-31",
       "end_date": "2027-08-01",
       "registration_opens": null,
-      "registration_deadline": null,
+      "registration_deadline": "2027-04-30",
       "categories": [
         {
           "gender": "P",
@@ -113,17 +113,29 @@
           "format": "8v8"
         }
       ],
-      "categories_text": "P8 (2019), P9 (2018), P10 (2017) 5v5 enemmän/vähemmän pelanneet, yksipäiväisiä; P11 (2016), P12 (2015), P13 (2014) 8v8 Kilpa/Haaste/Harraste, kaksipäiväisiä.",
-      "fee_text": "5v5 yksipäiväiset sarjat 120 €; 8v8 kaksipäiväiset sarjat 200 €.",
+      "categories_text": "Pojat, yksipäiväiset 5v5-sarjat: 31.7. P2019 enemmän ja vähemmän pelanneet; 31.7. P2018 vähemmän pelanneet; 1.8. P2018 enemmän pelanneet; 1.8. P2017 enemmän ja vähemmän pelanneet; Kaksipäiväiset 8v8-sarjat 31.7.–1.8.: P2016, P2015 ja P2014 kilpa, haaste ja harraste",
+      "fee_text": "5v5 yksipäiväiset sarjat 120 €; 8v8 kaksipäiväiset sarjat 200 €",
       "fee_min_eur": 120,
       "fee_max_eur": 200,
-      "packages_text": "Koulumajoitus ja turnausruokailut Hangon keskuskoulussa (Halmstadinkatu 2); lisätietoa ilmoittautumissivulla.",
+      "packages_text": "Majoitus-PASSI la–su 70 €/hlö (majoitus, yksi aamiainen, kaksi lounasta, yksi päivällinen); Majoitus-PASSI pe–su 90 €/hlö (majoitus, kaksi aamiaista, kaksi lounasta, yksi päivällinen); RuokailuPASSI pe–su 40 €/hlö (kaksi lounasta, yksi päivällinen); RuokailuPASSI 1 pv 14 €/hlö (yksi lounas tai päivällinen). Majoitus ja ruokailu Hangon keskuskoulussa (Halmstadinkatu 2).",
+      "level_text": "P2019–P2017: enemmän pelanneet ja vähemmän pelanneet; P2016–P2014: kilpa, haaste ja harraste",
+      "games_text": null,
+      "results_text": null,
+      "terms_text": "Kuluton peruutus viimeiseen ilmoittautumispäivään 30.4.2027 mennessä",
       "team_count_text": null,
       "registration_url": "https://itamericup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=fchik_0009",
       "official_url": "https://itamericup.torneopal.fi/",
+      "contacts": [
+        {
+          "name": "Milko Saramo",
+          "role": "Tiedustelut",
+          "email": "fchik.milko@gmail.com",
+          "phone": null
+        }
+      ],
       "status": "registration_open",
       "confidence": "high",
-      "notes": "Yli 30-vuotisen perinteen poikaturnaus Hangossa, kaikki kentät samalla alueella. Tiedustelut fchik.milko@gmail.com. Tulospalvelun listassa 31.7.–1.8.2027 (sama).",
+      "notes": "Yli 30-vuotisen perinteen poikaturnaus Hangossa; kaikki kentät samalla alueella (Rukki Arena). Pelataan Palloliiton Kaikki pelaa -sääntöjen mukaan; yli-ikäiset pelaajat Palloliiton sääntöjen mukaisesti.",
       "sources": [
         {
           "url": "https://itamericup.torneopal.fi/",
@@ -134,6 +146,16 @@
             "categories",
             "registration_url",
             "packages"
+          ]
+        },
+        {
+          "url": "https://itamericup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=fchik_0009",
+          "accessed": "2026-12-19",
+          "supports": [
+            "registration_url",
+            "packages",
+            "terms",
+            "registration_deadline"
           ]
         }
       ]

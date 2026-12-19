@@ -71,17 +71,22 @@
           "format": null
         }
       ],
-      "categories_text": "Miesten ja naisten kilpasarjat (avoin), harrastesarjat ja Fair Play -sarjat; Universal kilpa- ja harrastesarjat (kentällä 2 miestä ja 2 naista); Soveltava sarja tasoille A–E. Kuluvan vuoden aikana 18 vuotta täyttävät.",
-      "fee_text": "Hinta 258 €",
+      "categories_text": "Miehet: kilpa (avoin), harraste, Fair Play; Naiset: kilpa (avoin), harraste, Fair Play; Universal: kilpa ja harraste (kentällä 2 miestä ja 2 naista, maalivahtia ei lasketa kiintiöön); Soveltava: tasot A–E. Kuluvan vuoden aikana 18 vuotta täyttävät saavat osallistua.",
+      "fee_text": "258 €; jälki-ilmoittautuminen 295 €",
       "fee_min_eur": 258,
-      "fee_max_eur": 258,
+      "fee_max_eur": 295,
       "packages_text": null,
+      "level_text": "Kilpa (avoin); Harraste; Fair Play; Universal kilpa ja harraste; Soveltava A–E",
+      "games_text": null,
+      "results_text": null,
+      "terms_text": "Osallistumismaksu laskutetaan ilmoittautumisajan päättymisen jälkeen; Jälki-ilmoittautuminen 295 €",
       "team_count_text": null,
       "registration_url": "https://taso.palloliitto.fi/taso/ilmoitajoukkue.php?turnaus=SiSy27",
       "official_url": "https://www.palloliitto.fi/tapahtumat/harrastejoukkueiden-sm-turnaus-simo-syrjavaara-futsal-cup-2027",
+      "contacts": [],
       "status": "registration_open",
       "confidence": "high",
-      "notes": "Futsal. Futsalin harrastejoukkueiden SM-turnaus, aikuisille. Ilmoittautuminen käynnistyy marras–joulukuussa ja päättyy 11.3.2027 (seurajoukkueet Tasossa, kaverijoukkueet linkistä).",
+      "notes": "Futsal. Futsalin harrastejoukkueiden SM-turnaus aikuisille. Ilmoittautumisaika päättyy 11.3.2027 turnaussivun mukaan, mutta Tason ilmoittautumissivu sanoo 14.3.2027; päivämäärä pidetty ennallaan (11.3.), tarkista ennen ilmoittautumista. Turnaussivu ja ilmoittautumissivu eivät ilmoita tälle turnaukselle yhteyshenkilöä.",
       "sources": [
         {
           "url": "https://www.palloliitto.fi/tapahtumat/harrastejoukkueiden-sm-turnaus-simo-syrjavaara-futsal-cup-2027",
@@ -92,6 +97,15 @@
             "categories",
             "registration_deadline",
             "registration_url"
+          ]
+        },
+        {
+          "url": "https://taso.palloliitto.fi/taso/ilmoitajoukkue.php?turnaus=SiSy27",
+          "accessed": "2026-12-19",
+          "supports": [
+            "fee",
+            "terms",
+            "registration_deadline"
           ]
         }
       ]

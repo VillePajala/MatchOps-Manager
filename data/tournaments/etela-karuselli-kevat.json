@@ -167,17 +167,29 @@
           "format": "5v5"
         }
       ],
-      "categories_text": "P/T10–7 (2017–2020) 5v5. Joukkueet valitsevat pelitason 1–3 (1 = kilpa, 2 = haaste, 3 = harraste). Yksipäiväinen turnaus la tai su, 3–4 ottelua.",
-      "fee_text": "107 € (P/T10–7, 5v5)",
+      "categories_text": "P/T10–7 (2017–2020): 5v5. Joukkueet valitsevat pelitason 1–3. Yksipäiväinen turnaus lauantaina tai sunnuntaina.",
+      "fee_text": "P/T10–7 (2017–20) 5v5: 107 €",
       "fee_min_eur": 107,
       "fee_max_eur": 107,
       "packages_text": null,
-      "team_count_text": "Vuosittain jopa 14 000 lasta.",
+      "level_text": "Joukkue valitsee ilmoittautuessa pelitason 1–3 oman arvion mukaan: taso 1 = kilpa; taso 2 = haaste; taso 3 = harraste. Tasoja voidaan tarvittaessa yhdistää.",
+      "games_text": "5v5; 1 × 25 min; 3–4 ottelua/joukkue; Yksipäiväinen turnaus la tai su",
+      "results_text": "Lopullisista sijoituksista ei pelata",
+      "terms_text": "Osallistumismaksut laskutetaan keskitetysti seuroilta; Keväällä osallistumismaksujen eräpäivä maaliskuussa; Peruutus ilmoittautumispäivän jälkeen: maksua ei palauteta; Peruutus paikkakuntajaon julkaisun jälkeen: peritään määräysten mukainen luovutusmaksu, joka määräytyy luovutusajankohdan mukaan",
+      "team_count_text": "Tapahtumaa kohden noin 16–48 joukkuetta",
       "registration_url": "https://taso.palloliitto.fi/taso/login.php",
       "official_url": "https://www.palloliitto.fi/kilpailut/turnaukset-ja-lopputurnaukset/lasten-karuselliturnaukset",
+      "contacts": [
+        {
+          "name": "Ulla Kaasinen",
+          "role": "Lisätietoja Karuselliturnauksista (harrastejalkapalloasiantuntija)",
+          "email": "ulla.kaasinen@palloliitto.fi",
+          "phone": "+358405073211"
+        }
+      ],
       "status": "registration_open",
       "confidence": "high",
-      "notes": "Suomen suurin lasten jalkapallotapahtuma; ilmoittautuminen Tasossa joukkuekohtaisesti, kevään karusellit avataan joulukuussa, päättyy 18.4. Pelipaikkakunnat päivittyvät tulospalveluun (spletela_kark2027). Syksyn karusellit 4.–5.9.2027.",
+      "notes": "Ilmoittautuminen Tasossa joukkuekohtaisesti, päättyy 18.4.; Pelipaikkakunnat julkaistaan tulospalvelussa ja joukkueen Tasossa; Otteluohjelmat julkaistaan noin 2–3 viikkoa ennen turnausta; Pelaajilla tulee olla voimassa peli- tai korttelipassi; Syksyn karusellit 4.–5.9.2027.",
       "sources": [
         {
           "url": "https://www.palloliitto.fi/kilpailut/turnaukset-ja-lopputurnaukset/lasten-karuselliturnaukset",
