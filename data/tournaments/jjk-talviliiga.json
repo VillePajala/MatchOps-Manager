@@ -1,0 +1,83 @@
+{
+  "id": "jjk-talviliiga",
+  "name": "Talviliiga 26/27",
+  "organizer": {
+    "name": "JyPK-JJK Juniorit ry",
+    "website": "https://juniorit.jjk.fi"
+  },
+  "city": "Jyväskylä",
+  "region": "Keski-Suomi",
+  "venues": [
+    "Killerin Junnuhalli"
+  ],
+  "surface": "indoor",
+  "recurring": null,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2026-11-15",
+      "end_date": "2027-04-18",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "S",
+          "birth_year": 2018,
+          "level": null,
+          "format": "4v4"
+        },
+        {
+          "gender": "S",
+          "birth_year": 2019,
+          "level": null,
+          "format": "4v4"
+        },
+        {
+          "gender": "S",
+          "birth_year": 2020,
+          "level": null,
+          "format": "4v4"
+        }
+      ],
+      "categories_text": "2019/2020-syntyneet; 2018-syntyneet",
+      "fee_text": "275 €/joukkue; 250 €/joukkue samasta seurasta lisäjoukkueille; yhteistyöseurat 230 €/joukkue tai 200 €/joukkue useammalle joukkueelle",
+      "fee_min_eur": 200,
+      "fee_max_eur": 275,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": "Pelipäivät 15.11., 13.12., 24.1., 21.2., 21.3. ja 18.4.; pelit klo 9–15 kahdessa sarjassa; 4v4 (3v3 + maalivahti); yksi 25 min puoliaika",
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": "https://juniorit.jjk.fi/seura/4062/talviliiga-2627",
+      "official_url": "https://juniorit.jjk.fi/seura/4062/talviliiga-2627",
+      "contacts": [
+        {
+          "name": "Jere Knaapila",
+          "role": "Yhteyshenkilö",
+          "email": "jere.knaapila@jjk.fi",
+          "phone": null
+        }
+      ],
+      "status": "registration_open",
+      "confidence": "medium",
+      "notes": "Sisäjalkapalloliiga kuudella pelipäivällä Kaikki pelaa -sääntöjen mukaan. Ottelun kotijoukkue (K) nimeää erotuomarin. Aikataulu julkaistaan noin viikkoa ennen ensimmäistä pelipäivää. Pelipäivän 15.11. sarjat: 2019/2020 aamulla, 2018 iltapäivällä.",
+      "sources": [
+        {
+          "url": "https://juniorit.jjk.fi/seura/4062/talviliiga-2627",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "fee",
+            "categories",
+            "games",
+            "contacts",
+            "registration"
+          ]
+        }
+      ]
+    }
+  ]
+}

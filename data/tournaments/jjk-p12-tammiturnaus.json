@@ -8,7 +8,7 @@
   "city": "Jyväskylä",
   "region": "Keski-Suomi",
   "venues": [
-    "Huhtahalli, Kangasvuorentie 18, Jyväskylä"
+    "Huhtahalli"
   ],
   "surface": "indoor",
   "recurring": true,
@@ -44,7 +44,7 @@
       "games_text": null,
       "results_text": null,
       "terms_text": null,
-      "team_count_text": null,
+      "team_count_text": "12 joukkuetta",
       "registration_url": null,
       "official_url": "https://www.gameresultsonline.com/jjk/jjk-tammiturnaus",
       "contacts": [
@@ -57,15 +57,22 @@
       ],
       "status": "unknown",
       "confidence": "high",
-      "notes": "La 9.1.2027 Huhtahallissa. Ilmoittautumispainiketta ei näkynyt sivulla 19.12.2026 (mahdollisesti suljettu).",
+      "notes": "La 9.1.2027 Huhtahallissa, ottelut klo 9–19.",
       "sources": [
         {
           "url": "https://www.gameresultsonline.com/jjk/jjk-tammiturnaus",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "supports": [
             "dates",
             "categories",
-            "fee"
+            "contacts"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/jjk",
+          "accessed": "2026-12-20",
+          "supports": [
+            "team_count"
           ]
         }
       ]

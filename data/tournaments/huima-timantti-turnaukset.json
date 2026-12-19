@@ -28,9 +28,14 @@
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
       "team_count_text": "Huima AS-Timantti turnaus 2026 (Torneopal); poikien 2018 Timanttiturnaus hallissa 28.11.(2026)",
       "registration_url": null,
       "official_url": null,
+      "contacts": [],
       "status": "finished",
       "confidence": "low",
       "notes": null,
@@ -169,17 +174,29 @@
           "format": null
         }
       ],
-      "categories_text": "Lauantaina T9 (2018–2019), T10 (2017), T11 (2016), T13 (2014–2015), T15 (2012–2013), P13 (2014), P8 (2019) ja P15 (2012). Sunnuntaina P9 (2018), P10 (2017), P11 (2016), P12 (2015), P14 (2013) ja P16 (2011).",
-      "fee_text": "5v5 ja 8v8 sarjat 140 €/joukkue ja 11v11 sarjat 160 €/joukkue",
+      "categories_text": "La 19.6.: T9 (2018–2019); T10 (2017); T11 (2016); T13 (2014–2015); T15 (2012–2013); P8 (2019); P15 (2012). Su 20.6.: P9 (2018); P10 (2017); P11 (2016); P12 (2015); P13 (2014); P14 (2013); P16 (2011)",
+      "fee_text": "5v5 ja 8v8: 140 €/joukkue; 11v11: 160 €/joukkue",
       "fee_min_eur": 140,
       "fee_max_eur": 160,
       "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
       "team_count_text": null,
-      "registration_url": "https://huimaastimantti.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=%C2%A73017_0006",
-      "official_url": "https://huimaastimantti.torneopal.fi/",
+      "registration_url": "https://huimaastimantti.torneopal.fi/",
+      "official_url": "https://www.huimajuniorijalkapallo.fi/seura/1349/huima-as-timantti-turnaus",
+      "contacts": [
+        {
+          "name": "Minna Porrassalmi",
+          "role": "Yhteyshenkilö",
+          "email": "minna.porrassalmi@huimajuniorijalkapallo.fi",
+          "phone": "040-576 3552"
+        }
+      ],
       "status": "registration_open",
-      "confidence": "high",
-      "notes": "Korjaus: turnaus pelataan Äänekoskella (Keski-Suomi), ei Kuopiossa. Nurmi- ja tekonurmikentät. Palloliiton rekisteri samat päivät 19.–20.6.2027. Seuran talven Timantti-halliturnaukset on erotettu omaksi tietueekseen (huima-timantti-halliturnaukset).",
+      "confidence": "medium",
+      "notes": "Seuran sivun mukaan P13 (2014) pelataan sunnuntaina.",
       "sources": [
         {
           "url": "https://www.huimajuniorijalkapallo.fi/seura/1347/timantti-turnaukset-2026-2027-halli",
@@ -191,9 +208,10 @@
         },
         {
           "url": "https://huimaastimantti.torneopal.fi/",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "supports": [
-            "existence"
+            "dates",
+            "categories"
           ]
         },
         {
@@ -217,6 +235,16 @@
           "accessed": "2026-12-19",
           "supports": [
             "dates"
+          ]
+        },
+        {
+          "url": "https://www.huimajuniorijalkapallo.fi/seura/1349/huima-as-timantti-turnaus",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "categories",
+            "fee",
+            "contacts"
           ]
         }
       ]
