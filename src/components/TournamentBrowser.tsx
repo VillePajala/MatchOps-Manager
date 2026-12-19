@@ -8,7 +8,7 @@ import { TournamentCard } from "./TournamentCard";
 
 type Props = { rows: ClientRow[]; today: string; regions: string[] };
 
-const KMS = [25, 50, 100, 200];
+const KMS = [50, 100, 200, 300];
 const MONTHS = ["tammi", "helmi", "maalis", "huhti", "touko", "kesä", "heinä", "elo", "syys", "loka", "marras", "joulu"];
 
 /** Filters live in the URL (nothing is stored on the device), so a filtered view can be bookmarked or shared. */
@@ -21,6 +21,12 @@ export function TournamentBrowser({ rows, today, regions }: Props) {
     window.history.replaceState(null, "", qs ? `?${qs}` : window.location.pathname);
   };
   const shown = useMemo(() => applyFilters(rows, filters, today), [rows, today, filters.q, filters.openOnly, filters.surface, filters.month, filters.birthYear, filters.gender, filters.region, filters.area, filters.home, filters.km]); // eslint-disable-line react-hooks/exhaustive-deps
+  // How many more a wider distance limit would show (next step, or no limit after the last one).
+  const nextKm = filters.km ? KMS.find((k) => k > filters.km!) : undefined;
+  const hiddenByKm = useMemo(
+    () => (filters.home && filters.km ? applyFilters(rows, { ...filters, km: nextKm }, today).length - shown.length : 0),
+    [rows, today, shown, nextKm, filters.home, filters.km], // eslint-disable-line react-hooks/exhaustive-deps
+  );
 
   const months = useMemo(() => {
     const [y, m] = today.split("-").map(Number);
@@ -39,7 +45,7 @@ export function TournamentBrowser({ rows, today, regions }: Props) {
   const onHome = (text: string) => {
     setHomeText(text);
     if (!text) set({ home: undefined });
-    else if (coordsOf(text)) set({ home: text, km: filters.km ?? 100 });
+    else if (coordsOf(text)) set({ home: text }); // no distance limit until the user picks one
   };
 
   // chip: on the dark page; opt: inside the paper-coloured filter sheet.
@@ -52,14 +58,22 @@ export function TournamentBrowser({ rows, today, regions }: Props) {
     <div>
       <div className="sticky top-0 z-20 -mx-4 space-y-2 bg-ink/95 px-4 pb-2 pt-3 backdrop-blur">
         <div className="flex gap-2">
+          <div className="relative min-w-0 flex-1">
           <input
             type="search"
+            aria-label="Hae turnausta tai kaupunkia"
             value={filters.q ?? ""}
             onChange={(e) => set({ q: e.target.value || undefined })}
             placeholder="Hae turnausta tai kaupunkia"
             enterKeyHint="search"
-            className="h-11 min-w-0 flex-1 rounded-lg bg-ink-2 px-3 text-base text-paper placeholder:text-line focus:outline-2 focus:outline-accent"
+            className={`h-11 w-full rounded-lg bg-ink-2 pl-3 pr-11 text-base text-paper placeholder:text-line focus:outline-2 focus:outline-accent [&::-webkit-search-cancel-button]:hidden ${filters.q ? "outline-2 outline-accent" : ""}`}
           />
+          {filters.q && (
+            <button onClick={() => set({ q: undefined })} aria-label="Tyhjennä haku" className="absolute inset-y-0 right-0 flex w-11 items-center justify-center text-accent">
+              <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><path d="M6 6l12 12M18 6 6 18" /></svg>
+            </button>
+          )}
+          </div>
           <button onClick={() => setSheet(true)} className="h-11 shrink-0 rounded-lg bg-accent px-3 text-sm font-bold text-ink">
             Suodata{extra ? ` (${extra})` : ""}
           </button>
@@ -75,8 +89,20 @@ export function TournamentBrowser({ rows, today, regions }: Props) {
       </div>
 
       <p className="mb-2 mt-1 font-mono text-xs uppercase tracking-widest text-line">
-        {shown.length} turnausta
+        {shown.length} turnausta{filters.home && filters.km ? ` · ${filters.home} ≤ ${filters.km} km` : ""}
+        {filters.q && (
+          <>
+            {" · "}haku &quot;{filters.q}&quot;{" "}
+            <button onClick={() => set({ q: undefined })} className="ml-1 inline-flex min-h-8 items-center rounded border border-accent px-2 normal-case tracking-normal text-accent">Poista haku</button>
+          </>
+        )}
       </p>
+      {hiddenByKm > 0 && (
+        <button onClick={() => set({ km: nextKm })} className="mb-3 flex min-h-11 w-full items-center justify-between rounded-lg border border-dashed border-accent px-3 text-left text-sm text-accent">
+          <span>+{hiddenByKm} turnausta, jos raja on {nextKm ? `${nextKm} km` : "pois"}</span>
+          <span aria-hidden="true">→</span>
+        </button>
+      )}
       <ul className="space-y-2.5">
         {shown.map((r) => <TournamentCard key={r.id} row={r} today={today} km={kmBetween(filters.home, r.city)} />)}
       </ul>
@@ -146,7 +172,7 @@ export function TournamentBrowser({ rows, today, regions }: Props) {
               </div>
             </Field>
             <div className="flex gap-2 pt-2">
-              <button onClick={() => { setHomeText(""); set({ birthYear: undefined, gender: undefined, area: undefined, region: undefined, home: undefined, km: undefined, month: undefined }); }} className="h-12 flex-1 rounded-lg border border-line bg-white font-medium">Tyhjennä</button>
+              <button onClick={() => { setHomeText(""); set({ q: undefined, openOnly: undefined, surface: undefined, birthYear: undefined, gender: undefined, area: undefined, region: undefined, home: undefined, km: undefined, month: undefined }); }} className="h-12 flex-1 rounded-lg border border-line bg-white font-medium">Tyhjennä</button>
               <button onClick={() => setSheet(false)} className="h-12 flex-1 rounded-lg bg-ink font-bold text-paper">Näytä {shown.length}</button>
             </div>
           </div>

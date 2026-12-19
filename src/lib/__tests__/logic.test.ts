@@ -87,3 +87,12 @@ describe("ticketStub", () => {
     expect(ticketStub(null, null, today)).toEqual({ mon: "", day: "?", len: "ei pvm" });
   });
 });
+
+describe("distance limit regression (Lappeenranta → Helsinki is 203 km straight-line)", () => {
+  const rows = toRows([t({ id: "hki", city: "Helsinki", region: "Uusimaa" }, {})], today).map(toClientRow);
+  it("home town alone does not limit; 300 km reaches Helsinki, 200 km does not", () => {
+    expect(applyFilters(rows, { home: "Lappeenranta" }, today)).toHaveLength(1);
+    expect(applyFilters(rows, { home: "Lappeenranta", km: 200 }, today)).toHaveLength(0);
+    expect(applyFilters(rows, { home: "Lappeenranta", km: 300 }, today)).toHaveLength(1);
+  });
+});
