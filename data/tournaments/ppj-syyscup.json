@@ -1,0 +1,55 @@
+{
+  "id": "ppj-syyscup",
+  "name": "PPJ Syyscup",
+  "organizer": {
+    "name": "Pallo-Pojat Juniorit (PPJ)",
+    "website": "https://ppj.fi/"
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [
+    "Intersport Areena"
+  ],
+  "surface": "unknown",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-10-16",
+      "end_date": "2027-10-17",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": "2015-syntyneet; Kilpa, Haaste ja Harraste",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": "Kilpa; Haaste; Harraste",
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://syyscup2027.torneopal.fi",
+      "contacts": [],
+      "status": "announced",
+      "confidence": "low",
+      "notes": "Järjestäjä Jätkäsaari 2015.",
+      "sources": [
+        {
+          "url": "https://ppj.fi/toiminta/ppjturnaukset/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "categories",
+            "venues",
+            "official_url"
+          ]
+        }
+      ]
+    }
+  ]
+}

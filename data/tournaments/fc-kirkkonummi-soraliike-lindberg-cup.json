@@ -1,0 +1,105 @@
+{
+  "id": "fc-kirkkonummi-soraliike-lindberg-cup",
+  "name": "Soraliike Lindberg Cup",
+  "organizer": {
+    "name": "FC Kirkkonummi",
+    "website": "https://fckirkkonummi.fi/"
+  },
+  "city": "Kirkkonummi",
+  "region": "Uusimaa",
+  "venues": [
+    "Kirkkonummen urheilupuisto"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-09-26",
+      "end_date": "2026-09-27",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": "T2014",
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://fckirkkonummi.fi/turnaukset/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "existence",
+            "past_edition"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/fc-kirkkonummi-t2014/soraliike-lindberg-cup-2026-t2014",
+          "accessed": "2026-12-20",
+          "supports": [
+            "past_edition",
+            "fee",
+            "categories"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://fckirkkonummi.fi/turnaukset/",
+      "contacts": [],
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "Tyttöjen syysturnaus: 2026 T2015 19.9. ja T2014 26.–27.9.; sarjat haaste ja harraste; T2014: 8v8, 4–5 peliä (24 min), 140 € (early bird 120 €).",
+      "sources": [
+        {
+          "url": "https://fckirkkonummi.fi/turnaukset/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "existence",
+            "past_edition"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/fc-kirkkonummi-t2014/soraliike-lindberg-cup-2026-t2014",
+          "accessed": "2026-12-20",
+          "supports": [
+            "past_edition",
+            "fee",
+            "categories"
+          ]
+        }
+      ]
+    }
+  ]
+}

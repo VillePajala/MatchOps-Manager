@@ -1,0 +1,89 @@
+{
+  "id": "iitti-cup",
+  "name": "Iitti Cup",
+  "organizer": {
+    "name": "FC Jenga (Jenga Team ry)",
+    "website": "https://www.jengateam.fi/"
+  },
+  "city": "Iitti",
+  "region": "Päijät-Häme",
+  "venues": [
+    "Kausalan Ravilinna"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-05-31",
+      "end_date": "2026-05-31",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.jengateam.fi/uutiset/66778/iitti-cup-315",
+          "accessed": "2026-12-20",
+          "supports": [
+            "existence",
+            "past_edition",
+            "venues"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.jengateam.fi/uutiset/66778/iitti-cup-315",
+      "contacts": [],
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "P2015-joukkueiden kotiturnaus, klo 10–15; kahvio paikalla.",
+      "sources": [
+        {
+          "url": "https://www.jengateam.fi/uutiset/66778/iitti-cup-315",
+          "accessed": "2026-12-20",
+          "supports": [
+            "existence",
+            "past_edition",
+            "venues"
+          ]
+        }
+      ]
+    }
+  ]
+}

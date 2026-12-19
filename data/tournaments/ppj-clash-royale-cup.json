@@ -1,0 +1,55 @@
+{
+  "id": "ppj-clash-royale-cup",
+  "name": "PPJ Clash Royale Cup",
+  "organizer": {
+    "name": "Pallo-Pojat Juniorit (PPJ)",
+    "website": "https://ppj.fi/"
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [
+    "Lauttasaaren urheilupuisto (Pyrkkä)"
+  ],
+  "surface": "unknown",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-06-12",
+      "end_date": "2027-06-12",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": "2018-ikäluokka; Elite, Kilpa, Haaste ja Harraste",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": "Elite; Kilpa; Haaste; Harraste",
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://ppjlaru2018.torneopal.fi",
+      "contacts": [],
+      "status": "announced",
+      "confidence": "medium",
+      "notes": "Järjestäjä Lauttasaari 2018.",
+      "sources": [
+        {
+          "url": "https://ppj.fi/toiminta/ppjturnaukset/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "categories",
+            "venues",
+            "official_url"
+          ]
+        }
+      ]
+    }
+  ]
+}
