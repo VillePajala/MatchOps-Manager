@@ -1,0 +1,308 @@
+[
+ {
+  "series_id": "ysikaks-nivala-pop-pankki-nivala-turnaus",
+  "name": "POP Pankki Nivala -turnaus",
+  "organizer": {
+   "name": "Ysikaks' Nivala",
+   "website": "https://ysikaksnivala.fi/"
+  },
+  "city": "Nivala",
+  "region": "Pohjois-Pohjanmaa",
+  "venues": [
+   "DEN-areena"
+  ],
+  "surface": "indoor",
+  "recurring": null,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-05-01",
+   "end_date": "2027-05-02",
+   "registration_opens": null,
+   "registration_deadline": "2027-04-04",
+   "categories": [
+    {
+     "gender": "P",
+     "birth_year": 2020,
+     "level": null,
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": null,
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": null,
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": null,
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2020,
+     "level": null,
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2019,
+     "level": null,
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2018,
+     "level": null,
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2017,
+     "level": null,
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": null,
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2016,
+     "level": null,
+     "format": "8v8"
+    }
+   ],
+   "categories_text": "1.5. P2020, T2020, P2019, T2019, P2018, T2018, P2017, T2017 5v5; 2.5. P2016, T2016 8v8",
+   "fee_text": "1.5. 5v5: 100 €/joukkue; 2.5. 8v8: 130 €/joukkue",
+   "fee_min_eur": 100,
+   "fee_max_eur": 130,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": "1.5. vähintään 4 ottelua, 1 × 20 min; 2.5. vähintään 4 ottelua, 1 × 25 min",
+   "results_text": "2.5. kolme parasta joukkuetta palkitaan mitalein, voittajalle pokaali; 1.5. jokainen pelaaja palkitaan mitalilla",
+   "terms_text": "Maksuton peruutus 4.4.2027 asti",
+   "team_count_text": "1.5. 40 joukkuetta; 2.5. 8 joukkuetta/sarja. Sarja järjestyy, kun vähintään 5 (1.5.) tai 4 (2.5.) joukkuetta ilmoittautuu.",
+   "registration_url": "https://forms.gle/VAC5YCVWFBGkjAwt5",
+   "official_url": "https://ysikaksnivala.fi/uutiset/151357/pop-pankki-nivala-turnaus-1-252027",
+   "contacts": [
+    {
+     "name": "Tiina Karjalainen",
+     "role": "Lisätiedot",
+     "email": "karjalainen.tiinaj@gmail.com",
+     "phone": "040 5946421"
+    }
+   ],
+   "status": "registration_open"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://ysikaksnivala.fi/uutiset/151357/pop-pankki-nivala-turnaus-1-252027",
+    "accessed": "2026-12-20",
+    "supports": [
+     "dates",
+     "fee",
+     "categories",
+     "contacts"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "P11 sunnuntain sarja täynnä, varasijalle voi ilmoittautua."
+ },
+ {
+  "series_id": "peimari-united-teematurnaukset",
+  "name": "Peimari United talven teematurnaukset (2019–2021)",
+  "organizer": {
+   "name": "Peimari United ry",
+   "website": "https://peimariunited.com"
+  },
+  "city": "Sauvo",
+  "region": "Varsinais-Suomi",
+  "venues": [],
+  "surface": "indoor",
+  "recurring": null,
+  "first_held_year": null,
+  "edition": {
+   "year": 2026,
+   "start_date": "2026-10-31",
+   "end_date": "2027-02-13",
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [
+    {
+     "gender": "S",
+     "birth_year": 2019,
+     "level": null,
+     "format": "3v3"
+    },
+    {
+     "gender": "S",
+     "birth_year": 2020,
+     "level": null,
+     "format": "3v3"
+    },
+    {
+     "gender": "S",
+     "birth_year": 2021,
+     "level": null,
+     "format": "3v3"
+    }
+   ],
+   "categories_text": "Tytöt ja pojat 2019–2021 3v3 kaukaloissa; 31.10.; 12.12.; 13.2.",
+   "fee_text": "1 joukkue: 1 turnaus 80 €, 2 turnausta 140 €, 3 turnausta 195 €; 2 joukkuetta: 1 turnaus 140 €, 2 turnausta 250 €, 3 turnausta 300 €; 3 joukkuetta: 2 turnausta 360 €, 3 turnausta 400 €",
+   "fee_min_eur": 80,
+   "fee_max_eur": 400,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": null,
+   "results_text": null,
+   "terms_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": "https://peimariunited.com/uutiset/150604/talven-teematurnauksia-2019-2021-syntyneille-futaajille",
+   "contacts": [],
+   "status": "announced"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://peimariunited.com/uutiset/150604/talven-teematurnauksia-2019-2021-syntyneille-futaajille",
+    "accessed": "2026-12-20",
+    "supports": [
+     "dates",
+     "fee",
+     "categories"
+    ]
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Kolme teematurnausta; yli kolmen joukkueen tarjouspyynnöt olli.dahl@peimariareena.fi."
+ },
+ {
+  "series_id": "sepsi-seinajoki-cup",
+  "name": "Seinäjoki Cup",
+  "organizer": {
+   "name": "Jalkapalloseura Sepsi -78",
+   "website": "https://www.sepsi78.net"
+  },
+  "city": "Seinäjoki",
+  "region": "Etelä-Pohjanmaa",
+  "venues": [
+   "Raviradan pallokentät"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": null,
+   "end_date": null,
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [],
+   "categories_text": null,
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": null,
+   "results_text": null,
+   "terms_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": "https://www.sepsi78.net/seura/2192/seinajoki-cup-2026",
+   "contacts": [],
+   "status": "unknown"
+  },
+  "past_editions_seen": [
+   {
+    "year": 2026,
+    "start_date": "2026-05-23",
+    "end_date": "2026-05-24",
+    "team_count_text": null
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.sepsi78.net/seura/2192/seinajoki-cup-2026",
+    "accessed": "2026-12-20",
+    "supports": [
+     "dates",
+     "fee",
+     "categories"
+    ]
+   }
+  ],
+  "confidence": "low",
+  "notes": "2026: nurmikauden avaava turnaus; P12, P11 ja P10 kaksipäiväisinä, P7–P9 yksipäiväisinä; 180 €/joukkue yksipäiväinen, 250 €/joukkue kaksipäiväinen; ilmoittautuminen Torneopalissa sepsi.torneopal.fi."
+ },
+ {
+  "series_id": "norrvalla-cup",
+  "name": "Norrvalla Cup",
+  "organizer": {
+   "name": "Norrvalla Fotbollsförening",
+   "website": "https://www.norrvallaff.fi"
+  },
+  "city": "Vöyri",
+  "region": "Pohjanmaa",
+  "venues": [],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": null,
+   "end_date": null,
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [],
+   "categories_text": null,
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": null,
+   "results_text": null,
+   "terms_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": "https://www.norrvallaff.fi/seura/4421/norrvalla-cup",
+   "contacts": [],
+   "status": "unknown"
+  },
+  "past_editions_seen": [
+   {
+    "year": 2026,
+    "start_date": "2026-09-12",
+    "end_date": "2026-09-13",
+    "team_count_text": null
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.norrvallaff.fi/seura/4421/norrvalla-cup",
+    "accessed": "2026-12-20",
+    "supports": [
+     "dates",
+     "fee",
+     "categories"
+    ]
+   }
+  ],
+  "confidence": "low",
+  "notes": "2026: kauden päättävä turnaus; tytöt ja pojat 6–13-vuotiaat; 6 v 4v4, 7–9 v 5v5, 10–13 v 8v8; osallistumismaksu 170–270 €/joukkue; majoitus alk. 20 €/hlö aamiaisineen; tiedot ja ilmoittautuminen norrvallacup.fi."
+ }
+]

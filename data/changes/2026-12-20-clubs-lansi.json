@@ -94,5 +94,37 @@
     "kind": "new",
     "year": 2027,
     "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "ysikaks-nivala-pop-pankki-nivala-turnaus",
+    "name": "POP Pankki Nivala -turnaus",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "peimari-united-teematurnaukset",
+    "name": "Peimari United talven teematurnaukset (2019–2021)",
+    "kind": "new",
+    "year": 2026,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "sepsi-seinajoki-cup",
+    "name": "Seinäjoki Cup",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "norrvalla-cup",
+    "name": "Norrvalla Cup",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
   }
 ]
