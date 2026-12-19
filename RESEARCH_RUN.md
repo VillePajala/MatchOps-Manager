@@ -19,7 +19,8 @@ Each run starts in a fresh session on this repository.
    e.g. "turnaus <next year> jalkapallo", "halliturnaus", "tyttöturnaus", "cup P<birth year>".
 4. Write everything found or changed into `data/research/batch-run-<YYYY-MM-DD>.json` in the SCHEMA format.
    Reuse the existing id (file name) as `series_id` for known tournaments.
-5. Run `npx tsx scripts/import-research.ts data/research/batch-run-<date>.json`, then `npm run data:validate`
+5. Run `npx tsx scripts/import-research.ts data/research/batch-run-<date>.json` (a run told to cover one
+   area prefixes it with `CHANGE_TAG=<area>` and names its batch and branch `…-<date>-<area>`), then `npm run data:validate`
    and `npm test`. Fix any problems in your batch file and re-import.
 6. The import also appends every real change to `data/changes/<date>.json` (shown on the site's
    "Muutokset" page and the front-page weekly summary); commit it with the data.

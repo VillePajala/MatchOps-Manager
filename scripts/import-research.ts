@@ -118,9 +118,12 @@ console.log(`created ${created}, updated ${updated}, skipped ${skipped}`);
 if (changes.length) {
   const dir = path.join(process.cwd(), "data", "changes");
   mkdirSync(dir, { recursive: true });
-  const cf = path.join(dir, `${today}.json`);
+  // CHANGE_TAG (e.g. etela) keeps parallel runs on separate files, so their PRs don't conflict.
+  const tag = process.env.CHANGE_TAG?.replace(/[^a-z0-9-]/g, "");
+  const name = tag ? `${today}-${tag}.json` : `${today}.json`;
+  const cf = path.join(dir, name);
   const before: Change[] = existsSync(cf) ? JSON.parse(readFileSync(cf, "utf8")).map((c: unknown) => ChangeSchema.parse(c)) : [];
   writeFileSync(cf, JSON.stringify([...before, ...changes], null, 2) + "\n");
-  console.log(`${changes.length} change(s) → data/changes/${today}.json`);
+  console.log(`${changes.length} change(s) → data/changes/${name}`);
 }
 if (problems.length) console.log("Problems:\n" + problems.map((p) => "  - " + p).join("\n"));
