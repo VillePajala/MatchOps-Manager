@@ -18,7 +18,7 @@ import { ChangeSchema, diffTournament, type Change } from "../src/lib/changes";
 import { todayHelsinki } from "../src/lib/logic";
 import { normalizeText } from "../src/lib/textFormat";
 
-const TEXT_FIELDS = ["categories_text", "fee_text", "packages_text", "team_count_text", "notes"];
+const TEXT_FIELDS = ["categories_text", "fee_text", "packages_text", "team_count_text", "level_text", "games_text", "results_text", "terms_text", "notes"];
 /** Text-field shape rules (SCHEMA.md "Text fields"), enforced mechanically for any source. */
 function tidy(e: Record<string, any>) { // eslint-disable-line @typescript-eslint/no-explicit-any
   for (const k of TEXT_FIELDS) if (typeof e[k] === "string" && e[k] !== "__null__") e[k] = normalizeText(e[k]) || null;

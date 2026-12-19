@@ -96,3 +96,12 @@ describe("distance limit regression (Lappeenranta → Helsinki is 203 km straigh
     expect(applyFilters(rows, { home: "Lappeenranta", km: 300 }, today)).toHaveLength(1);
   });
 });
+
+describe("contacts", () => {
+  it("accepts published contacts and rejects one without email or phone", () => {
+    const ok = TournamentSchema.safeParse({ id: "c", name: "C", organizer: {}, editions: [{ year: 2027, sources: src, contacts: [{ name: "Matti M", role: "Turnausjohtaja", phone: "+358 40 123 4567" }, { email: "turnaus@seura.fi" }] }] });
+    expect(ok.success).toBe(true);
+    const bad = TournamentSchema.safeParse({ id: "c", name: "C", organizer: {}, editions: [{ year: 2027, sources: src, contacts: [{ name: "Matti M" }] }] });
+    expect(bad.success).toBe(false);
+  });
+});

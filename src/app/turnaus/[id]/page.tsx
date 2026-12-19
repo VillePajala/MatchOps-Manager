@@ -5,6 +5,7 @@ import { formatDateRange, registrationState, ticketStub, todayHelsinki, toRows }
 import { RegistrationBadge } from "../../RegistrationBadge";
 import { ActionBar } from "@/components/ActionBar";
 import { RichText } from "@/components/RichText";
+import { Contacts } from "@/components/Contacts";
 import { toClientRow } from "@/lib/clientRow";
 
 export const revalidate = 3600;
@@ -54,10 +55,15 @@ export default async function TournamentPage({ params }: { params: Promise<{ id:
             <Field label="Ilmoittautuminen alkaa" value={e.registration_opens && formatDateRange(e.registration_opens, null)} />
             <Field label="Ilmoittautuminen päättyy" value={e.registration_deadline && formatDateRange(e.registration_deadline, null)} />
             <Field label="Ikäluokat ja sarjat" value={e.categories_text && <RichText text={e.categories_text} />} />
+            <Field label="Taso" value={e.level_text && <RichText text={e.level_text} />} />
+            <Field label="Ottelut" value={e.games_text && <RichText text={e.games_text} />} />
+            <Field label="Tulokset" value={e.results_text && <RichText text={e.results_text} />} />
             <Field label="Osallistumismaksu" value={e.fee_text && <RichText text={e.fee_text} />} />
             <Field label="Majoitus ja ruokailut" value={e.packages_text && <RichText text={e.packages_text} />} />
+            <Field label="Peruutus ja maksuehdot" value={e.terms_text && <RichText text={e.terms_text} />} />
             <Field label="Joukkueita" value={e.team_count_text} />
             <Field label="Järjestäjä" value={tournament.organizer.name} />
+            <Field label="Yhteystiedot" value={e.contacts.length > 0 && <Contacts contacts={e.contacts} />} />
             <Field label="Pelipaikat" value={tournament.venues.join(", ")} />
             <Field label="Lisätietoja" value={e.notes && <RichText text={e.notes} />} />
           </dl>
