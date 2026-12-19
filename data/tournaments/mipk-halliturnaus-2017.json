@@ -40,9 +40,21 @@
       "fee_min_eur": 120,
       "fee_max_eur": 120,
       "packages_text": null,
+      "level_text": "Kilpa (8 joukkuetta); Haaste (8 joukkuetta)",
+      "games_text": "Pelimuoto 5v5; Peliaika 1 × 25 min; 4 ottelua/joukkue; Alkulohkot ja sijoituspeli",
+      "results_text": "Voittajille pokaali; Kolmelle parhaalle mitalit (15 kpl/joukkue)",
+      "terms_text": "Osallistumismaksua ei palauteta, jos joukkue peruu myöhemmin kuin 1 kk ennen turnausta; Jos turnaus perutaan, maksu palautetaan kokonaan",
       "team_count_text": "16 joukkuetta",
       "registration_url": "https://www.gameresultsonline.com/mikkelin-pallo-kissat/mipk-halliturnaus-2017-syntyneet/join",
       "official_url": "https://www.gameresultsonline.com/mikkelin-pallo-kissat/mipk-halliturnaus-2017-syntyneet",
+      "contacts": [
+        {
+          "name": "Jarmo Akkanen",
+          "role": "Lisätietoja",
+          "email": "jarmo.akkanen@mipk.fi",
+          "phone": "050 4312102"
+        }
+      ],
       "status": "registration_open",
       "confidence": "high",
       "notes": "Sunnuntai klo 9.30–17. Palloliiton 'Kaikki pelaa' -säännöt.",

@@ -39,10 +39,22 @@
       "fee_text": "Kilpasarja 220 € / joukkue",
       "fee_min_eur": 220,
       "fee_max_eur": 220,
-      "packages_text": null,
+      "packages_text": "Ruokailu hallilla, kysely joukkueille ennen turnausta; Majoitus Kylpylä Hotelli Rauhalahdessa, tarjous kysyttävä hotellilta",
+      "level_text": "Kilpa; Haaste",
+      "games_text": "Pelimuoto 8v8; Vähintään 4 peliä/joukkue; Peliaika 1 × 40 min; Alkulohkot ja sijoitusottelut",
+      "results_text": "Kolme parasta palkitaan mitalein; Voittajat pokaalilla",
+      "terms_text": null,
       "team_count_text": null,
       "registration_url": "https://www.gameresultsonline.com/kuopion-palloseura-p2015/tammiturnaus-kups-p12/join",
       "official_url": "https://www.gameresultsonline.com/kuopion-palloseura-p2015/tammiturnaus-kups-p12",
+      "contacts": [
+        {
+          "name": null,
+          "role": "Yhteys",
+          "email": "tommo.toroi@gmail.com",
+          "phone": "040 7536354"
+        }
+      ],
       "status": "registration_open",
       "confidence": "high",
       "notes": "Ilmoittautuminen päättyy 20.12.2026. Kuopio-halli (Opistotie 4), ennakkoon tilattava ruokailu.",

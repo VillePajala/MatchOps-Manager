@@ -34,9 +34,21 @@
       "fee_min_eur": 170,
       "fee_max_eur": 170,
       "packages_text": null,
+      "level_text": "Kilpa",
+      "games_text": "Pelimuoto 8v8; Peliaika 1 × 25 min; 4 peliä/joukkue",
+      "results_text": "Mitalit kolmelle parhaalle joukkueelle; Voittajajoukkueelle pokaali",
+      "terms_text": "Turnausmaksu laskutetaan ennen turnausta; Osallistumismaksua ei palauteta, jos joukkue peruu myöhemmin kuin 2 viikkoa ennen turnausta; Jos turnaus perutaan, maksu palautetaan kokonaan",
       "team_count_text": null,
       "registration_url": "https://www.gameresultsonline.com/jippo-juniorit-p15-punainen/jippo-kevatturnaus-u12-2015/join",
       "official_url": "https://www.gameresultsonline.com/jippo-juniorit-p15-punainen/jippo-kevatturnaus-u12-2015",
+      "contacts": [
+        {
+          "name": "Jenni Pölönen",
+          "role": "Lisätiedot",
+          "email": "jenni.polonen@gmail.com",
+          "phone": "050 3762928"
+        }
+      ],
       "status": "registration_open",
       "confidence": "high",
       "notes": "Su 4.4.2027 klo 12–16 Hope Areena. Yhteys Jenni Pölönen.",

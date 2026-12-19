@@ -34,9 +34,21 @@
       "fee_min_eur": 160,
       "fee_max_eur": 160,
       "packages_text": null,
+      "level_text": "Kilpa",
+      "games_text": "Pelimuoto 8v8; Peliaika 25 min; 4 ottelua/joukkue (3 alkulohko-ottelua ja sijoitusottelu)",
+      "results_text": null,
+      "terms_text": "Osallistumismaksu 160 €/joukkue, laskutetaan ennen turnausta",
       "team_count_text": "8 joukkuetta",
       "registration_url": "https://www.gameresultsonline.com/jippo-juniorit-p2016/jippo-u11-kevatturnaus/join",
       "official_url": "https://www.gameresultsonline.com/jippo-juniorit-p2016/jippo-u11-kevatturnaus",
+      "contacts": [
+        {
+          "name": "Teemu Hallikainen",
+          "role": "Jippo U11 vastuuvalmentaja",
+          "email": "teemu.hallikainen@jippo.fi",
+          "phone": "040 865 7475"
+        }
+      ],
       "status": "registration_open",
       "confidence": "high",
       "notes": "Su 21.3.2027 klo 12–16 Hope Areenalla. Lisätiedot Teemu Hallikainen (teemu.hallikainen@jippo.fi).",

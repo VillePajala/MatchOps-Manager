@@ -34,9 +34,21 @@
       "fee_min_eur": 180,
       "fee_max_eur": 180,
       "packages_text": null,
+      "level_text": "Haaste",
+      "games_text": "Pelimuoto 8v8; Peliaika 1 × 25 min; 5 peliä/joukkue (4 alkulohko-ottelua ja sijoitusottelu)",
+      "results_text": "Voittajille pokaali; Kolmelle parhaalle mitalit (15 kpl/joukkue)",
+      "terms_text": "Osallistumismaksua ei palauteta, jos joukkue peruu alle 1 kk ennen turnausta; Jos turnaus perutaan, maksu palautetaan kokonaan",
       "team_count_text": "10 joukkuetta",
       "registration_url": "https://www.gameresultsonline.com/mikkelin-pallo-kissat/mipk-halliturnaus-2016-synt-8v8/join",
       "official_url": "https://www.gameresultsonline.com/mikkelin-pallo-kissat/mipk-halliturnaus-2016-synt-8v8",
+      "contacts": [
+        {
+          "name": "Annika Laine",
+          "role": "MiPK 2016 syntyneiden joukkueenjohtaja",
+          "email": "annika.m.laine@gmail.com",
+          "phone": null
+        }
+      ],
       "status": "full",
       "confidence": "high",
       "notes": "Turnaus täynnä, varasijalle voi ilmoittautua. Su klo 9–17. Palloliiton 'Kaikki pelaa' -säännöt. Sukupuolta ei mainita (merkitty sekajoukkueeksi S).",
