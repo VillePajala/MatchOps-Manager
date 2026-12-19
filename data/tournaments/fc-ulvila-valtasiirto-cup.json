@@ -1,0 +1,76 @@
+{
+  "id": "fc-ulvila-valtasiirto-cup",
+  "name": "Valtasiirto Cup",
+  "organizer": {
+    "name": "FC Ulvila",
+    "website": "https://www.fculvila.fi/"
+  },
+  "city": "Ulvila",
+  "region": "Satakunta",
+  "venues": [
+    "Mynsterin tekonurmi"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-05-29",
+      "end_date": "2027-05-30",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": "Kilpa",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": "Haaste",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": "Harraste",
+          "format": null
+        }
+      ],
+      "categories_text": "2014-ikäluokka, kilpa-, haaste- ja harrastesarjat, 8 joukkuetta/sarja, 2x20 min",
+      "fee_text": "200 €",
+      "fee_min_eur": 200,
+      "fee_max_eur": 200,
+      "packages_text": "Koulumajoitus ja ruokailut 85 €/hlö (la lounas, päivällinen, iltapala; su aamupala, lounas), varaus hannas.72@gmail.com maaliskuun loppuun mennessä. Ruokaliput 10 €/hlö.",
+      "team_count_text": null,
+      "registration_url": "https://valtasiirtocup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=fculvila_0015",
+      "official_url": "https://valtasiirtocup.torneopal.fi/",
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "Kaksipäiväinen turnaus kahdella Ulvilan tekonurmella (Mynsteri). Lisätiedot Kirsi Katila-Hannukainen ja Hanna Palmu.",
+      "sources": [
+        {
+          "url": "https://valtasiirtocup.torneopal.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "categories",
+            "fee",
+            "packages"
+          ]
+        },
+        {
+          "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates"
+          ]
+        }
+      ]
+    }
+  ]
+}

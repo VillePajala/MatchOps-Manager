@@ -8,8 +8,8 @@
   "city": "Tampere",
   "region": "Pirkanmaa",
   "venues": [
-    "Kaupin urheilupuiston tekonurmet",
-    "Ilveskenttä (Vuores)"
+    "Kaupin urheilupuisto",
+    "Ilveskenttä, Vuores"
   ],
   "surface": "outdoor",
   "recurring": true,
@@ -23,16 +23,16 @@
       "registration_opens": null,
       "registration_deadline": null,
       "categories": [],
-      "categories_text": null,
+      "categories_text": "P12, P11, P10 pe-su; P9 la-su; P8 (kolme tasoa) su",
       "fee_text": null,
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
       "team_count_text": null,
       "registration_url": null,
-      "official_url": null,
+      "official_url": "https://ilvescup.torneopal.fi/",
       "status": "finished",
-      "confidence": "low",
+      "confidence": "medium",
       "notes": null,
       "sources": [
         {
@@ -42,6 +42,13 @@
             "past_dates",
             "venues",
             "packages"
+          ]
+        },
+        {
+          "url": "https://ilvesjalkapallo.fi/turnaukset/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "existence"
           ]
         }
       ]
@@ -62,8 +69,8 @@
       "registration_url": null,
       "official_url": "https://ilvescup.torneopal.fi/",
       "status": "unknown",
-      "confidence": "low",
-      "notes": "Ilveksen kutsuturnaus; majoituspaketit järjestäjän kautta (2026). 2027 tietoja ei löytynyt.",
+      "confidence": "medium",
+      "notes": "Kutsuturnaus (vain kutsutut joukkueet). Vuoden 2027 tietoja ei vielä julkaistu (19.12.2026 sivu näyttää 2026). 2026: 12.-14.6.2026, P8-P12, Kaupin urheilupuisto ja Ilveskenttä Vuores, majoituspaketit Scandic Hämeenpuisto/Rosendahl. Asiakaspalvelu jpturnaukset@ilves.fi.",
       "sources": [
         {
           "url": "https://ilvescup.torneopal.fi/",
@@ -72,6 +79,13 @@
             "past_dates",
             "venues",
             "packages"
+          ]
+        },
+        {
+          "url": "https://ilvesjalkapallo.fi/turnaukset/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "existence"
           ]
         }
       ]

@@ -1,0 +1,153 @@
+{
+  "id": "tpk-soccer-cup",
+  "name": "TPK Soccer Cup",
+  "organizer": {
+    "name": "Turun Pallokerho (TPK)",
+    "website": "https://www.turunpallokerho.fi/"
+  },
+  "city": "Turku",
+  "region": "Varsinais-Suomi",
+  "venues": [
+    "Kupittaan kentät",
+    "Veritas Stadion",
+    "Urheilupuiston yläkenttä"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-06-19",
+      "end_date": "2027-06-20",
+      "registration_opens": "2026-11-06",
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2009,
+          "level": null,
+          "format": "11v11"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2011,
+          "level": null,
+          "format": "11v11"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2012,
+          "level": null,
+          "format": "11v11"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2013,
+          "level": "Kilpa/Haaste",
+          "format": "11v11"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2013,
+          "level": "Harraste",
+          "format": "11v11"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": "Kilpa/Haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": "Harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "Kilpa/Haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "Harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "Haaste/Harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "Haaste/Harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "Haaste/Harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": null,
+          "format": "5v5"
+        }
+      ],
+      "categories_text": "Poikien sarjat P7-P18: P18 (2009) 11v11, P16 (2011) 11v11, P15 (2012) 11v11, P14 Kilpa/Haaste ja Harraste (2013) 11v11, P13 Kilpa/Haaste ja Harraste (2014) 8v8, P12 Kilpa/Haaste ja Harraste (2015) 8v8, P11 Haaste/Harraste (2016) 8v8, P10 Haaste/Harraste (2017) 5v5 la, P9 Haaste/Harraste (2018) 5v5 su, P8 (2019) 5v5 la, P7 (2020) 5v5 su.",
+      "fee_text": "P18-P13: 280 €/joukkue, P12-P11: 250 €/joukkue, P10-P7: 100 €/joukkue",
+      "fee_min_eur": 100,
+      "fee_max_eur": 280,
+      "packages_text": "Majoitus Sokos Hotel Kupittaa, ruokailut Ravintola Mauno TriviumCity (ks. Majoitus ja Ruokailut -sivu).",
+      "team_count_text": null,
+      "registration_url": "https://www.turunpallokerho.fi/lomakkeet/17520/tpk-soccer-cup-2027-ilmoittautuminen",
+      "official_url": "https://www.turunpallokerho.fi/seura/5489/tpk-soccer-cup-2027-info",
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "Kupittaan nurmi- ja keinonurmikentät, Veritas Stadion ja Urheilupuiston yläkenttä. 5-6 ottelua/joukkue (P10-P7 4-5). Yhteys Ville Koskinen 0400 186 736, toimisto@turunpallokerho.fi.",
+      "sources": [
+        {
+          "url": "https://www.turunpallokerho.fi/seura/5489/tpk-soccer-cup-2027-info",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "categories",
+            "fee",
+            "registration_url",
+            "packages"
+          ]
+        },
+        {
+          "url": "https://www.turunpallokerho.fi/uutiset/151440/tpk-soccer-cup-19-2062027-ilmoittautuminen-avattu",
+          "accessed": "2026-12-19",
+          "supports": [
+            "registration_opens",
+            "status"
+          ]
+        },
+        {
+          "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates"
+          ]
+        }
+      ]
+    }
+  ]
+}

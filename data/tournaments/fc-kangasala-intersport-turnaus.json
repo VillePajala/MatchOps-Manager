@@ -1,0 +1,108 @@
+{
+  "id": "fc-kangasala-intersport-turnaus",
+  "name": "Intersport-turnaus (Kangasala)",
+  "organizer": {
+    "name": "FC Kangasala",
+    "website": "https://www.fckangasala.fi/"
+  },
+  "city": "Kangasala",
+  "region": "Pirkanmaa",
+  "venues": [
+    "Suoraman kenttä",
+    "Lamminrahkan kenttä",
+    "Kyötikkälän kenttä"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-08-14",
+      "end_date": "2027-08-14",
+      "registration_opens": null,
+      "registration_deadline": "2027-06-30",
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": "Haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2019,
+          "level": "Haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "Kilpa",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "Haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "Harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2015,
+          "level": "Haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2013,
+          "level": "Haaste",
+          "format": "11v11"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2009,
+          "level": "Haaste",
+          "format": "11v11"
+        }
+      ],
+      "categories_text": "P7 Haaste 5v5; T8 Haaste 5v5; P11 Kilpa, Haaste, Harraste 8v8 (1x25 min); T12 Haaste 8v8; T14 Haaste 11v11; P18 Haaste 11v11 (2009-2010)",
+      "fee_text": "5v5 110 €/joukkue, 8v8 170 €/joukkue, 11v11 250 €/joukkue",
+      "fee_min_eur": 110,
+      "fee_max_eur": 250,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": "https://intersportturnaus.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=fckangasala_0010",
+      "official_url": "https://intersportturnaus.torneopal.fi/",
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "Lauantai 14.8.2027. Pelit Suoraman, Lamminrahkan ja Kyötikkälän kentillä. 5v5/8v8: 8 joukkuetta/sarja, 11v11: 6 joukkuetta/sarja; 4 ottelua (11v11: 3). Ilmoittautuminen päättyy 30.6.2027, laskun eräpäivä 1.7.2027; peruutus kuluitta siihen asti. Tasot kilpa/haaste/harraste ohjeellisia (läntisen alueen sarjatasot).",
+      "sources": [
+        {
+          "url": "https://intersportturnaus.torneopal.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "categories",
+            "fee",
+            "registration_deadline"
+          ]
+        },
+        {
+          "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates"
+          ]
+        }
+      ]
+    }
+  ]
+}

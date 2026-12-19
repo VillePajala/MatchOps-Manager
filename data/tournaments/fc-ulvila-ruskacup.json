@@ -1,0 +1,75 @@
+{
+  "id": "fc-ulvila-ruskacup",
+  "name": "RuskaCup",
+  "organizer": {
+    "name": "FC Ulvila",
+    "website": "https://www.fculvila.fi/"
+  },
+  "city": "Ulvila",
+  "region": "Satakunta",
+  "venues": [
+    "Mynsterin tekonurmi"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-09-12",
+      "end_date": "2026-09-12",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": "2017-syntyneet, taso 2 ja taso 3",
+      "fee_text": "130 €/joukkue",
+      "fee_min_eur": 130,
+      "fee_max_eur": 130,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "status": "finished",
+      "confidence": "medium",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://ruskacup.torneopal.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_edition"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://ruskacup.torneopal.fi/",
+      "status": "unknown",
+      "confidence": "medium",
+      "notes": "Vuoden 2027 tietoja ei vielä julkaistu. 2026: la 12.9.2026 Mynsterin tekonurmi, 2017-syntyneet, taso 3 ja taso 2, ei pisteitä/sijoituksia, 130 €/joukkue.",
+      "sources": [
+        {
+          "url": "https://ruskacup.torneopal.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_edition"
+          ]
+        }
+      ]
+    }
+  ]
+}

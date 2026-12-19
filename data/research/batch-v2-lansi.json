@@ -1,0 +1,4389 @@
+[
+ {
+  "series_id": "aura-cup",
+  "name": "Aura Cup",
+  "organizer": {
+   "name": "FC TPS Juniorit",
+   "website": "https://fc.tps.fi/"
+  },
+  "city": "Turku",
+  "region": "Varsinais-Suomi",
+  "venues": [
+   "Kupittaan nurmi- ja tekonurmikentät",
+   "Veritas Stadion",
+   "Urheilupuiston yläkenttä",
+   "Parkin kenttä (varakenttä)"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-07-02",
+   "end_date": "2027-07-04",
+   "registration_deadline": "2027-05-16",
+   "categories": [
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "Kutsu",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "Kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "Haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "Harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "Kutsu",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "Kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "Haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "Harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "Kutsu",
+     "format": "7v7"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "Kilpa",
+     "format": "7v7"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "Haaste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "Taso 1",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "Taso 2",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "Taso 1",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "Taso 2",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2020,
+     "level": "Taso 1",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2020,
+     "level": "Taso 2",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2020,
+     "level": "Taso 3",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2017,
+     "level": "Kilpa",
+     "format": "7v7"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2017,
+     "level": "Haaste",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2018,
+     "level": "Taso 1",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2018,
+     "level": "Taso 2",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2019,
+     "level": "Taso 1",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2019,
+     "level": "Taso 2",
+     "format": "5v5"
+    }
+   ],
+   "categories_text": "Pojat: P2015 Kutsu, Kilpa, Haaste, Harraste (8v8); P2016 Kutsu, Kilpa, Haaste, Harraste (8v8); P2017 Kutsu (7v7), Kilpa (7v7), Haaste (5v5); P2018 Taso 1, Taso 2 (5v5); P2019 Taso 1, Taso 2 (5v5); P2020 Taso 1, Taso 2, Taso 3 (5v5). Tytöt: T2017 Kilpa (7v7), Haaste (5v5); T2018 Taso 1, Taso 2 (5v5); T2019 Taso 1, Taso 2 (5v5). P2015-P2017 kolmipäiväisenä 2.-4.7., P2018 ja T2017 3.-4.7., P2019 ja T2019 su 4.7., T2018 ja P2020 la 3.7.",
+   "fee_text": "P2015, P2016 ja P2017 380 €/joukkue, P2018 ja T2017 280 €/joukkue, P2019, T2018, T2019 ja P2020 180 €/joukkue. Ilmoittautumismaksu erääntyy 2.4.2027. Early Bird -30 € oli voimassa lokakuun loppuun.",
+   "fee_min_eur": 180,
+   "fee_max_eur": 380,
+   "packages_text": "Majoituspaketit Sokos Hotel Kupittaa, Scandic Julia ja Holiday Club Caribia (tilataan ilmoittautumisen yhteydessä). Lounasruokailu Ravintola Mauno Biocity/Electrocity, tilattava etukäteen.",
+   "team_count_text": "Järjestyksessään 24. Aura Cup",
+   "registration_url": "https://auracup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=tpsj_0021",
+   "official_url": "https://fc.tps.fi/turnaus-ja-tapahtuma/aura-cup-2027/",
+   "status": "registration_open"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://fc.tps.fi/turnaus-ja-tapahtuma/aura-cup-2027/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "venues",
+     "categories",
+     "status"
+    ]
+   },
+   {
+    "url": "https://auracup.torneopal.fi/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "categories",
+     "fee"
+    ]
+   },
+   {
+    "url": "https://auracup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=tpsj_0021",
+    "accessed": "2026-12-19",
+    "supports": [
+     "registration_url",
+     "registration_deadline",
+     "fee",
+     "full_categories"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Ilmoittautuminen päättyy 16.5.2027, peruutus kuluitta 31.3.2027 asti. Täynnä 19.12.2026: Pojat 12v Haaste (2015), Pojat 10v Kilpa ja Haaste (2017), Pojat 9v Taso 1 (2018), Pojat 8v Taso 2 (2019) (jonotuslista). Turnauspäällikkö Tuuli Laurikainen, 040 358 0099. Tulospalvelu: 2.-4.7.2027 (sama)."
+ },
+ {
+  "series_id": "jymy-cup",
+  "name": "Jymy Cup",
+  "organizer": {
+   "name": "Auran Palokunnan Urheilijat (APU)",
+   "website": "https://www.auranpalokunnanurheilijat.net/"
+  },
+  "city": "Aura",
+  "region": "Varsinais-Suomi",
+  "venues": [
+   "Auran urheilupuisto"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-07-24",
+   "end_date": "2027-08-01",
+   "categories": [
+    {
+     "gender": "T",
+     "birth_year": 2020,
+     "level": "Harraste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2021,
+     "level": "Harraste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2020,
+     "level": "Harraste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2020,
+     "level": "Haaste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "Haaste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "Kilpa",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "Haaste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "Kilpa",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2017,
+     "level": "Haaste",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2018,
+     "level": "Haaste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "Haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "Kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "Kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "Haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2015,
+     "level": "Haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2016,
+     "level": "Haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "Kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "Haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": "Haaste",
+     "format": "8v8"
+    }
+   ],
+   "categories_text": "5v5 24.-25.7.2027: T7 Harraste (2020), P6 Harraste (2021), P7 Harraste ja Haaste (2020), P8 Haaste ja Kilpa (2019), P9 Haaste ja Kilpa (2018), T9-10 Haaste (2017-2018); P6 ja T7 yksipäiväisiä la 24.7. 8v8 30.7.-1.8.2027: P10 Haaste ja Kilpa (2017) pe-la, P11 Kilpa ja Haaste (2016) pe-la, T11-12 Haaste (2015-2016) la-su, P12 Kilpa ja Haaste (2015) la-su, P13 Haaste (2014) la-su. Peliaika 1x25 min.",
+   "fee_text": "Ilmoittautumislomakkeella 19.12.2026: 5v5-sarjat 159 €, 8v8-sarjat 179 €, P6 ja T7 harraste 50 € (early bird -hinnat; aiemman tiedon mukaan normaalihinnat 179 € / 199 € / 69 €).",
+   "fee_min_eur": 50,
+   "fee_max_eur": 199,
+   "team_count_text": "Järjestyksessään 12. Jymy Cup",
+   "registration_url": "https://jymycup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=apu_0011",
+   "official_url": "https://jymycup.torneopal.fi/",
+   "status": "registration_open"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://jymycup.torneopal.fi/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "categories",
+     "venues"
+    ]
+   },
+   {
+    "url": "https://jymycup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=apu_0011",
+    "accessed": "2026-12-19",
+    "supports": [
+     "registration_url",
+     "fee",
+     "full_categories"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Kaksi erillistä viikonloppua: 5v5 24.-25.7. ja 8v8 30.7.-1.8.2027, Auran urheilupuiston nurmikentät. Peruutus kuluitta 30.4.2027 mennessä; paikka vahvistuu maksulla. P9 Haaste (2018) täynnä 19.12.2026. Yhteys aputurnaus@gmail.com."
+ },
+ {
+  "series_id": "kaarina-turnaus",
+  "name": "Kaarina-turnaus (tytöt)",
+  "organizer": {
+   "name": "Kaarinan Pojat (KaaPo)",
+   "website": "https://www.kaapo.fi/"
+  },
+  "city": "Kaarina",
+  "region": "Varsinais-Suomi",
+  "venues": [
+   "Olavi Kuikka -jalkapallopuisto",
+   "Littoinen"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-05-28",
+   "end_date": "2027-05-30",
+   "registration_opens": "2026-08-24",
+   "registration_deadline": "2027-04-15",
+   "categories": [
+    {
+     "gender": "T",
+     "birth_year": 2014,
+     "level": "Kilpa",
+     "format": null
+    },
+    {
+     "gender": "T",
+     "birth_year": 2014,
+     "level": "Haaste",
+     "format": null
+    },
+    {
+     "gender": "T",
+     "birth_year": 2015,
+     "level": "Kilpa",
+     "format": null
+    },
+    {
+     "gender": "T",
+     "birth_year": 2015,
+     "level": "Haaste",
+     "format": null
+    },
+    {
+     "gender": "T",
+     "birth_year": 2016,
+     "level": "EP",
+     "format": null
+    },
+    {
+     "gender": "T",
+     "birth_year": 2016,
+     "level": "VP",
+     "format": null
+    },
+    {
+     "gender": "T",
+     "birth_year": 2017,
+     "level": "EP",
+     "format": null
+    },
+    {
+     "gender": "T",
+     "birth_year": 2017,
+     "level": "VP",
+     "format": null
+    },
+    {
+     "gender": "T",
+     "birth_year": 2018,
+     "level": "EP",
+     "format": null
+    },
+    {
+     "gender": "T",
+     "birth_year": 2018,
+     "level": "VP",
+     "format": null
+    },
+    {
+     "gender": "T",
+     "birth_year": 2019,
+     "level": "EP",
+     "format": null
+    },
+    {
+     "gender": "T",
+     "birth_year": 2019,
+     "level": "VP",
+     "format": null
+    },
+    {
+     "gender": "T",
+     "birth_year": 2020,
+     "level": null,
+     "format": null
+    }
+   ],
+   "categories_text": "Tyttöjen sarjat T2014 Kilpa/Haaste, T2015 Kilpa/Haaste, T2016-T2019 EP/VP, T2020. T7-T9 yksipäiväisiä (T7 ja T8 la 29.5., T9 su 30.5.), T10-T13 kaksipäiväisiä 29.-30.5.2027.",
+   "fee_text": "T7, T8 ja T9 170 €/joukkue (Early Bird 130 €), T10 220 € (Early Bird 160 €), T11-T13 270 € (Early Bird 200 €); Early Bird 31.12.2026 asti. Useamman joukkueen tarjous puheenjohtaja@kaapo.fi.",
+   "fee_min_eur": 130,
+   "fee_max_eur": 270,
+   "packages_text": "Turnaushotelli Scandic Julia, Turku (varauskoodi Kaarina Turnaus): 1-2 hh 120 €/yö/huone, 3 hh 130 €, 4 hh 150 €, sis. aamiaisen; bussikuljetus hotellilta kentälle. Ruokailut turnausruokalassa 10,50 €/ateria.",
+   "team_count_text": "30. Kaarina-turnaus (juhlavuosi)",
+   "registration_url": "https://kaarinaturnaus.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=kaapo_0009",
+   "official_url": "https://kaarinaturnaus.torneopal.fi/",
+   "status": "registration_open"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://kaarinaturnaus.torneopal.fi/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "fee",
+     "registration_opens",
+     "registration_deadline"
+    ]
+   },
+   {
+    "url": "https://kaarinaturnaus.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=kaapo_0009",
+    "accessed": "2026-12-19",
+    "supports": [
+     "registration_url",
+     "categories",
+     "packages"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Perinteinen tyttöjen turnaus, Olavi Kuikka -jalkapallopuisto ja Littoinen (Reunakivi Areena). Paikat täytetään ilmoittautumisjärjestyksessä; peruutus veloituksetta ilmoittautumisajan loppuun. Ruokapakettimuutokset viimeistään 1.4.2027. Tulospalvelu listaa erikseen 28.5. ja 29.-30.5.2027."
+ },
+ {
+  "series_id": "talvi-aura-cup",
+  "name": "Talvi Aura Cup",
+  "organizer": {
+   "name": "FC TPS Juniorit",
+   "website": "https://fc.tps.fi/"
+  },
+  "city": "Turku",
+  "region": "Varsinais-Suomi",
+  "venues": [
+   "Impivaara Areena",
+   "Impivaaran jalkapallohalli"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-01-09",
+   "end_date": "2027-01-17",
+   "registration_deadline": "2026-12-01",
+   "categories": [
+    {
+     "gender": "P",
+     "birth_year": 2012,
+     "level": "Kutsu",
+     "format": "11v11"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2012,
+     "level": "Kutsu",
+     "format": "11v11"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2009,
+     "level": "U18 kutsu",
+     "format": "11v11"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2009,
+     "level": "U18 kutsu",
+     "format": "11v11"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "Kilpa",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "Haaste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "Kilpa",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "Haaste",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2017,
+     "level": "Kilpa",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2017,
+     "level": "Haaste",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2018,
+     "level": "Kilpa",
+     "format": "5v5"
+    }
+   ],
+   "categories_text": "11v11 kutsuturnaus: P15 ja P18 9.-10.1.2027, T15 ja T18 16.-17.1.2027 (Impivaara Areena). Lomakkeella Tytöt U18 (2009-2011), Tytöt U15 (2012). 5v5: P2018 ja T2018 la 9.1.2027, P2017 ja T2017 su 10.1.2027 (Impivaaran jalkapallohalli); Kilpa ja Haaste.",
+   "fee_text": "Kaikissa sarjoissa 150 €/joukkue. 11v11-sarjoissa lisäksi osallistujakohtainen pakollinen majoituspaketti.",
+   "fee_min_eur": 150,
+   "fee_max_eur": 150,
+   "packages_text": "Sokos Hotel Kupittaa. Pe-su paketit per hlö: 3hh 225 €, 2hh 245 €, 1hh 330 €. La-su: 3hh 185 €, 2hh 195 €, 1hh 235 €. Sisältävät ruokailut. Jokainen 11v11-joukkue yöpyy järjestäjän kautta.",
+   "registration_url": "https://talviauracup2027.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=tpsj_0019",
+   "official_url": "https://fc.tps.fi/turnaus-ja-tapahtuma/talvi-aura-cup-2026-2/",
+   "status": "registration_closed"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://fc.tps.fi/turnaus-ja-tapahtuma/talvi-aura-cup-2026-2/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "categories",
+     "fee",
+     "venues"
+    ]
+   },
+   {
+    "url": "https://talviauracup2027.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=tpsj_0019",
+    "accessed": "2026-12-19",
+    "supports": [
+     "registration_deadline",
+     "packages",
+     "fee",
+     "full_categories"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Ilmoittautuminen päättyi 1.12.2026; otteluohjelma julkaistu talviauracup2027.torneopal.fi. Useimmat sarjat täynnä 19.12.2026 (avoinna vain P9 Haaste 2018 ja T9 Kilpa 2018). U15/U18 kutsuturnaus, tiedustelut miro.varhelahti@fctps.fi. Tulospalvelu: 9.-17.1.2027."
+ },
+ {
+  "series_id": "lops-futsal-cup",
+  "name": "LoPS Futsal Cup (P2014)",
+  "organizer": {
+   "name": "Loimaan Palloseura (LoPS)",
+   "website": "https://www.lops.fi/"
+  },
+  "city": "Loimaa",
+  "region": "Varsinais-Suomi",
+  "venues": [
+   "Hirvihovin Liikuntakeskus",
+   "Loimaan liikuntahalli"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-01-16",
+   "end_date": "2027-01-16",
+   "registration_deadline": "2026-10-31",
+   "categories": [
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": null,
+     "format": "futsal"
+    }
+   ],
+   "categories_text": "P2014 joukkueet, max 8 joukkuetta",
+   "fee_text": "150 €/joukkue",
+   "fee_min_eur": 150,
+   "fee_max_eur": 150,
+   "team_count_text": "8/8 joukkuetta (täynnä)",
+   "registration_url": "https://lopsfutsalcup2027.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=lops_0003",
+   "official_url": "https://lopsfutsalcup2027.torneopal.fi/",
+   "status": "full"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://lopsfutsalcup2027.torneopal.fi/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "fee",
+     "status",
+     "venues",
+     "registration_deadline"
+    ]
+   },
+   {
+    "url": "https://www.lops.fi/junioriturnaukset-2026-2027",
+    "accessed": "2026-12-19",
+    "supports": [
+     "status",
+     "fee"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Futsal. Kaikki paikat varattu (8/8). Pelipaikat Hirvihovin Liikuntakeskus (Kuusitie 1) ja Loimaan liikuntahalli (Puistokatu 16). Ennakkovarauksella joukkueruokailu. Yhteys lops2014futsal@gmail.com."
+ },
+ {
+  "series_id": "mini-aura-cup",
+  "name": "Mini Aura Cup",
+  "organizer": {
+   "name": "FC TPS Juniorit",
+   "website": "https://fc.tps.fi/"
+  },
+  "city": "Turku",
+  "region": "Varsinais-Suomi",
+  "venues": [
+   "Turun Urheilupuiston Yläkenttä"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-04-17",
+   "end_date": "2027-04-18",
+   "registration_deadline": "2027-03-14",
+   "categories": [
+    {
+     "gender": "T",
+     "birth_year": 2018,
+     "level": "Enemmän pelanneet",
+     "format": null
+    },
+    {
+     "gender": "T",
+     "birth_year": 2018,
+     "level": "Vähemmän pelanneet",
+     "format": null
+    },
+    {
+     "gender": "T",
+     "birth_year": 2019,
+     "level": "Yleinen",
+     "format": null
+    },
+    {
+     "gender": "T",
+     "birth_year": 2020,
+     "level": "Yleinen",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "Enemmän pelanneet",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "Vähemmän pelanneet",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "Enemmän pelanneet",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "Vähemmän pelanneet",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2020,
+     "level": "Enemmän pelanneet (2020-2021)",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2020,
+     "level": "Vähemmän pelanneet (2020-2021)",
+     "format": null
+    }
+   ],
+   "categories_text": "Tytöt: T2018 Enemmän ja Vähemmän pelanneet, T2019 Yleinen, T2020 Yleinen. Pojat: P2018, P2019 ja P2020-2021 Enemmän ja Vähemmän pelanneet. P2018 ja T2018 la 17.4., muut su 18.4.2027. Yksipäiväinen, 5 ottelua.",
+   "fee_text": "120 €/joukkue, erääntyy 27.2.2027",
+   "fee_min_eur": 120,
+   "fee_max_eur": 120,
+   "packages_text": "Lounasruokailu 11 €/ruokailija, tilataan ilmoittautumisen yhteydessä (muokattavissa 14.3.2027 asti).",
+   "registration_url": "https://miniauracup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=tpsj_0018",
+   "official_url": "https://fc.tps.fi/turnaus-ja-tapahtuma/mini-aura-cup-2027/",
+   "status": "registration_open"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://fc.tps.fi/turnaus-ja-tapahtuma/mini-aura-cup-2027/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "categories",
+     "fee",
+     "registration_deadline",
+     "registration_url"
+    ]
+   },
+   {
+    "url": "https://miniauracup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=tpsj_0018",
+    "accessed": "2026-12-19",
+    "supports": [
+     "full_categories",
+     "fee"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Pelipaikka Turun Urheilupuiston Yläkenttä. Peruutus kuluitta 27.2.2027 asti. P2018 Enemmän ja Vähemmän pelanneet -sarjat täynnä 19.12.2026."
+ },
+ {
+  "series_id": "kultanummiturnaus",
+  "name": "Kultanummiturnaus",
+  "organizer": {
+   "name": "Littoisten Työväen Urheilijat (LTU)",
+   "website": "https://www.littoistentu.net/"
+  },
+  "city": "Kaarina",
+  "region": "Varsinais-Suomi",
+  "venues": [
+   "Littoinen, Kaarina"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-04-10",
+   "end_date": "2027-04-11",
+   "registration_deadline": "2027-02-28",
+   "categories": [
+    {
+     "gender": "P",
+     "birth_year": 2020,
+     "level": null,
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "Kilpa",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "Haaste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "Kilpa",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "Haaste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "Kilpa",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "Haaste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "Kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "Haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "Kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "Haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": "Kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": "Haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2013,
+     "level": "Kilpa",
+     "format": "11v11"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2013,
+     "level": "Haaste",
+     "format": "11v11"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2012,
+     "level": null,
+     "format": "11v11"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2011,
+     "level": null,
+     "format": "11v11"
+    }
+   ],
+   "categories_text": "P7: 5v5, 1x25 min. P8-P9: Kilpa ja Haaste, 5v5, 1x25 min. P10: Kilpa ja Haaste, 5v5, 2x15 min. P11-P12: Kilpa ja Haaste, 8v8, 2x15 min. P13: Kilpa ja Haaste, 8v8, 2x20 min. P14: Kilpa ja Haaste, 11v11, 2x20 min. P15-P16: 11v11, 2x20 min. P8 pelataan lauantaina ja P7 sunnuntaina.",
+   "fee_text": "260,00 €/joukkue (P14, P15, P16), 230,00 €/joukkue (P10-P13), 150,00 €/joukkue (P7-P9)",
+   "fee_min_eur": 150,
+   "fee_max_eur": 260,
+   "packages_text": "Majoituskiintiö Sokos Hotel Kupittaassa. Turnausruokailu: lisätään myöhemmin.",
+   "team_count_text": "42. Kultanummiturnaus",
+   "registration_url": "https://kultanummiturnaus.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=ltu_0016",
+   "official_url": "https://kultanummiturnaus.torneopal.fi/",
+   "status": "registration_open"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://kultanummiturnaus.torneopal.fi/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "categories",
+     "fee",
+     "packages"
+    ]
+   },
+   {
+    "url": "https://kultanummiturnaus.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=ltu_0016",
+    "accessed": "2026-12-19",
+    "supports": [
+     "registration_url",
+     "registration_deadline",
+     "fee"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Poikien turnaus Kaarinassa ja lähialueilla. Viimeinen ilmoittautumispäivä ja maksun eräpäivä 28.2.2027; maksua ei palauteta tämän jälkeen. Turnauksen kotisivu https://www.littoistentu.net/jalkapallo/jaosto/7581/kultanummiturnaus-2027. Yhteys kultanummiturnaus@ltujalkapallo.fi, Jukka Pirttiperä 041 516 6886."
+ },
+ {
+  "series_id": "spring-cup-turku",
+  "name": "Spring Cup",
+  "organizer": {
+   "name": "Fotbollsföreningen ÅIFK rf (Åbo IFK)",
+   "website": null
+  },
+  "city": "Turku",
+  "region": "Varsinais-Suomi",
+  "venues": [
+   "Kupittaa 2A/2B",
+   "Kupittaa 5A/5B"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-04-24",
+   "end_date": "2027-04-25",
+   "registration_deadline": "2027-02-28",
+   "categories": [
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "Haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "Haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2015,
+     "level": "Haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2016,
+     "level": "Haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "Haaste",
+     "format": "5v5"
+    }
+   ],
+   "categories_text": "Haastetaso: P12 8v8 (2x20 min), P11 8v8 (2x15 min), T11/12 8v8 (2x15 min), P10 5v5 (2x15 min). Kolme alkusarjan ottelua lauantaina ja kaksi sijoitusottelua sunnuntaina.",
+   "fee_text": "P12: 270,00 €/joukkue (Early bird 25.1.2027 mennessä 250 €). P10, P11, T11-12: 250,00 €/joukkue (Early bird 230 €).",
+   "fee_min_eur": 230,
+   "fee_max_eur": 270,
+   "packages_text": "Turnauskiintiö Sokos Hotel Kupittaa nimellä Spring Cup 2027. Lounas molempina päivinä, buffetti.",
+   "registration_url": "https://springcup.torneopal.fi/",
+   "official_url": "https://springcup.torneopal.fi/",
+   "status": "announced"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://springcup.torneopal.fi/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "categories",
+     "fee",
+     "registration_deadline",
+     "venues"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Pelikentät Kupittaa 2A/2B ja 5A/5B (keinonurmi). Ilmoittautuminen Torneopalin kautta; 19.12.2026 sivulla ei vielä aktiivista lomakelinkkiä. KORJAUS: aiempi päivämäärä 23.-24.4. oli väärä, järjestäjän sivun mukaan la-su 24.-25.4.2027 (sama kuin tulospalvelu). Yhteys Iida Laitila iida.laitila@ffaifk.fi."
+ },
+ {
+  "series_id": "fc-rauma-finn-lamex-turnaus",
+  "name": "Finn Lamex -turnaus",
+  "organizer": {
+   "name": "FC Rauma",
+   "website": "https://www.fcrauma.com/"
+  },
+  "city": "Rauma",
+  "region": "Satakunta",
+  "venues": [
+   "Äijänsuon talviharjoitteluhalli"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-01-30",
+   "end_date": "2027-01-31",
+   "categories": [
+    {
+     "gender": "P",
+     "birth_year": 2020,
+     "level": null,
+     "format": "4v4"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2019,
+     "level": null,
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": null,
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": null,
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2017,
+     "level": null,
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": null,
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": null,
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": null,
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": null,
+     "format": "8v8"
+    }
+   ],
+   "categories_text": "La 30.1.2027 (4v4 + 5v5): P7 (2020) 4v4, T8 (2019), P8 (2019), P9 (2018), T10 (2017), P10 (2017) 5v5. Su 31.1.2027 (8v8): P11 (2016), P12 (2015), P13 (2014). Toivotaan 2. tai 3. tason joukkueita; peliaika 1x25 min, 4 peliä/joukkue.",
+   "fee_text": "P7-P10: 130 €, P11-P13: 180 € / joukkue. Early bird -30 € 31.8.2026 mennessä (päättynyt).",
+   "fee_min_eur": 130,
+   "fee_max_eur": 180,
+   "registration_url": "https://www.fcrauma.com/seura/2472/ilmoittautuminen-turnaukseen",
+   "official_url": "https://www.fcrauma.com/seura/2469/finn-lamex-turnaus-301-3112027",
+   "status": "registration_open"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://www.fcrauma.com/uutiset/150720/ilmoittautuminen-on-auki-finn-lamex-turnaus-303112027",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "categories",
+     "fee",
+     "status"
+    ]
+   },
+   {
+    "url": "https://www.fcrauma.com/seura/2470/turnausinfo",
+    "accessed": "2026-12-19",
+    "supports": [
+     "venues"
+    ]
+   },
+   {
+    "url": "https://www.fudisturnaus.com/t/finn-lamex-turnaus-2027",
+    "accessed": "2026-12-19",
+    "supports": [
+     "categories",
+     "fee",
+     "dates"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Äijänsuon talviharjoitteluhalli (Teollisuuskatu 19, tekonurmi). P10 (2017) ja P12 (2015) SOLD OUT. Turnausmaksu maksetaan ilmoittautumisen yhteydessä. Tiedustelut juniorit@fcrauma.com."
+ },
+ {
+  "series_id": "pirkanmaan-talvisarja",
+  "name": "Pirkanmaan talvisarja",
+  "organizer": {
+   "name": "Ilves (jalkapallo)",
+   "website": "https://ilvesjalkapallo.fi/"
+  },
+  "city": "Tampere",
+  "region": "Pirkanmaa",
+  "venues": [
+   "Tammelan Stadion"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2026-11-22",
+   "end_date": "2027-03-21",
+   "categories": [
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": null,
+     "format": "4v4"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": null,
+     "format": "4v4"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": null,
+     "format": "5v5"
+    }
+   ],
+   "categories_text": "P8 (2019) ja P9 (2018) 4v4, P10 (2017) 5v5. Pelipäivät 22.11.2026, 6.12.2026 ja 21.3.2027.",
+   "registration_url": "https://pirkanmaantalvisarja26-27.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=ilvesjp_0032",
+   "official_url": "https://pirkanmaantalvisarja26-27.torneopal.fi/",
+   "status": "registration_closed"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://pirkanmaantalvisarja26-27.torneopal.fi/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "categories",
+     "venues"
+    ]
+   },
+   {
+    "url": "https://pirkanmaantalvisarja26-27.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=ilvesjp_0032",
+    "accessed": "2026-12-19",
+    "supports": [
+     "status"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Talvisarja kaudelle 2026-2027: kolme turnauspäivää, P8/P9 neljä peliä ja P10 kolme peliä per tapahtuma, Tammelan Stadion (lämmitetty tekonurmi). KORJAUS: aiempi tieto kuudesta pelipäivästä alkaen 15.11. oli väärä. Ilmoittautuminen suljettu. Hinta ei näy sivulla. Tulospalvelu: 1.11.2026-31.3.2027. Tiedustelut jpturnaukset@ilves.fi."
+ },
+ {
+  "series_id": "sarkanniemi-cup",
+  "name": "Särkänniemi Cup",
+  "organizer": {
+   "name": "Tampereen Pallo-Veikot (TPV)",
+   "website": "https://www.tpv.fi/"
+  },
+  "city": "Tampere",
+  "region": "Pirkanmaa",
+  "venues": [
+   "Tampereen tekonurmi- ja nurmikentät"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-07-01",
+   "end_date": "2027-07-04",
+   "registration_deadline": "2027-05-26",
+   "categories": [
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "Kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "Haaste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "Harraste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "Kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "Haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "Harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "Kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "Haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "Harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": "Kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": "Haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": "Harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "Enemmän pelanneet",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "Vähemmän pelanneet",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "Enemmän pelanneet",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "Vähemmän pelanneet",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2020,
+     "level": null,
+     "format": null
+    },
+    {
+     "gender": "T",
+     "birth_year": 2017,
+     "level": "Kilpa (T9-10)",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2016,
+     "level": "Kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2014,
+     "level": "Kilpa (T12-13)",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2017,
+     "level": "Haaste (T9-10)",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2016,
+     "level": "Haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2014,
+     "level": "Haaste (T12-13)",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2017,
+     "level": "Harraste (T9-10)",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2016,
+     "level": "Harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2014,
+     "level": "Harraste (T12-13)",
+     "format": "8v8"
+    }
+   ],
+   "categories_text": "To-la 1.-3.7.2027: P10 kilpa 8v8, haaste ja harraste 5v5; P11 kilpa, haaste ja harraste 8v8; T11 kilpa, haaste ja harraste 8v8. Pe-su 2.-4.7.2027: P12, P13 ja T12-13 kilpa, haaste ja harraste 8v8. Pe-la 2.-3.7.2027: P8 ja P9 enemmän ja vähemmän pelanneet 5v5, T9-10 kilpa, haaste ja harraste 5v5. La 3.7.2027: P7.",
+   "fee_text": "3 pv turnaus ilman koulumajoituspakettia 420 €/joukkue, koulumajoituspaketilla 300 €/joukkue; 2 pv turnaus 310 €/joukkue, koulumajoituspaketilla 220 €/joukkue. Early bird -20 % 31.12.2026 asti (lomakkeella P7 120 €, 5v5 248 €, 8v8 336 €).",
+   "fee_min_eur": 120,
+   "fee_max_eur": 420,
+   "packages_text": "Koulumajoituspaketti 3 pv 160 €/hlö, 2 pv 115 €/hlö (sis. ruokailut ja Tampereen joukkoliikenteen A-B). Lisäyö 40 €/hlö. Ruokailupaketti 3 pv 44 €/hlö; ennakkoon 12 €/ateria. Kuljetuspaketit 15-35 €/hlö. Hotellitiedot tarkentuvat tammikuussa 2027.",
+   "registration_url": "https://sarkanniemicup.fi/taso/ilmoitajoukkue.php?turnaus=tpv_0041",
+   "official_url": "https://sarkanniemicup.fi/",
+   "status": "registration_open"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://sarkanniemicup.fi/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "categories",
+     "fee",
+     "packages",
+     "registration_deadline"
+    ]
+   },
+   {
+    "url": "https://sarkanniemicup.fi/taso/ilmoitajoukkue.php?turnaus=tpv_0041",
+    "accessed": "2026-12-19",
+    "supports": [
+     "registration_url",
+     "fee"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Ohjelmassa Särkänniemi-päivä (P/T 8-11 perjantaina, P/T 12-13 lauantaina). Ilmoittautumisen voi perua 16.5.2027 asti ilman kuluja (satu.latja@tpv.fi). Ilmoittautuminen päättyy 26.5.2027."
+ },
+ {
+  "series_id": "pori-cup",
+  "name": "Pori Cup",
+  "organizer": {
+   "name": "FC Jazz",
+   "website": "https://fcjazz.com/"
+  },
+  "city": "Pori",
+  "region": "Satakunta",
+  "venues": [],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": 2004,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-07-22",
+   "end_date": "2027-07-25",
+   "registration_opens": "2026-10-05",
+   "categories": [
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": "Kilpa",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": "Avoin",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "Kilpa",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "Avoin",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "Kilpa",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "Avoin",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "Kilpa",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "Avoin",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "Kilpa",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "Avoin",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "Kilpa",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "Avoin",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2020,
+     "level": "Kilpa",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2020,
+     "level": "Avoin",
+     "format": null
+    },
+    {
+     "gender": "T",
+     "birth_year": 2014,
+     "level": "Kilpa",
+     "format": null
+    },
+    {
+     "gender": "T",
+     "birth_year": 2014,
+     "level": "Avoin",
+     "format": null
+    },
+    {
+     "gender": "T",
+     "birth_year": 2015,
+     "level": "Kilpa",
+     "format": null
+    },
+    {
+     "gender": "T",
+     "birth_year": 2015,
+     "level": "Avoin",
+     "format": null
+    },
+    {
+     "gender": "T",
+     "birth_year": 2016,
+     "level": "Kilpa",
+     "format": null
+    },
+    {
+     "gender": "T",
+     "birth_year": 2016,
+     "level": "Avoin",
+     "format": null
+    },
+    {
+     "gender": "T",
+     "birth_year": 2017,
+     "level": "Kilpa",
+     "format": null
+    },
+    {
+     "gender": "T",
+     "birth_year": 2017,
+     "level": "Avoin",
+     "format": null
+    },
+    {
+     "gender": "T",
+     "birth_year": 2018,
+     "level": "Kilpa",
+     "format": null
+    },
+    {
+     "gender": "T",
+     "birth_year": 2018,
+     "level": "Avoin",
+     "format": null
+    },
+    {
+     "gender": "T",
+     "birth_year": 2019,
+     "level": "Kilpa",
+     "format": null
+    },
+    {
+     "gender": "T",
+     "birth_year": 2019,
+     "level": "Avoin",
+     "format": null
+    }
+   ],
+   "categories_text": "Pojat: P2014 ja P2015 to-la 22.-24.7.; P2016 ja P2017 pe-su 23.-25.7.; P2018 ja P2019 la-su 24.-25.7.; P2020 su 25.7. Tytöt: T2014-15 to-pe 22.-23.7.; T2016-17 pe-la 23.-24.7.; T2018-19 su 25.7. Kaikissa Kilpa ja Avoin.",
+   "fee_text": "Kolmipäiväinen 460 €/joukkue (majoituspaketin ottaneille 275 €), kaksipäiväinen 350 €/joukkue (220 €), yksipäiväinen 185 €/joukkue.",
+   "fee_min_eur": 185,
+   "fee_max_eur": 460,
+   "packages_text": "Koulumajoitus 3 yötä 170 €/hlö, 2 yötä 140 €/hlö (sis. ruokailut).",
+   "team_count_text": "1.12.2026: jo yli 50 joukkuetta ilmoittautunut",
+   "registration_url": "https://poricup.fi/fi-fi/ilmoittaudu/106/",
+   "official_url": "https://poricup.fi/",
+   "status": "registration_open"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://poricup.fi/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "categories",
+     "fee"
+    ]
+   },
+   {
+    "url": "https://poricup.fi/fi-fi/osallistumismaksu/107/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "fee",
+     "registration_deadline"
+    ]
+   },
+   {
+    "url": "https://poricup.fi/fi-fi/article/uutiset/koulumajoitus-ja-ruokailu/3/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "packages"
+    ]
+   },
+   {
+    "url": "https://poricup.fi/fi-fi/ilmoittaudu/106/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "registration_url",
+     "team_count"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Sitovat ilmoittautumiset 31.5. mennessä; perutusta osallistumisesta ei palauteta maksua 31.5. jälkeen. Järjestetty vuodesta 2004. KORJAUS: myös tyttöjen sarjat (aiemmin mainittu vain pojat)."
+ },
+ {
+  "series_id": "alandia-cup",
+  "name": "Alandia Cup",
+  "organizer": {
+   "name": "IFK Mariehamn",
+   "website": "https://fotboll.ifkmariehamn.com/"
+  },
+  "city": "Maarianhamina (Mariehamn)",
+  "region": "Ahvenanmaa",
+  "venues": [
+   "Wiklöf Holding Arena",
+   "IP",
+   "Backeberg",
+   "Strandnäs"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": 1978,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-06-18",
+   "end_date": "2027-06-23",
+   "registration_opens": "2026-09-15",
+   "registration_deadline": "2027-01-31",
+   "categories": [
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": null,
+     "format": null
+    },
+    {
+     "gender": "T",
+     "birth_year": 2016,
+     "level": null,
+     "format": null
+    }
+   ],
+   "categories_text": "11-vuotiaat, vuonna 2016 syntyneet (pojat ja tytöt)",
+   "fee_text": "350 € (matkatoimisto Gothian mukaan; maksettava 10 päivän kuluessa, ei palauteta)",
+   "fee_min_eur": 350,
+   "fee_max_eur": 350,
+   "packages_text": "Matka-, majoitus- ja ruokapaketit yhteistyökumppaneilta (Viking Line, Ålandhotels, Eckerö Linjen); Gothian paketit alkaen 260 €/hlö.",
+   "team_count_text": "Yleensä yli 100 joukkuetta; noin 4000 ihmistä",
+   "registration_url": "https://www.alandiacup.com/fi",
+   "official_url": "https://www.alandiacup.com/fi",
+   "status": "registration_open"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://www.alandiacup.com/fi",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "categories"
+    ]
+   },
+   {
+    "url": "https://www.alandiacup.com/fi/alandia-cup-2027-ilmoittautuminen-avautuu-tiistaina",
+    "accessed": "2026-12-19",
+    "supports": [
+     "registration_opens"
+    ]
+   },
+   {
+    "url": "https://fotboll.ifkmariehamn.com/turnaukset",
+    "accessed": "2026-12-19",
+    "supports": [
+     "registration_deadline",
+     "packages"
+    ]
+   },
+   {
+    "url": "https://www.gothiasportstravel.com/the-aland-tournaments-2027/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "fee",
+     "team_count"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Järjestetty vuodesta 1978. Ilmoittautuminen päättyy aina tammikuun lopussa. Maksu Gothia Sportstravelin (matkatoimisto) tiedoista, ei järjestäjän sivulta. Pääkenttä Wiklöf Holding Arena."
+ },
+ {
+  "series_id": "alandstidningen-cup",
+  "name": "Ålandstidningen Cup",
+  "organizer": {
+   "name": "IFK Mariehamn",
+   "website": "https://fotboll.ifkmariehamn.com/"
+  },
+  "city": "Maarianhamina (Mariehamn)",
+  "region": "Ahvenanmaa",
+  "venues": [],
+  "surface": "unknown",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-03-20",
+   "end_date": "2027-03-21",
+   "categories": [
+    {
+     "gender": "T",
+     "birth_year": 2012,
+     "level": null,
+     "format": "11v11"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2012,
+     "level": null,
+     "format": "11v11"
+    }
+   ],
+   "categories_text": "Girls U12/Boys U12 (born 2012), 11-a-side (lähteen merkintä)",
+   "fee_text": "400 euroa",
+   "fee_min_eur": 400,
+   "fee_max_eur": 400,
+   "official_url": "https://fotboll.ifkmariehamn.com/turnaukset",
+   "status": "announced"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://www.gothiasportstravel.com/the-aland-tournaments-2027/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "categories",
+     "fee"
+    ]
+   },
+   {
+    "url": "https://fotboll.ifkmariehamn.com/turnaukset",
+    "accessed": "2026-12-19",
+    "supports": [
+     "registration"
+    ]
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Kevään 2027 tiedot matkatoimisto Gothian artikkelista (lokakuu 2026), ei järjestäjän omalta sivulta. Lisäksi syksyllä 2027 uusi Ålandstidningen Cup (päivät ei tiedossa). Ilmoittautuminen IFK:n yhteistyökumppanin kautta (Viking Line, Ålandhotels, Eckerö Linjen), viimeistään 5 viikkoa ennen turnausta. Noin 16 joukkuetta/turnaus."
+ },
+ {
+  "series_id": "mariehamn-cup",
+  "name": "Mariehamn Cup",
+  "organizer": {
+   "name": "IFK Mariehamn",
+   "website": "https://fotboll.ifkmariehamn.com/"
+  },
+  "city": "Maarianhamina (Mariehamn)",
+  "region": "Ahvenanmaa",
+  "venues": [],
+  "surface": "unknown",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-04-03",
+   "end_date": "2027-04-04",
+   "categories": [
+    {
+     "gender": "T",
+     "birth_year": 2013,
+     "level": null,
+     "format": "11v11"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2013,
+     "level": null,
+     "format": "11v11"
+    }
+   ],
+   "categories_text": "Girls U13/Boys U13 (born 2013), 11-a-side (lähteen merkintä)",
+   "fee_text": "400 euroa",
+   "fee_min_eur": 400,
+   "fee_max_eur": 400,
+   "official_url": "https://fotboll.ifkmariehamn.com/turnaukset",
+   "status": "announced"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://www.gothiasportstravel.com/the-aland-tournaments-2027/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "categories",
+     "fee"
+    ]
+   },
+   {
+    "url": "https://fotboll.ifkmariehamn.com/turnaukset",
+    "accessed": "2026-12-19",
+    "supports": [
+     "organizer",
+     "registration"
+    ]
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Tiedot matkatoimisto Gothian artikkelista, ei järjestäjän sivulta. Järjestäjä IFK Mariehamn; ilmoittautuminen yhteistyökumppanin (Viking Line, Ålandhotels, Eckerö Linjen) kautta, viimeistään 5 viikkoa ennen. Syksyllä 2027 myös toinen Mariehamn Cup (päivät ei tiedossa)."
+ },
+ {
+  "series_id": "alandhotels-cup",
+  "name": "Ålandhotels Cup",
+  "organizer": {
+   "name": "IFK Mariehamn",
+   "website": "https://fotboll.ifkmariehamn.com/"
+  },
+  "city": "Maarianhamina (Mariehamn)",
+  "region": "Ahvenanmaa",
+  "venues": [],
+  "surface": "unknown",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "official_url": "https://fotboll.ifkmariehamn.com/turnaukset",
+   "status": "unknown"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://www.gothiasportstravel.com/the-aland-tournaments-2027/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "existence"
+    ]
+   },
+   {
+    "url": "https://gothiasportstravel.se/alandhotels-cup-f15/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "categories"
+    ]
+   }
+  ],
+  "confidence": "low",
+  "notes": "Gothian mukaan Ålandhotels Cup pelataan syksyllä 2027 (päivät ei vielä tiedossa). Gothian F15-sivu mainitsee 26.-28. huhtikuuta ilman vuotta. IFK Mariehamnin turnaus, ilmoittautuminen yhteistyökumppanin kautta."
+ },
+ {
+  "series_id": "inter-cup",
+  "name": "Inter Cup",
+  "organizer": {
+   "name": "FC Inter Turku",
+   "website": "https://fcinter.fi/"
+  },
+  "city": "Turku",
+  "region": "Varsinais-Suomi",
+  "venues": [],
+  "surface": "unknown",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "status": "unknown"
+  },
+  "past_editions_seen": [
+   {
+    "year": 2026,
+    "start_date": "2026-10-03",
+    "end_date": "2026-10-04",
+    "categories_text": "2014-2016-syntyneet juniorijoukkueet",
+    "fee_text": "Early Bird 260 €/joukkue, normaalihinta 290 €/joukkue",
+    "fee_min_eur": 260,
+    "fee_max_eur": 290,
+    "registration_deadline": "2026-08-31",
+    "registration_url": "https://www.gameresultsonline.com/fc-inter-turku/inter-cup-3-4102026"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://fcinter.fi/juniorit/ajankohtaista/intercup-2026-ilmoittautuminen-auki-nyt",
+    "accessed": "2026-12-19",
+    "supports": [
+     "past_edition",
+     "fee",
+     "categories"
+    ]
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Vuoden 2027 tietoja ei vielä julkaistu. 2026: 3.-4.10.2026 Kupittaa, 2014-2016 syntyneet, Early Bird 260 €/joukkue, normaali 290 €, ilmoittautuminen GameResultsOnline-palvelussa, päättyi 31.8.2026."
+ },
+ {
+  "series_id": "ilves-cup",
+  "name": "Ilves Cup",
+  "organizer": {
+   "name": "Ilves (jalkapallo)",
+   "website": "https://ilvesjalkapallo.fi/"
+  },
+  "city": "Tampere",
+  "region": "Pirkanmaa",
+  "venues": [
+   "Kaupin urheilupuisto",
+   "Ilveskenttä, Vuores"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "status": "unknown"
+  },
+  "past_editions_seen": [
+   {
+    "year": 2026,
+    "start_date": "2026-06-12",
+    "end_date": "2026-06-14",
+    "categories_text": "P12, P11, P10 pe-su; P9 la-su; P8 (kolme tasoa) su",
+    "official_url": "https://ilvescup.torneopal.fi/"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ilvescup.torneopal.fi/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "past_edition"
+    ]
+   },
+   {
+    "url": "https://ilvesjalkapallo.fi/turnaukset/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "existence"
+    ]
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Kutsuturnaus (vain kutsutut joukkueet). Vuoden 2027 tietoja ei vielä julkaistu (19.12.2026 sivu näyttää 2026). 2026: 12.-14.6.2026, P8-P12, Kaupin urheilupuisto ja Ilveskenttä Vuores, majoituspaketit Scandic Hämeenpuisto/Rosendahl. Asiakaspalvelu jpturnaukset@ilves.fi."
+ },
+ {
+  "series_id": "fun-tampere",
+  "name": "Fun Tampere",
+  "organizer": {
+   "name": "Ilves (jalkapallo)",
+   "website": "https://ilvesjalkapallo.fi/"
+  },
+  "city": "Tampere",
+  "region": "Pirkanmaa",
+  "venues": [
+   "Kaupin urheilupuisto",
+   "Ilveskenttä, Vuores"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "status": "unknown"
+  },
+  "past_editions_seen": [
+   {
+    "year": 2026,
+    "start_date": "2026-09-05",
+    "end_date": "2026-09-06",
+    "categories_text": "P12, P11, P10 kaksipäiväisinä; P9 la, P8 ja P7 su; kilpa ja haaste"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://funtampere.torneopal.fi/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "past_edition"
+    ]
+   },
+   {
+    "url": "https://ilvesjalkapallo.fi/turnaukset/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "existence"
+    ]
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Vuoden 2027 tietoja ei vielä julkaistu. 2026: 5.-6.9.2026, P7-P12 kilpa ja haaste, Kaupin urheilupuisto ja Ilveskenttä Vuores, majoituspaketit Scandic Koskipuisto."
+ },
+ {
+  "series_id": "tunl-kevatturnaus",
+  "name": "TuNL Kevätturnaus",
+  "organizer": {
+   "name": "Turun Nappulaliiga",
+   "website": "https://www.turunnappulaliiga.fi/"
+  },
+  "city": "Turku",
+  "region": "Varsinais-Suomi",
+  "venues": [
+   "Impivaaran jalkapallohalli"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-03-06",
+   "end_date": "2027-03-06",
+   "categories": [
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "Kilpa",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "Haaste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": null,
+     "format": "5v5"
+    }
+   ],
+   "categories_text": "2018-ikäluokka: kilpa- ja haastesarjat; 2019-ikäluokka: yksi yhteinen sarja. 5v5, 1x25 min; 8 joukkuetta/sarja kahdessa lohkossa.",
+   "fee_text": "140 €/joukkue",
+   "fee_min_eur": 140,
+   "fee_max_eur": 140,
+   "official_url": "https://www.fudisturnaus.com/t/tunl-kevatturnaus-2027",
+   "status": "announced"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://www.fudisturnaus.com/t/tunl-kevatturnaus-2027",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "categories",
+     "fee",
+     "venues",
+     "registration"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "TuNL:n 2018 edustusjoukkueen järjestämä, Impivaaran jalkapallohalli (Eskonkatu 1, Turku). Ilmoittautuminen sähköpostilla: Karri Haapanen, karri.haapanen@gmail.com."
+ },
+ {
+  "series_id": "reijo-pihl-nappula-cup",
+  "name": "Reijo Pihl Nappula Cup",
+  "organizer": {
+   "name": "Turun Nappulaliiga",
+   "website": "https://www.turunnappulaliiga.fi/"
+  },
+  "city": "Turku",
+  "region": "Varsinais-Suomi",
+  "venues": [
+   "Turun urheilupuiston yläkenttä"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027
+  },
+  "past_editions_seen": [
+   {
+    "year": 2026,
+    "start_date": "2026-10-10",
+    "end_date": "2026-10-11",
+    "categories_text": "P2017, P2018, P2019, P2020, T2017, T2018 (5v5)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.fudisturnaus.com/t/reijo-pihl-nappula-cup",
+    "accessed": "2026-12-19",
+    "supports": [
+     "past_edition"
+    ]
+   }
+  ],
+  "confidence": "medium",
+  "notes": "2026 toteutui 10.-11.10.2026 Turun urheilupuiston yläkentällä: 5v5, 1x20 min, P2017-P2020 ja T2017-T2018, 5 ottelua/joukkue. TuNL:n oma sivu ei auennut tarkistusta varten (403)."
+ },
+ {
+  "series_id": "tunl-loppiaisturnaus",
+  "name": "TuNL Loppiaisturnaus",
+  "organizer": {
+   "name": "Turun Nappulaliiga",
+   "website": "https://www.turunnappulaliiga.fi/"
+  },
+  "city": "Turku",
+  "region": "Varsinais-Suomi",
+  "venues": [
+   "Impivaaran jalkapallohalli"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "status": "unknown"
+  },
+  "past_editions_seen": [
+   {
+    "year": 2026,
+    "start_date": "2026-01-06",
+    "end_date": "2026-01-06",
+    "categories_text": "P2015"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.fudisturnaus.com/t/50-loppiaisturnaus",
+    "accessed": "2026-12-19",
+    "supports": [
+     "past_edition"
+    ]
+   }
+  ],
+  "confidence": "low",
+  "notes": "2026 pelattiin 50. Loppiaisturnaus 6.1.2026 Impivaaran jalkapallohallissa (P2015). 19.12.2026 mennessä vuoden 2027 turnausta ei löytynyt fudisturnaus.comista."
+ },
+ {
+  "series_id": "fc-jazz-veikko-hakamaki-turnaus",
+  "name": "Veikko Hakamäki -turnaus",
+  "organizer": {
+   "name": "FC Jazz Juniorit",
+   "website": "https://juniorit.fcjazz.com/"
+  },
+  "city": "Pori",
+  "region": "Satakunta",
+  "venues": [
+   "Karhuhalli, Pori"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "status": "unknown"
+  },
+  "past_editions_seen": [
+   {
+    "year": 2026,
+    "start_date": "2026-12-12",
+    "end_date": "2026-12-13",
+    "categories_text": "U14 (P2013), U15 (P2012), kutsuturnaus"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.fudisturnaus.com/t/veikko-hakamaki-turnaus-2026",
+    "accessed": "2026-12-19",
+    "supports": [
+     "past_edition"
+    ]
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Kansallisen kilpatason kutsuturnaus Porin Karhuhallissa. 2026 pelattiin 12.-13.12.2026: U14 (P2013) ja U15 (P2012). Seuraava painos todennäköisesti joulukuussa 2027 (ei vahvistettu)."
+ },
+ {
+  "series_id": "pallo-iirot-otanlahti-turnaus",
+  "name": "Pallo-Iirojen P9-P11 turnaus (Otanlahti)",
+  "organizer": {
+   "name": "Pallo-Iirot",
+   "website": "https://www.palloiirot.fi/"
+  },
+  "city": "Rauma",
+  "region": "Satakunta",
+  "venues": [
+   "Otanlahden nurmikentät, Rauma"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "status": "unknown"
+  },
+  "past_editions_seen": [
+   {
+    "year": 2026,
+    "start_date": "2026-08-15",
+    "end_date": "2026-08-16",
+    "categories_text": "P9, P10, P11 kilpa ja haaste, 7v7"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.palloiirot.fi/seura/5248/turnausinfo",
+    "accessed": "2026-12-19",
+    "supports": [
+     "past_edition"
+    ]
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Vuoden 2027 tietoja ei vielä julkaistu. 2026: la-su 15.-16.8.2026 Rauman Otanlahden nurmikentät, P9-P11 kilpa ja haaste, 7v7, 8 joukkuetta/sarja, 5 ottelua/joukkue. Osallistujille vapaa pääsy Rauman maauimalaan. Ilmoittautumiset Pasi Lehtonen, pasi.lehtonen@palloiirot.fi."
+ },
+ {
+  "series_id": "porin-paivan-turnaus",
+  "name": "Porin Päivän turnaus",
+  "organizer": {
+   "name": "Musan Salama",
+   "website": "https://musansalama.fi/"
+  },
+  "city": "Pori",
+  "region": "Satakunta",
+  "venues": [],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "status": "unknown"
+  },
+  "past_editions_seen": [
+   {
+    "year": 2026,
+    "start_date": "2026-09-26",
+    "end_date": "2026-09-27",
+    "categories_text": "La: P2019, P2018, P2017, P2015, P2014; Su: P2016",
+    "fee_text": "8v8 165 €/joukkue, 5v5 150 €/joukkue",
+    "fee_min_eur": 150,
+    "fee_max_eur": 165,
+    "team_count_text": "2025: yli 100 joukkuetta"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://musansalama.fi/porin-paivan-turnaus/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "past_edition",
+     "fee"
+    ]
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Vuoden 2027 tietoja ei vielä julkaistu. 2026: 26.-27.9.2026, P2014-P2019; 8v8 165 €/joukkue, 5v5 150 €/joukkue, early bird -15 %. Vuonna 2025 yli 100 joukkuetta."
+ },
+ {
+  "series_id": "lukas-hradeckyn-talviliiga",
+  "name": "Lukas Hradeckyn Talviliiga",
+  "organizer": {
+   "name": "FC TPS Juniorit",
+   "website": "https://fc.tps.fi/"
+  },
+  "city": "Turku",
+  "region": "Varsinais-Suomi",
+  "venues": [
+   "Impivaara Areena"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2026-11-07",
+   "end_date": "2027-03-14",
+   "registration_deadline": "2026-10-10",
+   "categories": [
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": "Haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": "Harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2014,
+     "level": "Yleissarja (T2014-2015)",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "Haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "Haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2016,
+     "level": "Yleissarja",
+     "format": "8v8"
+    }
+   ],
+   "categories_text": "Sarjat (8v8): P2014 Haaste, P2014 Harraste, T2014-2015 Yleissarja, P2015 Haaste, P2016 Haaste, T2016 Yleissarja. Poikien sarjat sarjatason 2 tai alemmille joukkueille. Lauantaisin, 2-3 ottelua per tapahtuma.",
+   "fee_text": "525 €/joukkue (eräpäivä 1.9.2026)",
+   "fee_min_eur": 525,
+   "fee_max_eur": 525,
+   "registration_url": "https://tpstalviliiga2627.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=tpsj_0020",
+   "official_url": "https://fc.tps.fi/turnaus-ja-tapahtuma/lukas-hradeckyn-talviliiga-2026-2027/",
+   "status": "registration_closed"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://fc.tps.fi/turnaus-ja-tapahtuma/lukas-hradeckyn-talviliiga-2026-2027/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "categories",
+     "fee",
+     "registration_deadline",
+     "registration_url"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Talviliiga (sarja) kaudelle 2026-2027 Impivaara Areenalla. Alkusarja 7 peliä, jatkosarja 3 peliä, sijoitusottelut maaliskuussa. Ilmoittautuminen päättyi 10.10.2026. Ei tulospalvelun turnausrekisterissä."
+ },
+ {
+  "series_id": "tpk-soccer-cup",
+  "name": "TPK Soccer Cup",
+  "organizer": {
+   "name": "Turun Pallokerho (TPK)",
+   "website": "https://www.turunpallokerho.fi/"
+  },
+  "city": "Turku",
+  "region": "Varsinais-Suomi",
+  "venues": [
+   "Kupittaan kentät",
+   "Veritas Stadion",
+   "Urheilupuiston yläkenttä"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-06-19",
+   "end_date": "2027-06-20",
+   "registration_opens": "2026-11-06",
+   "categories": [
+    {
+     "gender": "P",
+     "birth_year": 2009,
+     "level": null,
+     "format": "11v11"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2011,
+     "level": null,
+     "format": "11v11"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2012,
+     "level": null,
+     "format": "11v11"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2013,
+     "level": "Kilpa/Haaste",
+     "format": "11v11"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2013,
+     "level": "Harraste",
+     "format": "11v11"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": "Kilpa/Haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": "Harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "Kilpa/Haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "Harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "Haaste/Harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "Haaste/Harraste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "Haaste/Harraste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": null,
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2020,
+     "level": null,
+     "format": "5v5"
+    }
+   ],
+   "categories_text": "Poikien sarjat P7-P18: P18 (2009) 11v11, P16 (2011) 11v11, P15 (2012) 11v11, P14 Kilpa/Haaste ja Harraste (2013) 11v11, P13 Kilpa/Haaste ja Harraste (2014) 8v8, P12 Kilpa/Haaste ja Harraste (2015) 8v8, P11 Haaste/Harraste (2016) 8v8, P10 Haaste/Harraste (2017) 5v5 la, P9 Haaste/Harraste (2018) 5v5 su, P8 (2019) 5v5 la, P7 (2020) 5v5 su.",
+   "fee_text": "P18-P13: 280 €/joukkue, P12-P11: 250 €/joukkue, P10-P7: 100 €/joukkue",
+   "fee_min_eur": 100,
+   "fee_max_eur": 280,
+   "packages_text": "Majoitus Sokos Hotel Kupittaa, ruokailut Ravintola Mauno TriviumCity (ks. Majoitus ja Ruokailut -sivu).",
+   "registration_url": "https://www.turunpallokerho.fi/lomakkeet/17520/tpk-soccer-cup-2027-ilmoittautuminen",
+   "official_url": "https://www.turunpallokerho.fi/seura/5489/tpk-soccer-cup-2027-info",
+   "status": "registration_open"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://www.turunpallokerho.fi/seura/5489/tpk-soccer-cup-2027-info",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "categories",
+     "fee",
+     "registration_url",
+     "packages"
+    ]
+   },
+   {
+    "url": "https://www.turunpallokerho.fi/uutiset/151440/tpk-soccer-cup-19-2062027-ilmoittautuminen-avattu",
+    "accessed": "2026-12-19",
+    "supports": [
+     "registration_opens",
+     "status"
+    ]
+   },
+   {
+    "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Kupittaan nurmi- ja keinonurmikentät, Veritas Stadion ja Urheilupuiston yläkenttä. 5-6 ottelua/joukkue (P10-P7 4-5). Yhteys Ville Koskinen 0400 186 736, toimisto@turunpallokerho.fi."
+ },
+ {
+  "series_id": "kaapo-mcdonalds-cup",
+  "name": "McDonald's Cup (pojat)",
+  "organizer": {
+   "name": "Kaarinan Pojat (KaaPo)",
+   "website": "https://www.kaapo.fi/"
+  },
+  "city": "Kaarina",
+  "region": "Varsinais-Suomi",
+  "venues": [
+   "Olavi Kuikka -jalkapallopuisto"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-07-31",
+   "end_date": "2027-08-01",
+   "registration_deadline": "2027-07-07",
+   "categories": [
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": "Kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": "Haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": "Harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "Kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "Haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "Harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "Kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "Haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "Harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "Kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "Haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "Harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "Enemmän pelanneet",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "Vähemmän pelanneet",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "Enemmän pelanneet",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "Vähemmän pelanneet",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2020,
+     "level": "Enemmän pelanneet",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2020,
+     "level": "Vähemmän pelanneet",
+     "format": "5v5"
+    }
+   ],
+   "categories_text": "La 31.7.2027: P2019 enemmän/vähemmän pelanneet, P2017 ja P2015 Kilpa/Haaste/Harraste. Su 1.8.2027: P2020 ja P2018 enemmän/vähemmän pelanneet, P2016 ja P2014 Kilpa/Haaste/Harraste. P2017 pelaa 8v8 ja P2020 5v5 (kauden 2028 pelimuodot).",
+   "fee_text": "P2018-P2020 (5v5) 110 €/joukkue (Early Bird 90 €), P2014-P2017 (8v8) 160 €/joukkue (Early Bird 130 €); Early Bird 31.12.2026 asti, laskutus 15.1.2027. Useamman joukkueen alennus pyydettäessä.",
+   "fee_min_eur": 90,
+   "fee_max_eur": 160,
+   "packages_text": "Lounas 10,50 €/henkilö kenttien vieressä, varaukset 20.7.2027 mennessä.",
+   "team_count_text": "III McDonald's Cup",
+   "registration_url": "https://kaapoturnaus.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=kaapo_0010",
+   "official_url": "https://kaapoturnaus.torneopal.fi/",
+   "status": "registration_open"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://kaapoturnaus.torneopal.fi/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "categories",
+     "fee",
+     "registration_deadline"
+    ]
+   },
+   {
+    "url": "https://kaapoturnaus.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=kaapo_0010",
+    "accessed": "2026-12-19",
+    "supports": [
+     "registration_url",
+     "categories"
+    ]
+   },
+   {
+    "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Kaarinan luonnonnurmi- ja tekonurmikentät (Olavi Kuikka -jalkapallopuisto). Paikat täytetään ilmoittautumisjärjestyksessä, peruutus veloituksetta ilmoittautumisajan loppuun. Yhteys Joni Palonen, kaapoturnaus@kaapo.fi, 045 209 9290."
+ },
+ {
+  "series_id": "ilves-tyttojen-talviturnaus",
+  "name": "Ilves Tyttöjen talviturnaus",
+  "organizer": {
+   "name": "Ilves (jalkapallo)",
+   "website": "https://ilvesjalkapallo.fi/"
+  },
+  "city": "Tampere",
+  "region": "Pirkanmaa",
+  "venues": [
+   "Pirkkahalli (Tampereen Messu- ja Urheilukeskus)"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "status": "cancelled",
+   "official_url": "https://tyttojentalviturnaus.torneopal.fi/"
+  },
+  "past_editions_seen": [
+   {
+    "year": 2026,
+    "start_date": "2026-01-10",
+    "end_date": "2026-01-11",
+    "categories_text": "T13, T12, T10 (kaksipäiväiset), T9 la, T8 su"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://tyttojentalviturnaus.torneopal.fi/taso/uutiset.php?uutinen=7828",
+    "accessed": "2026-12-19",
+    "supports": [
+     "status"
+    ]
+   },
+   {
+    "url": "https://tyttojentalviturnaus.torneopal.fi/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "past_edition"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Vuoden 2027 turnaus ei toteudu (tiedote 17.12.2026): Ilveksen kausirytmi muuttui eikä tiloja saatu helmikuulle. Tavoitteena järjestää taas talvella 2028. 2026: 10.-11.1.2026 Pirkkahalli, T8-T13."
+ },
+ {
+  "series_id": "ilves-paasiaisturnaus",
+  "name": "Ilves Pääsiäisturnaus",
+  "organizer": {
+   "name": "Ilves (jalkapallo)",
+   "website": "https://ilvesjalkapallo.fi/"
+  },
+  "city": "Tampere",
+  "region": "Pirkanmaa",
+  "venues": [
+   "Kaupin urheilupuisto",
+   "Ilveskenttä, Vuores"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "status": "unknown",
+   "official_url": "https://paasiaisturnaus.torneopal.fi/"
+  },
+  "past_editions_seen": [
+   {
+    "year": 2026,
+    "start_date": "2026-04-03",
+    "end_date": "2026-04-05",
+    "categories_text": "P12, P11, P10 kilpa/haaste; P9, P8 taso 1/taso 2"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://paasiaisturnaus.torneopal.fi/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "past_edition"
+    ]
+   },
+   {
+    "url": "https://ilvesjalkapallo.fi/turnaukset/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "existence"
+    ]
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Vuoden 2027 tietoja ei vielä julkaistu. 2026: 3.-5.4.2026, P8-P12 (kilpa/haaste, P8-P9 taso 1/2), Kaupin urheilupuisto, Ilveskenttä Vuores, Ahvenisjärvi; majoituspaketit Scandic-hotelleissa."
+ },
+ {
+  "series_id": "ilves-syysturnaus",
+  "name": "Ilves Syysturnaus (tytöt)",
+  "organizer": {
+   "name": "Ilves (jalkapallo)",
+   "website": "https://ilvesjalkapallo.fi/"
+  },
+  "city": "Tampere",
+  "region": "Pirkanmaa",
+  "venues": [
+   "Kaupin urheilupuisto",
+   "Ilveskenttä, Vuores"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "status": "unknown",
+   "official_url": "https://syysturnaus.torneopal.fi/"
+  },
+  "past_editions_seen": [
+   {
+    "year": 2026,
+    "start_date": "2026-10-03",
+    "end_date": "2026-10-04",
+    "categories_text": "T12, T11, T10 kaksipäiväisinä; T9 la, T8 su"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://syysturnaus.torneopal.fi/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "past_edition"
+    ]
+   },
+   {
+    "url": "https://ilvesjalkapallo.fi/turnaukset/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "existence"
+    ]
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Vuoden 2027 tietoja ei vielä julkaistu. 2026: 3.-4.10.2026, tyttöjen sarjat T8-T12, Kaupin urheilupuisto ja Ilveskenttä Vuores; ruokapaketti 33 €/hlö."
+ },
+ {
+  "series_id": "fc-ulvila-girls-cup",
+  "name": "Girls Cup (Ulvila)",
+  "organizer": {
+   "name": "FC Ulvila",
+   "website": "https://www.fculvila.fi/"
+  },
+  "city": "Ulvila",
+  "region": "Satakunta",
+  "venues": [
+   "Mynsterin tekonurmi"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-04-24",
+   "end_date": "2027-04-24",
+   "registration_deadline": "2027-03-28",
+   "categories": [
+    {
+     "gender": "T",
+     "birth_year": 2014,
+     "level": "Haaste",
+     "format": "8v8"
+    }
+   ],
+   "categories_text": "T13 (2014) haaste, 8v8, 2x15 min, vähintään neljä ottelua",
+   "fee_text": "150 €/joukkue",
+   "fee_min_eur": 150,
+   "fee_max_eur": 150,
+   "packages_text": "Ruokailu kentällä 12 €/hlö (ennakkotilaus 28.3.2027 mennessä)",
+   "registration_url": "https://ulvilagirlscup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=fculvila_0017",
+   "official_url": "https://ulvilagirlscup.torneopal.fi/",
+   "status": "registration_open"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://ulvilagirlscup.torneopal.fi/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "categories",
+     "fee",
+     "registration_deadline"
+    ]
+   },
+   {
+    "url": "https://ulvilagirlscup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=fculvila_0017",
+    "accessed": "2026-12-19",
+    "supports": [
+     "registration_url"
+    ]
+   },
+   {
+    "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Mynsterin tekonurmi, Ulvila. Yli-ikäisiä kolme pelaajaa/peli. Lisätiedot Belinda Vähäsalo 044 568 9844. Lomakkeen teksti mainitsee \"toukokuussa\", turnaussivu ja tulospalvelu 24.4.2027."
+ },
+ {
+  "series_id": "fc-ulvila-toukocup",
+  "name": "ToukoCup",
+  "organizer": {
+   "name": "FC Ulvila",
+   "website": "https://www.fculvila.fi/"
+  },
+  "city": "Ulvila",
+  "region": "Satakunta",
+  "venues": [
+   "Mynsterin tekonurmi"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-05-15",
+   "end_date": "2027-05-15",
+   "categories": [
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "Haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "Harraste",
+     "format": "8v8"
+    }
+   ],
+   "categories_text": "2015-ikäluokka, Haaste ja Harraste, 8v8, 1x25 min, 8 joukkuetta/sarja",
+   "fee_text": "170 €/joukkue; 15.1.2027 mennessä ilmoittautuneille earlybird 150 €/joukkue",
+   "fee_min_eur": 150,
+   "fee_max_eur": 170,
+   "packages_text": "Turnausruokailu 10 €/hlö ennakkoon",
+   "registration_url": "https://toukocup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=fculvila_0016",
+   "official_url": "https://toukocup.torneopal.fi/",
+   "status": "registration_open"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://toukocup.torneopal.fi/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "categories",
+     "fee"
+    ]
+   },
+   {
+    "url": "https://toukocup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=fculvila_0016",
+    "accessed": "2026-12-19",
+    "supports": [
+     "registration_url",
+     "fee"
+    ]
+   },
+   {
+    "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Mynsterin tekonurmi, Ulvila. 3 alkulohkon peliä ja sijoitusottelu. Lisätiedot Jenni Polsa, fculvila2015@gmail.com."
+ },
+ {
+  "series_id": "fc-ulvila-valtasiirto-cup",
+  "name": "Valtasiirto Cup",
+  "organizer": {
+   "name": "FC Ulvila",
+   "website": "https://www.fculvila.fi/"
+  },
+  "city": "Ulvila",
+  "region": "Satakunta",
+  "venues": [
+   "Mynsterin tekonurmi"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-05-29",
+   "end_date": "2027-05-30",
+   "categories": [
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": "Kilpa",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": "Haaste",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": "Harraste",
+     "format": null
+    }
+   ],
+   "categories_text": "2014-ikäluokka, kilpa-, haaste- ja harrastesarjat, 8 joukkuetta/sarja, 2x20 min",
+   "fee_text": "200 €",
+   "fee_min_eur": 200,
+   "fee_max_eur": 200,
+   "packages_text": "Koulumajoitus ja ruokailut 85 €/hlö (la lounas, päivällinen, iltapala; su aamupala, lounas), varaus hannas.72@gmail.com maaliskuun loppuun mennessä. Ruokaliput 10 €/hlö.",
+   "registration_url": "https://valtasiirtocup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=fculvila_0015",
+   "official_url": "https://valtasiirtocup.torneopal.fi/",
+   "status": "registration_open"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://valtasiirtocup.torneopal.fi/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "categories",
+     "fee",
+     "packages"
+    ]
+   },
+   {
+    "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Kaksipäiväinen turnaus kahdella Ulvilan tekonurmella (Mynsteri). Lisätiedot Kirsi Katila-Hannukainen ja Hanna Palmu."
+ },
+ {
+  "series_id": "fc-ulvila-terastyoturnaus",
+  "name": "Terästyöturnaus",
+  "organizer": {
+   "name": "FC Ulvila",
+   "website": "https://www.fculvila.fi/"
+  },
+  "city": "Ulvila",
+  "region": "Satakunta",
+  "venues": [
+   "Mynsterin tekonurmi"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-05-22",
+   "end_date": "2027-05-22",
+   "categories": [
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "Haaste",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "Harraste",
+     "format": null
+    }
+   ],
+   "categories_text": "P11 (2016) haaste- ja harrastesarjat, max 8 joukkuetta/sarja",
+   "fee_text": "150 €; early bird 125 € 31.12.2026 asti",
+   "fee_min_eur": 125,
+   "fee_max_eur": 150,
+   "packages_text": "Ruokailu kentällä 12 €/hlö (ennakkotilaus)",
+   "registration_url": "https://terastyoturnaus.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=fculvila_0014",
+   "official_url": "https://terastyoturnaus.torneopal.fi/",
+   "status": "registration_open"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://terastyoturnaus.torneopal.fi/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "categories",
+     "fee"
+    ]
+   },
+   {
+    "url": "https://terastyoturnaus.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=fculvila_0014",
+    "accessed": "2026-12-19",
+    "supports": [
+     "registration_url",
+     "full_categories"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Mynsterin tekonurmi, Ulvila. P11 Haaste täynnä 19.12.2026 (jonotuslista), harrastesarjassa tilaa. Lisätiedot Maria Kukkamäki-Vesa 044 551 8177. Ei tulospalvelun turnausrekisterissä."
+ },
+ {
+  "series_id": "fc-ulvila-ruskacup",
+  "name": "RuskaCup",
+  "organizer": {
+   "name": "FC Ulvila",
+   "website": "https://www.fculvila.fi/"
+  },
+  "city": "Ulvila",
+  "region": "Satakunta",
+  "venues": [
+   "Mynsterin tekonurmi"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "status": "unknown",
+   "official_url": "https://ruskacup.torneopal.fi/"
+  },
+  "past_editions_seen": [
+   {
+    "year": 2026,
+    "start_date": "2026-09-12",
+    "end_date": "2026-09-12",
+    "categories_text": "2017-syntyneet, taso 2 ja taso 3",
+    "fee_text": "130 €/joukkue",
+    "fee_min_eur": 130,
+    "fee_max_eur": 130
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ruskacup.torneopal.fi/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "past_edition"
+    ]
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Vuoden 2027 tietoja ei vielä julkaistu. 2026: la 12.9.2026 Mynsterin tekonurmi, 2017-syntyneet, taso 3 ja taso 2, ei pisteitä/sijoituksia, 130 €/joukkue."
+ },
+ {
+  "series_id": "fc-kangasala-intersport-turnaus",
+  "name": "Intersport-turnaus (Kangasala)",
+  "organizer": {
+   "name": "FC Kangasala",
+   "website": "https://www.fckangasala.fi/"
+  },
+  "city": "Kangasala",
+  "region": "Pirkanmaa",
+  "venues": [
+   "Suoraman kenttä",
+   "Lamminrahkan kenttä",
+   "Kyötikkälän kenttä"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-08-14",
+   "end_date": "2027-08-14",
+   "registration_deadline": "2027-06-30",
+   "categories": [
+    {
+     "gender": "P",
+     "birth_year": 2020,
+     "level": "Haaste",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2019,
+     "level": "Haaste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "Kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "Haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "Harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2015,
+     "level": "Haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2013,
+     "level": "Haaste",
+     "format": "11v11"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2009,
+     "level": "Haaste",
+     "format": "11v11"
+    }
+   ],
+   "categories_text": "P7 Haaste 5v5; T8 Haaste 5v5; P11 Kilpa, Haaste, Harraste 8v8 (1x25 min); T12 Haaste 8v8; T14 Haaste 11v11; P18 Haaste 11v11 (2009-2010)",
+   "fee_text": "5v5 110 €/joukkue, 8v8 170 €/joukkue, 11v11 250 €/joukkue",
+   "fee_min_eur": 110,
+   "fee_max_eur": 250,
+   "registration_url": "https://intersportturnaus.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=fckangasala_0010",
+   "official_url": "https://intersportturnaus.torneopal.fi/",
+   "status": "registration_open"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://intersportturnaus.torneopal.fi/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "categories",
+     "fee",
+     "registration_deadline"
+    ]
+   },
+   {
+    "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Lauantai 14.8.2027. Pelit Suoraman, Lamminrahkan ja Kyötikkälän kentillä. 5v5/8v8: 8 joukkuetta/sarja, 11v11: 6 joukkuetta/sarja; 4 ottelua (11v11: 3). Ilmoittautuminen päättyy 30.6.2027, laskun eräpäivä 1.7.2027; peruutus kuluitta siihen asti. Tasot kilpa/haaste/harraste ohjeellisia (läntisen alueen sarjatasot)."
+ },
+ {
+  "series_id": "fc-kangasala-kangasalan-sanomat-turnaus",
+  "name": "Kangasalan Sanomat -turnaus",
+  "organizer": {
+   "name": "FC Kangasala",
+   "website": "https://www.fckangasala.fi/"
+  },
+  "city": "Kangasala",
+  "region": "Pirkanmaa",
+  "venues": [
+   "Suoraman kenttä",
+   "Lamminrahkan kenttä",
+   "Kyötikkälän kenttä"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-08-15",
+   "end_date": "2027-08-15",
+   "registration_deadline": "2027-06-30",
+   "categories": [
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "Haaste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "Harraste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "Haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "Harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2013,
+     "level": "Haaste",
+     "format": "11v11"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2013,
+     "level": "Harraste",
+     "format": "11v11"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2011,
+     "level": "Haaste",
+     "format": "11v11"
+    }
+   ],
+   "categories_text": "P8 Haaste, Harraste 5v5; P12 Haaste, Harraste 8v8 (1x30 min); P14 Haaste, Harraste 11v11; P16 Haaste 11v11",
+   "fee_text": "5v5 110 €/joukkue, 8v8 170 €/joukkue, 11v11 250 €/joukkue",
+   "fee_min_eur": 110,
+   "fee_max_eur": 250,
+   "registration_url": "https://kangasalansanomat.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=fckangasala_0011",
+   "official_url": "https://kangasalansanomat.torneopal.fi/",
+   "status": "registration_open"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://kangasalansanomat.torneopal.fi/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "categories",
+     "fee",
+     "registration_deadline"
+    ]
+   },
+   {
+    "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Sunnuntai 15.8.2027. Pelit Suoraman, Lamminrahkan ja Kyötikkälän kentillä. 5v5/8v8: 8 joukkuetta/sarja, 11v11: 6 joukkuetta/sarja; 4 ottelua (11v11: 3). Ilmoittautuminen päättyy 30.6.2027, laskun eräpäivä 1.7.2027; peruutus kuluitta siihen asti. Tasot kilpa/haaste/harraste ohjeellisia (läntisen alueen sarjatasot)."
+ },
+ {
+  "series_id": "fc-kangasala-turnaus",
+  "name": "FC Kangasala -turnaus",
+  "organizer": {
+   "name": "FC Kangasala",
+   "website": "https://www.fckangasala.fi/"
+  },
+  "city": "Kangasala",
+  "region": "Pirkanmaa",
+  "venues": [
+   "Suoraman kenttä",
+   "Lamminrahkan kenttä",
+   "Kyötikkälän kenttä"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-08-21",
+   "end_date": "2027-08-21",
+   "registration_deadline": "2027-06-30",
+   "categories": [
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "Haaste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "Harraste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": "Kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": "Haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": "Harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2012,
+     "level": "Haaste",
+     "format": "11v11"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2012,
+     "level": "Harraste",
+     "format": "11v11"
+    }
+   ],
+   "categories_text": "P9 Haaste, Harraste 5v5 (1x20 min); P13 Kilpa, Haaste, Harraste 8v8 (1x30 min); P15 Haaste, Harraste 11v11 (2x20 min)",
+   "fee_text": "5v5 110 €/joukkue, 8v8 170 €/joukkue, 11v11 250 €/joukkue",
+   "fee_min_eur": 110,
+   "fee_max_eur": 250,
+   "registration_url": "https://fckangasala.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=fckangasala_0012",
+   "official_url": "https://fckangasala.torneopal.fi/",
+   "status": "registration_open"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://fckangasala.torneopal.fi/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "categories",
+     "fee"
+    ]
+   },
+   {
+    "url": "https://fckangasala.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=fckangasala_0012",
+    "accessed": "2026-12-19",
+    "supports": [
+     "registration_url",
+     "registration_deadline"
+    ]
+   },
+   {
+    "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Lauantai 21.8.2027. Pelit Suoraman, Lamminrahkan ja Kyötikkälän kentillä. 5v5/8v8: 8 joukkuetta/sarja, 11v11: 6 joukkuetta/sarja; 4 ottelua (11v11: 3). Ilmoittautuminen päättyy 30.6.2027, laskun eräpäivä 1.7.2027; peruutus kuluitta siihen asti. Tasot kilpa/haaste/harraste ohjeellisia (läntisen alueen sarjatasot)."
+ },
+ {
+  "series_id": "fc-haka-kesaturnaus",
+  "name": "FC Haka Kesäturnaus",
+  "organizer": {
+   "name": "FC Haka juniorit",
+   "website": "https://www.fchakajuniorit.fi/"
+  },
+  "city": "Valkeakoski",
+  "region": "Pirkanmaa",
+  "venues": [
+   "Tehtaan kenttä",
+   "Palloiluhalli",
+   "Sahara",
+   "Rouko",
+   "Rauhala",
+   "Apia"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-06-12",
+   "end_date": "2027-06-13",
+   "categories": [
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": "Haaste",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": "Harraste",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "Haaste",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "Harraste",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "Haaste",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "Harraste",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "Haaste",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "Harraste",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "Kilpa",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "Haaste",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "Harraste",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": null,
+     "format": null
+    }
+   ],
+   "categories_text": "P2014-P2019, kilpa-, haaste- ja harrastesarjat (kilpasarjat kutsuturnauksena). P2018 yksipäiväinen (lauantai), P2019 yksipäiväinen (sunnuntai). Peliaika 2x20 min (P2014-P2017), 1x25 min (P2018-P2019).",
+   "fee_text": "Majoittuvat joukkueet 150 €, ei-majoittuvat 300 €; yhden päivän sarjat 125 €",
+   "fee_min_eur": 125,
+   "fee_max_eur": 300,
+   "packages_text": "Turnauspaketti: koulumajoitus Sorrilan koululla + la lounas, päivällinen, iltapala, su aamiainen ja lounas 90 €/henkilö. Ruokailut ilman pakettia 10 €/kpl.",
+   "team_count_text": "8 joukkuetta kaksipäiväisiin sarjoihin, 12 yksipäiväisiin",
+   "registration_url": "https://kesaturnaus.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=fchakaj_0010",
+   "official_url": "https://kesaturnaus.torneopal.fi/",
+   "status": "registration_open"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://kesaturnaus.torneopal.fi/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "categories",
+     "fee",
+     "packages"
+    ]
+   },
+   {
+    "url": "https://kesaturnaus.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=fchakaj_0010",
+    "accessed": "2026-12-19",
+    "supports": [
+     "registration_url",
+     "fee"
+    ]
+   },
+   {
+    "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Järjestetään yhdessä FC Hakan kanssa. Tehtaan kenttä, Palloiluhalli ja Sahara (tekonurmet) sekä Roukon, Rauhalan ja Apian nurmikentät; turnauskeskus Sorrilan koulu. Turnauspäällikkö Tero Ylä-Peräinen 040 162 8686, turnaukset@fchakajuniorit.fi."
+ },
+ {
+  "series_id": "fc-haka-tyttojen-kesaturnaus",
+  "name": "FC Haka Tyttöjen kesäturnaus",
+  "organizer": {
+   "name": "FC Haka juniorit",
+   "website": "https://www.fchakajuniorit.fi/"
+  },
+  "city": "Valkeakoski",
+  "region": "Pirkanmaa",
+  "venues": [
+   "Tehtaan kenttä"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-06-19",
+   "end_date": "2027-06-20",
+   "status": "announced"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "organizer"
+    ]
+   }
+  ],
+  "confidence": "low",
+  "notes": "Vain Palloliiton tulospalvelun turnausrekisterissä (19.-20.6.2027, Tehtaan kenttä). Järjestäjän turnaussivua ei löytynyt."
+ },
+ {
+  "series_id": "hymysta-hymyyn",
+  "name": "Hymystä Hymyyn",
+  "organizer": {
+   "name": "Salon Wilpas (jalkapallo)",
+   "website": "https://wilpas.fi/"
+  },
+  "city": "Salo",
+  "region": "Varsinais-Suomi",
+  "venues": [
+   "Salon urheilupuisto"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": 2015,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-10-30",
+   "end_date": "2027-10-31",
+   "registration_deadline": "2027-10-17",
+   "categories": [
+    {
+     "gender": "T",
+     "birth_year": 2020,
+     "level": "Haaste/Harraste",
+     "format": "4v4"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2018,
+     "level": "Haaste/Harraste (T2018-19)",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2014,
+     "level": "Haaste/Harraste (T2014-15)",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2020,
+     "level": "Haaste/Harraste",
+     "format": "4v4"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "Haaste/Harraste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "Haaste/Harraste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "Haaste/Harraste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "Haaste/Harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "Haaste/Harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": "Haaste/Harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2012,
+     "level": "Haaste/Harraste (P2012-13)",
+     "format": "11v11"
+    },
+    {
+     "gender": "M",
+     "birth_year": null,
+     "level": "Äijät",
+     "format": "8v8"
+    }
+   ],
+   "categories_text": "Haaste- ja harrastetasoinen. Tytöt (uutena): T7 (2020) 4v4 la, T9 (2018-19) 5v5 la, T13 (2014-15) 8v8 su. Pojat: P7 (2020) 4v4, P8-P10 (2019-2017) 5v5 la; P11-P13 (2016-2014) 8v8 su; P14/15 (2012-13) 11v11 su. Miehet: Äijät 8v8.",
+   "fee_text": "4v4 99 €, 5v5 99 €, 8v8 109 €, 11v11 119 €, aikuiset 8v8 119 €",
+   "fee_min_eur": 99,
+   "fee_max_eur": 119,
+   "team_count_text": "13. Hymystä Hymyyn -turnaus (järjestetty vuodesta 2015)",
+   "registration_url": "https://hymystahymyyn.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=vilpasjp_0013",
+   "official_url": "https://hymystahymyyn.torneopal.fi/",
+   "status": "registration_open"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://hymystahymyyn.torneopal.fi/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "categories",
+     "fee",
+     "registration_url"
+    ]
+   },
+   {
+    "url": "https://hymystahymyyn.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=vilpasjp_0013",
+    "accessed": "2026-12-19",
+    "supports": [
+     "registration_deadline"
+    ]
+   },
+   {
+    "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Salon urheilupuisto. Ilmoittautumiset sitovia; otteluohjelmat viimeistään viikkoa ennen. Yli-ikäisiä 2 (5v5) / 3 (8v8, 11v11). Turnauspäällikkö Hasse Robertsson 0500 975 662. Tulospalvelussa myös erillinen merkintä 30.10.2027."
+ },
+ {
+  "series_id": "salon-wilpas-junnuliiga",
+  "name": "Junnuliiga (Salo)",
+  "organizer": {
+   "name": "Salon Wilpas",
+   "website": "https://wilpas.fi/"
+  },
+  "city": "Salo",
+  "region": "Varsinais-Suomi",
+  "venues": [
+   "Salon urheilupuisto"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-05-26",
+   "end_date": "2027-09-01",
+   "status": "announced"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "organizer"
+    ]
+   }
+  ],
+  "confidence": "low",
+  "notes": "Kesän sarjamuotoinen tapahtuma Salon urheilupuistossa 26.5.-1.9.2027 (vain tulospalvelun rekisteri; järjestäjän sivua ei löytynyt). Sarja, ei perinteinen viikonlopputurnaus."
+ },
+ {
+  "series_id": "eupa-pkv-cup",
+  "name": "PKV Cup",
+  "organizer": {
+   "name": "Euran Pallo (EuPa)",
+   "website": null
+  },
+  "city": "Eura",
+  "region": "Satakunta",
+  "venues": [],
+  "surface": "unknown",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2026-10-01",
+   "end_date": "2027-03-31",
+   "categories": [
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "Haaste",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "Kilpa",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "Harraste",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "Haaste",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "Harraste",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": "Haaste",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": "Harraste",
+     "format": null
+    },
+    {
+     "gender": "T",
+     "birth_year": 2017,
+     "level": "Yleissarja",
+     "format": null
+    },
+    {
+     "gender": "T",
+     "birth_year": 2016,
+     "level": "Yleissarja",
+     "format": null
+    },
+    {
+     "gender": "T",
+     "birth_year": 2014,
+     "level": "Yleissarja (2014/15)",
+     "format": null
+    }
+   ],
+   "categories_text": "Sarjat turnaussivulla: P10 (2017) Haaste ja Kilpa, P11 (2016) Harraste, P12 (2015) Haaste ja Harraste, P13 (2014) Haaste ja Harraste, T10 (2017), T11 (2016) ja T13 (2014/15) Yleissarja",
+   "official_url": "https://pkvcup.torneopal.fi/",
+   "status": "registration_closed"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://pkvcup.torneopal.fi/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "categories",
+     "status"
+    ]
+   },
+   {
+    "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates"
+    ]
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Talvisarja kaudelle 2026-2027 (Torneopal-sivun otsikko \"PKV Cup 2026\"), pelit käynnissä. Ajankohta tulospalvelun mukaan 1.10.2026-31.3.2027. Hinta ja ilmoittautumistiedot eivät näy."
+ },
+ {
+  "series_id": "eupa-loppiaisturnaus",
+  "name": "EuPan Loppiaisturnaus",
+  "organizer": {
+   "name": "Euran Pallo (EuPa)",
+   "website": null
+  },
+  "city": "Eura",
+  "region": "Satakunta",
+  "venues": [
+   "OP-Areena, Eura"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-01-06",
+   "end_date": "2027-01-06",
+   "categories": [
+    {
+     "gender": "T",
+     "birth_year": 2018,
+     "level": "T2018/19",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "Haaste",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "Harraste",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "Haaste",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "Harraste",
+     "format": null
+    }
+   ],
+   "categories_text": "Tytöt 2018/19; Pojat 2018 Haaste ja Harraste; Pojat 2019 Haaste ja Harraste. Peliaika 1x20 min.",
+   "official_url": "https://www.fudisturnaus.com/t/eupan-loppiaisturnaus",
+   "status": "announced"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://www.fudisturnaus.com/t/eupan-loppiaisturnaus",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "categories",
+     "venues"
+    ]
+   },
+   {
+    "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates"
+    ]
+   }
+  ],
+  "confidence": "medium",
+  "notes": "OP-Areena (Nummentie 28, Eura), tekonurmi. Pelinohjaajina Euran Pallon koulutetut pelinohjaajat; kaikille mitalit. Hinta ja ilmoittautumistapa eivät näy. Tulospalvelussa nimellä \"Loppiasturnaus\", paikka Euran urheilukeskus."
+ },
+ {
+  "series_id": "musa-loppiaisturnaus",
+  "name": "MuSa Loppiaisturnaus",
+  "organizer": {
+   "name": "Musan Salama (MuSa)",
+   "website": "https://musansalama.fi/"
+  },
+  "city": "Pori",
+  "region": "Satakunta",
+  "venues": [
+   "Karhuhalli, Pori"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-01-06",
+   "end_date": "2027-01-06",
+   "categories": [
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": null,
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": null,
+     "format": null
+    }
+   ],
+   "categories_text": "P2014, P2015",
+   "official_url": "https://www.fudisturnaus.com/t/loppiaisturnaus-ff15df69-c7c0-4b24-91bb-efe24b6f5596",
+   "status": "announced"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://www.fudisturnaus.com/t/loppiaisturnaus-ff15df69-c7c0-4b24-91bb-efe24b6f5596",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "categories",
+     "venues"
+    ]
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Karhuhalli (Urheilutie 9, Pori). Vain otteluohjelmapalvelun tiedot; hinta ja ilmoittautuminen eivät näy."
+ },
+ {
+  "series_id": "musa-tyrannosaurus",
+  "name": "Tyrannosaurus-turnaus",
+  "organizer": {
+   "name": "Musan Salama (MuSa)",
+   "website": "https://musansalama.fi/"
+  },
+  "city": "Pori",
+  "region": "Satakunta",
+  "venues": [
+   "Karhuhalli, Pori"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-01-30",
+   "end_date": "2027-01-30",
+   "categories_text": "Haaste- ja Kilpa-sarjat, 8v8, 1x25 min, puolikenttäpaitsio, kortit käytössä (ikäluokkaa ei mainita)",
+   "official_url": "https://www.fudisturnaus.com/t/tyrannosaurus",
+   "status": "announced"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://www.fudisturnaus.com/t/tyrannosaurus",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "categories",
+     "venues"
+    ]
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Karhuhalli, Pori. Vain otteluohjelmapalvelun tiedot; edellinen 24.1.2026."
+ },
+ {
+  "series_id": "tunl-joni-kauko-coaching-cup",
+  "name": "TuNL 2017 x Joni Kauko Coaching Cup",
+  "organizer": {
+   "name": "Turun Nappulaliiga",
+   "website": "https://www.turunnappulaliiga.fi/"
+  },
+  "city": "Turku",
+  "region": "Varsinais-Suomi",
+  "venues": [
+   "Kupittaan TN"
+  ],
+  "surface": "outdoor",
+  "recurring": null,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-05-06",
+   "end_date": "2027-05-06",
+   "categories": [
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "Kilpa (kutsu)",
+     "format": "7v7"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "Haaste",
+     "format": "7v7"
+    }
+   ],
+   "categories_text": "2017-ikäluokka, 7v7: kilpa (kutsu) ja haaste; alkulohko + sijoituspelit, min. 5 ottelua, 1x20 min",
+   "fee_text": "250 €/joukkue",
+   "fee_min_eur": 250,
+   "fee_max_eur": 250,
+   "official_url": "https://www.fudisturnaus.com/t/tunl-2017-x-joni-kauko-coaching-cup",
+   "status": "announced"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://www.fudisturnaus.com/t/tunl-2017-x-joni-kauko-coaching-cup",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "categories",
+     "fee"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Helatorstaina, Kupittaan tekonurmi (Blomberginaukio 4). Järjestäjä TuNL:n P2017 edustusjoukkue. Ilmoittautumiset: Jasmin Varjonen, jasmin.varjonen@live.com."
+ },
+ {
+  "series_id": "tunl-hradecky-cup",
+  "name": "Hradecký Cup",
+  "organizer": {
+   "name": "Turun Nappulaliiga (Runosmäen aluejoukkueet)",
+   "website": "https://www.turunnappulaliiga.fi/"
+  },
+  "city": "Turku",
+  "region": "Varsinais-Suomi",
+  "venues": [
+   "Runosmäen kenttä"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "status": "unknown"
+  },
+  "past_editions_seen": [
+   {
+    "year": 2026,
+    "start_date": "2026-08-15",
+    "end_date": "2026-08-16",
+    "categories_text": "2015, 2016, 2017, 2018 (5v5)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.fudisturnaus.com/t/hradecky-cup-2026",
+    "accessed": "2026-12-19",
+    "supports": [
+     "past_edition"
+    ]
+   }
+  ],
+  "confidence": "low",
+  "notes": "Vuoden 2027 tietoja ei vielä. 2026: 15.-16.8.2026 Runosmäen kenttä, 5v5, ikäluokat 2015-2018, yksipäiväiset sarjat, 6 joukkuetta/sarja."
+ },
+ {
+  "series_id": "viking-line-var-cup",
+  "name": "Viking Line Vår Cup",
+  "organizer": {
+   "name": "IFK Mariehamn",
+   "website": "https://fotboll.ifkmariehamn.com/"
+  },
+  "city": "Maarianhamina (Mariehamn)",
+  "region": "Ahvenanmaa",
+  "venues": [
+   "Wiklöf Holding Arena"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-03-13",
+   "end_date": "2027-03-14",
+   "categories": [
+    {
+     "gender": "T",
+     "birth_year": 2014,
+     "level": null,
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": null,
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2015,
+     "level": null,
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": null,
+     "format": "8v8"
+    }
+   ],
+   "categories_text": "Girls U14 and Boys U14 (born 2014), Girls U15 and Boys U15 (born 2015); 8 v 8, 2 x 20 min (lähteen merkintä)",
+   "fee_text": "250 euroa",
+   "fee_min_eur": 250,
+   "fee_max_eur": 250,
+   "packages_text": "Gothian matkapaketit alkaen 170 €/hlö (laiva, 2 yötä, täysihoito)",
+   "official_url": "https://fotboll.ifkmariehamn.com/turnaukset",
+   "status": "announced"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://www.gothiasportstravel.com/the-aland-tournaments-2027/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "categories",
+     "fee",
+     "venues"
+    ]
+   }
+  ],
+  "confidence": "medium",
+  "notes": "IFK Mariehamnin ja Ålandhotelsin turnaus Wiklöf Holding Arenalla. Tiedot matkatoimisto Gothian artikkelista. Ilmoittautuminen IFK:n yhteistyökumppanin kautta viimeistään 5 viikkoa ennen."
+ },
+ {
+  "series_id": "eckero-linjen-cup",
+  "name": "Eckerö Linjen Cup",
+  "organizer": {
+   "name": "IFK Mariehamn",
+   "website": "https://fotboll.ifkmariehamn.com/"
+  },
+  "city": "Maarianhamina (Mariehamn)",
+  "region": "Ahvenanmaa",
+  "venues": [],
+  "surface": "unknown",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-04-10",
+   "end_date": "2027-04-11",
+   "categories": [
+    {
+     "gender": "T",
+     "birth_year": 2017,
+     "level": null,
+     "format": "7v7"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": null,
+     "format": "7v7"
+    }
+   ],
+   "categories_text": "Girls U17/Boys U17 (born 2017), 7-a-side (lähteen merkintä)",
+   "fee_text": "250 euroa",
+   "fee_min_eur": 250,
+   "fee_max_eur": 250,
+   "official_url": "https://fotboll.ifkmariehamn.com/turnaukset",
+   "status": "announced"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://www.gothiasportstravel.com/the-aland-tournaments-2027/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "categories",
+     "fee"
+    ]
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Tiedot matkatoimisto Gothian artikkelista (ikämerkintä \"U17\" tarkoittaa ruotsalaiseen tapaan syntymävuotta 2017). Syksyllä 2027 myös toinen Eckerö Linjen Cup. Ilmoittautuminen IFK:n yhteistyökumppanin kautta."
+ },
+ {
+  "series_id": "lauttakylan-luja-craft-turnaus",
+  "name": "Craft-turnaus (Huittinen)",
+  "organizer": {
+   "name": "Lauttakylän Luja",
+   "website": "https://www.lauttakylanluja.fi/"
+  },
+  "city": "Huittinen",
+  "region": "Satakunta",
+  "venues": [
+   "Pellonpuisto, Huittinen"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-08-14",
+   "end_date": "2027-08-14",
+   "status": "announced"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "organizer"
+    ]
+   }
+  ],
+  "confidence": "low",
+  "notes": "Vain Palloliiton tulospalvelun turnausrekisterissä (14.8.2027, Pellonpuisto). Järjestäjän turnaussivua ei löytynyt."
+ },
+ {
+  "series_id": "tampere-united-futsal",
+  "name": "United Futsal (Tampere United)",
+  "organizer": {
+   "name": "Jalkapalloseura Tampere United",
+   "website": "https://tampereunited.fi/"
+  },
+  "city": "Tampere",
+  "region": "Pirkanmaa",
+  "venues": [
+   "Kauppi Sports Center"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-01-02",
+   "end_date": "2027-01-02",
+   "status": "announced"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "organizer"
+    ]
+   }
+  ],
+  "confidence": "low",
+  "notes": "Futsal. Vain tulospalvelun rekisterissä: United Futsal 2.1.2027 Kauppi Sports Center; samana päivänä rekisterissä myös nimetön Tampere Unitedin tapahtuma. Järjestäjän sivulta ei löytynyt tietoja."
+ }
+]

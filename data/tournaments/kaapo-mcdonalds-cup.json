@@ -1,0 +1,174 @@
+{
+  "id": "kaapo-mcdonalds-cup",
+  "name": "McDonald's Cup (pojat)",
+  "organizer": {
+    "name": "Kaarinan Pojat (KaaPo)",
+    "website": "https://www.kaapo.fi/"
+  },
+  "city": "Kaarina",
+  "region": "Varsinais-Suomi",
+  "venues": [
+    "Olavi Kuikka -jalkapallopuisto"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-07-31",
+      "end_date": "2027-08-01",
+      "registration_opens": null,
+      "registration_deadline": "2027-07-07",
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": "Kilpa",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": "Haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": "Harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "Kilpa",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "Haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "Harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "Kilpa",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "Haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "Harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "Kilpa",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "Haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "Harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "Enemmän pelanneet",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "Vähemmän pelanneet",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": "Enemmän pelanneet",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": "Vähemmän pelanneet",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": "Enemmän pelanneet",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": "Vähemmän pelanneet",
+          "format": "5v5"
+        }
+      ],
+      "categories_text": "La 31.7.2027: P2019 enemmän/vähemmän pelanneet, P2017 ja P2015 Kilpa/Haaste/Harraste. Su 1.8.2027: P2020 ja P2018 enemmän/vähemmän pelanneet, P2016 ja P2014 Kilpa/Haaste/Harraste. P2017 pelaa 8v8 ja P2020 5v5 (kauden 2028 pelimuodot).",
+      "fee_text": "P2018-P2020 (5v5) 110 €/joukkue (Early Bird 90 €), P2014-P2017 (8v8) 160 €/joukkue (Early Bird 130 €); Early Bird 31.12.2026 asti, laskutus 15.1.2027. Useamman joukkueen alennus pyydettäessä.",
+      "fee_min_eur": 90,
+      "fee_max_eur": 160,
+      "packages_text": "Lounas 10,50 €/henkilö kenttien vieressä, varaukset 20.7.2027 mennessä.",
+      "team_count_text": "III McDonald's Cup",
+      "registration_url": "https://kaapoturnaus.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=kaapo_0010",
+      "official_url": "https://kaapoturnaus.torneopal.fi/",
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "Kaarinan luonnonnurmi- ja tekonurmikentät (Olavi Kuikka -jalkapallopuisto). Paikat täytetään ilmoittautumisjärjestyksessä, peruutus veloituksetta ilmoittautumisajan loppuun. Yhteys Joni Palonen, kaapoturnaus@kaapo.fi, 045 209 9290.",
+      "sources": [
+        {
+          "url": "https://kaapoturnaus.torneopal.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "categories",
+            "fee",
+            "registration_deadline"
+          ]
+        },
+        {
+          "url": "https://kaapoturnaus.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=kaapo_0010",
+          "accessed": "2026-12-19",
+          "supports": [
+            "registration_url",
+            "categories"
+          ]
+        },
+        {
+          "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates"
+          ]
+        }
+      ]
+    }
+  ]
+}

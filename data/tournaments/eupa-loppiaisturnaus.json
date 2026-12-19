@@ -1,0 +1,87 @@
+{
+  "id": "eupa-loppiaisturnaus",
+  "name": "EuPan Loppiaisturnaus",
+  "organizer": {
+    "name": "Euran Pallo (EuPa)",
+    "website": null
+  },
+  "city": "Eura",
+  "region": "Satakunta",
+  "venues": [
+    "OP-Areena, Eura"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-01-06",
+      "end_date": "2027-01-06",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": "T2018/19",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "Haaste",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "Harraste",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": "Haaste",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": "Harraste",
+          "format": null
+        }
+      ],
+      "categories_text": "Tytöt 2018/19; Pojat 2018 Haaste ja Harraste; Pojat 2019 Haaste ja Harraste. Peliaika 1x20 min.",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.fudisturnaus.com/t/eupan-loppiaisturnaus",
+      "status": "announced",
+      "confidence": "medium",
+      "notes": "OP-Areena (Nummentie 28, Eura), tekonurmi. Pelinohjaajina Euran Pallon koulutetut pelinohjaajat; kaikille mitalit. Hinta ja ilmoittautumistapa eivät näy. Tulospalvelussa nimellä \"Loppiasturnaus\", paikka Euran urheilukeskus.",
+      "sources": [
+        {
+          "url": "https://www.fudisturnaus.com/t/eupan-loppiaisturnaus",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "categories",
+            "venues"
+          ]
+        },
+        {
+          "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates"
+          ]
+        }
+      ]
+    }
+  ]
+}

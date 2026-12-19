@@ -52,22 +52,35 @@
     },
     {
       "year": 2027,
-      "start_date": null,
-      "end_date": null,
+      "start_date": "2027-03-20",
+      "end_date": "2027-03-21",
       "registration_opens": null,
       "registration_deadline": null,
-      "categories": [],
-      "categories_text": null,
-      "fee_text": null,
-      "fee_min_eur": null,
-      "fee_max_eur": null,
+      "categories": [
+        {
+          "gender": "T",
+          "birth_year": 2012,
+          "level": null,
+          "format": "11v11"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2012,
+          "level": null,
+          "format": "11v11"
+        }
+      ],
+      "categories_text": "Girls U12/Boys U12 (born 2012), 11-a-side (lähteen merkintä)",
+      "fee_text": "400 euroa",
+      "fee_min_eur": 400,
+      "fee_max_eur": 400,
       "packages_text": null,
       "team_count_text": null,
       "registration_url": null,
-      "official_url": "https://fotboll.ifkmariehamn.com/turneringar",
-      "status": "unknown",
-      "confidence": "low",
-      "notes": "2026: P2014 ja F2014 (pojat ja tytöt), ilmoittautuminen 1.9.2026 mennessä. IFK Mariehamn järjestää vuosittain n. 30 turnausta 9-16-vuotiaille; ikäluokka vaihtuu vuosittain.",
+      "official_url": "https://fotboll.ifkmariehamn.com/turnaukset",
+      "status": "announced",
+      "confidence": "medium",
+      "notes": "Kevään 2027 tiedot matkatoimisto Gothian artikkelista (lokakuu 2026), ei järjestäjän omalta sivulta. Lisäksi syksyllä 2027 uusi Ålandstidningen Cup (päivät ei tiedossa). Ilmoittautuminen IFK:n yhteistyökumppanin kautta (Viking Line, Ålandhotels, Eckerö Linjen), viimeistään 5 viikkoa ennen turnausta. Noin 16 joukkuetta/turnaus.",
       "sources": [
         {
           "url": "https://olka.se/cuper/fotboll/aland/alandstidningen-cup-p2014-f2014",
@@ -83,6 +96,22 @@
           "accessed": "2026-12-19",
           "supports": [
             "organizer"
+          ]
+        },
+        {
+          "url": "https://www.gothiasportstravel.com/the-aland-tournaments-2027/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "categories",
+            "fee"
+          ]
+        },
+        {
+          "url": "https://fotboll.ifkmariehamn.com/turnaukset",
+          "accessed": "2026-12-19",
+          "supports": [
+            "registration"
           ]
         }
       ]

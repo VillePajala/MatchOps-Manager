@@ -1,0 +1,75 @@
+{
+  "id": "viking-line-var-cup",
+  "name": "Viking Line Vår Cup",
+  "organizer": {
+    "name": "IFK Mariehamn",
+    "website": "https://fotboll.ifkmariehamn.com/"
+  },
+  "city": "Maarianhamina (Mariehamn)",
+  "region": "Ahvenanmaa",
+  "venues": [
+    "Wiklöf Holding Arena"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-03-13",
+      "end_date": "2027-03-14",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "T",
+          "birth_year": 2014,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2015,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": null,
+          "format": "8v8"
+        }
+      ],
+      "categories_text": "Girls U14 and Boys U14 (born 2014), Girls U15 and Boys U15 (born 2015); 8 v 8, 2 x 20 min (lähteen merkintä)",
+      "fee_text": "250 euroa",
+      "fee_min_eur": 250,
+      "fee_max_eur": 250,
+      "packages_text": "Gothian matkapaketit alkaen 170 €/hlö (laiva, 2 yötä, täysihoito)",
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://fotboll.ifkmariehamn.com/turnaukset",
+      "status": "announced",
+      "confidence": "medium",
+      "notes": "IFK Mariehamnin ja Ålandhotelsin turnaus Wiklöf Holding Arenalla. Tiedot matkatoimisto Gothian artikkelista. Ilmoittautuminen IFK:n yhteistyökumppanin kautta viimeistään 5 viikkoa ennen.",
+      "sources": [
+        {
+          "url": "https://www.gothiasportstravel.com/the-aland-tournaments-2027/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "categories",
+            "fee",
+            "venues"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "salon-wilpas-junnuliiga",
+  "name": "Junnuliiga (Salo)",
+  "organizer": {
+    "name": "Salon Wilpas",
+    "website": "https://wilpas.fi/"
+  },
+  "city": "Salo",
+  "region": "Varsinais-Suomi",
+  "venues": [
+    "Salon urheilupuisto"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-05-26",
+      "end_date": "2027-09-01",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "status": "announced",
+      "confidence": "low",
+      "notes": "Kesän sarjamuotoinen tapahtuma Salon urheilupuistossa 26.5.-1.9.2027 (vain tulospalvelun rekisteri; järjestäjän sivua ei löytynyt). Sarja, ei perinteinen viikonlopputurnaus.",
+      "sources": [
+        {
+          "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "organizer"
+          ]
+        }
+      ]
+    }
+  ]
+}

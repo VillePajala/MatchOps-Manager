@@ -5,7 +5,7 @@ the mobile app). That session had no access to the owner's local GitHub/Vercel/S
 which is why deployment was left for a session on the owner's computer.
 
 ## TL;DR for the next session
-The app works locally (`npm install && npm run dev`) with ~120+ real tournaments from JSON files.
+The app works locally (`npm install && npm run dev`) with 197 real tournaments from JSON files.
 Not deployed yet. Your job: **set up Supabase → GitHub secrets → Vercel → scheduled research run**,
 then improve data quality. Steps below.
 
@@ -42,6 +42,15 @@ then improve data quality. Steps below.
    - Tulospalvelu is a JS app over Torneopal's undocumented API (spl.torneopal.net). Owner decided:
      read the **public page** (browser render) for now; ask Palloliitto/Torneopal for official data
      access (also a partnership opening). Don't call the API directly with its embedded key.
+
+## Data status after round 2 (2026-12-19)
+197 tournaments, 278 editions. Of the upcoming editions: 151 have dates, 111 a registration link,
+111 a fee, 125 structured age groups; 112 are high confidence (confirmed on the organiser's own page).
+Known gaps: Lapland, Kainuu, Vaasa IFK / Sporting Kristina, Pohjois-Karjala beyond Joensuu.
+Couldn't verify: Pingviini Cup (Cloudflare), KäPa Kevätturnaus fees, Turun Nappulaliiga (403).
+Watch: JyPK (Jyväskylä) announced on 15.12.2026 that the club is winding down; its tournaments
+(Hippoturnaus, Winter Girls' Elite Cup, Huhta Cup) are uncertain.
+League-style winter series from the register (talvisarjat, Winterliiga) were left out on purpose.
 
 ## Decisions made (with the owner)
 - Same stack as matchOps; product name **MatchOps-Manager**; site UI in Finnish.

@@ -1,0 +1,71 @@
+{
+  "id": "fc-ulvila-girls-cup",
+  "name": "Girls Cup (Ulvila)",
+  "organizer": {
+    "name": "FC Ulvila",
+    "website": "https://www.fculvila.fi/"
+  },
+  "city": "Ulvila",
+  "region": "Satakunta",
+  "venues": [
+    "Mynsterin tekonurmi"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-04-24",
+      "end_date": "2027-04-24",
+      "registration_opens": null,
+      "registration_deadline": "2027-03-28",
+      "categories": [
+        {
+          "gender": "T",
+          "birth_year": 2014,
+          "level": "Haaste",
+          "format": "8v8"
+        }
+      ],
+      "categories_text": "T13 (2014) haaste, 8v8, 2x15 min, vähintään neljä ottelua",
+      "fee_text": "150 €/joukkue",
+      "fee_min_eur": 150,
+      "fee_max_eur": 150,
+      "packages_text": "Ruokailu kentällä 12 €/hlö (ennakkotilaus 28.3.2027 mennessä)",
+      "team_count_text": null,
+      "registration_url": "https://ulvilagirlscup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=fculvila_0017",
+      "official_url": "https://ulvilagirlscup.torneopal.fi/",
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "Mynsterin tekonurmi, Ulvila. Yli-ikäisiä kolme pelaajaa/peli. Lisätiedot Belinda Vähäsalo 044 568 9844. Lomakkeen teksti mainitsee \"toukokuussa\", turnaussivu ja tulospalvelu 24.4.2027.",
+      "sources": [
+        {
+          "url": "https://ulvilagirlscup.torneopal.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "categories",
+            "fee",
+            "registration_deadline"
+          ]
+        },
+        {
+          "url": "https://ulvilagirlscup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=fculvila_0017",
+          "accessed": "2026-12-19",
+          "supports": [
+            "registration_url"
+          ]
+        },
+        {
+          "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "musa-loppiaisturnaus",
+  "name": "MuSa Loppiaisturnaus",
+  "organizer": {
+    "name": "Musan Salama (MuSa)",
+    "website": "https://musansalama.fi/"
+  },
+  "city": "Pori",
+  "region": "Satakunta",
+  "venues": [
+    "Karhuhalli, Pori"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-01-06",
+      "end_date": "2027-01-06",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": null,
+          "format": null
+        }
+      ],
+      "categories_text": "P2014, P2015",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.fudisturnaus.com/t/loppiaisturnaus-ff15df69-c7c0-4b24-91bb-efe24b6f5596",
+      "status": "announced",
+      "confidence": "medium",
+      "notes": "Karhuhalli (Urheilutie 9, Pori). Vain otteluohjelmapalvelun tiedot; hinta ja ilmoittautuminen eivät näy.",
+      "sources": [
+        {
+          "url": "https://www.fudisturnaus.com/t/loppiaisturnaus-ff15df69-c7c0-4b24-91bb-efe24b6f5596",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "categories",
+            "venues"
+          ]
+        }
+      ]
+    }
+  ]
+}

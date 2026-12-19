@@ -7,7 +7,10 @@
   },
   "city": "Tampere",
   "region": "Pirkanmaa",
-  "venues": [],
+  "venues": [
+    "Kaupin urheilupuisto",
+    "Ilveskenttä, Vuores"
+  ],
   "surface": "outdoor",
   "recurring": true,
   "first_held_year": null,
@@ -56,7 +59,7 @@
       "registration_opens": null,
       "registration_deadline": null,
       "categories": [],
-      "categories_text": null,
+      "categories_text": "P12, P11, P10 kaksipäiväisinä; P9 la, P8 ja P7 su; kilpa ja haaste",
       "fee_text": null,
       "fee_min_eur": null,
       "fee_max_eur": null,
@@ -65,7 +68,7 @@
       "registration_url": null,
       "official_url": null,
       "status": "finished",
-      "confidence": "low",
+      "confidence": "medium",
       "notes": null,
       "sources": [
         {
@@ -81,6 +84,13 @@
           "supports": [
             "past_dates",
             "categories"
+          ]
+        },
+        {
+          "url": "https://ilvesjalkapallo.fi/turnaukset/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "existence"
           ]
         }
       ]
@@ -101,8 +111,8 @@
       "registration_url": null,
       "official_url": "https://funtampere.torneopal.fi/",
       "status": "unknown",
-      "confidence": "low",
-      "notes": "Perinteinen Ilveksen syysturnaus ikäluokille P12-P7 (2025). 2027 tietoja ei löytynyt.",
+      "confidence": "medium",
+      "notes": "Vuoden 2027 tietoja ei vielä julkaistu. 2026: 5.-6.9.2026, P7-P12 kilpa ja haaste, Kaupin urheilupuisto ja Ilveskenttä Vuores, majoituspaketit Scandic Koskipuisto.",
       "sources": [
         {
           "url": "https://funtampere.torneopal.fi/",
@@ -117,6 +127,13 @@
           "supports": [
             "past_dates",
             "categories"
+          ]
+        },
+        {
+          "url": "https://ilvesjalkapallo.fi/turnaukset/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "existence"
           ]
         }
       ]

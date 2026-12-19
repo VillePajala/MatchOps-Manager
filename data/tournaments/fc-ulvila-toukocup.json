@@ -1,0 +1,77 @@
+{
+  "id": "fc-ulvila-toukocup",
+  "name": "ToukoCup",
+  "organizer": {
+    "name": "FC Ulvila",
+    "website": "https://www.fculvila.fi/"
+  },
+  "city": "Ulvila",
+  "region": "Satakunta",
+  "venues": [
+    "Mynsterin tekonurmi"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-05-15",
+      "end_date": "2027-05-15",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "Haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "Harraste",
+          "format": "8v8"
+        }
+      ],
+      "categories_text": "2015-ikäluokka, Haaste ja Harraste, 8v8, 1x25 min, 8 joukkuetta/sarja",
+      "fee_text": "170 €/joukkue; 15.1.2027 mennessä ilmoittautuneille earlybird 150 €/joukkue",
+      "fee_min_eur": 150,
+      "fee_max_eur": 170,
+      "packages_text": "Turnausruokailu 10 €/hlö ennakkoon",
+      "team_count_text": null,
+      "registration_url": "https://toukocup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=fculvila_0016",
+      "official_url": "https://toukocup.torneopal.fi/",
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "Mynsterin tekonurmi, Ulvila. 3 alkulohkon peliä ja sijoitusottelu. Lisätiedot Jenni Polsa, fculvila2015@gmail.com.",
+      "sources": [
+        {
+          "url": "https://toukocup.torneopal.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "categories",
+            "fee"
+          ]
+        },
+        {
+          "url": "https://toukocup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=fculvila_0016",
+          "accessed": "2026-12-19",
+          "supports": [
+            "registration_url",
+            "fee"
+          ]
+        },
+        {
+          "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates"
+          ]
+        }
+      ]
+    }
+  ]
+}

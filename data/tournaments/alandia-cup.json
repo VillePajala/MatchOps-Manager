@@ -7,10 +7,15 @@
   },
   "city": "Maarianhamina (Mariehamn)",
   "region": "Ahvenanmaa",
-  "venues": [],
+  "venues": [
+    "Wiklöf Holding Arena",
+    "IP",
+    "Backeberg",
+    "Strandnäs"
+  ],
   "surface": "outdoor",
   "recurring": true,
-  "first_held_year": null,
+  "first_held_year": 1978,
   "notes": null,
   "editions": [
     {
@@ -19,18 +24,31 @@
       "end_date": "2027-06-23",
       "registration_opens": "2026-09-15",
       "registration_deadline": "2027-01-31",
-      "categories": [],
-      "categories_text": "Pelaajat syntyneet 2016 (11-vuotiaat)",
-      "fee_text": null,
-      "fee_min_eur": null,
-      "fee_max_eur": null,
-      "packages_text": null,
-      "team_count_text": "Yleensä yli 100 joukkuetta",
-      "registration_url": "https://www.alandiacup.com/",
-      "official_url": "https://www.alandiacup.com/",
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": null,
+          "format": null
+        }
+      ],
+      "categories_text": "11-vuotiaat, vuonna 2016 syntyneet (pojat ja tytöt)",
+      "fee_text": "350 € (matkatoimisto Gothian mukaan; maksettava 10 päivän kuluessa, ei palauteta)",
+      "fee_min_eur": 350,
+      "fee_max_eur": 350,
+      "packages_text": "Matka-, majoitus- ja ruokapaketit yhteistyökumppaneilta (Viking Line, Ålandhotels, Eckerö Linjen); Gothian paketit alkaen 260 €/hlö.",
+      "team_count_text": "Yleensä yli 100 joukkuetta; noin 4000 ihmistä",
+      "registration_url": "https://www.alandiacup.com/fi",
+      "official_url": "https://www.alandiacup.com/fi",
       "status": "registration_open",
       "confidence": "high",
-      "notes": "IFK Mariehamnin lippulaivaturnaus, yksi Suomen suurimmista 11-vuotiaiden turnauksista. Paikat jaetaan ilmoittautumisjärjestyksessä ja täyttyvät usein ennen määräaikaa - ilmoita ajoissa. Matka laivalla; ruotsinkielinen ympäristö.",
+      "notes": "Järjestetty vuodesta 1978. Ilmoittautuminen päättyy aina tammikuun lopussa. Maksu Gothia Sportstravelin (matkatoimisto) tiedoista, ei järjestäjän sivulta. Pääkenttä Wiklöf Holding Arena.",
       "sources": [
         {
           "url": "https://fotboll.ifkmariehamn.com/alandia-cup-2027-anmalan-oppnas-pa-tisdag",
@@ -60,6 +78,29 @@
           "accessed": "2026-12-19",
           "supports": [
             "official"
+          ]
+        },
+        {
+          "url": "https://www.alandiacup.com/fi",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "categories"
+          ]
+        },
+        {
+          "url": "https://www.alandiacup.com/fi/alandia-cup-2027-ilmoittautuminen-avautuu-tiistaina",
+          "accessed": "2026-12-19",
+          "supports": [
+            "registration_opens"
+          ]
+        },
+        {
+          "url": "https://fotboll.ifkmariehamn.com/turnaukset",
+          "accessed": "2026-12-19",
+          "supports": [
+            "registration_deadline",
+            "packages"
           ]
         }
       ]

@@ -1,0 +1,48 @@
+{
+  "id": "tampere-united-futsal",
+  "name": "United Futsal (Tampere United)",
+  "organizer": {
+    "name": "Jalkapalloseura Tampere United",
+    "website": "https://tampereunited.fi/"
+  },
+  "city": "Tampere",
+  "region": "Pirkanmaa",
+  "venues": [
+    "Kauppi Sports Center"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-01-02",
+      "end_date": "2027-01-02",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "status": "announced",
+      "confidence": "low",
+      "notes": "Futsal. Vain tulospalvelun rekisterissä: United Futsal 2.1.2027 Kauppi Sports Center; samana päivänä rekisterissä myös nimetön Tampere Unitedin tapahtuma. Järjestäjän sivulta ei löytynyt tietoja.",
+      "sources": [
+        {
+          "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "organizer"
+          ]
+        }
+      ]
+    }
+  ]
+}

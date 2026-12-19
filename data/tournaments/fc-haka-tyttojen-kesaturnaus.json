@@ -1,0 +1,48 @@
+{
+  "id": "fc-haka-tyttojen-kesaturnaus",
+  "name": "FC Haka Tyttöjen kesäturnaus",
+  "organizer": {
+    "name": "FC Haka juniorit",
+    "website": "https://www.fchakajuniorit.fi/"
+  },
+  "city": "Valkeakoski",
+  "region": "Pirkanmaa",
+  "venues": [
+    "Tehtaan kenttä"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-06-19",
+      "end_date": "2027-06-20",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "status": "announced",
+      "confidence": "low",
+      "notes": "Vain Palloliiton tulospalvelun turnausrekisterissä (19.-20.6.2027, Tehtaan kenttä). Järjestäjän turnaussivua ei löytynyt.",
+      "sources": [
+        {
+          "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "organizer"
+          ]
+        }
+      ]
+    }
+  ]
+}

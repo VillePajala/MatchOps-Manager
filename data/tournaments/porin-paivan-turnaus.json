@@ -12,7 +12,7 @@
     "Karhuhalli",
     "Porin Urheilukeskus (tekonurmi)"
   ],
-  "surface": "mixed",
+  "surface": "outdoor",
   "recurring": true,
   "first_held_year": null,
   "notes": null,
@@ -24,16 +24,16 @@
       "registration_opens": null,
       "registration_deadline": null,
       "categories": [],
-      "categories_text": null,
-      "fee_text": null,
-      "fee_min_eur": null,
-      "fee_max_eur": null,
+      "categories_text": "La: P2019, P2018, P2017, P2015, P2014; Su: P2016",
+      "fee_text": "8v8 165 €/joukkue, 5v5 150 €/joukkue",
+      "fee_min_eur": 150,
+      "fee_max_eur": 165,
       "packages_text": null,
-      "team_count_text": "Yli 100 joukkuetta vuonna 2025",
+      "team_count_text": "2025: yli 100 joukkuetta",
       "registration_url": null,
       "official_url": null,
       "status": "finished",
-      "confidence": "low",
+      "confidence": "medium",
       "notes": null,
       "sources": [
         {
@@ -70,8 +70,8 @@
       "registration_url": null,
       "official_url": "https://musansalama.fi/porin-paivan-turnaus/",
       "status": "unknown",
-      "confidence": "low",
-      "notes": "2026: sarjoina mm. P2016 8v8, T12 8v8, T10 8v8 sekä nuorempien 5v5- ja 8v8-sarjat; 4 x 25 min ottelua/joukkue. Maksuton peruutus 31.7. asti, sen jälkeen 50 %. Pelataan Porin Päivän viikonloppuna (syyskuun loppu). 2027 päiviä ei vielä julkaistu.",
+      "confidence": "medium",
+      "notes": "Vuoden 2027 tietoja ei vielä julkaistu. 2026: 26.-27.9.2026, P2014-P2019; 8v8 165 €/joukkue, 5v5 150 €/joukkue, early bird -15 %. Vuonna 2025 yli 100 joukkuetta.",
       "sources": [
         {
           "url": "https://musansalama.fi/porin-paivan-turnaus/",

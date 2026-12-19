@@ -3,12 +3,12 @@
   "name": "Kultanummiturnaus",
   "organizer": {
     "name": "Littoisten Työväen Urheilijat (LTU)",
-    "website": null
+    "website": "https://www.littoistentu.net/"
   },
   "city": "Kaarina",
   "region": "Varsinais-Suomi",
   "venues": [
-    "Kaarinan, Liedon, Raision ja Ruskon tekonurmet (vaihtelee vuosittain)"
+    "Littoinen, Kaarina"
   ],
   "surface": "outdoor",
   "recurring": true,
@@ -66,22 +66,125 @@
     },
     {
       "year": 2027,
-      "start_date": null,
-      "end_date": null,
+      "start_date": "2027-04-10",
+      "end_date": "2027-04-11",
       "registration_opens": null,
-      "registration_deadline": null,
-      "categories": [],
-      "categories_text": null,
-      "fee_text": null,
-      "fee_min_eur": null,
-      "fee_max_eur": null,
-      "packages_text": null,
-      "team_count_text": null,
-      "registration_url": null,
-      "official_url": "https://tulospalvelu.palloliitto.fi/competition/ltu_0011/info",
-      "status": "unknown",
-      "confidence": "low",
-      "notes": "Pitkäaikainen huhtikuun alun turnaus (LTU järjestänyt Kaarinassa vuodesta 1985; 2015 oli XXXI turnaus 10.-12.4.2015). 2026 pelattiin huhtikuussa. 2027 päiviä/sarjoja ei löytynyt.",
+      "registration_deadline": "2027-02-28",
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": "Kilpa",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": "Haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "Kilpa",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "Haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "Kilpa",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "Haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "Kilpa",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "Haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "Kilpa",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "Haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": "Kilpa",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": "Haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2013,
+          "level": "Kilpa",
+          "format": "11v11"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2013,
+          "level": "Haaste",
+          "format": "11v11"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2012,
+          "level": null,
+          "format": "11v11"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2011,
+          "level": null,
+          "format": "11v11"
+        }
+      ],
+      "categories_text": "P7: 5v5, 1x25 min. P8-P9: Kilpa ja Haaste, 5v5, 1x25 min. P10: Kilpa ja Haaste, 5v5, 2x15 min. P11-P12: Kilpa ja Haaste, 8v8, 2x15 min. P13: Kilpa ja Haaste, 8v8, 2x20 min. P14: Kilpa ja Haaste, 11v11, 2x20 min. P15-P16: 11v11, 2x20 min. P8 pelataan lauantaina ja P7 sunnuntaina.",
+      "fee_text": "260,00 €/joukkue (P14, P15, P16), 230,00 €/joukkue (P10-P13), 150,00 €/joukkue (P7-P9)",
+      "fee_min_eur": 150,
+      "fee_max_eur": 260,
+      "packages_text": "Majoituskiintiö Sokos Hotel Kupittaassa. Turnausruokailu: lisätään myöhemmin.",
+      "team_count_text": "42. Kultanummiturnaus",
+      "registration_url": "https://kultanummiturnaus.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=ltu_0016",
+      "official_url": "https://kultanummiturnaus.torneopal.fi/",
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "Poikien turnaus Kaarinassa ja lähialueilla. Viimeinen ilmoittautumispäivä ja maksun eräpäivä 28.2.2027; maksua ei palauteta tämän jälkeen. Turnauksen kotisivu https://www.littoistentu.net/jalkapallo/jaosto/7581/kultanummiturnaus-2027. Yhteys kultanummiturnaus@ltujalkapallo.fi, Jukka Pirttiperä 041 516 6886.",
       "sources": [
         {
           "url": "https://tulospalvelu.palloliitto.fi/competition/ltu_0011/info",
@@ -109,6 +212,25 @@
           "accessed": "2026-12-19",
           "supports": [
             "history"
+          ]
+        },
+        {
+          "url": "https://kultanummiturnaus.torneopal.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "categories",
+            "fee",
+            "packages"
+          ]
+        },
+        {
+          "url": "https://kultanummiturnaus.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=ltu_0016",
+          "accessed": "2026-12-19",
+          "supports": [
+            "registration_url",
+            "registration_deadline",
+            "fee"
           ]
         }
       ]

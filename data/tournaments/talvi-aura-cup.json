@@ -8,10 +8,10 @@
   "city": "Turku",
   "region": "Varsinais-Suomi",
   "venues": [
-    "Impivaaran liikuntakeskus",
+    "Impivaara Areena",
     "Impivaaran jalkapallohalli"
   ],
-  "surface": "mixed",
+  "surface": "indoor",
   "recurring": true,
   "first_held_year": 2025,
   "notes": null,
@@ -21,32 +21,86 @@
       "start_date": "2027-01-09",
       "end_date": "2027-01-17",
       "registration_opens": null,
-      "registration_deadline": null,
+      "registration_deadline": "2026-12-01",
       "categories": [
         {
           "gender": "P",
-          "birth_year": null,
-          "level": null,
-          "format": null
+          "birth_year": 2012,
+          "level": "Kutsu",
+          "format": "11v11"
         },
         {
           "gender": "T",
-          "birth_year": null,
-          "level": null,
-          "format": null
+          "birth_year": 2012,
+          "level": "Kutsu",
+          "format": "11v11"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2009,
+          "level": "U18 kutsu",
+          "format": "11v11"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2009,
+          "level": "U18 kutsu",
+          "format": "11v11"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "Kilpa",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "Haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "Kilpa",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "Haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": "Kilpa",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": "Haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": "Kilpa",
+          "format": "5v5"
         }
       ],
-      "categories_text": "P15 ja P18: 9.-10.1.2027; T15 ja T18: 16.-17.1.2027 (U15/U18 kutsuturnauksena Impivaaran liikuntakeskuksen kupeessa). Lisäksi 5v5-sarjat 2017-2018 syntyneille Impivaaran jalkapallohallissa (P2018 ja T2018 la 9.1., P2017 ja T2017 su 10.1.).",
-      "fee_text": "Kaikkien sarjojen ilmoittautumismaksu 150 € / joukkue sisältäen kuusi 20 min ottelua",
+      "categories_text": "11v11 kutsuturnaus: P15 ja P18 9.-10.1.2027, T15 ja T18 16.-17.1.2027 (Impivaara Areena). Lomakkeella Tytöt U18 (2009-2011), Tytöt U15 (2012). 5v5: P2018 ja T2018 la 9.1.2027, P2017 ja T2017 su 10.1.2027 (Impivaaran jalkapallohalli); Kilpa ja Haaste.",
+      "fee_text": "Kaikissa sarjoissa 150 €/joukkue. 11v11-sarjoissa lisäksi osallistujakohtainen pakollinen majoituspaketti.",
       "fee_min_eur": 150,
       "fee_max_eur": 150,
-      "packages_text": null,
+      "packages_text": "Sokos Hotel Kupittaa. Pe-su paketit per hlö: 3hh 225 €, 2hh 245 €, 1hh 330 €. La-su: 3hh 185 €, 2hh 195 €, 1hh 235 €. Sisältävät ruokailut. Jokainen 11v11-joukkue yöpyy järjestäjän kautta.",
       "team_count_text": null,
-      "registration_url": "https://talviauracup.torneopal.fi/",
+      "registration_url": "https://talviauracup2027.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=tpsj_0019",
       "official_url": "https://fc.tps.fi/turnaus-ja-tapahtuma/talvi-aura-cup-2026-2/",
-      "status": "registration_open",
-      "confidence": "medium",
-      "notes": "Ensimmäinen Talvi Aura Cup pelattiin tammikuussa 2025. U15/U18 sarjat kutsuturnauksia. Turnaussivulla osin ristiriitaista päiväjakoa; vahvista ilmoittautumissivulta. categories_text on luotettavampi kuin categories-taulukko.",
+      "status": "registration_closed",
+      "confidence": "high",
+      "notes": "Ilmoittautuminen päättyi 1.12.2026; otteluohjelma julkaistu talviauracup2027.torneopal.fi. Useimmat sarjat täynnä 19.12.2026 (avoinna vain P9 Haaste 2018 ja T9 Kilpa 2018). U15/U18 kutsuturnaus, tiedustelut miro.varhelahti@fctps.fi. Tulospalvelu: 9.-17.1.2027.",
       "sources": [
         {
           "url": "https://fc.tps.fi/turnaus-ja-tapahtuma/talvi-aura-cup-2026-2/",
@@ -71,6 +125,16 @@
           "accessed": "2026-12-19",
           "supports": [
             "first_held_year"
+          ]
+        },
+        {
+          "url": "https://talviauracup2027.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=tpsj_0019",
+          "accessed": "2026-12-19",
+          "supports": [
+            "registration_deadline",
+            "packages",
+            "fee",
+            "full_categories"
           ]
         }
       ]

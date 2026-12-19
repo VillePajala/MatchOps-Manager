@@ -7,8 +7,10 @@
   },
   "city": "Turku",
   "region": "Varsinais-Suomi",
-  "venues": [],
-  "surface": "unknown",
+  "venues": [
+    "Turun urheilupuiston yläkenttä"
+  ],
+  "surface": "outdoor",
   "recurring": true,
   "first_held_year": null,
   "notes": null,
@@ -20,7 +22,7 @@
       "registration_opens": null,
       "registration_deadline": null,
       "categories": [],
-      "categories_text": null,
+      "categories_text": "P2017, P2018, P2019, P2020, T2017, T2018 (5v5)",
       "fee_text": null,
       "fee_min_eur": null,
       "fee_max_eur": null,
@@ -46,6 +48,13 @@
           "supports": [
             "past_dates"
           ]
+        },
+        {
+          "url": "https://www.fudisturnaus.com/t/reijo-pihl-nappula-cup",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_edition"
+          ]
         }
       ]
     },
@@ -66,7 +75,7 @@
       "official_url": "https://www.turunnappulaliiga.fi/",
       "status": "announced",
       "confidence": "medium",
-      "notes": "Pienten (2018-2021) syysturnaus. 2027 päivät seuran etusivulta; hinnat ja ilmoittautuminen eivät vielä tiedossa.",
+      "notes": "2026 toteutui 10.-11.10.2026 Turun urheilupuiston yläkentällä: 5v5, 1x20 min, P2017-P2020 ja T2017-T2018, 5 ottelua/joukkue. TuNL:n oma sivu ei auennut tarkistusta varten (403).",
       "sources": [
         {
           "url": "https://www.turunnappulaliiga.fi/",
@@ -81,6 +90,13 @@
           "accessed": "2026-12-19",
           "supports": [
             "past_dates"
+          ]
+        },
+        {
+          "url": "https://www.fudisturnaus.com/t/reijo-pihl-nappula-cup",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_edition"
           ]
         }
       ]

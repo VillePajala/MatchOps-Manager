@@ -2,8 +2,8 @@
   "id": "alandhotels-cup",
   "name": "Ålandhotels Cup",
   "organizer": {
-    "name": null,
-    "website": null
+    "name": "IFK Mariehamn",
+    "website": "https://fotboll.ifkmariehamn.com/"
   },
   "city": "Maarianhamina (Mariehamn)",
   "region": "Ahvenanmaa",
@@ -27,10 +27,10 @@
       "packages_text": null,
       "team_count_text": null,
       "registration_url": null,
-      "official_url": "https://gothiasportstravel.se/alandhotels-cup-f15/",
+      "official_url": "https://fotboll.ifkmariehamn.com/turnaukset",
       "status": "unknown",
       "confidence": "low",
-      "notes": "F15 (tytöt 15 v) -turnaus, 'Antal lag 120'. Markkinoidaan Gothia Sports Travelin kautta. Päiviä ja järjestäjää ei vahvistettu.",
+      "notes": "Gothian mukaan Ålandhotels Cup pelataan syksyllä 2027 (päivät ei vielä tiedossa). Gothian F15-sivu mainitsee 26.-28. huhtikuuta ilman vuotta. IFK Mariehamnin turnaus, ilmoittautuminen yhteistyökumppanin kautta.",
       "sources": [
         {
           "url": "https://gothiasportstravel.se/alandhotels-cup-f15/",

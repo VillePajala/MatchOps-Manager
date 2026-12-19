@@ -21,8 +21,18 @@ Each run starts in a fresh session on this repository.
    "Turnausdata <date>" whose body lists: new tournaments, changed fields (old → new, with source),
    tournaments that could not be verified, and anything suspicious that needs a human look.
 
+## Useful source tips (learned in the first research session)
+- fudisturnaus.com has a public tournament list: `/api/v1/public/tournaments` and
+  `/api/v1/public/tournaments/<slug>` — finds Turku/Pori/Eura events missing elsewhere.
+- Torneopal tournament sites (`<name>.torneopal.fi`): the first request returns a cookie/redirect stub;
+  `/taso/ilmoitajoukkue.php?turnaus=<code>` lists fees per series and which series are full.
+- Palloliitto register: render https://tulospalvelu.palloliitto.fi/tournaments in a headless browser
+  (Playwright) and save the text as `data/research/tulospalvelu-<date>.txt`; compare with the database.
+
 ## Rules
 - Never guess. Unknown is null. Every changed value needs a source URL accessed today.
 - Don't delete tournaments. If one seems discontinued, say so in the PR body.
 - Respect robots.txt and terms of use; at most a few requests per site per run; no logins.
+- If a site refuses (403, Cloudflare challenge, captcha), do NOT work around it (no fake browser user agents,
+  no proxies). Record it as "could not verify" in the PR body.
 - Only Finnish football tournaments (futsal noted as such). League series (sarjat) are out of scope for now.

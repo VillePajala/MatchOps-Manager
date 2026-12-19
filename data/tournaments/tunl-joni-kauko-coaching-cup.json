@@ -1,0 +1,62 @@
+{
+  "id": "tunl-joni-kauko-coaching-cup",
+  "name": "TuNL 2017 x Joni Kauko Coaching Cup",
+  "organizer": {
+    "name": "Turun Nappulaliiga",
+    "website": "https://www.turunnappulaliiga.fi/"
+  },
+  "city": "Turku",
+  "region": "Varsinais-Suomi",
+  "venues": [
+    "Kupittaan TN"
+  ],
+  "surface": "outdoor",
+  "recurring": null,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-05-06",
+      "end_date": "2027-05-06",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "Kilpa (kutsu)",
+          "format": "7v7"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "Haaste",
+          "format": "7v7"
+        }
+      ],
+      "categories_text": "2017-ikäluokka, 7v7: kilpa (kutsu) ja haaste; alkulohko + sijoituspelit, min. 5 ottelua, 1x20 min",
+      "fee_text": "250 €/joukkue",
+      "fee_min_eur": 250,
+      "fee_max_eur": 250,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.fudisturnaus.com/t/tunl-2017-x-joni-kauko-coaching-cup",
+      "status": "announced",
+      "confidence": "high",
+      "notes": "Helatorstaina, Kupittaan tekonurmi (Blomberginaukio 4). Järjestäjä TuNL:n P2017 edustusjoukkue. Ilmoittautumiset: Jasmin Varjonen, jasmin.varjonen@live.com.",
+      "sources": [
+        {
+          "url": "https://www.fudisturnaus.com/t/tunl-2017-x-joni-kauko-coaching-cup",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "categories",
+            "fee"
+          ]
+        }
+      ]
+    }
+  ]
+}

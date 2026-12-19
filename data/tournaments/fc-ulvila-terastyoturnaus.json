@@ -1,0 +1,70 @@
+{
+  "id": "fc-ulvila-terastyoturnaus",
+  "name": "Terästyöturnaus",
+  "organizer": {
+    "name": "FC Ulvila",
+    "website": "https://www.fculvila.fi/"
+  },
+  "city": "Ulvila",
+  "region": "Satakunta",
+  "venues": [
+    "Mynsterin tekonurmi"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-05-22",
+      "end_date": "2027-05-22",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "Haaste",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "Harraste",
+          "format": null
+        }
+      ],
+      "categories_text": "P11 (2016) haaste- ja harrastesarjat, max 8 joukkuetta/sarja",
+      "fee_text": "150 €; early bird 125 € 31.12.2026 asti",
+      "fee_min_eur": 125,
+      "fee_max_eur": 150,
+      "packages_text": "Ruokailu kentällä 12 €/hlö (ennakkotilaus)",
+      "team_count_text": null,
+      "registration_url": "https://terastyoturnaus.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=fculvila_0014",
+      "official_url": "https://terastyoturnaus.torneopal.fi/",
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "Mynsterin tekonurmi, Ulvila. P11 Haaste täynnä 19.12.2026 (jonotuslista), harrastesarjassa tilaa. Lisätiedot Maria Kukkamäki-Vesa 044 551 8177. Ei tulospalvelun turnausrekisterissä.",
+      "sources": [
+        {
+          "url": "https://terastyoturnaus.torneopal.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "categories",
+            "fee"
+          ]
+        },
+        {
+          "url": "https://terastyoturnaus.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=fculvila_0014",
+          "accessed": "2026-12-19",
+          "supports": [
+            "registration_url",
+            "full_categories"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -10,7 +10,7 @@
   "venues": [],
   "surface": "outdoor",
   "recurring": true,
-  "first_held_year": null,
+  "first_held_year": 2004,
   "notes": null,
   "editions": [
     {
@@ -76,45 +76,177 @@
       "year": 2027,
       "start_date": "2027-07-22",
       "end_date": "2027-07-25",
-      "registration_opens": null,
+      "registration_opens": "2026-10-05",
       "registration_deadline": "2027-05-31",
       "categories": [
         {
           "gender": "P",
           "birth_year": 2014,
-          "level": "kilpa / avoin",
+          "level": "Kilpa",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": "Avoin",
           "format": null
         },
         {
           "gender": "P",
           "birth_year": 2015,
-          "level": "kilpa / avoin",
+          "level": "Kilpa",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "Avoin",
           "format": null
         },
         {
           "gender": "P",
           "birth_year": 2016,
-          "level": "kilpa / avoin",
+          "level": "Kilpa",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "Avoin",
           "format": null
         },
         {
           "gender": "P",
           "birth_year": 2017,
-          "level": "kilpa / avoin",
+          "level": "Kilpa",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "Avoin",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "Kilpa",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "Avoin",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": "Kilpa",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": "Avoin",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": "Kilpa",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": "Avoin",
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2014,
+          "level": "Kilpa",
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2014,
+          "level": "Avoin",
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2015,
+          "level": "Kilpa",
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2015,
+          "level": "Avoin",
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": "Kilpa",
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": "Avoin",
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": "Kilpa",
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": "Avoin",
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": "Kilpa",
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": "Avoin",
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2019,
+          "level": "Kilpa",
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2019,
+          "level": "Avoin",
           "format": null
         }
       ],
-      "categories_text": "Etusivulla poikien sarjat: P2014 ja P2015 (to-la 22.-24.7.), P2016 ja P2017 (pe-su 23.-25.7.), kilpa- ja avoin sarja. U9-U7 sarjat 5v5 ilman sarjataulukoita, 4-6 ottelua/joukkue. Tyttösarjoja ei löytynyt hakutuloksista.",
-      "fee_text": "3-päiväinen 460 € (majoituspaketilla 275 €), 2-päiväinen 350 € (majoituspaketilla 220 €), 1-päiväinen 185 € / joukkue",
+      "categories_text": "Pojat: P2014 ja P2015 to-la 22.-24.7.; P2016 ja P2017 pe-su 23.-25.7.; P2018 ja P2019 la-su 24.-25.7.; P2020 su 25.7. Tytöt: T2014-15 to-pe 22.-23.7.; T2016-17 pe-la 23.-24.7.; T2018-19 su 25.7. Kaikissa Kilpa ja Avoin.",
+      "fee_text": "Kolmipäiväinen 460 €/joukkue (majoituspaketin ottaneille 275 €), kaksipäiväinen 350 €/joukkue (220 €), yksipäiväinen 185 €/joukkue.",
       "fee_min_eur": 185,
       "fee_max_eur": 460,
-      "packages_text": "Koulumajoitus + ruokailu: 3 yötä 170 €/hlö, 2 yötä 140 €/hlö, 1 yö 105 €/hlö; 50 € pantti koulumajoituksesta saavuttaessa.",
-      "team_count_text": "Yli 50 joukkuetta ilmoittautunut 1.12.2026 mennessä (uutinen)",
+      "packages_text": "Koulumajoitus 3 yötä 170 €/hlö, 2 yötä 140 €/hlö (sis. ruokailut).",
+      "team_count_text": "1.12.2026: jo yli 50 joukkuetta ilmoittautunut",
       "registration_url": "https://poricup.fi/fi-fi/ilmoittaudu/106/",
       "official_url": "https://poricup.fi/",
       "status": "registration_open",
-      "confidence": "medium",
-      "notes": "Ilmoittautuminen 2027 avattiin 5.10.2026; Black Friday -tarjous mainittu. Sitovat ilmoittautumiset 31.5. mennessä. Kysymykset: poricup@fcjazz.com. Tarkka pelipäivä riippuu sarjasta. Kolmannen osapuolen lähde mainitsee FC Jazzin järjestäneen turnausta vuodesta 2004 (ei vahvistettu virallisesta lähteestä). Sivut haettu hakukoneen kautta; poricup.fi ei ollut suoraan ladattavissa.",
+      "confidence": "high",
+      "notes": "Sitovat ilmoittautumiset 31.5. mennessä; perutusta osallistumisesta ei palauteta maksua 31.5. jälkeen. Järjestetty vuodesta 2004. KORJAUS: myös tyttöjen sarjat (aiemmin mainittu vain pojat).",
       "sources": [
         {
           "url": "https://poricup.fi/",
@@ -152,6 +284,13 @@
           "supports": [
             "rules",
             "registration_deadline"
+          ]
+        },
+        {
+          "url": "https://poricup.fi/fi-fi/article/uutiset/koulumajoitus-ja-ruokailu/3/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "packages"
           ]
         }
       ]

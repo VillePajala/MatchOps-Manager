@@ -1,0 +1,60 @@
+{
+  "id": "eckero-linjen-cup",
+  "name": "Eckerö Linjen Cup",
+  "organizer": {
+    "name": "IFK Mariehamn",
+    "website": "https://fotboll.ifkmariehamn.com/"
+  },
+  "city": "Maarianhamina (Mariehamn)",
+  "region": "Ahvenanmaa",
+  "venues": [],
+  "surface": "unknown",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-04-10",
+      "end_date": "2027-04-11",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": null,
+          "format": "7v7"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": null,
+          "format": "7v7"
+        }
+      ],
+      "categories_text": "Girls U17/Boys U17 (born 2017), 7-a-side (lähteen merkintä)",
+      "fee_text": "250 euroa",
+      "fee_min_eur": 250,
+      "fee_max_eur": 250,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://fotboll.ifkmariehamn.com/turnaukset",
+      "status": "announced",
+      "confidence": "medium",
+      "notes": "Tiedot matkatoimisto Gothian artikkelista (ikämerkintä \"U17\" tarkoittaa ruotsalaiseen tapaan syntymävuotta 2017). Syksyllä 2027 myös toinen Eckerö Linjen Cup. Ilmoittautuminen IFK:n yhteistyökumppanin kautta.",
+      "sources": [
+        {
+          "url": "https://www.gothiasportstravel.com/the-aland-tournaments-2027/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "categories",
+            "fee"
+          ]
+        }
+      ]
+    }
+  ]
+}

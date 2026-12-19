@@ -1,0 +1,114 @@
+{
+  "id": "eupa-pkv-cup",
+  "name": "PKV Cup",
+  "organizer": {
+    "name": "Euran Pallo (EuPa)",
+    "website": null
+  },
+  "city": "Eura",
+  "region": "Satakunta",
+  "venues": [],
+  "surface": "unknown",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2026-10-01",
+      "end_date": "2027-03-31",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "Haaste",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "Kilpa",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "Harraste",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "Haaste",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "Harraste",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": "Haaste",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": "Harraste",
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": "Yleissarja",
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": "Yleissarja",
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2014,
+          "level": "Yleissarja (2014/15)",
+          "format": null
+        }
+      ],
+      "categories_text": "Sarjat turnaussivulla: P10 (2017) Haaste ja Kilpa, P11 (2016) Harraste, P12 (2015) Haaste ja Harraste, P13 (2014) Haaste ja Harraste, T10 (2017), T11 (2016) ja T13 (2014/15) Yleissarja",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://pkvcup.torneopal.fi/",
+      "status": "registration_closed",
+      "confidence": "medium",
+      "notes": "Talvisarja kaudelle 2026-2027 (Torneopal-sivun otsikko \"PKV Cup 2026\"), pelit käynnissä. Ajankohta tulospalvelun mukaan 1.10.2026-31.3.2027. Hinta ja ilmoittautumistiedot eivät näy.",
+      "sources": [
+        {
+          "url": "https://pkvcup.torneopal.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "categories",
+            "status"
+          ]
+        },
+        {
+          "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates"
+          ]
+        }
+      ]
+    }
+  ]
+}

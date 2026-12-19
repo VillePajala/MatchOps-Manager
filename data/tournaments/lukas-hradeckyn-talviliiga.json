@@ -1,0 +1,88 @@
+{
+  "id": "lukas-hradeckyn-talviliiga",
+  "name": "Lukas Hradeckyn Talviliiga",
+  "organizer": {
+    "name": "FC TPS Juniorit",
+    "website": "https://fc.tps.fi/"
+  },
+  "city": "Turku",
+  "region": "Varsinais-Suomi",
+  "venues": [
+    "Impivaara Areena"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2026-11-07",
+      "end_date": "2027-03-14",
+      "registration_opens": null,
+      "registration_deadline": "2026-10-10",
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": "Haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": "Harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2014,
+          "level": "Yleissarja (T2014-2015)",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "Haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "Haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": "Yleissarja",
+          "format": "8v8"
+        }
+      ],
+      "categories_text": "Sarjat (8v8): P2014 Haaste, P2014 Harraste, T2014-2015 Yleissarja, P2015 Haaste, P2016 Haaste, T2016 Yleissarja. Poikien sarjat sarjatason 2 tai alemmille joukkueille. Lauantaisin, 2-3 ottelua per tapahtuma.",
+      "fee_text": "525 €/joukkue (eräpäivä 1.9.2026)",
+      "fee_min_eur": 525,
+      "fee_max_eur": 525,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": "https://tpstalviliiga2627.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=tpsj_0020",
+      "official_url": "https://fc.tps.fi/turnaus-ja-tapahtuma/lukas-hradeckyn-talviliiga-2026-2027/",
+      "status": "registration_closed",
+      "confidence": "high",
+      "notes": "Talviliiga (sarja) kaudelle 2026-2027 Impivaara Areenalla. Alkusarja 7 peliä, jatkosarja 3 peliä, sijoitusottelut maaliskuussa. Ilmoittautuminen päättyi 10.10.2026. Ei tulospalvelun turnausrekisterissä.",
+      "sources": [
+        {
+          "url": "https://fc.tps.fi/turnaus-ja-tapahtuma/lukas-hradeckyn-talviliiga-2026-2027/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "categories",
+            "fee",
+            "registration_deadline",
+            "registration_url"
+          ]
+        }
+      ]
+    }
+  ]
+}

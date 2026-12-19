@@ -11,7 +11,7 @@
     "Impivaaran jalkapallohalli"
   ],
   "surface": "indoor",
-  "recurring": null,
+  "recurring": true,
   "first_held_year": null,
   "notes": null,
   "editions": [
@@ -21,9 +21,28 @@
       "end_date": "2027-03-06",
       "registration_opens": null,
       "registration_deadline": null,
-      "categories": [],
-      "categories_text": "Ikäluokat 2018-2019; kaikissa sarjoissa 8 joukkuetta kahdessa lohkossa",
-      "fee_text": "140 € / joukkue",
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "Kilpa",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "Haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": null,
+          "format": "5v5"
+        }
+      ],
+      "categories_text": "2018-ikäluokka: kilpa- ja haastesarjat; 2019-ikäluokka: yksi yhteinen sarja. 5v5, 1x25 min; 8 joukkuetta/sarja kahdessa lohkossa.",
+      "fee_text": "140 €/joukkue",
       "fee_min_eur": 140,
       "fee_max_eur": 140,
       "packages_text": null,
@@ -31,8 +50,8 @@
       "registration_url": null,
       "official_url": "https://www.fudisturnaus.com/t/tunl-kevatturnaus-2027",
       "status": "announced",
-      "confidence": "medium",
-      "notes": "TuNL:n 2018-joukkueen järjestämä kevätturnaus. Ilmoittautumislinkkiä ei löytynyt.",
+      "confidence": "high",
+      "notes": "TuNL:n 2018 edustusjoukkueen järjestämä, Impivaaran jalkapallohalli (Eskonkatu 1, Turku). Ilmoittautuminen sähköpostilla: Karri Haapanen, karri.haapanen@gmail.com.",
       "sources": [
         {
           "url": "https://www.fudisturnaus.com/t/tunl-kevatturnaus-2027",

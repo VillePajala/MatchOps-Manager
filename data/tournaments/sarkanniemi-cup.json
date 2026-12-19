@@ -21,18 +21,175 @@
       "end_date": "2027-07-04",
       "registration_opens": null,
       "registration_deadline": "2027-05-26",
-      "categories": [],
-      "categories_text": null,
-      "fee_text": "Early bird -alennus 20 % joukkueen osallistumismaksusta, jos lasku maksetaan 31.12.2026 mennessä; perusmaksua ei löytynyt",
-      "fee_min_eur": null,
-      "fee_max_eur": null,
-      "packages_text": "Ruokailupaketti 3 päivää (4 lämmintä ateriaa) 44 €/hlö; hotellitiedot ja hinnat tarkentuvat tammikuussa 2027",
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "Kilpa",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "Haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "Harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "Kilpa",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "Haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "Harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "Kilpa",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "Haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "Harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": "Kilpa",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": "Haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": "Harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": "Enemmän pelanneet",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": "Vähemmän pelanneet",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "Enemmän pelanneet",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "Vähemmän pelanneet",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": "Kilpa (T9-10)",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": "Kilpa",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2014,
+          "level": "Kilpa (T12-13)",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": "Haaste (T9-10)",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": "Haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2014,
+          "level": "Haaste (T12-13)",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": "Harraste (T9-10)",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": "Harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2014,
+          "level": "Harraste (T12-13)",
+          "format": "8v8"
+        }
+      ],
+      "categories_text": "To-la 1.-3.7.2027: P10 kilpa 8v8, haaste ja harraste 5v5; P11 kilpa, haaste ja harraste 8v8; T11 kilpa, haaste ja harraste 8v8. Pe-su 2.-4.7.2027: P12, P13 ja T12-13 kilpa, haaste ja harraste 8v8. Pe-la 2.-3.7.2027: P8 ja P9 enemmän ja vähemmän pelanneet 5v5, T9-10 kilpa, haaste ja harraste 5v5. La 3.7.2027: P7.",
+      "fee_text": "3 pv turnaus ilman koulumajoituspakettia 420 €/joukkue, koulumajoituspaketilla 300 €/joukkue; 2 pv turnaus 310 €/joukkue, koulumajoituspaketilla 220 €/joukkue. Early bird -20 % 31.12.2026 asti (lomakkeella P7 120 €, 5v5 248 €, 8v8 336 €).",
+      "fee_min_eur": 120,
+      "fee_max_eur": 420,
+      "packages_text": "Koulumajoituspaketti 3 pv 160 €/hlö, 2 pv 115 €/hlö (sis. ruokailut ja Tampereen joukkoliikenteen A-B). Lisäyö 40 €/hlö. Ruokailupaketti 3 pv 44 €/hlö; ennakkoon 12 €/ateria. Kuljetuspaketit 15-35 €/hlö. Hotellitiedot tarkentuvat tammikuussa 2027.",
       "team_count_text": null,
-      "registration_url": "https://sarkanniemicup.fi/",
+      "registration_url": "https://sarkanniemicup.fi/taso/ilmoitajoukkue.php?turnaus=tpv_0041",
       "official_url": "https://sarkanniemicup.fi/",
       "status": "registration_open",
-      "confidence": "medium",
-      "notes": "Maksuton peruutus 16.5.2027 asti, otteluohjelmat julkaistaan 3.6.2027. Järjestäjä: turnaussivu ohjaa perumiset TPV:n sähköpostiin; Palloliiton listaus näyttää (ehkä virheellisesti) VJS:n ja päivät 30.6.-3.7. Sarjajako ei selvinnyt. Älä sekoita Särkänniemen Salibandy Cupiin.",
+      "confidence": "high",
+      "notes": "Ohjelmassa Särkänniemi-päivä (P/T 8-11 perjantaina, P/T 12-13 lauantaina). Ilmoittautumisen voi perua 16.5.2027 asti ilman kuluja (satu.latja@tpv.fi). Ilmoittautuminen päättyy 26.5.2027.",
       "sources": [
         {
           "url": "https://sarkanniemicup.fi/",
@@ -49,6 +206,14 @@
           "accessed": "2026-12-19",
           "supports": [
             "listing"
+          ]
+        },
+        {
+          "url": "https://sarkanniemicup.fi/taso/ilmoitajoukkue.php?turnaus=tpv_0041",
+          "accessed": "2026-12-19",
+          "supports": [
+            "registration_url",
+            "fee"
           ]
         }
       ]

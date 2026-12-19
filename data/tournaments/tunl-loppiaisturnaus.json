@@ -7,12 +7,42 @@
   },
   "city": "Turku",
   "region": "Varsinais-Suomi",
-  "venues": [],
-  "surface": "unknown",
+  "venues": [
+    "Impivaaran jalkapallohalli"
+  ],
+  "surface": "indoor",
   "recurring": true,
   "first_held_year": null,
   "notes": null,
   "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-01-06",
+      "end_date": "2026-01-06",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": "P2015",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.fudisturnaus.com/t/50-loppiaisturnaus",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_edition"
+          ]
+        }
+      ]
+    },
     {
       "year": 2027,
       "start_date": null,
@@ -30,13 +60,20 @@
       "official_url": "https://www.turunnappulaliiga.fi/",
       "status": "unknown",
       "confidence": "low",
-      "notes": "Seuran etusivulla mainitaan Loppiaisturnaus 2027 sekä 2025 ja 2026 tulossivut. Päivä (oletettavasti loppiaisen tienoo) ja sarjat eivät selvinneet - ei arvattu.",
+      "notes": "2026 pelattiin 50. Loppiaisturnaus 6.1.2026 Impivaaran jalkapallohallissa (P2015). 19.12.2026 mennessä vuoden 2027 turnausta ei löytynyt fudisturnaus.comista.",
       "sources": [
         {
           "url": "https://www.turunnappulaliiga.fi/",
           "accessed": "2026-12-19",
           "supports": [
             "existence"
+          ]
+        },
+        {
+          "url": "https://www.fudisturnaus.com/t/50-loppiaisturnaus",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_edition"
           ]
         }
       ]

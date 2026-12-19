@@ -1,0 +1,143 @@
+{
+  "id": "fc-haka-kesaturnaus",
+  "name": "FC Haka Kesäturnaus",
+  "organizer": {
+    "name": "FC Haka juniorit",
+    "website": "https://www.fchakajuniorit.fi/"
+  },
+  "city": "Valkeakoski",
+  "region": "Pirkanmaa",
+  "venues": [
+    "Tehtaan kenttä",
+    "Palloiluhalli",
+    "Sahara",
+    "Rouko",
+    "Rauhala",
+    "Apia"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-06-12",
+      "end_date": "2027-06-13",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": "Haaste",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": "Harraste",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "Haaste",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "Harraste",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "Haaste",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "Harraste",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "Haaste",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "Harraste",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "Kilpa",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "Haaste",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "Harraste",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": null,
+          "format": null
+        }
+      ],
+      "categories_text": "P2014-P2019, kilpa-, haaste- ja harrastesarjat (kilpasarjat kutsuturnauksena). P2018 yksipäiväinen (lauantai), P2019 yksipäiväinen (sunnuntai). Peliaika 2x20 min (P2014-P2017), 1x25 min (P2018-P2019).",
+      "fee_text": "Majoittuvat joukkueet 150 €, ei-majoittuvat 300 €; yhden päivän sarjat 125 €",
+      "fee_min_eur": 125,
+      "fee_max_eur": 300,
+      "packages_text": "Turnauspaketti: koulumajoitus Sorrilan koululla + la lounas, päivällinen, iltapala, su aamiainen ja lounas 90 €/henkilö. Ruokailut ilman pakettia 10 €/kpl.",
+      "team_count_text": "8 joukkuetta kaksipäiväisiin sarjoihin, 12 yksipäiväisiin",
+      "registration_url": "https://kesaturnaus.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=fchakaj_0010",
+      "official_url": "https://kesaturnaus.torneopal.fi/",
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "Järjestetään yhdessä FC Hakan kanssa. Tehtaan kenttä, Palloiluhalli ja Sahara (tekonurmet) sekä Roukon, Rauhalan ja Apian nurmikentät; turnauskeskus Sorrilan koulu. Turnauspäällikkö Tero Ylä-Peräinen 040 162 8686, turnaukset@fchakajuniorit.fi.",
+      "sources": [
+        {
+          "url": "https://kesaturnaus.torneopal.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "categories",
+            "fee",
+            "packages"
+          ]
+        },
+        {
+          "url": "https://kesaturnaus.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=fchakaj_0010",
+          "accessed": "2026-12-19",
+          "supports": [
+            "registration_url",
+            "fee"
+          ]
+        },
+        {
+          "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates"
+          ]
+        }
+      ]
+    }
+  ]
+}

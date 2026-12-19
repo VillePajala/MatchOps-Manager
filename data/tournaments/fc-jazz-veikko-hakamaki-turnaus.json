@@ -8,7 +8,7 @@
   "city": "Pori",
   "region": "Satakunta",
   "venues": [
-    "Karhuhalli"
+    "Karhuhalli, Pori"
   ],
   "surface": "indoor",
   "recurring": true,
@@ -90,6 +90,34 @@
       ]
     },
     {
+      "year": 2026,
+      "start_date": "2026-12-12",
+      "end_date": "2026-12-13",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": "U14 (P2013), U15 (P2012), kutsuturnaus",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "status": "finished",
+      "confidence": "medium",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.fudisturnaus.com/t/veikko-hakamaki-turnaus-2026",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_edition"
+          ]
+        }
+      ]
+    },
+    {
       "year": 2027,
       "start_date": null,
       "end_date": null,
@@ -105,8 +133,8 @@
       "registration_url": null,
       "official_url": "https://juniorit.fcjazz.com/uutiset/148415/fc-jazz-talvikauden-kilpatason-kutsuturnaukset",
       "status": "unknown",
-      "confidence": "low",
-      "notes": "Kansallisen kilpatason KUTSUturnaus pojille U13/U14 (2025: P2013 ja P2012). Ei avointa ilmoittautumista. Aiemmin pelattu marraskuun alussa, viime vuosina joulukuussa. 2026-27 talven päiviä ei löytynyt.",
+      "confidence": "medium",
+      "notes": "Kansallisen kilpatason kutsuturnaus Porin Karhuhallissa. 2026 pelattiin 12.-13.12.2026: U14 (P2013) ja U15 (P2012). Seuraava painos todennäköisesti joulukuussa 2027 (ei vahvistettu).",
       "sources": [
         {
           "url": "https://juniorit.fcjazz.com/uutiset/148415/fc-jazz-talvikauden-kilpatason-kutsuturnaukset",
@@ -122,6 +150,13 @@
           "accessed": "2026-12-19",
           "supports": [
             "past_dates"
+          ]
+        },
+        {
+          "url": "https://www.fudisturnaus.com/t/veikko-hakamaki-turnaus-2026",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_edition"
           ]
         }
       ]

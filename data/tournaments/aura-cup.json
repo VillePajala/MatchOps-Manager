@@ -1,6 +1,6 @@
 {
   "id": "aura-cup",
-  "name": "Aura Cup (Kesä Aura Cup)",
+  "name": "Aura Cup",
   "organizer": {
     "name": "FC TPS Juniorit",
     "website": "https://fc.tps.fi/"
@@ -9,7 +9,9 @@
   "region": "Varsinais-Suomi",
   "venues": [
     "Kupittaan nurmi- ja tekonurmikentät",
-    "Veritas Stadion"
+    "Veritas Stadion",
+    "Urheilupuiston yläkenttä",
+    "Parkin kenttä (varakenttä)"
   ],
   "surface": "outdoor",
   "recurring": true,
@@ -21,32 +23,164 @@
       "start_date": "2027-07-02",
       "end_date": "2027-07-04",
       "registration_opens": null,
-      "registration_deadline": null,
+      "registration_deadline": "2027-05-16",
       "categories": [
         {
-          "gender": "T",
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "Kutsu",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "Kilpa",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "Haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "Harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "Kutsu",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "Kilpa",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "Haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "Harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "Kutsu",
+          "format": "7v7"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "Kilpa",
+          "format": "7v7"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "Haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
           "birth_year": 2018,
-          "level": null,
-          "format": null
+          "level": "Taso 1",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "Taso 2",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": "Taso 1",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": "Taso 2",
+          "format": "5v5"
         },
         {
           "gender": "P",
           "birth_year": 2020,
-          "level": null,
-          "format": null
+          "level": "Taso 1",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": "Taso 2",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": "Taso 3",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": "Kilpa",
+          "format": "7v7"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": "Haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": "Taso 1",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": "Taso 2",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2019,
+          "level": "Taso 1",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2019,
+          "level": "Taso 2",
+          "format": "5v5"
         }
       ],
-      "categories_text": "Esimerkiksi T2018 ja P2020 sarjat pelataan lauantaina 3.7.2027 (täysi sarjalista turnaussivulla).",
-      "fee_text": "180-380 € / joukkue ikäluokasta riippuen (hakutuloksen tiivistelmä auracup.torneopal.fi:stä)",
+      "categories_text": "Pojat: P2015 Kutsu, Kilpa, Haaste, Harraste (8v8); P2016 Kutsu, Kilpa, Haaste, Harraste (8v8); P2017 Kutsu (7v7), Kilpa (7v7), Haaste (5v5); P2018 Taso 1, Taso 2 (5v5); P2019 Taso 1, Taso 2 (5v5); P2020 Taso 1, Taso 2, Taso 3 (5v5). Tytöt: T2017 Kilpa (7v7), Haaste (5v5); T2018 Taso 1, Taso 2 (5v5); T2019 Taso 1, Taso 2 (5v5). P2015-P2017 kolmipäiväisenä 2.-4.7., P2018 ja T2017 3.-4.7., P2019 ja T2019 su 4.7., T2018 ja P2020 la 3.7.",
+      "fee_text": "P2015, P2016 ja P2017 380 €/joukkue, P2018 ja T2017 280 €/joukkue, P2019, T2018, T2019 ja P2020 180 €/joukkue. Ilmoittautumismaksu erääntyy 2.4.2027. Early Bird -30 € oli voimassa lokakuun loppuun.",
       "fee_min_eur": 180,
       "fee_max_eur": 380,
-      "packages_text": null,
-      "team_count_text": "Edellinen painos ensimmäinen yli 200 joukkueen Aura Cup (TPS uutinen)",
-      "registration_url": "https://auracup.torneopal.fi/",
+      "packages_text": "Majoituspaketit Sokos Hotel Kupittaa, Scandic Julia ja Holiday Club Caribia (tilataan ilmoittautumisen yhteydessä). Lounasruokailu Ravintola Mauno Biocity/Electrocity, tilattava etukäteen.",
+      "team_count_text": "Järjestyksessään 24. Aura Cup",
+      "registration_url": "https://auracup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=tpsj_0021",
       "official_url": "https://fc.tps.fi/turnaus-ja-tapahtuma/aura-cup-2027/",
       "status": "registration_open",
       "confidence": "high",
-      "notes": "Yksi Länsi-Suomen suurimmista junioriturnauksista. Turnauspäällikkö Tuuli Laurikainen (tuuli.laurikainen@fctps.fi, 040 358 0099). Hintahaarukka yhdestä lähteestä, tarkista sarjakohtaiset hinnat.",
+      "notes": "Ilmoittautuminen päättyy 16.5.2027, peruutus kuluitta 31.3.2027 asti. Täynnä 19.12.2026: Pojat 12v Haaste (2015), Pojat 10v Kilpa ja Haaste (2017), Pojat 9v Taso 1 (2018), Pojat 8v Taso 2 (2019) (jonotuslista). Turnauspäällikkö Tuuli Laurikainen, 040 358 0099. Tulospalvelu: 2.-4.7.2027 (sama).",
       "sources": [
         {
           "url": "https://fc.tps.fi/turnaus-ja-tapahtuma/aura-cup-2027/",
@@ -77,6 +211,16 @@
           "accessed": "2026-12-19",
           "supports": [
             "team_count"
+          ]
+        },
+        {
+          "url": "https://auracup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=tpsj_0021",
+          "accessed": "2026-12-19",
+          "supports": [
+            "registration_url",
+            "registration_deadline",
+            "fee",
+            "full_categories"
           ]
         }
       ]
