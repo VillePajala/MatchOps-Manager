@@ -6,7 +6,7 @@ which is why deployment was left for a session on the owner's computer.
 
 ## TL;DR for the next session
 The app works locally (`npm install && npm run dev`) with 197 real tournaments from JSON files.
-Not deployed yet. Your job: **set up Supabase → GitHub secrets → Vercel → scheduled research run**,
+Your job: **Vercel → scheduled research run** (Supabase deferred, see decisions),
 then improve data quality. Steps below.
 
 ## What exists
