@@ -1,4 +1,4 @@
-# CLAUDE.md — Turnauskalenteri (JoJo)
+# CLAUDE.md — MatchOps-Manager (tournament calendar for team managers / JoJo)
 
 A website listing all Finnish football tournaments for joukkueenjohtajat (junior team managers):
 dates, age groups, fees and registration links. Sibling project of matchOps (the coaches' app);

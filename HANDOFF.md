@@ -1,4 +1,4 @@
-# Handoff — status 2026-12-19
+# MatchOps-Manager — handoff, status 2026-12-19
 
 Started in a Claude Code cloud session (no access to the owner's GitHub/Vercel/Supabase MCPs there).
 Continue locally with those tools.
