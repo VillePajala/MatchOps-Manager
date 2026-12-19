@@ -1,0 +1,142 @@
+[
+  {
+    "date": "2026-12-19",
+    "id": "jjk-p12-tammiturnaus",
+    "name": "JJK P12 (2015) Tammiturnaus",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "packages_text",
+        "old": null,
+        "new": "Turnausruokailu mahdollinen, kyselyt ja tilaukset lähempänä turnausta"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "id": "jps-kevat-cup",
+    "name": "JPS Kevät Cup",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "packages_text",
+        "old": "Ruokapaketti 10 €/lapsi, 12 €/aikuinen (Huhtahalli)",
+        "new": "Ruokapaketti: 10 €/lapsi; Ruokapaketti: 12 €/aikuinen"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "id": "keupa-fiilis-tyttoturnaus",
+    "name": "Fiilis Tyttöturnaus",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "packages_text",
+        "old": "Turnausruokailu Bistro Fiiliksessä, Burger Buffet 12 €/hlö (ennakkoilmoittautuminen)",
+        "new": "Turnausruokailu Bistro Fiiliksessä: Burger Buffet 12 €/hlö; Vain ennakkoilmoittautumisella; Laskutuslisä 5 €"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "id": "kups-p12-tammiturnaus",
+    "name": "Tammiturnaus KuPS P12",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "packages_text",
+        "old": null,
+        "new": "Ruokailu hallilla, kysely joukkueille ennen turnausta; Majoitus Kylpylä Hotelli Rauhalahdessa, tarjous kysyttävä hotellilta"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "id": "kups-p2015-huhtiturnaus",
+    "name": "KuPS P2015 Huhtiturnaus",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "packages_text",
+        "old": null,
+        "new": "Majoitus- ja ruokailupaketit Sport & Spa Hotel Vesileppiksestä, varaukset puh. 029 170 0170 tai myynti@vesileppis.fi"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "id": "kups-p2017-vesileppis-kevatturnaus",
+    "name": "KuPS P2017 Vesileppis-kevätturnaus",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "packages_text",
+        "old": "Vesileppiksen täysihoitopaketit, alkaen 63–124 €/hlö/vrk huonekoon ja iän mukaan (voimassa 30.6.2027 asti)",
+        "new": "Täysihoitomajoitus Sport & Spa Hotel Vesileppiksessä, alkaen-hinnat/hlö/vrk: 6 hlöä huoneessa lapset 3–12 v 63 €, juniorit 13–16 v 65 €, aikuiset 70 €; 2 hlöä huoneessa 88 €/90 €/94 €; 1 hlö aikuinen 124 €; Iltapala 9,50 €/hlö"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "id": "mp-kesaturnaus-mikkeli",
+    "name": "MP x Länsi-Savo -turnaus (MP:n kesäturnaus, aiemmin Go On -turnaus)",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "packages_text",
+        "old": "Ennakkoon tilattava lounas 10,50 € (Saimaa Stadiumin Bistro Sisu)",
+        "new": "Lounas ennakkotilauksella 10,50 €"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "id": "pu-62-helmiturnaus",
+    "name": "PU-62 Helmiturnaus T13 & T14",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "packages_text",
+        "old": null,
+        "new": "Ruokailu Bistro Sisussa ennakkovarauksella: 12,50 €/hlö"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "id": "heinacup",
+    "name": "HeinäCup",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "packages_text",
+        "old": "Koulumajoitus (Kuokkalan ja Palokan yhtenäiskoulut) + ruokailut 2 yötä 109 €/hlö, 1 yö 89 €/hlö; pelkkä majoitus aamu- ja iltapaloin 80 €/60 €; ruokailupaketti 29 €/hlö, yksittäinen ateria 10 €. Hotellit: Greenstar, Finlandia Alba, Sokos Paviljonki, Sokos Alexandra. Varaukset 30.4.2027 mennessä.",
+        "new": "Ruokailupaketti: 29 €/hlö (la lounas ja päivällinen, su lounas); Yksittäinen ateria: 10 €/ateria ennakkotilauksella, 12 €/ateria paikan päällä; Ruokatilaukset 30.4.2027 mennessä"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "id": "jypk-winter-girls-elite-cup",
+    "name": "JyPK Winter Girls' Elite Cup (U18 tyttöjen kansainvälinen turnaus)",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "packages_text",
+        "old": "Hostel Laajis tai Hotelli Scandic Laajavuori; järjestäjä hoitaa huonevaraukset",
+        "new": "Hostelli- tai hotellipaketti, turnausjärjestäjä hoitaa huonevaraukset; Paketit täytetään varausjärjestyksessä"
+      }
+    ]
+  }
+]

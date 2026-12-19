@@ -1,0 +1,1528 @@
+[
+ {
+  "series_id": "jippo-helmicup",
+  "name": "Jippo P17 HelmiCup",
+  "organizer": {
+   "name": "Jippo (P2017-joukkue)",
+   "website": "https://jippo.fi/"
+  },
+  "city": "Joensuu",
+  "region": "Pohjois-Karjala",
+  "venues": [
+   "Joensuu Hope Areena, Pataluodonkatu 11"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "edition": {
+   "year": 2027,
+   "level_text": "Kilpa; Haaste; Harraste",
+   "games_text": "Pelimuoto 5v5; Peliaika 1 × 25 min",
+   "results_text": "Jokaisen sarjan kolme parasta joukkuetta saa mitalit; Voittajille pokaalit",
+   "terms_text": "Ilmoittautuminen on sitova; Osallistumismaksua ei palauteta; Viimeinen ilmoittautumispäivä 24.1.2027",
+   "contacts": [
+    {
+     "name": "Antti Rytkönen",
+     "role": "Jippo P17 joukkueenjohtaja",
+     "email": "a.rytkonen@gmail.com",
+     "phone": null
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.gameresultsonline.com/jippo-p17/jippo-p17-helmicup-2027",
+     "accessed": "2026-12-19",
+     "supports": [
+      "contacts",
+      "fee",
+      "games",
+      "terms",
+      "level"
+     ]
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://www.gameresultsonline.com/jippo-p17/jippo-p17-helmicup-2027",
+    "accessed": "2026-12-19",
+    "supports": [
+     "contacts",
+     "fee",
+     "games",
+     "terms",
+     "level"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "series_id": "jippo-kevatturnaus-u12",
+  "name": "Jippo Kevätturnaus U12 (2015)",
+  "organizer": {
+   "name": "Jippo (P15 punainen -joukkue)",
+   "website": "https://jippo.fi/"
+  },
+  "city": "Joensuu",
+  "region": "Pohjois-Karjala",
+  "venues": [
+   "Joensuu Hope Areena, Pataluodonkatu 11"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "edition": {
+   "year": 2027,
+   "level_text": "Kilpa",
+   "games_text": "Pelimuoto 8v8; Peliaika 1 × 25 min; 4 peliä/joukkue",
+   "results_text": "Mitalit kolmelle parhaalle joukkueelle; Voittajajoukkueelle pokaali",
+   "terms_text": "Turnausmaksu laskutetaan ennen turnausta; Osallistumismaksua ei palauteta, jos joukkue peruu myöhemmin kuin 2 viikkoa ennen turnausta; Jos turnaus perutaan, maksu palautetaan kokonaan",
+   "contacts": [
+    {
+     "name": "Jenni Pölönen",
+     "role": "Lisätiedot",
+     "email": "jenni.polonen@gmail.com",
+     "phone": "050 3762928"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.gameresultsonline.com/jippo-juniorit-p15-punainen/jippo-kevatturnaus-u12-2015",
+     "accessed": "2026-12-19",
+     "supports": [
+      "contacts",
+      "fee",
+      "games",
+      "terms",
+      "level"
+     ]
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://www.gameresultsonline.com/jippo-juniorit-p15-punainen/jippo-kevatturnaus-u12-2015",
+    "accessed": "2026-12-19",
+    "supports": [
+     "contacts",
+     "fee",
+     "games",
+     "terms",
+     "level"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "series_id": "jippo-spring-cup-2015",
+  "name": "Jippo Spring Cup (2015) HARRASTE",
+  "organizer": {
+   "name": "Jippo (P15 musta -joukkue)",
+   "website": "https://jippo.fi/"
+  },
+  "city": "Joensuu",
+  "region": "Pohjois-Karjala",
+  "venues": [],
+  "surface": "unknown",
+  "recurring": true,
+  "edition": {
+   "year": 2027,
+   "level_text": "Harraste",
+   "games_text": "Pelimuoto 8v8; Peliaika 1 × 25 min; 4 peliä/joukkue",
+   "results_text": "Mitalit kolmelle parhaalle joukkueelle; Voittajajoukkueelle pokaali",
+   "terms_text": "Turnausmaksu laskutetaan ennen turnausta; Osallistumismaksua ei palauteta, jos joukkue peruu alle 1 kk ennen turnausta; Jos turnaus perutaan, maksu palautetaan kokonaan",
+   "contacts": [
+    {
+     "name": "Noora Varis",
+     "role": "Joukkueenjohtaja",
+     "email": "noorakvaris@gmail.com",
+     "phone": null
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.gameresultsonline.com/jippo-juniorit-p15-musta/jippo-spring-cup-2015-harraste",
+     "accessed": "2026-12-19",
+     "supports": [
+      "contacts",
+      "fee",
+      "games",
+      "terms",
+      "level"
+     ]
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://www.gameresultsonline.com/jippo-juniorit-p15-musta/jippo-spring-cup-2015-harraste",
+    "accessed": "2026-12-19",
+    "supports": [
+     "contacts",
+     "fee",
+     "games",
+     "terms",
+     "level"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "series_id": "jippo-u11-kevatturnaus",
+  "name": "Jippo U11 Kevätturnaus",
+  "organizer": {
+   "name": "Jippo (P2016-joukkue)",
+   "website": "https://jippo.fi/"
+  },
+  "city": "Joensuu",
+  "region": "Pohjois-Karjala",
+  "venues": [
+   "Joensuu Hope Areena, Pataluodonkatu 11"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "edition": {
+   "year": 2027,
+   "level_text": "Kilpa",
+   "games_text": "Pelimuoto 8v8; Peliaika 25 min; 4 ottelua/joukkue (3 alkulohko-ottelua ja sijoitusottelu)",
+   "terms_text": "Osallistumismaksu 160 €/joukkue, laskutetaan ennen turnausta",
+   "contacts": [
+    {
+     "name": "Teemu Hallikainen",
+     "role": "Jippo U11 vastuuvalmentaja",
+     "email": "teemu.hallikainen@jippo.fi",
+     "phone": "040 865 7475"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.gameresultsonline.com/jippo-juniorit-p2016/jippo-u11-kevatturnaus",
+     "accessed": "2026-12-19",
+     "supports": [
+      "contacts",
+      "fee",
+      "games",
+      "terms",
+      "level"
+     ]
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://www.gameresultsonline.com/jippo-juniorit-p2016/jippo-u11-kevatturnaus",
+    "accessed": "2026-12-19",
+    "supports": [
+     "contacts",
+     "fee",
+     "games",
+     "terms",
+     "level"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "series_id": "jippo-u11-tammihaaste",
+  "name": "Jippo U11 Tammihaaste",
+  "organizer": {
+   "name": "Jippo (P16 musta -joukkue)",
+   "website": "https://jippo.fi/"
+  },
+  "city": "Joensuu",
+  "region": "Pohjois-Karjala",
+  "venues": [
+   "Joensuu Hope Areena, Pataluodonkatu 11"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "edition": {
+   "year": 2027,
+   "level_text": "Haaste",
+   "games_text": "Pelimuoto 8v8; Peliaika 25 min; 4 ottelua/joukkue (3 alkulohko-ottelua ja sijoitusottelu)",
+   "terms_text": "Turnausmaksu 160 €/joukkue, laskutetaan ennen turnausta; Osallistumismaksua ei palauteta, jos joukkue peruu myöhemmin kuin 3 viikkoa ennen turnausta",
+   "contacts": [
+    {
+     "name": "Heidi Kekkonen",
+     "role": "Joukkueenjohtaja",
+     "email": "moidi@hotmail.fi",
+     "phone": "0409639255"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.gameresultsonline.com/jippo-juniorit-ry/jippo-u11-tammihaaste",
+     "accessed": "2026-12-19",
+     "supports": [
+      "contacts",
+      "fee",
+      "games",
+      "terms",
+      "level"
+     ]
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://www.gameresultsonline.com/jippo-juniorit-ry/jippo-u11-tammihaaste",
+    "accessed": "2026-12-19",
+    "supports": [
+     "contacts",
+     "fee",
+     "games",
+     "terms",
+     "level"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "series_id": "jjk-p12-tammiturnaus",
+  "name": "JJK P12 (2015) Tammiturnaus",
+  "organizer": {
+   "name": "JJK (P2015-joukkue)",
+   "website": "https://juniorit.jjk.fi/"
+  },
+  "city": "Jyväskylä",
+  "region": "Keski-Suomi",
+  "venues": [
+   "Huhtahalli, Kangasvuorentie 18, Jyväskylä"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "edition": {
+   "year": 2027,
+   "level_text": "Kilpa; Haaste",
+   "packages_text": "Turnausruokailu mahdollinen, kyselyt ja tilaukset lähempänä turnausta",
+   "contacts": [
+    {
+     "name": "Jani Etula",
+     "role": "Yhteys",
+     "email": "jjk15jojo@gmail.com",
+     "phone": null
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.gameresultsonline.com/jjk/jjk-tammiturnaus",
+     "accessed": "2026-12-19",
+     "supports": [
+      "contacts",
+      "level"
+     ]
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://www.gameresultsonline.com/jjk/jjk-tammiturnaus",
+    "accessed": "2026-12-19",
+    "supports": [
+     "contacts",
+     "level"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "series_id": "jps-kevat-cup",
+  "name": "JPS Kevät Cup",
+  "organizer": {
+   "name": "JPS Juniorit (Jyväskylän Seudun Palloseura)",
+   "website": "https://www.gameresultsonline.com/jps-juniorit"
+  },
+  "city": "Jyväskylä",
+  "region": "Keski-Suomi",
+  "venues": [
+   "Huhtahalli, Kangasvuorentie 18, Jyväskylä"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "edition": {
+   "year": 2027,
+   "level_text": "Haaste (P2017, 5v5, max 10 joukkuetta); Kilpa (P2017, 8v8, max 8 joukkuetta)",
+   "games_text": "Haaste: 5 ottelua/joukkue, 1 × 25 min; Kilpa: 4 ottelun takuu, mitalipeleihin 5 ottelua, 1 × 25 min",
+   "results_text": "Molemmissa sarjoissa kaksi alkulohkoa ja sijoitusottelut; Voittajille pokaali, sijoille 2–3 mitalit",
+   "terms_text": "Joukkueen peruessa 30.4. jälkeen turnausmaksua ei palauteta; 10 % alennus per joukkue, jos samasta seurasta osallistuu useampi kuin yksi",
+   "packages_text": "Ruokapaketti: 10 €/lapsi; Ruokapaketti: 12 €/aikuinen",
+   "contacts": [
+    {
+     "name": "Osmo Hiltunen",
+     "role": "Joukkueenjohtaja, JPS Jalkapallo 2017",
+     "email": "osmohilt@gmail.com",
+     "phone": "0503260799"
+    },
+    {
+     "name": "Fabio Yari",
+     "role": "Valmennuspäällikkö, JPS",
+     "email": "jahadyari@gmail.com",
+     "phone": "0451626330"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.gameresultsonline.com/jps-juniorit/jps-kevat-cup-2027-2017-syntyneet",
+     "accessed": "2026-12-19",
+     "supports": [
+      "contacts",
+      "fee",
+      "games",
+      "terms",
+      "level",
+      "packages"
+     ]
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://www.gameresultsonline.com/jps-juniorit/jps-kevat-cup-2027-2017-syntyneet",
+    "accessed": "2026-12-19",
+    "supports": [
+     "contacts",
+     "fee",
+     "games",
+     "terms",
+     "level",
+     "packages"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "series_id": "keupa-fiilis-tyttoturnaus",
+  "name": "Fiilis Tyttöturnaus",
+  "organizer": {
+   "name": "Keuruun Pallo (KeuPa)",
+   "website": "https://www.gameresultsonline.com/keuruun-pallo"
+  },
+  "city": "Keuruu",
+  "region": "Keski-Suomi",
+  "venues": [
+   "Tervan tekonurmi"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "edition": {
+   "year": 2027,
+   "level_text": "Haaste",
+   "games_text": "17.4. T12 8v8; 18.4. T13 8v8; 18.4. T10 5v5; Peliaika 1 × 25 min; Sarjoissa 2 lohkoa ja sijoitusottelut",
+   "results_text": "Noudatetaan SPL:n Kaikki Pelaa -sääntöjä",
+   "terms_text": "Maksuton peruutus 28.2.2027 mennessä; Sen jälkeen turnausmaksua ei palauteta",
+   "packages_text": "Turnausruokailu Bistro Fiiliksessä: Burger Buffet 12 €/hlö; Vain ennakkoilmoittautumisella; Laskutuslisä 5 €",
+   "contacts": [
+    {
+     "name": null,
+     "role": "Yhteydenotot",
+     "email": "tuija.alapiha@keuruunpallo.fi",
+     "phone": null
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.gameresultsonline.com/keuruun-pallo/fiilis-tyttoturnaus-2027",
+     "accessed": "2026-12-19",
+     "supports": [
+      "contacts",
+      "fee",
+      "games",
+      "terms",
+      "level",
+      "packages"
+     ]
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://www.gameresultsonline.com/keuruun-pallo/fiilis-tyttoturnaus-2027",
+    "accessed": "2026-12-19",
+    "supports": [
+     "contacts",
+     "fee",
+     "games",
+     "terms",
+     "level",
+     "packages"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "series_id": "kups-p12-tammiturnaus",
+  "name": "Tammiturnaus KuPS P12",
+  "organizer": {
+   "name": "KuPS (P2015-joukkue)",
+   "website": "https://www.juniorikups.fi/"
+  },
+  "city": "Kuopio",
+  "region": "Pohjois-Savo",
+  "venues": [
+   "Kuopio-halli"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "edition": {
+   "year": 2027,
+   "level_text": "Kilpa; Haaste",
+   "games_text": "Pelimuoto 8v8; Vähintään 4 peliä/joukkue; Peliaika 1 × 40 min; Alkulohkot ja sijoitusottelut",
+   "results_text": "Kolme parasta palkitaan mitalein; Voittajat pokaalilla",
+   "packages_text": "Ruokailu hallilla, kysely joukkueille ennen turnausta; Majoitus Kylpylä Hotelli Rauhalahdessa, tarjous kysyttävä hotellilta",
+   "contacts": [
+    {
+     "name": null,
+     "role": "Yhteys",
+     "email": "tommo.toroi@gmail.com",
+     "phone": "040 7536354"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.gameresultsonline.com/kuopion-palloseura-p2015/tammiturnaus-kups-p12",
+     "accessed": "2026-12-19",
+     "supports": [
+      "contacts",
+      "fee",
+      "games",
+      "level",
+      "packages"
+     ]
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://www.gameresultsonline.com/kuopion-palloseura-p2015/tammiturnaus-kups-p12",
+    "accessed": "2026-12-19",
+    "supports": [
+     "contacts",
+     "fee",
+     "games",
+     "level",
+     "packages"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "series_id": "kups-p2015-huhtiturnaus",
+  "name": "KuPS P2015 Huhtiturnaus",
+  "organizer": {
+   "name": "KuPS (P2015-joukkue)",
+   "website": "https://www.juniorikups.fi/"
+  },
+  "city": "Leppävirta",
+  "region": "Pohjois-Savo",
+  "venues": [],
+  "surface": "unknown",
+  "recurring": true,
+  "edition": {
+   "year": 2027,
+   "level_text": "Kilpa; Haaste",
+   "games_text": "Pelimuoto 8v8; Vähintään 5–6 peliä/joukkue; Peliaika 1 × 30 min; Alkulohkot, jatkopelit ja sijoitusottelut",
+   "results_text": "Kolme parasta palkitaan mitalein; Voittajat pokaalilla",
+   "packages_text": "Majoitus- ja ruokailupaketit Sport & Spa Hotel Vesileppiksestä, varaukset puh. 029 170 0170 tai myynti@vesileppis.fi",
+   "contacts": [
+    {
+     "name": null,
+     "role": "Yhteys",
+     "email": "ogfuel@hotmail.com",
+     "phone": "0404869276"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.gameresultsonline.com/kuopion-palloseura-p2015/huhtiturnaus",
+     "accessed": "2026-12-19",
+     "supports": [
+      "contacts",
+      "fee",
+      "games",
+      "level",
+      "packages"
+     ]
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://www.gameresultsonline.com/kuopion-palloseura-p2015/huhtiturnaus",
+    "accessed": "2026-12-19",
+    "supports": [
+     "contacts",
+     "fee",
+     "games",
+     "level",
+     "packages"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "series_id": "kups-p2016-talviturnaus",
+  "name": "KuPS P2016 Talviturnaus",
+  "organizer": {
+   "name": "KuPS (P2016-joukkue, KuPS Duunarit)",
+   "website": "https://www.juniorikups.fi/"
+  },
+  "city": "Kuopio",
+  "region": "Pohjois-Savo",
+  "venues": [
+   "Kuopio-halli"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "edition": {
+   "year": 2027,
+   "level_text": "Kilpa (20 joukkuetta); Haaste (12 joukkuetta)",
+   "games_text": "Pelimuoto 7v7; Peliaika 1 × 25 min; 7 peliä/joukkue",
+   "results_text": "Voittajille pokaalit; Kolme parasta palkitaan mitalein",
+   "contacts": [
+    {
+     "name": null,
+     "role": "Yhteys",
+     "email": "juniorikups2016@gmail.com",
+     "phone": null
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://gameresultsonline.com/kups-duunarit/kups-p2016-talviturnaus",
+     "accessed": "2026-12-19",
+     "supports": [
+      "contacts",
+      "games",
+      "level",
+      "fee"
+     ]
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://gameresultsonline.com/kups-duunarit/kups-p2016-talviturnaus",
+    "accessed": "2026-12-19",
+    "supports": [
+     "contacts",
+     "games",
+     "level",
+     "fee"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "series_id": "kups-p2016-vesileppis-turnaus",
+  "name": "KuPS P2016 Vesileppis-turnaus",
+  "organizer": {
+   "name": "KuPS (P2016-joukkue, KuPS Duunarit) ja Sport & Spa Hotel Vesileppis",
+   "website": "https://www.juniorikups.fi/"
+  },
+  "city": "Leppävirta",
+  "region": "Pohjois-Savo",
+  "venues": [
+   "Vesileppis, Vokkolantie 1, Leppävirta"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "edition": {
+   "year": 2027,
+   "level_text": "Kilpa (12 joukkuetta); Haaste (12 joukkuetta)",
+   "games_text": "Pelimuoto 8v8; Peliaika 2 × 15 min; Vähintään 6 ottelua/joukkue; Pelialustana tekonurmi ja luonnonnurmi",
+   "results_text": "Voittajille pokaalit; Kolme parasta palkitaan mitalein",
+   "terms_text": "Turnausmaksu laskutetaan ennen turnausta; Ilmoittautumisen voi perua kuluitta 28.2.2027 asti",
+   "sources": [
+    {
+     "url": "https://www.gameresultsonline.com/kups-duunarit/kups-p2016-vesileppis-2027-turnaus",
+     "accessed": "2026-12-19",
+     "supports": [
+      "games",
+      "level",
+      "terms",
+      "fee"
+     ]
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://www.gameresultsonline.com/kups-duunarit/kups-p2016-vesileppis-2027-turnaus",
+    "accessed": "2026-12-19",
+    "supports": [
+     "games",
+     "level",
+     "terms",
+     "fee"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "series_id": "kups-p2017-talviturnaus",
+  "name": "KuPS P2017 Talviturnaus",
+  "organizer": {
+   "name": "KuPS (P2017-joukkue)",
+   "website": "https://www.juniorikups.fi/"
+  },
+  "city": "Kuopio",
+  "region": "Pohjois-Savo",
+  "venues": [
+   "Kuopio-halli"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "edition": {
+   "year": 2027,
+   "level_text": "Kilpa 2017 (7v7); Haaste 2017 (5v5); Harraste 2017 (5v5)",
+   "games_text": "Peliaika 25 min kaikissa sarjoissa; Sarjat täynnä: vähintään 4 peliä/joukkue",
+   "sources": [
+    {
+     "url": "https://www.gameresultsonline.com/juniorikups/kups-p2017-talviturnaus",
+     "accessed": "2026-12-19",
+     "supports": [
+      "games",
+      "level"
+     ]
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://www.gameresultsonline.com/juniorikups/kups-p2017-talviturnaus",
+    "accessed": "2026-12-19",
+    "supports": [
+     "games",
+     "level"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "series_id": "kups-p2017-vesileppis-kevatturnaus",
+  "name": "KuPS P2017 Vesileppis-kevätturnaus",
+  "organizer": {
+   "name": "KuPS (P2017-joukkue) ja Sport & Spa Hotel Vesileppis",
+   "website": "https://www.juniorikups.fi/"
+  },
+  "city": "Leppävirta",
+  "region": "Pohjois-Savo",
+  "venues": [
+   "Vesileppis, Vokkolantie 1, Leppävirta"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "edition": {
+   "year": 2027,
+   "level_text": "Kilpa 2017; Haaste 2017",
+   "games_text": "Pelimuoto 7v7; Otteluiden kesto tarkennetaan kevään aikana",
+   "results_text": "Kolme parasta joukkuetta palkitaan mitaleilla (max 14 kpl/joukkue); Voittajille pokaali",
+   "packages_text": "Täysihoitomajoitus Sport & Spa Hotel Vesileppiksessä, alkaen-hinnat/hlö/vrk: 6 hlöä huoneessa lapset 3–12 v 63 €, juniorit 13–16 v 65 €, aikuiset 70 €; 2 hlöä huoneessa 88 €/90 €/94 €; 1 hlö aikuinen 124 €; Iltapala 9,50 €/hlö",
+   "sources": [
+    {
+     "url": "https://www.gameresultsonline.com/juniorikups/kups-p10-2017-vesileppis-kevatturnaus",
+     "accessed": "2026-12-19",
+     "supports": [
+      "games",
+      "level",
+      "packages",
+      "results"
+     ]
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://www.gameresultsonline.com/juniorikups/kups-p10-2017-vesileppis-kevatturnaus",
+    "accessed": "2026-12-19",
+    "supports": [
+     "games",
+     "level",
+     "packages",
+     "results"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "series_id": "mipk-halliturnaus-2014-2015",
+  "name": "MiPK Halliturnaus 2015–2014 syntyneet",
+  "organizer": {
+   "name": "Mikkelin Pallo-Kissat (MiPK)",
+   "website": "https://mikkelinpallokissat.fi/"
+  },
+  "city": "Mikkeli",
+  "region": "Etelä-Savo",
+  "venues": [
+   "Mikkelin jalkapallohalli, Raviradantie 24, Mikkeli"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "edition": {
+   "year": 2027,
+   "level_text": "Haaste (2015 ja 2014)",
+   "games_text": "Pelimuoto 8v8; Peliaika 1 × 25 min; 4 ottelua/joukkue; Alkulohkot ja sijoituspeli; 2015: klo 9–13; 2014: klo 13–17",
+   "results_text": "Voittajille pokaali; Kolmelle parhaalle mitalit (15 kpl/joukkue)",
+   "terms_text": "Turnausmaksu 180 €/joukkue; Osallistumismaksua ei palauteta, jos joukkue peruu myöhemmin kuin 1 kk ennen turnausta; Jos turnaus perutaan, maksu palautetaan kokonaan",
+   "contacts": [
+    {
+     "name": "Taru Mikkonen",
+     "role": "Turnausvastaava",
+     "email": "taru_78@hotmail.com",
+     "phone": "0505940369"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.gameresultsonline.com/mikkelin-pallo-kissat/mipk-halliturnaus-2015-2015-syntyneet",
+     "accessed": "2026-12-19",
+     "supports": [
+      "contacts",
+      "fee",
+      "games",
+      "terms",
+      "level"
+     ]
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://www.gameresultsonline.com/mikkelin-pallo-kissat/mipk-halliturnaus-2015-2015-syntyneet",
+    "accessed": "2026-12-19",
+    "supports": [
+     "contacts",
+     "fee",
+     "games",
+     "terms",
+     "level"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "series_id": "mipk-halliturnaus-2016",
+  "name": "MiPK Halliturnaus 2016-syntyneet (8v8)",
+  "organizer": {
+   "name": "Mikkelin Pallo-Kissat (MiPK)",
+   "website": "https://mikkelinpallokissat.fi/"
+  },
+  "city": "Mikkeli",
+  "region": "Etelä-Savo",
+  "venues": [
+   "Mikkelin jalkapallohalli, Raviradantie 24, Mikkeli"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "edition": {
+   "year": 2027,
+   "level_text": "Haaste",
+   "games_text": "Pelimuoto 8v8; Peliaika 1 × 25 min; 5 peliä/joukkue (4 alkulohko-ottelua ja sijoitusottelu)",
+   "results_text": "Voittajille pokaali; Kolmelle parhaalle mitalit (15 kpl/joukkue)",
+   "terms_text": "Osallistumismaksua ei palauteta, jos joukkue peruu alle 1 kk ennen turnausta; Jos turnaus perutaan, maksu palautetaan kokonaan",
+   "contacts": [
+    {
+     "name": "Annika Laine",
+     "role": "MiPK 2016 syntyneiden joukkueenjohtaja",
+     "email": "annika.m.laine@gmail.com",
+     "phone": null
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.gameresultsonline.com/mikkelin-pallo-kissat/mipk-halliturnaus-2016-synt-8v8",
+     "accessed": "2026-12-19",
+     "supports": [
+      "contacts",
+      "games",
+      "terms",
+      "level"
+     ]
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://www.gameresultsonline.com/mikkelin-pallo-kissat/mipk-halliturnaus-2016-synt-8v8",
+    "accessed": "2026-12-19",
+    "supports": [
+     "contacts",
+     "games",
+     "terms",
+     "level"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "series_id": "mipk-halliturnaus-2017",
+  "name": "MiPK Halliturnaus 2017-syntyneet",
+  "organizer": {
+   "name": "Mikkelin Pallo-Kissat (MiPK)",
+   "website": "https://mikkelinpallokissat.fi/"
+  },
+  "city": "Mikkeli",
+  "region": "Etelä-Savo",
+  "venues": [
+   "Mikkelin jalkapallohalli, Raviradantie 24, Mikkeli"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "edition": {
+   "year": 2027,
+   "level_text": "Kilpa (8 joukkuetta); Haaste (8 joukkuetta)",
+   "games_text": "Pelimuoto 5v5; Peliaika 1 × 25 min; 4 ottelua/joukkue; Alkulohkot ja sijoituspeli",
+   "results_text": "Voittajille pokaali; Kolmelle parhaalle mitalit (15 kpl/joukkue)",
+   "terms_text": "Osallistumismaksua ei palauteta, jos joukkue peruu myöhemmin kuin 1 kk ennen turnausta; Jos turnaus perutaan, maksu palautetaan kokonaan",
+   "contacts": [
+    {
+     "name": "Jarmo Akkanen",
+     "role": "Lisätietoja",
+     "email": "jarmo.akkanen@mipk.fi",
+     "phone": "050 4312102"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.gameresultsonline.com/mikkelin-pallo-kissat/mipk-halliturnaus-2017-syntyneet",
+     "accessed": "2026-12-19",
+     "supports": [
+      "contacts",
+      "fee",
+      "games",
+      "terms",
+      "level"
+     ]
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://www.gameresultsonline.com/mikkelin-pallo-kissat/mipk-halliturnaus-2017-syntyneet",
+    "accessed": "2026-12-19",
+    "supports": [
+     "contacts",
+     "fee",
+     "games",
+     "terms",
+     "level"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "series_id": "mipk-halliturnaus-2018-2019",
+  "name": "MiPK Halliturnaus 2018 & 2019 -syntyneet",
+  "organizer": {
+   "name": "Mikkelin Pallo-Kissat (MiPK)",
+   "website": "https://mikkelinpallokissat.fi/"
+  },
+  "city": "Mikkeli",
+  "region": "Etelä-Savo",
+  "venues": [
+   "Mikkelin jalkapallohalli, Raviradantie 24, Mikkeli"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "edition": {
+   "year": 2027,
+   "level_text": "Haaste (2018 ja 2019, yhdessä tasossa)",
+   "games_text": "2019: 5v5; 4 ottelua/joukkue; 1 × 25 min; 2018: pelit klo 13–17",
+   "results_text": "2019: ei sarjataulukoita; Kaikille pelaajille mitalit (10 kpl/joukkue)",
+   "terms_text": "2019: osallistumismaksu 120 €/joukkue; 2018: turnausmaksu laskutetaan ennen turnausta; Osallistumismaksua ei palauteta, jos joukkue peruu myöhemmin kuin 2 viikkoa ennen turnausta; Jos turnaus perutaan, maksu palautetaan kokonaan",
+   "contacts": [
+    {
+     "name": "Tuomo Pöyry",
+     "role": "Lisätietoja",
+     "email": "tuomo.poyry@mipk.fi",
+     "phone": "044 3180455"
+    },
+    {
+     "name": "Jarmo Akkanen",
+     "role": "Lisätietoja",
+     "email": "jarmo.akkanen@mipk.fi",
+     "phone": "0504312102"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.gameresultsonline.com/mikkelin-pallo-kissat/mipk-halliturnaus-2018-2019-syntyneet",
+     "accessed": "2026-12-19",
+     "supports": [
+      "contacts",
+      "fee",
+      "games",
+      "terms",
+      "level"
+     ]
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://www.gameresultsonline.com/mikkelin-pallo-kissat/mipk-halliturnaus-2018-2019-syntyneet",
+    "accessed": "2026-12-19",
+    "supports": [
+     "contacts",
+     "fee",
+     "games",
+     "terms",
+     "level"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "series_id": "mp-kesaturnaus-mikkeli",
+  "name": "MP x Länsi-Savo -turnaus (MP:n kesäturnaus, aiemmin Go On -turnaus)",
+  "organizer": {
+   "name": "Mikkelin Palloilijat (MP)",
+   "website": "https://mikkelinpalloilijat.fi/"
+  },
+  "city": "Mikkeli",
+  "region": "Etelä-Savo",
+  "venues": [
+   "Mikkelin Raviradan luonnonnurmikentät"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "edition": {
+   "year": 2027,
+   "games_text": "P7: 3 ottelua, 1 × 25 min; P8–P10: 4 ottelua, 1 × 25 min; P11–P13: 4 ottelua, 1 × 30 min; Sarjoissa 4 joukkueen alkulohkot ja sijoituspeli",
+   "results_text": "5v5 (P7–P10): kaikille osallistumismitali (10 kpl/joukkue); 8v8 (P11–P13): kolme parasta mitalit (15 kpl/joukkue), voittajalle pokaali",
+   "terms_text": "Turnausmaksusta lähetetään lasku yhteyshenkilölle; Maksua ei palauteta, jos joukkue peruu myöhemmin kuin 4 viikkoa ennen turnausta",
+   "packages_text": "Lounas ennakkotilauksella 10,50 €",
+   "sources": [
+    {
+     "url": "https://www.gameresultsonline.com/mikkelin-palloilijat/lansi-savo-turnaus-mikkelissa",
+     "accessed": "2026-12-19",
+     "supports": [
+      "fee",
+      "games",
+      "terms",
+      "packages",
+      "level"
+     ]
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://www.gameresultsonline.com/mikkelin-palloilijat/lansi-savo-turnaus-mikkelissa",
+    "accessed": "2026-12-19",
+    "supports": [
+     "fee",
+     "games",
+     "terms",
+     "packages",
+     "level"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "series_id": "olavinlinna-cup",
+  "name": "Olavinlinna Cup",
+  "organizer": {
+   "name": "Juniori-STPS (P2014-joukkue)",
+   "website": "https://www.gameresultsonline.com/stps-2014"
+  },
+  "city": "Savonlinna",
+  "region": "Etelä-Savo",
+  "venues": [
+   "Kyrönniemen urheilukenttä"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "edition": {
+   "year": 2027,
+   "level_text": "Elite/Kilpa (10 joukkuetta, kutsuturnaus); Haaste/Harraste (10 joukkuetta)",
+   "games_text": "Pelimuoto 8v8; Peliaika 1 × 25 min; 4–5 ottelua/joukkue; Puolen kentän paitsio",
+   "results_text": "Hyvät palkinnot menestyville joukkueille; Jokaisesta joukkueesta palkitaan yksi pelaaja",
+   "sources": [
+    {
+     "url": "https://www.gameresultsonline.com/stps-2014/olavinlinna-cup-2027-p2014",
+     "accessed": "2026-12-19",
+     "supports": [
+      "fee",
+      "games",
+      "level"
+     ]
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://www.gameresultsonline.com/stps-2014/olavinlinna-cup-2027-p2014",
+    "accessed": "2026-12-19",
+    "supports": [
+     "fee",
+     "games",
+     "level"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "series_id": "pu-62-helmiturnaus",
+  "name": "PU-62 Helmiturnaus T13 & T14",
+  "organizer": {
+   "name": "PU-62",
+   "website": "https://www.gameresultsonline.com/pu-62"
+  },
+  "city": "Mikkeli",
+  "region": "Etelä-Savo",
+  "venues": [
+   "Mikkelin jalkapallohalli, Raviradantie 24, Mikkeli"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "edition": {
+   "year": 2027,
+   "level_text": "Kilpa (6 joukkuetta); Haaste (6 joukkuetta)",
+   "games_text": "Pelimuoto 8v8; Peliaika 1 × 25 min; 5 peliä/joukkue; Yksinkertainen sarja; Normaali paitsiosääntö",
+   "results_text": "Sarjan voittajalle pokaali; Kolmelle parhaalle mitalit",
+   "terms_text": "Ilmoittautuminen 10.1.2027 mennessä; Ilmoittautuminen on sitova, turnausmaksuja ei palauteta",
+   "packages_text": "Ruokailu Bistro Sisussa ennakkovarauksella: 12,50 €/hlö",
+   "sources": [
+    {
+     "url": "https://www.gameresultsonline.com/pu-62/helmiturnaus-t14-kilpa-haaste",
+     "accessed": "2026-12-19",
+     "supports": [
+      "fee",
+      "games",
+      "level",
+      "terms",
+      "packages"
+     ]
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://www.gameresultsonline.com/pu-62/helmiturnaus-t14-kilpa-haaste",
+    "accessed": "2026-12-19",
+    "supports": [
+     "fee",
+     "games",
+     "level",
+     "terms",
+     "packages"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "series_id": "pu-62-t12-elvera-cup",
+  "name": "T12 Elvera Cup",
+  "organizer": {
+   "name": "PU-62",
+   "website": "https://www.gameresultsonline.com/pu-62"
+  },
+  "city": "Mikkeli",
+  "region": "Etelä-Savo",
+  "venues": [
+   "Mikkelin jalkapallohalli, Raviradantie 24, Mikkeli"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "edition": {
+   "year": 2027,
+   "level_text": "Haaste",
+   "games_text": "Pelimuoto 8v8; Peliaika 2 × 15 min; 5 peliä/joukkue; Alkulohkot ja yhdet sijoitusottelut",
+   "results_text": "Kolme parasta palkitaan mitalein (16 kpl/joukkue)",
+   "terms_text": "Ilmoittautuminen 15.1.2027 mennessä; Osallistumismaksua ei palauteta, jos joukkue peruu myöhemmin kuin 1 kk ennen turnausta; Jos turnaus perutaan, maksu palautetaan kokonaan",
+   "contacts": [
+    {
+     "name": "Matti Väisänen",
+     "role": "Joukkueenjohtaja",
+     "email": "pu62t2015@gmail.com",
+     "phone": "050 369 1250"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.gameresultsonline.com/pu-62-t11/t12-elvera-cup",
+     "accessed": "2026-12-19",
+     "supports": [
+      "contacts",
+      "fee",
+      "games",
+      "terms",
+      "level"
+     ]
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://www.gameresultsonline.com/pu-62-t11/t12-elvera-cup",
+    "accessed": "2026-12-19",
+    "supports": [
+     "contacts",
+     "fee",
+     "games",
+     "terms",
+     "level"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "series_id": "stps-tammi-elite-cup",
+  "name": "Tammi Elite Cup (P2014)",
+  "organizer": {
+   "name": "Juniori-STPS (P2014-joukkue)",
+   "website": "https://www.gameresultsonline.com/stps-2014"
+  },
+  "city": "Savonlinna",
+  "region": "Etelä-Savo",
+  "venues": [
+   "Tanhuvaaran jalkapallohalli"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "edition": {
+   "year": 2027,
+   "level_text": "Elite/Kilpa (8 joukkuetta, kutsuturnaus); Haaste/Harraste (10 joukkuetta)",
+   "games_text": "Pelimuoto 8v8; Peliaika 1 × 25 min; 4–5 ottelua/joukkue; Puolen kentän paitsio",
+   "results_text": "Hyvät palkinnot menestyville joukkueille; Joka joukkueesta palkitaan pelaaja",
+   "terms_text": "Viimeinen ilmoittautumis- ja perumispäivä 16.12.2026",
+   "sources": [
+    {
+     "url": "https://www.gameresultsonline.com/stps-2014/tammi-elite-cup",
+     "accessed": "2026-12-19",
+     "supports": [
+      "fee",
+      "games",
+      "level",
+      "terms"
+     ]
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://www.gameresultsonline.com/stps-2014/tammi-elite-cup",
+    "accessed": "2026-12-19",
+    "supports": [
+     "fee",
+     "games",
+     "level",
+     "terms"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "series_id": "tanhuvaara-cup-p2013",
+  "name": "2013 Tanhuvaara Cup",
+  "organizer": {
+   "name": "Juniori-STPS (P2014-joukkue)",
+   "website": "https://www.gameresultsonline.com/stps-2014"
+  },
+  "city": "Savonlinna",
+  "region": "Etelä-Savo",
+  "venues": [
+   "Tanhuvaaran jalkapallohalli"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "edition": {
+   "year": 2027,
+   "level_text": "Haaste",
+   "games_text": "Pelimuoto 11v11; Peliaika 1 × 45 min",
+   "terms_text": "Viimeinen ilmoittautumis- ja perumispäivä 19.12.2026",
+   "sources": [
+    {
+     "url": "https://www.gameresultsonline.com/stps-2014/2013-tanhuvaara-cup",
+     "accessed": "2026-12-19",
+     "supports": [
+      "fee",
+      "games",
+      "level",
+      "terms"
+     ]
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://www.gameresultsonline.com/stps-2014/2013-tanhuvaara-cup",
+    "accessed": "2026-12-19",
+    "supports": [
+     "fee",
+     "games",
+     "level",
+     "terms"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "series_id": "heinacup",
+  "name": "HeinäCup",
+  "organizer": {
+   "name": "Palokan Riento",
+   "website": "https://www.heinacup.fi/"
+  },
+  "city": "Jyväskylä",
+  "region": "Keski-Suomi",
+  "venues": [
+   "Jyväskylän, Laukaan ja Muuramen teko- ja nurmikentät (mm. Comets' Park, Huhtasuo, Palokka, Kuokkala, Leppävesi, Tikkakoski, Vihtavuori)"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "edition": {
+   "year": 2027,
+   "level_text": "Elite; Kilpa; Haaste; Harraste (5v5-sarjoissa Taso 1–3)",
+   "games_text": "11v11 ja 8v8: 2 × 20 min, 5–6 peliä/joukkue; Joukkuekohtainen pelimäärä toteutuu sarjan ollessa täynnä",
+   "terms_text": "Ilmoittautuminen päättyy 30.4.2027; Ilmoittautumiset sitovia 31.3.2027 jälkeen; Peruutuksesta 31.3.2027 jälkeen turnausmaksua ei palauteta; Peruutuksesta 14.6.2027 jälkeen sakko 200 €; Jos turnaus peruuntuu, maksu palautetaan kokonaan",
+   "packages_text": "Ruokailupaketti: 29 €/hlö (la lounas ja päivällinen, su lounas); Yksittäinen ateria: 10 €/ateria ennakkotilauksella, 12 €/ateria paikan päällä; Ruokatilaukset 30.4.2027 mennessä",
+   "contacts": [
+    {
+     "name": "Sami Perälä",
+     "role": "Kilpailupäällikkö",
+     "email": "toimisto@heinacup.fi",
+     "phone": "040 587 6338"
+    },
+    {
+     "name": "Markus Manninen",
+     "role": "Markkinointipäällikkö",
+     "email": "toimisto@heinacup.fi",
+     "phone": "044 716 8867"
+    },
+    {
+     "name": "Niko Perkkiö",
+     "role": "Majoituskoordinaattori",
+     "email": "majoitus.ruokailu@heinacup.fi",
+     "phone": "045 122 0647"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.heinacup.fi/hinnat",
+     "accessed": "2026-12-19",
+     "supports": [
+      "contacts",
+      "fee",
+      "games",
+      "terms",
+      "packages",
+      "level"
+     ]
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://www.heinacup.fi/hinnat",
+    "accessed": "2026-12-19",
+    "supports": [
+     "contacts",
+     "fee",
+     "games",
+     "terms",
+     "packages",
+     "level"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "series_id": "jypk-winter-girls-elite-cup",
+  "name": "JyPK Winter Girls' Elite Cup (U18 tyttöjen kansainvälinen turnaus)",
+  "organizer": {
+   "name": "Jyväskylän Pallokerho (JyPK)",
+   "website": "https://winterjkl.com/"
+  },
+  "city": "Jyväskylä",
+  "region": "Keski-Suomi",
+  "venues": [
+   "Huhtahalli, Kangasvuorentie 18, Jyväskylä"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "edition": {
+   "year": 2027,
+   "level_text": "Kansainväliset, liiga- ja ykkösen joukkueet (U18 tytöt)",
+   "games_text": "Kaksi neljän joukkueen lohkoa; Alkusarja 1 × 40 min; Sijoitusottelut 1 × 50 min",
+   "terms_text": "Osallistumismaksu 390 €/joukkue; Maksu laskutetaan 1.11.2026 ja maksettava 7 päivän kuluessa; Maksua ei palauteta, jos joukkue peruu",
+   "packages_text": "Hostelli- tai hotellipaketti, turnausjärjestäjä hoitaa huonevaraukset; Paketit täytetään varausjärjestyksessä",
+   "contacts": [
+    {
+     "name": null,
+     "role": "Turnauksen sähköposti",
+     "email": "winterjklturnaus@gmail.com",
+     "phone": null
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://winterjkl.com/international2027_fi.html",
+     "accessed": "2026-12-19",
+     "supports": [
+      "contacts",
+      "fee",
+      "games",
+      "terms",
+      "packages"
+     ]
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://winterjkl.com/international2027_fi.html",
+    "accessed": "2026-12-19",
+    "supports": [
+     "contacts",
+     "fee",
+     "games",
+     "terms",
+     "packages"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "series_id": "hippo-turnaus",
+  "name": "Hippoturnaus (tyttöjen)",
+  "organizer": {
+   "name": "Jyväskylän Pallokerho (JyPK)",
+   "website": "https://jypk.fi/"
+  },
+  "city": "Jyväskylä",
+  "region": "Keski-Suomi",
+  "venues": [
+   "Huhtasuo, Jyväskylä"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "edition": {
+   "year": 2027,
+   "terms_text": "Laskutus myöhemmin; Peruutustapauksissa ilmoittautumismaksua ei palauteta; Jos laskua ei makseta eräpäivään mennessä, joukkue siirretään jonopaikalle; Ilmoittautuminen päättyy 17.5.2027",
+   "sources": [
+    {
+     "url": "https://hippoturnaus.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=jypk_0012",
+     "accessed": "2026-12-19",
+     "supports": [
+      "fee",
+      "terms"
+     ]
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://hippoturnaus.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=jypk_0012",
+    "accessed": "2026-12-19",
+    "supports": [
+     "fee",
+     "terms"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "series_id": "fc-vaajakoski-3v3-minisoccer",
+  "name": "3v3 Minisoccer",
+  "organizer": {
+   "name": "FC Vaajakoski",
+   "website": "https://fcvaajakoski.fi/"
+  },
+  "city": "Jyväskylä",
+  "region": "Keski-Suomi",
+  "venues": [
+   "Huhtahalli"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "edition": {
+   "year": 2027,
+   "terms_text": "Osallistumismaksu 65 €/joukkue; Sitovat ilmoittautumiset 15.11.2026 mennessä; Peruutuksista veloitetaan osallistumismaksu kokonaan",
+   "contacts": [
+    {
+     "name": null,
+     "role": "Lisätietoja",
+     "email": "turnaus@fcvaajakoski.com",
+     "phone": null
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://minisoccer.torneopal.fi/",
+     "accessed": "2026-12-19",
+     "supports": [
+      "contacts",
+      "fee"
+     ]
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://minisoccer.torneopal.fi/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "contacts",
+     "fee"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": null
+ }
+]

@@ -273,10 +273,34 @@
       "fee_text": "3 päivän turnaus (8v8/11v11) 295 €; 2 päivän turnaus (8v8/11v11) 265 €; 2 päivän turnaus (5v5) 235 €; 1 päivän turnaus (5v5/3v3) 155 € / joukkue",
       "fee_min_eur": 155,
       "fee_max_eur": 295,
-      "packages_text": "Koulumajoitus (Kuokkalan ja Palokan yhtenäiskoulut) + ruokailut 2 yötä 109 €/hlö, 1 yö 89 €/hlö; pelkkä majoitus aamu- ja iltapaloin 80 €/60 €; ruokailupaketti 29 €/hlö, yksittäinen ateria 10 €. Hotellit: Greenstar, Finlandia Alba, Sokos Paviljonki, Sokos Alexandra. Varaukset 30.4.2027 mennessä.",
+      "packages_text": "Ruokailupaketti: 29 €/hlö (la lounas ja päivällinen, su lounas); Yksittäinen ateria: 10 €/ateria ennakkotilauksella, 12 €/ateria paikan päällä; Ruokatilaukset 30.4.2027 mennessä",
+      "level_text": "Elite; Kilpa; Haaste; Harraste (5v5-sarjoissa Taso 1–3)",
+      "games_text": "11v11 ja 8v8: 2 × 20 min, 5–6 peliä/joukkue; Joukkuekohtainen pelimäärä toteutuu sarjan ollessa täynnä",
+      "results_text": null,
+      "terms_text": "Ilmoittautuminen päättyy 30.4.2027; Ilmoittautumiset sitovia 31.3.2027 jälkeen; Peruutuksesta 31.3.2027 jälkeen turnausmaksua ei palauteta; Peruutuksesta 14.6.2027 jälkeen sakko 200 €; Jos turnaus peruuntuu, maksu palautetaan kokonaan",
       "team_count_text": "lähes 350 joukkuetta vuonna 2026",
       "registration_url": "https://www.gameresultsonline.com/palokan-riento/heinacup-2027/join",
       "official_url": "https://www.heinacup.fi/",
+      "contacts": [
+        {
+          "name": "Sami Perälä",
+          "role": "Kilpailupäällikkö",
+          "email": "toimisto@heinacup.fi",
+          "phone": "040 587 6338"
+        },
+        {
+          "name": "Markus Manninen",
+          "role": "Markkinointipäällikkö",
+          "email": "toimisto@heinacup.fi",
+          "phone": "044 716 8867"
+        },
+        {
+          "name": "Niko Perkkiö",
+          "role": "Majoituskoordinaattori",
+          "email": "majoitus.ruokailu@heinacup.fi",
+          "phone": "045 122 0647"
+        }
+      ],
       "status": "registration_open",
       "confidence": "high",
       "notes": "Järjestäjä Palokan Riento. Ilmoittautuminen päättyy 30.4.2027; ilmoittautumiset sitovia 31.3.2027 jälkeen; peruutus 14.6.2027 jälkeen = luovutussakko 200 €. Majoitus-/ruokailutiedot vahvistettava 24.5.2027 mennessä. Ei löytynyt Palloliiton turnausrekisterin 19.12.2026 otteesta.",

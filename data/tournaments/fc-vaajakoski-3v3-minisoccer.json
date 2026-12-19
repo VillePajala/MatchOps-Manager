@@ -27,9 +27,14 @@
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
       "team_count_text": "Osallistumismaksu 65 € / joukkue",
       "registration_url": null,
       "official_url": null,
+      "contacts": [],
       "status": "finished",
       "confidence": "low",
       "notes": null,
@@ -72,11 +77,23 @@
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": "Osallistumismaksu 65 €/joukkue; Sitovat ilmoittautumiset 15.11.2026 mennessä; Peruutuksista veloitetaan osallistumismaksu kokonaan",
       "team_count_text": null,
       "registration_url": null,
       "official_url": "https://minisoccer.torneopal.fi/",
+      "contacts": [
+        {
+          "name": null,
+          "role": "Lisätietoja",
+          "email": "turnaus@fcvaajakoski.com",
+          "phone": null
+        }
+      ],
       "status": "unknown",
-      "confidence": "low",
+      "confidence": "high",
       "notes": "Rento 3v3-turnaus Huhtahallissa, pelaajat voivat muodostaa joukkueita yli seurarajojen; vähintään 4 ottelua. 2026: la 28.11.2026, sarjat Pojat 8v–13v (2019–2014) ja Tytöt 8–9v, 10–11v, 12–13v; 65 €/joukkue. 2027 päivää ei vielä tiedossa.",
       "sources": [
         {

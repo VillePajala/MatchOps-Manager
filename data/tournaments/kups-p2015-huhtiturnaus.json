@@ -37,10 +37,22 @@
       "fee_text": "280 € / joukkue; 250 € / joukkue, kun samasta seurasta kaksi joukkuetta",
       "fee_min_eur": 250,
       "fee_max_eur": 280,
-      "packages_text": null,
+      "packages_text": "Majoitus- ja ruokailupaketit Sport & Spa Hotel Vesileppiksestä, varaukset puh. 029 170 0170 tai myynti@vesileppis.fi",
+      "level_text": "Kilpa; Haaste",
+      "games_text": "Pelimuoto 8v8; Vähintään 5–6 peliä/joukkue; Peliaika 1 × 30 min; Alkulohkot, jatkopelit ja sijoitusottelut",
+      "results_text": "Kolme parasta palkitaan mitalein; Voittajat pokaalilla",
+      "terms_text": null,
       "team_count_text": null,
       "registration_url": "https://www.gameresultsonline.com/kuopion-palloseura-p2015/huhtiturnaus/join",
       "official_url": "https://www.gameresultsonline.com/kuopion-palloseura-p2015/huhtiturnaus",
+      "contacts": [
+        {
+          "name": null,
+          "role": "Yhteys",
+          "email": "ogfuel@hotmail.com",
+          "phone": "0404869276"
+        }
+      ],
       "status": "registration_open",
       "confidence": "high",
       "notes": "Pelipaikka Leppävirta (tarkka kenttä ei selvinnyt).",

@@ -40,9 +40,27 @@
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
+      "level_text": "Haaste (2018 ja 2019, yhdessä tasossa)",
+      "games_text": "2019: 5v5; 4 ottelua/joukkue; 1 × 25 min; 2018: pelit klo 13–17",
+      "results_text": "2019: ei sarjataulukoita; Kaikille pelaajille mitalit (10 kpl/joukkue)",
+      "terms_text": "2019: osallistumismaksu 120 €/joukkue; 2018: turnausmaksu laskutetaan ennen turnausta; Osallistumismaksua ei palauteta, jos joukkue peruu myöhemmin kuin 2 viikkoa ennen turnausta; Jos turnaus perutaan, maksu palautetaan kokonaan",
       "team_count_text": null,
       "registration_url": "https://www.gameresultsonline.com/mikkelin-pallo-kissat/mipk-halliturnaus-2018-2019-syntyneet/join",
       "official_url": "https://www.gameresultsonline.com/mikkelin-pallo-kissat/mipk-halliturnaus-2018-2019-syntyneet",
+      "contacts": [
+        {
+          "name": "Tuomo Pöyry",
+          "role": "Lisätietoja",
+          "email": "tuomo.poyry@mipk.fi",
+          "phone": "044 3180455"
+        },
+        {
+          "name": "Jarmo Akkanen",
+          "role": "Lisätietoja",
+          "email": "jarmo.akkanen@mipk.fi",
+          "phone": "0504312102"
+        }
+      ],
       "status": "registration_open",
       "confidence": "high",
       "notes": "Sunnuntai 21.2.2027. Turnausmaksua ei mainittu sivulla. Yhteys Tuomo Pöyry ja Jarmo Akkanen (@mipk.fi).",

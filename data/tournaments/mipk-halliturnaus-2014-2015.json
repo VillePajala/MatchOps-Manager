@@ -40,9 +40,21 @@
       "fee_min_eur": 180,
       "fee_max_eur": 180,
       "packages_text": null,
+      "level_text": "Haaste (2015 ja 2014)",
+      "games_text": "Pelimuoto 8v8; Peliaika 1 × 25 min; 4 ottelua/joukkue; Alkulohkot ja sijoituspeli; 2015: klo 9–13; 2014: klo 13–17",
+      "results_text": "Voittajille pokaali; Kolmelle parhaalle mitalit (15 kpl/joukkue)",
+      "terms_text": "Turnausmaksu 180 €/joukkue; Osallistumismaksua ei palauteta, jos joukkue peruu myöhemmin kuin 1 kk ennen turnausta; Jos turnaus perutaan, maksu palautetaan kokonaan",
       "team_count_text": "16 joukkuetta",
       "registration_url": "https://www.gameresultsonline.com/mikkelin-pallo-kissat/mipk-halliturnaus-2015-2015-syntyneet/join",
       "official_url": "https://www.gameresultsonline.com/mikkelin-pallo-kissat/mipk-halliturnaus-2015-2015-syntyneet",
+      "contacts": [
+        {
+          "name": "Taru Mikkonen",
+          "role": "Turnausvastaava",
+          "email": "taru_78@hotmail.com",
+          "phone": "0505940369"
+        }
+      ],
       "status": "registration_open",
       "confidence": "high",
       "notes": "Lähtökohtaisesti 1 joukkue / seura / sarja. Turnausvastaava Taru Mikkonen.",

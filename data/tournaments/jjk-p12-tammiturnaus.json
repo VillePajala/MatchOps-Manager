@@ -39,12 +39,24 @@
       "fee_text": "Turnaushinta 250 €/joukkue",
       "fee_min_eur": 250,
       "fee_max_eur": 250,
-      "packages_text": null,
+      "packages_text": "Turnausruokailu mahdollinen, kyselyt ja tilaukset lähempänä turnausta",
+      "level_text": "Kilpa; Haaste",
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
       "team_count_text": null,
       "registration_url": null,
       "official_url": "https://www.gameresultsonline.com/jjk/jjk-tammiturnaus",
+      "contacts": [
+        {
+          "name": "Jani Etula",
+          "role": "Yhteys",
+          "email": "jjk15jojo@gmail.com",
+          "phone": null
+        }
+      ],
       "status": "unknown",
-      "confidence": "medium",
+      "confidence": "high",
       "notes": "La 9.1.2027 Huhtahallissa. Ilmoittautumispainiketta ei näkynyt sivulla 19.12.2026 (mahdollisesti suljettu).",
       "sources": [
         {
