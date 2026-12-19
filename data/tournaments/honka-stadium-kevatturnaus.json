@@ -1,0 +1,66 @@
+{
+  "id": "honka-stadium-kevatturnaus",
+  "name": "Stadium Kevätturnaus",
+  "organizer": {
+    "name": "FC Honka ry",
+    "website": "https://fchonka.fi/"
+  },
+  "city": "Espoo",
+  "region": "Uusimaa",
+  "venues": [
+    "Tapion kenttä",
+    "Perkkaan tekonurmi",
+    "Keski-Espoon tekonurmi"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-04-10",
+      "end_date": "2027-04-11",
+      "registration_opens": null,
+      "registration_deadline": "2027-02-28",
+      "categories": [],
+      "categories_text": "U6–U10; tytöille omat sarjat; U8–U10 kaksipäiväisiä, U6–U7 yksipäiväisiä",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": "Painopiste pelaajakehityksessä, ei tuloksessa; Kaikille mitalit ja joukkueille tsemppipalkinto",
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": "https://honkakevatturnaus2027.torneopal.fi/",
+      "official_url": "https://fchonka.fi/palvelut/tapahtumat/kevatturnaus/",
+      "contacts": [
+        {
+          "name": null,
+          "role": "Lisätietoa",
+          "email": "jalkapallotuotteet@fchonka.fi",
+          "phone": null
+        }
+      ],
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://fchonka.fi/palvelut/tapahtumat/kevatturnaus/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "categories",
+            "deadline",
+            "registration_url",
+            "venues",
+            "contacts"
+          ]
+        }
+      ]
+    }
+  ]
+}

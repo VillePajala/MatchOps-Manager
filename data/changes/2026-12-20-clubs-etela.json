@@ -6,5 +6,149 @@
     "kind": "new",
     "year": 2026,
     "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "helsinki-kick-off-cup",
+    "name": "Helsinki Kick Off Cup",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "ppj-vaiski-cup",
+    "name": "PPJ VäiskiCup",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "ppj-jatka2020-cup",
+    "name": "Jätkä2020 Cup",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "ppj-kielo-cup",
+    "name": "PPJ Kielo Cup",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "ppj-clash-royale-cup",
+    "name": "PPJ Clash Royale Cup",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "jatkasaari-summer-cup",
+    "name": "Jätkäsaari Summer Cup",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "ppj-syyscup",
+    "name": "PPJ Syyscup",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "kjp-vappupallo-cup",
+    "name": "Vappupallo Cup",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "kjp-joulupallo-cup",
+    "name": "Joulupallo Cup",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "kjp-tykkimaki-turnaus",
+    "name": "Tykkimäkiturnaus",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "pkku-talviliiga",
+    "name": "Keski-Uudenmaan Talviliiga",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "pkku-loppiaisturnaus",
+    "name": "PKKU Loppiaisturnaus",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "honka-stadium-kevatturnaus",
+    "name": "Stadium Kevätturnaus",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "honka-pelitallit",
+    "name": "Talvikauden 3v3 Pelitällit",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "fc-kirkkonummi-soraliike-lindberg-cup",
+    "name": "Soraliike Lindberg Cup",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "iitti-cup",
+    "name": "Iitti Cup",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "hjk-syysturnaus",
+    "name": "HJK Syysturnaus",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "kapyla-united-syysturnaus",
+    "name": "Helsingin Syysturnaus",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
   }
 ]

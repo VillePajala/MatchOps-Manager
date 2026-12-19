@@ -1,0 +1,92 @@
+{
+  "id": "hjk-syysturnaus",
+  "name": "HJK Syysturnaus",
+  "organizer": {
+    "name": "HJK ry (HJK Juniorit)",
+    "website": "https://www.hjk-j.fi/"
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [
+    "Töölön kentät",
+    "Bolt Areena"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-09-19",
+      "end_date": "2026-09-20",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.hjk-j.fi/palvelut/turnaukset-ja-sarjat/hjk-syysturnaus/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "existence",
+            "past_edition",
+            "fee",
+            "categories"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.hjk-j.fi/palvelut/turnaukset-ja-sarjat/hjk-syysturnaus/",
+      "contacts": [],
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "2026: 2017–2021 syntyneet, 4v4 ja 5v5, 25 min/peli; pojilla kilpa, haaste ja harraste, tytöillä kilpa ja harraste; 140 €/peliryhmä.",
+      "sources": [
+        {
+          "url": "https://www.hjk-j.fi/palvelut/turnaukset-ja-sarjat/hjk-syysturnaus/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "existence",
+            "past_edition",
+            "fee",
+            "categories"
+          ]
+        }
+      ]
+    }
+  ]
+}

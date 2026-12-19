@@ -1,41 +1,1237 @@
-[{
- "series_id":"espoon-talvisarja",
- "name":"Espoon Talvisarja",
- "organizer":{"name":"Espoon Palloseura (EPS)","website":"https://www.espoonpalloseura.fi/"},
- "city":"Espoo","region":"Uusimaa",
- "venues":["Myntinsyrjän halli","Espoonlahden urheilupuisto"],
- "surface":"mixed","recurring":true,"first_held_year":null,
- "edition":{
-  "year":2026,"start_date":"2026-10-24","end_date":"2027-04-18",
-  "registration_opens":null,"registration_deadline":null,
-  "categories":[
-   {"gender":"P","birth_year":2016,"level":"haaste / harraste","format":"8v8"},
-   {"gender":"P","birth_year":2017,"level":"kilpa","format":"7v7"},
-   {"gender":"T","birth_year":2017,"level":"kilpa","format":"7v7"},
-   {"gender":"P","birth_year":2018,"level":null,"format":"5v5"},
-   {"gender":"T","birth_year":2018,"level":null,"format":"5v5"},
-   {"gender":"P","birth_year":2019,"level":null,"format":"5v5"},
-   {"gender":"T","birth_year":2019,"level":null,"format":"5v5"},
-   {"gender":"P","birth_year":2020,"level":null,"format":"4v4"},
-   {"gender":"T","birth_year":2020,"level":null,"format":"4v4"},
-   {"gender":"S","birth_year":2021,"level":null,"format":"4v4"}
+[
+ {
+  "series_id": "espoon-talvisarja",
+  "name": "Espoon Talvisarja",
+  "organizer": {
+   "name": "Espoon Palloseura (EPS)",
+   "website": "https://www.espoonpalloseura.fi/"
+  },
+  "city": "Espoo",
+  "region": "Uusimaa",
+  "venues": [
+   "Myntinsyrjän halli",
+   "Espoonlahden urheilupuisto"
   ],
-  "categories_text":"Espoonlahti: P2016 (8v8, haaste ja harraste), P2017 ja T2017 (7v7, kilpa); Myntinsyrjän halli: U10 5v5 (P taso 2–3, T taso 2), U9 ja U8 5v5, U7 ja U6 4v4",
-  "fee_text":"355–445 € / joukkue sarjasta riippuen (8v8 395 €; 7v7 365 €; U10 5v5 445 €; U9, U8, U7 ja U6 355 €)",
-  "fee_min_eur":355,"fee_max_eur":445,
-  "packages_text":null,"level_text":null,"games_text":null,"results_text":null,
-  "terms_text":"Ilmoittautumisen voi perua kuluitta 31.7.2026 asti; sen jälkeen palautetaan 50 %; 30.9.2026 jälkeen perutusta veloitetaan koko maksu",
-  "team_count_text":null,
-  "registration_url":"https://espoontalvisarja.torneopal.fi/",
-  "official_url":"https://espoontalvisarja.torneopal.fi/",
-  "contacts":[{"name":null,"role":"Turnauksen sähköposti","email":"tapahtumat@espoonpalloseura.fi","phone":null}],
-  "status":"registration_closed"
+  "surface": "mixed",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2026,
+   "start_date": "2026-10-24",
+   "end_date": "2027-04-18",
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "haaste / harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "kilpa",
+     "format": "7v7"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2017,
+     "level": "kilpa",
+     "format": "7v7"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": null,
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2018,
+     "level": null,
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": null,
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2019,
+     "level": null,
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2020,
+     "level": null,
+     "format": "4v4"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2020,
+     "level": null,
+     "format": "4v4"
+    },
+    {
+     "gender": "S",
+     "birth_year": 2021,
+     "level": null,
+     "format": "4v4"
+    }
+   ],
+   "categories_text": "Espoonlahti: P2016 (8v8, haaste ja harraste), P2017 ja T2017 (7v7, kilpa); Myntinsyrjän halli: U10 5v5 (P taso 2–3, T taso 2), U9 ja U8 5v5, U7 ja U6 4v4",
+   "fee_text": "355–445 € / joukkue sarjasta riippuen (8v8 395 €; 7v7 365 €; U10 5v5 445 €; U9, U8, U7 ja U6 355 €)",
+   "fee_min_eur": 355,
+   "fee_max_eur": 445,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": null,
+   "results_text": null,
+   "terms_text": "Ilmoittautumisen voi perua kuluitta 31.7.2026 asti; sen jälkeen palautetaan 50 %; 30.9.2026 jälkeen perutusta veloitetaan koko maksu",
+   "team_count_text": null,
+   "registration_url": "https://espoontalvisarja.torneopal.fi/",
+   "official_url": "https://espoontalvisarja.torneopal.fi/",
+   "contacts": [
+    {
+     "name": null,
+     "role": "Turnauksen sähköposti",
+     "email": "tapahtumat@espoonpalloseura.fi",
+     "phone": null
+    }
+   ],
+   "status": "registration_closed"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://espoontalvisarja.torneopal.fi/",
+    "accessed": "2026-12-20",
+    "supports": [
+     "dates",
+     "fee",
+     "categories",
+     "venues",
+     "terms",
+     "contacts",
+     "registration_url"
+    ]
+   },
+   {
+    "url": "https://www.espoonpalloseura.fi/tapahtumat/turnaukset/",
+    "accessed": "2026-12-20",
+    "supports": [
+     "existence"
+    ]
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Talvisarja pelataan pelipäivinä lokakuusta huhtikuuhun; Espoonlahden pelipäivät 31.10., 21.11., 5.12.2026, 16.1.2027 ja finaalit 13.3.2027"
  },
- "past_editions_seen":[],
- "sources":[
-  {"url":"https://espoontalvisarja.torneopal.fi/","accessed":"2026-12-20","supports":["dates","fee","categories","venues","terms","contacts","registration_url"]},
-  {"url":"https://www.espoonpalloseura.fi/tapahtumat/turnaukset/","accessed":"2026-12-20","supports":["existence"]}
- ],
- "confidence":"medium",
- "notes":"Talvisarja pelataan pelipäivinä lokakuusta huhtikuuhun; Espoonlahden pelipäivät 31.10., 21.11., 5.12.2026, 16.1.2027 ja finaalit 13.3.2027"
-}]
+ {
+  "series_id": "helsinki-kick-off-cup",
+  "name": "Helsinki Kick Off Cup",
+  "organizer": {
+   "name": "Pallo-Pojat Juniorit (PPJ)",
+   "website": "https://ppj.fi/"
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [
+   "Intersport Areena"
+  ],
+  "surface": "unknown",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-04-17",
+   "end_date": "2027-04-18",
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [],
+   "categories_text": "2017-syntyneet; Elite, Kilpa, Haaste ja Harraste",
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "level_text": "Elite; Kilpa; Haaste; Harraste",
+   "games_text": null,
+   "results_text": null,
+   "terms_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": "https://helsinkickoff.torneopal.fi",
+   "contacts": [],
+   "status": "announced"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://ppj.fi/toiminta/ppjturnaukset/",
+    "accessed": "2026-12-20",
+    "supports": [
+     "dates",
+     "categories",
+     "venues",
+     "official_url"
+    ]
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Järjestäjä PPJ Jätkäsaari 2017."
+ },
+ {
+  "series_id": "ppj-vaiski-cup",
+  "name": "PPJ VäiskiCup",
+  "organizer": {
+   "name": "Pallo-Pojat Juniorit (PPJ)",
+   "website": "https://ppj.fi/"
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [
+   "Väinämöisen kenttä"
+  ],
+  "surface": "unknown",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-04-17",
+   "end_date": "2027-04-18",
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [],
+   "categories_text": "2018-syntyneet; Elite, Kilpa, Haaste ja Harraste",
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "level_text": "Elite; Kilpa; Haaste; Harraste",
+   "games_text": null,
+   "results_text": null,
+   "terms_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": "https://vaiskicup.torneopal.fi",
+   "contacts": [],
+   "status": "announced"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://ppj.fi/toiminta/ppjturnaukset/",
+    "accessed": "2026-12-20",
+    "supports": [
+     "dates",
+     "categories",
+     "venues",
+     "official_url"
+    ]
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Järjestäjä United 2013."
+ },
+ {
+  "series_id": "ppj-jatka2020-cup",
+  "name": "Jätkä2020 Cup",
+  "organizer": {
+   "name": "Pallo-Pojat Juniorit (PPJ)",
+   "website": "https://ppj.fi/"
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [],
+  "surface": "unknown",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-04-25",
+   "end_date": "2027-04-25",
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [
+    {
+     "gender": "P",
+     "birth_year": 2020,
+     "level": "kilpa",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2020,
+     "level": "haaste",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2020,
+     "level": "harraste",
+     "format": null
+    }
+   ],
+   "categories_text": "2020-syntyneet pojat; Kilpa, Haaste ja Harraste",
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "level_text": "Kilpa; Haaste; Harraste",
+   "games_text": null,
+   "results_text": null,
+   "terms_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": "https://jatka2020cup.torneopal.fi/",
+   "contacts": [],
+   "status": "announced"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://ppj.fi/toiminta/ppjturnaukset/",
+    "accessed": "2026-12-20",
+    "supports": [
+     "dates",
+     "categories",
+     "venues",
+     "official_url"
+    ]
+   }
+  ],
+  "confidence": "medium",
+  "notes": null
+ },
+ {
+  "series_id": "ppj-kielo-cup",
+  "name": "PPJ Kielo Cup",
+  "organizer": {
+   "name": "Pallo-Pojat Juniorit (PPJ)",
+   "website": "https://ppj.fi/"
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [
+   "Jätkäsaari"
+  ],
+  "surface": "unknown",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-05-22",
+   "end_date": "2027-05-22",
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [
+    {
+     "gender": "T",
+     "birth_year": 2016,
+     "level": "kilpa",
+     "format": null
+    },
+    {
+     "gender": "T",
+     "birth_year": 2016,
+     "level": "haaste",
+     "format": null
+    },
+    {
+     "gender": "T",
+     "birth_year": 2016,
+     "level": "harraste",
+     "format": null
+    }
+   ],
+   "categories_text": "2016-syntyneet tytöt; Kilpa, Haaste ja Harraste",
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "level_text": "Kilpa; Haaste; Harraste",
+   "games_text": null,
+   "results_text": null,
+   "terms_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": "https://ppjkielocup2027.torneopal.fi",
+   "contacts": [],
+   "status": "announced"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://ppj.fi/toiminta/ppjturnaukset/",
+    "accessed": "2026-12-20",
+    "supports": [
+     "dates",
+     "categories",
+     "venues",
+     "official_url"
+    ]
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Järjestäjä PPJ Tytöt 2016."
+ },
+ {
+  "series_id": "ppj-clash-royale-cup",
+  "name": "PPJ Clash Royale Cup",
+  "organizer": {
+   "name": "Pallo-Pojat Juniorit (PPJ)",
+   "website": "https://ppj.fi/"
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [
+   "Lauttasaaren urheilupuisto (Pyrkkä)"
+  ],
+  "surface": "unknown",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-06-12",
+   "end_date": "2027-06-12",
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [],
+   "categories_text": "2018-ikäluokka; Elite, Kilpa, Haaste ja Harraste",
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "level_text": "Elite; Kilpa; Haaste; Harraste",
+   "games_text": null,
+   "results_text": null,
+   "terms_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": "https://ppjlaru2018.torneopal.fi",
+   "contacts": [],
+   "status": "announced"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://ppj.fi/toiminta/ppjturnaukset/",
+    "accessed": "2026-12-20",
+    "supports": [
+     "dates",
+     "categories",
+     "venues",
+     "official_url"
+    ]
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Järjestäjä Lauttasaari 2018."
+ },
+ {
+  "series_id": "jatkasaari-summer-cup",
+  "name": "Jätkäsaari Summer Cup",
+  "organizer": {
+   "name": "Pallo-Pojat Juniorit (PPJ)",
+   "website": "https://ppj.fi/"
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [],
+  "surface": "unknown",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-08-22",
+   "end_date": "2027-08-22",
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [],
+   "categories_text": null,
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": null,
+   "results_text": null,
+   "terms_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": "https://ppjsummercup.torneopal.fi",
+   "contacts": [],
+   "status": "announced"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://ppj.fi/toiminta/ppjturnaukset/",
+    "accessed": "2026-12-20",
+    "supports": [
+     "dates",
+     "categories",
+     "venues",
+     "official_url"
+    ]
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Järjestäjä Jätkäsaari 2019."
+ },
+ {
+  "series_id": "ppj-syyscup",
+  "name": "PPJ Syyscup",
+  "organizer": {
+   "name": "Pallo-Pojat Juniorit (PPJ)",
+   "website": "https://ppj.fi/"
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [
+   "Intersport Areena"
+  ],
+  "surface": "unknown",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-10-16",
+   "end_date": "2027-10-17",
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [],
+   "categories_text": "2015-syntyneet; Kilpa, Haaste ja Harraste",
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "level_text": "Kilpa; Haaste; Harraste",
+   "games_text": null,
+   "results_text": null,
+   "terms_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": "https://syyscup2027.torneopal.fi",
+   "contacts": [],
+   "status": "announced"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://ppj.fi/toiminta/ppjturnaukset/",
+    "accessed": "2026-12-20",
+    "supports": [
+     "dates",
+     "categories",
+     "venues",
+     "official_url"
+    ]
+   }
+  ],
+  "confidence": "low",
+  "notes": "Järjestäjä Jätkäsaari 2015."
+ },
+ {
+  "series_id": "kjp-vappupallo-cup",
+  "name": "Vappupallo Cup",
+  "organizer": {
+   "name": "Kouvolan Jalkapallo (KJP)",
+   "website": "https://www.kouvolanjalkapallo.fi/"
+  },
+  "city": "Kouvola",
+  "region": "Kymenlaakso",
+  "venues": [],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-05-02",
+   "end_date": "2027-05-02",
+   "registration_opens": null,
+   "registration_deadline": "2027-04-04",
+   "categories": [
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "kilpa",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "haaste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "harraste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "kilpa",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "haaste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "harraste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "ep/vp",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2020,
+     "level": "yleinen",
+     "format": "5v5"
+    }
+   ],
+   "categories_text": "Pojat: 2017 ja 2018 kilpa, haaste ja harraste; 2019 ep/vp; 2020 yleinen sarja; Tytöt: 2017–2019",
+   "fee_text": "149 €/joukkue",
+   "fee_min_eur": 149,
+   "fee_max_eur": 149,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": "4 ottelua/joukkue; 5v5",
+   "results_text": null,
+   "terms_text": null,
+   "team_count_text": null,
+   "registration_url": "https://vappupallocup.torneopal.fi/",
+   "official_url": "https://www.kouvolanjalkapallo.fi/vappupallocup",
+   "contacts": [],
+   "status": "registration_open"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://www.kouvolanjalkapallo.fi/vappupallocup",
+    "accessed": "2026-12-20",
+    "supports": [
+     "dates",
+     "fee",
+     "categories",
+     "deadline",
+     "registration_url"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "series_id": "kjp-joulupallo-cup",
+  "name": "Joulupallo Cup",
+  "organizer": {
+   "name": "Kouvolan Jalkapallo (KJP)",
+   "website": "https://www.kouvolanjalkapallo.fi/"
+  },
+  "city": "Kouvola",
+  "region": "Kymenlaakso",
+  "venues": [],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": null,
+   "end_date": null,
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [],
+   "categories_text": null,
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": null,
+   "results_text": null,
+   "terms_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": "https://www.kouvolanjalkapallo.fi/joulupallocup",
+   "contacts": [],
+   "status": "unknown"
+  },
+  "past_editions_seen": [
+   {
+    "year": 2026,
+    "start_date": "2026-11-28",
+    "end_date": "2026-11-29",
+    "team_count_text": null
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.kouvolanjalkapallo.fi/joulupallocup",
+    "accessed": "2026-12-20",
+    "supports": [
+     "existence",
+     "past_edition"
+    ]
+   }
+  ],
+  "confidence": "low",
+  "notes": "5v5-turnaus 2017–2019 syntyneille tytöille ja pojille Sami Hyypiä Areenalla Kuusankoskella (2026)."
+ },
+ {
+  "series_id": "kjp-tykkimaki-turnaus",
+  "name": "Tykkimäkiturnaus",
+  "organizer": {
+   "name": "Kouvolan Jalkapallo (KJP)",
+   "website": "https://www.kouvolanjalkapallo.fi/"
+  },
+  "city": "Kouvola",
+  "region": "Kymenlaakso",
+  "venues": [],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": null,
+   "end_date": null,
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [],
+   "categories_text": null,
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": null,
+   "results_text": null,
+   "terms_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": "https://www.kouvolanjalkapallo.fi/tykkimakiturnaus",
+   "contacts": [],
+   "status": "unknown"
+  },
+  "past_editions_seen": [
+   {
+    "year": 2026,
+    "start_date": "2026-08-21",
+    "end_date": "2026-08-23",
+    "team_count_text": null
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.kouvolanjalkapallo.fi/tykkimakiturnaus",
+    "accessed": "2026-12-20",
+    "supports": [
+     "existence",
+     "past_edition",
+     "fee"
+    ]
+   }
+  ],
+  "confidence": "low",
+  "notes": "2026: 20. Tykkimäkiturnaus; hinnat 260 €/joukkue (3 päivää), 240 €/joukkue (2 päivää), 160 €/joukkue (1 päivä); viikonloppuun kuuluu Tykkimäen huvipuisto."
+ },
+ {
+  "series_id": "pkku-talviliiga",
+  "name": "Keski-Uudenmaan Talviliiga",
+  "organizer": {
+   "name": "Pallokerho Keski-Uusimaa (PKKU)",
+   "website": "https://pkku.fi/"
+  },
+  "city": "Kerava",
+  "region": "Uusimaa",
+  "venues": [
+   "Tekova Areena"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": null,
+   "end_date": null,
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [],
+   "categories_text": "5v5-pelipäivät U8–U11; 8v8-pelipäivät U11–U13; tytöt ja pojat",
+   "fee_text": "5v5-tapahtuma 120 €/joukkue; 8v8-tapahtuma 145 €/joukkue",
+   "fee_min_eur": 120,
+   "fee_max_eur": 145,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": "Kolme peliä/joukkue (1 × 25 min)",
+   "results_text": "Pisteitä ja sijoituksia ei lasketa; palkintoja ei jaeta",
+   "terms_text": "Maksuton peruutus 30 vrk ennen; 14–30 vrk ennen puolet maksusta; alle 14 vrk ennen koko maksu; Lasku noin 2 viikkoa ennen pelipäivää",
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": "https://pkku.fi/tapahtumat-ja-palvelut/turnaukset",
+   "contacts": [
+    {
+     "name": "Tanja Kitinoja",
+     "role": "Lisätiedot",
+     "email": "turnaus@pkku.fi",
+     "phone": null
+    }
+   ],
+   "status": "announced"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://pkku.fi/tapahtumat-ja-palvelut/turnaukset",
+    "accessed": "2026-12-20",
+    "supports": [
+     "existence",
+     "fee",
+     "categories",
+     "terms",
+     "venues"
+    ]
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Pelataan lauantaisin marraskuusta huhtikuuhun; joukkue voi ilmoittautua yhteen tai useampaan pelipäivään."
+ },
+ {
+  "series_id": "pkku-loppiaisturnaus",
+  "name": "PKKU Loppiaisturnaus",
+  "organizer": {
+   "name": "Pallokerho Keski-Uusimaa (PKKU)",
+   "website": "https://pkku.fi/"
+  },
+  "city": "Kerava",
+  "region": "Uusimaa",
+  "venues": [],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-01-04",
+   "end_date": "2027-01-05",
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [],
+   "categories_text": null,
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": null,
+   "results_text": null,
+   "terms_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": "https://pkku.fi/tapahtumat-ja-palvelut/turnaukset",
+   "contacts": [],
+   "status": "announced"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://pkku.fi/tapahtumat-ja-palvelut/turnaukset",
+    "accessed": "2026-12-20",
+    "supports": [
+     "dates",
+     "existence"
+    ]
+   }
+  ],
+  "confidence": "low",
+  "notes": "Hallissa pelattava turnaus loppiaisen aikaan."
+ },
+ {
+  "series_id": "honka-stadium-kevatturnaus",
+  "name": "Stadium Kevätturnaus",
+  "organizer": {
+   "name": "FC Honka ry",
+   "website": "https://fchonka.fi/"
+  },
+  "city": "Espoo",
+  "region": "Uusimaa",
+  "venues": [
+   "Tapion kenttä",
+   "Perkkaan tekonurmi",
+   "Keski-Espoon tekonurmi"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-04-10",
+   "end_date": "2027-04-11",
+   "registration_opens": null,
+   "registration_deadline": "2027-02-28",
+   "categories": [],
+   "categories_text": "U6–U10; tytöille omat sarjat; U8–U10 kaksipäiväisiä, U6–U7 yksipäiväisiä",
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": null,
+   "results_text": "Painopiste pelaajakehityksessä, ei tuloksessa; Kaikille mitalit ja joukkueille tsemppipalkinto",
+   "terms_text": null,
+   "team_count_text": null,
+   "registration_url": "https://honkakevatturnaus2027.torneopal.fi/",
+   "official_url": "https://fchonka.fi/palvelut/tapahtumat/kevatturnaus/",
+   "contacts": [
+    {
+     "name": null,
+     "role": "Lisätietoa",
+     "email": "jalkapallotuotteet@fchonka.fi",
+     "phone": null
+    }
+   ],
+   "status": "registration_open"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://fchonka.fi/palvelut/tapahtumat/kevatturnaus/",
+    "accessed": "2026-12-20",
+    "supports": [
+     "dates",
+     "categories",
+     "deadline",
+     "registration_url",
+     "venues",
+     "contacts"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "series_id": "honka-pelitallit",
+  "name": "Talvikauden 3v3 Pelitällit",
+  "organizer": {
+   "name": "FC Honka ry",
+   "website": "https://fchonka.fi/"
+  },
+  "city": "Espoo",
+  "region": "Uusimaa",
+  "venues": [
+   "EBK-Honka Areena"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": null,
+   "end_date": null,
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [],
+   "categories_text": "2018–2021 syntyneiden joukkueet; 3v3",
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": "6 ottelua/joukkue; 12 min/ottelu; Ei maalivahtia",
+   "results_text": null,
+   "terms_text": null,
+   "team_count_text": null,
+   "registration_url": "https://fchonkapelitallit.torneopal.fi/",
+   "official_url": "https://fchonka.fi/palvelut/tapahtumat/pelitallit/",
+   "contacts": [],
+   "status": "registration_open"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://fchonka.fi/palvelut/tapahtumat/pelitallit/",
+    "accessed": "2026-12-20",
+    "supports": [
+     "existence",
+     "categories",
+     "games",
+     "registration_url",
+     "venues"
+    ]
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Pelataan lauantaisin klo 14.15–17.15 marraskuusta maaliskuuhun; ilmoittautuminen yksittäisiin tapahtumiin."
+ },
+ {
+  "series_id": "fc-kirkkonummi-soraliike-lindberg-cup",
+  "name": "Soraliike Lindberg Cup",
+  "organizer": {
+   "name": "FC Kirkkonummi",
+   "website": "https://fckirkkonummi.fi/"
+  },
+  "city": "Kirkkonummi",
+  "region": "Uusimaa",
+  "venues": [
+   "Kirkkonummen urheilupuisto"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": null,
+   "end_date": null,
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [],
+   "categories_text": null,
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": null,
+   "results_text": null,
+   "terms_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": "https://fckirkkonummi.fi/turnaukset/",
+   "contacts": [],
+   "status": "unknown"
+  },
+  "past_editions_seen": [
+   {
+    "year": 2026,
+    "start_date": "2026-09-19",
+    "end_date": "2026-09-19",
+    "team_count_text": "T2015"
+   },
+   {
+    "year": 2026,
+    "start_date": "2026-09-26",
+    "end_date": "2026-09-27",
+    "team_count_text": "T2014"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://fckirkkonummi.fi/turnaukset/",
+    "accessed": "2026-12-20",
+    "supports": [
+     "existence",
+     "past_edition"
+    ]
+   },
+   {
+    "url": "https://www.gameresultsonline.com/fc-kirkkonummi-t2014/soraliike-lindberg-cup-2026-t2014",
+    "accessed": "2026-12-20",
+    "supports": [
+     "past_edition",
+     "fee",
+     "categories"
+    ]
+   }
+  ],
+  "confidence": "low",
+  "notes": "Tyttöjen syysturnaus: 2026 T2015 19.9. ja T2014 26.–27.9.; sarjat haaste ja harraste; T2014: 8v8, 4–5 peliä (24 min), 140 € (early bird 120 €)."
+ },
+ {
+  "series_id": "iitti-cup",
+  "name": "Iitti Cup",
+  "organizer": {
+   "name": "FC Jenga (Jenga Team ry)",
+   "website": "https://www.jengateam.fi/"
+  },
+  "city": "Iitti",
+  "region": "Päijät-Häme",
+  "venues": [
+   "Kausalan Ravilinna"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": null,
+   "end_date": null,
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [],
+   "categories_text": null,
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": null,
+   "results_text": null,
+   "terms_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": "https://www.jengateam.fi/uutiset/66778/iitti-cup-315",
+   "contacts": [],
+   "status": "unknown"
+  },
+  "past_editions_seen": [
+   {
+    "year": 2026,
+    "start_date": "2026-05-31",
+    "end_date": "2026-05-31",
+    "team_count_text": null
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.jengateam.fi/uutiset/66778/iitti-cup-315",
+    "accessed": "2026-12-20",
+    "supports": [
+     "existence",
+     "past_edition",
+     "venues"
+    ]
+   }
+  ],
+  "confidence": "low",
+  "notes": "P2015-joukkueiden kotiturnaus, klo 10–15; kahvio paikalla."
+ },
+ {
+  "series_id": "hjk-syysturnaus",
+  "name": "HJK Syysturnaus",
+  "organizer": {
+   "name": "HJK ry (HJK Juniorit)",
+   "website": "https://www.hjk-j.fi/"
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [
+   "Töölön kentät",
+   "Bolt Areena"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": null,
+   "end_date": null,
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [],
+   "categories_text": null,
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": null,
+   "results_text": null,
+   "terms_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": "https://www.hjk-j.fi/palvelut/turnaukset-ja-sarjat/hjk-syysturnaus/",
+   "contacts": [],
+   "status": "unknown"
+  },
+  "past_editions_seen": [
+   {
+    "year": 2026,
+    "start_date": "2026-09-19",
+    "end_date": "2026-09-20",
+    "team_count_text": null
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.hjk-j.fi/palvelut/turnaukset-ja-sarjat/hjk-syysturnaus/",
+    "accessed": "2026-12-20",
+    "supports": [
+     "existence",
+     "past_edition",
+     "fee",
+     "categories"
+    ]
+   }
+  ],
+  "confidence": "low",
+  "notes": "2026: 2017–2021 syntyneet, 4v4 ja 5v5, 25 min/peli; pojilla kilpa, haaste ja harraste, tytöillä kilpa ja harraste; 140 €/peliryhmä."
+ },
+ {
+  "series_id": "kapyla-united-syysturnaus",
+  "name": "Helsingin Syysturnaus",
+  "organizer": {
+   "name": "Käpylä United ja Helsingin Talviliiga",
+   "website": "https://syysturnaus.fi/"
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": null,
+   "end_date": null,
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [],
+   "categories_text": null,
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": null,
+   "results_text": null,
+   "terms_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": "https://syysturnaus.fi/",
+   "contacts": [
+    {
+     "name": "Jenna Hupli",
+     "role": "Otteluohjelmat",
+     "email": "jenna@kapylaunited.fi",
+     "phone": "0403579202"
+    }
+   ],
+   "status": "unknown"
+  },
+  "past_editions_seen": [
+   {
+    "year": 2026,
+    "start_date": "2026-09-05",
+    "end_date": "2026-09-13",
+    "team_count_text": null
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://syysturnaus.fi/",
+    "accessed": "2026-12-20",
+    "supports": [
+     "existence",
+     "past_edition"
+    ]
+   }
+  ],
+  "confidence": "low",
+  "notes": "2026 pelipäivät 5.–6.9. ja 12.–13.9. pääkaupunkiseudun tekonurmilla; joukkue pelaa yhtenä päivänä 4–5 ottelua."
+ }
+]

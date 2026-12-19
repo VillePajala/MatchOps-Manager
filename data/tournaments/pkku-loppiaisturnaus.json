@@ -1,0 +1,51 @@
+{
+  "id": "pkku-loppiaisturnaus",
+  "name": "PKKU Loppiaisturnaus",
+  "organizer": {
+    "name": "Pallokerho Keski-Uusimaa (PKKU)",
+    "website": "https://pkku.fi/"
+  },
+  "city": "Kerava",
+  "region": "Uusimaa",
+  "venues": [],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-01-04",
+      "end_date": "2027-01-05",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://pkku.fi/tapahtumat-ja-palvelut/turnaukset",
+      "contacts": [],
+      "status": "announced",
+      "confidence": "low",
+      "notes": "Hallissa pelattava turnaus loppiaisen aikaan.",
+      "sources": [
+        {
+          "url": "https://pkku.fi/tapahtumat-ja-palvelut/turnaukset",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "existence"
+          ]
+        }
+      ]
+    }
+  ]
+}

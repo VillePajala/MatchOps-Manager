@@ -1,0 +1,55 @@
+{
+  "id": "helsinki-kick-off-cup",
+  "name": "Helsinki Kick Off Cup",
+  "organizer": {
+    "name": "Pallo-Pojat Juniorit (PPJ)",
+    "website": "https://ppj.fi/"
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [
+    "Intersport Areena"
+  ],
+  "surface": "unknown",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-04-17",
+      "end_date": "2027-04-18",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": "2017-syntyneet; Elite, Kilpa, Haaste ja Harraste",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": "Elite; Kilpa; Haaste; Harraste",
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://helsinkickoff.torneopal.fi",
+      "contacts": [],
+      "status": "announced",
+      "confidence": "medium",
+      "notes": "Järjestäjä PPJ Jätkäsaari 2017.",
+      "sources": [
+        {
+          "url": "https://ppj.fi/toiminta/ppjturnaukset/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "categories",
+            "venues",
+            "official_url"
+          ]
+        }
+      ]
+    }
+  ]
+}

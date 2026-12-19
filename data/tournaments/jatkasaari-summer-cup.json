@@ -1,0 +1,53 @@
+{
+  "id": "jatkasaari-summer-cup",
+  "name": "Jätkäsaari Summer Cup",
+  "organizer": {
+    "name": "Pallo-Pojat Juniorit (PPJ)",
+    "website": "https://ppj.fi/"
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [],
+  "surface": "unknown",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-08-22",
+      "end_date": "2027-08-22",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://ppjsummercup.torneopal.fi",
+      "contacts": [],
+      "status": "announced",
+      "confidence": "medium",
+      "notes": "Järjestäjä Jätkäsaari 2019.",
+      "sources": [
+        {
+          "url": "https://ppj.fi/toiminta/ppjturnaukset/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "categories",
+            "venues",
+            "official_url"
+          ]
+        }
+      ]
+    }
+  ]
+}

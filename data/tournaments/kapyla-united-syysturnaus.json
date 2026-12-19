@@ -1,0 +1,92 @@
+{
+  "id": "kapyla-united-syysturnaus",
+  "name": "Helsingin Syysturnaus",
+  "organizer": {
+    "name": "Käpylä United ja Helsingin Talviliiga",
+    "website": "https://syysturnaus.fi/"
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-09-05",
+      "end_date": "2026-09-13",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://syysturnaus.fi/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "existence",
+            "past_edition"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://syysturnaus.fi/",
+      "contacts": [
+        {
+          "name": "Jenna Hupli",
+          "role": "Otteluohjelmat",
+          "email": "jenna@kapylaunited.fi",
+          "phone": "0403579202"
+        }
+      ],
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "2026 pelipäivät 5.–6.9. ja 12.–13.9. pääkaupunkiseudun tekonurmilla; joukkue pelaa yhtenä päivänä 4–5 ottelua.",
+      "sources": [
+        {
+          "url": "https://syysturnaus.fi/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "existence",
+            "past_edition"
+          ]
+        }
+      ]
+    }
+  ]
+}

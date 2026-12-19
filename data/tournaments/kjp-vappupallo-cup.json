@@ -1,0 +1,103 @@
+{
+  "id": "kjp-vappupallo-cup",
+  "name": "Vappupallo Cup",
+  "organizer": {
+    "name": "Kouvolan Jalkapallo (KJP)",
+    "website": "https://www.kouvolanjalkapallo.fi/"
+  },
+  "city": "Kouvola",
+  "region": "Kymenlaakso",
+  "venues": [],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-05-02",
+      "end_date": "2027-05-02",
+      "registration_opens": null,
+      "registration_deadline": "2027-04-04",
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "kilpa",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "kilpa",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": "ep/vp",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": "yleinen",
+          "format": "5v5"
+        }
+      ],
+      "categories_text": "Pojat: 2017 ja 2018 kilpa, haaste ja harraste; 2019 ep/vp; 2020 yleinen sarja; Tytöt: 2017–2019",
+      "fee_text": "149 €/joukkue",
+      "fee_min_eur": 149,
+      "fee_max_eur": 149,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": "4 ottelua/joukkue; 5v5",
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": "https://vappupallocup.torneopal.fi/",
+      "official_url": "https://www.kouvolanjalkapallo.fi/vappupallocup",
+      "contacts": [],
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.kouvolanjalkapallo.fi/vappupallocup",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "fee",
+            "categories",
+            "deadline",
+            "registration_url"
+          ]
+        }
+      ]
+    }
+  ]
+}
