@@ -67,6 +67,9 @@ paste a page's layout, bullets or marketing copy. The site turns this shape into
   if the source doesn't say it, leave it out.
 - Per series where they differ, as labelled or dated items: `P2016: tulokseton; P2014: sarjataulukot`.
 - Prices with unit: `25 €/hlö/yö`, `140 €/joukkue`. Results: say "tulokseton" only if the source says so.
+- Write for the team manager, never about the research: no "sivulla ei mainittu", "ei löytynyt",
+  "403", "korjattu", "päätelty" or what a page lacked. A missing fact is simply left out (null).
+  Problems go in the PR body ("could not verify"), not in the data.
 - Keep each field short: at most about 15 items or 600 characters; details beyond that belong on the
   organiser's page, which the site links to.
 

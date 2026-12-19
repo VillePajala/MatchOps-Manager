@@ -16,7 +16,7 @@ export function ActionBar({ row, sourceUrl }: { row: ClientRow; sourceUrl?: stri
         ? { href: sourceUrl, label: "Lähde →", cls: "bg-ink-2 text-paper" }
         : null;
   const siteButton = e.registration_url && e.official_url && e.official_url !== e.registration_url;
-  const secondary = "flex h-11 flex-1 items-center justify-center gap-1.5 rounded-lg border border-line bg-white px-3 text-sm font-medium text-ink";
+  const secondary = "flex h-11 min-w-0 flex-1 items-center justify-center gap-1.5 whitespace-nowrap rounded-lg border border-line bg-white px-2 text-sm font-medium text-ink";
   return (
     <>
       <div className="flex gap-2">

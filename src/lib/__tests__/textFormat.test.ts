@@ -35,3 +35,11 @@ describe("sentence fallback for older text", () => {
     expect(formatText(t).items.map((i) => i.label)).toEqual(["Pojat B7–B16 (2020–2011)", "Tytöt G7–G18 (2020–2009)"]);
   });
 });
+
+describe("dates are not sentence ends", () => {
+  it("keeps '31.1. Pajamäen…' as one dated item", () => {
+    const f = formatText("Pojat ja tytöt: 30.1. Töölö 5v5; 31.1. Pajamäen kuplahalli 2020–2021 syntyneet 4v4");
+    expect(f.items.at(-1)).toEqual({ date: "31.1.", label: null, text: "Pajamäen kuplahalli 2020–2021 syntyneet 4v4" });
+    expect(f.footer).toBeNull();
+  });
+});

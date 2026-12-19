@@ -27,7 +27,8 @@ export function formatText(text: string): FormattedText {
   let footer: string | null = null;
   const last = parts[parts.length - 1];
   // A sentence starts with a capital followed by lowercase ("Useimmat…"), unlike "P2013" or "T2012".
-  const cut = [...last.matchAll(/\.\s+(?=[A-ZÅÄÖ][a-zåäö])/g)].at(-1);
+  // The dot of a date ("31.1. Pajamäen…") is not a sentence end.
+  const cut = [...last.matchAll(/\.\s+(?=[A-ZÅÄÖ][a-zåäö])/g)].filter((m) => !/(^|\s)\d{1,2}\.\d{0,2}$/.test(last.slice(0, m.index))).at(-1);
   if (cut?.index !== undefined && cut.index > 0) {
     parts[parts.length - 1] = last.slice(0, cut.index);
     footer = last.slice(cut.index + cut[0].length);
