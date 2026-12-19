@@ -1,0 +1,123 @@
+{
+  "id": "ysikaks-nivala-pop-pankki-nivala-turnaus",
+  "name": "POP Pankki Nivala -turnaus",
+  "organizer": {
+    "name": "Ysikaks' Nivala",
+    "website": "https://ysikaksnivala.fi/"
+  },
+  "city": "Nivala",
+  "region": "Pohjois-Pohjanmaa",
+  "venues": [
+    "DEN-areena"
+  ],
+  "surface": "indoor",
+  "recurring": null,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-05-01",
+      "end_date": "2027-05-02",
+      "registration_opens": null,
+      "registration_deadline": "2027-04-04",
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2020,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2019,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": null,
+          "format": "8v8"
+        }
+      ],
+      "categories_text": "1.5. P2020, T2020, P2019, T2019, P2018, T2018, P2017, T2017 5v5; 2.5. P2016, T2016 8v8",
+      "fee_text": "1.5. 5v5: 100 €/joukkue; 2.5. 8v8: 130 €/joukkue",
+      "fee_min_eur": 100,
+      "fee_max_eur": 130,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": "1.5. vähintään 4 ottelua, 1 × 20 min; 2.5. vähintään 4 ottelua, 1 × 25 min",
+      "results_text": "2.5. kolme parasta joukkuetta palkitaan mitalein, voittajalle pokaali; 1.5. jokainen pelaaja palkitaan mitalilla",
+      "terms_text": "Maksuton peruutus 4.4.2027 asti",
+      "team_count_text": "1.5. 40 joukkuetta; 2.5. 8 joukkuetta/sarja. Sarja järjestyy, kun vähintään 5 (1.5.) tai 4 (2.5.) joukkuetta ilmoittautuu.",
+      "registration_url": "https://forms.gle/VAC5YCVWFBGkjAwt5",
+      "official_url": "https://ysikaksnivala.fi/uutiset/151357/pop-pankki-nivala-turnaus-1-252027",
+      "contacts": [
+        {
+          "name": "Tiina Karjalainen",
+          "role": "Lisätiedot",
+          "email": "karjalainen.tiinaj@gmail.com",
+          "phone": "040 5946421"
+        }
+      ],
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "P11 sunnuntain sarja täynnä, varasijalle voi ilmoittautua.",
+      "sources": [
+        {
+          "url": "https://ysikaksnivala.fi/uutiset/151357/pop-pankki-nivala-turnaus-1-252027",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "fee",
+            "categories",
+            "contacts"
+          ]
+        }
+      ]
+    }
+  ]
+}

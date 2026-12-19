@@ -1,0 +1,71 @@
+{
+  "id": "peimari-united-teematurnaukset",
+  "name": "Peimari United talven teematurnaukset (2019–2021)",
+  "organizer": {
+    "name": "Peimari United ry",
+    "website": "https://peimariunited.com"
+  },
+  "city": "Sauvo",
+  "region": "Varsinais-Suomi",
+  "venues": [],
+  "surface": "indoor",
+  "recurring": null,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-10-31",
+      "end_date": "2027-02-13",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "S",
+          "birth_year": 2019,
+          "level": null,
+          "format": "3v3"
+        },
+        {
+          "gender": "S",
+          "birth_year": 2020,
+          "level": null,
+          "format": "3v3"
+        },
+        {
+          "gender": "S",
+          "birth_year": 2021,
+          "level": null,
+          "format": "3v3"
+        }
+      ],
+      "categories_text": "Tytöt ja pojat 2019–2021 3v3 kaukaloissa; 31.10.; 12.12.; 13.2.",
+      "fee_text": "1 joukkue: 1 turnaus 80 €, 2 turnausta 140 €, 3 turnausta 195 €; 2 joukkuetta: 1 turnaus 140 €, 2 turnausta 250 €, 3 turnausta 300 €; 3 joukkuetta: 2 turnausta 360 €, 3 turnausta 400 €",
+      "fee_min_eur": 80,
+      "fee_max_eur": 400,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://peimariunited.com/uutiset/150604/talven-teematurnauksia-2019-2021-syntyneille-futaajille",
+      "contacts": [],
+      "status": "announced",
+      "confidence": "medium",
+      "notes": "Kolme teematurnausta; yli kolmen joukkueen tarjouspyynnöt olli.dahl@peimariareena.fi.",
+      "sources": [
+        {
+          "url": "https://peimariunited.com/uutiset/150604/talven-teematurnauksia-2019-2021-syntyneille-futaajille",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "fee",
+            "categories"
+          ]
+        }
+      ]
+    }
+  ]
+}

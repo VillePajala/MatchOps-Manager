@@ -1,0 +1,89 @@
+{
+  "id": "sepsi-seinajoki-cup",
+  "name": "Seinäjoki Cup",
+  "organizer": {
+    "name": "Jalkapalloseura Sepsi -78",
+    "website": "https://www.sepsi78.net"
+  },
+  "city": "Seinäjoki",
+  "region": "Etelä-Pohjanmaa",
+  "venues": [
+    "Raviradan pallokentät"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-05-23",
+      "end_date": "2026-05-24",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.sepsi78.net/seura/2192/seinajoki-cup-2026",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "fee",
+            "categories"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.sepsi78.net/seura/2192/seinajoki-cup-2026",
+      "contacts": [],
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "2026: nurmikauden avaava turnaus; P12, P11 ja P10 kaksipäiväisinä, P7–P9 yksipäiväisinä; 180 €/joukkue yksipäiväinen, 250 €/joukkue kaksipäiväinen; ilmoittautuminen Torneopalissa sepsi.torneopal.fi.",
+      "sources": [
+        {
+          "url": "https://www.sepsi78.net/seura/2192/seinajoki-cup-2026",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "fee",
+            "categories"
+          ]
+        }
+      ]
+    }
+  ]
+}
