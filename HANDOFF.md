@@ -6,7 +6,8 @@ which is why deployment was left for a session on the owner's computer.
 
 ## TL;DR for the next session
 The app works locally (`npm install && npm run dev`) with 197 real tournaments from JSON files.
-Your job: **Vercel → scheduled research run** (Supabase deferred, see decisions),
+Live at https://matchops-manager.vercel.app (Vercel, auto-deploys on push to main). Your job:
+**scheduled research run** (Supabase deferred, see decisions),
 then improve data quality. Steps below.
 
 ## What exists
@@ -64,7 +65,8 @@ League-style winter series from the register (talvisarjat, Winterliiga) were lef
   unrestricted network so research runs can open the 130+ club/tournament domains.
 
 ## Next steps (in order)
-1. **Vercel**: import the repo, no env vars (the site reads the JSON files).
+1. ~~**Vercel**~~ DONE 2026-12-19: project `matchops-manager` (team ville-pajalas-projects), git-connected,
+   no env vars (the site reads the JSON files).
 2. **Scheduled research run**: a Claude Code scheduled task on this repo, cloud environment
    **jojo-turnaukset**, weekly (twice a week Jan–Apr and Aug–Oct), prompt = "Follow RESEARCH_RUN.md".
    Each run opens a PR "Turnausdata <date>" for the owner to review and merge.
