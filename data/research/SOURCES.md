@@ -149,6 +149,10 @@ The rating is usefulness for a weekly automated crawl, from 1 (low) to 5 (high).
 The organisers of each area are listed in `data/research/clubs-<area>.json` (website, tournaments page, platforms,
 last checked). The monthly club check in RESEARCH_RUN.md keeps them up to date.
 
+## Platform findings, Itä club check 2026-12-20
+- gameresultsonline.com: each club has an index page `/<club>` listing all its tournaments (name, dates, team count, series, "Ilmoittaudu" link) — fetchable with plain curl and complete; best club-level source.
+- tulospalvelu.palloliitto.fi/tournaments: renders in Playwright; the ITÄ filter button did not narrow the list in a headless run, so filter by place/organiser from the full text.
+- komeetat.fi returns 403 to plain requests (not worked around).
 ## Platform notes from the pohjoinen club check (2026-12-20)
 - Jopox club sites (fcraahe.fi, herculesjuniorit.fi, ajaxsarkkiranta.fi, kokkolacup.fi, tp47.com) have no tournament index; tournaments are menu pages under `/seura/<id>/...`, so check the site's menu. Plain curl works.
 - KePS (Ruska Cup) registers through `tulospalvelu.sevenbeach.fi/<slug>`.
