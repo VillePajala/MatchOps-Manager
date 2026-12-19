@@ -1,35 +1,21 @@
 "use client";
 import { useMemo, useState } from "react";
-import Link from "next/link";
+import { useSearchParams } from "next/navigation";
 import type { ClientRow } from "@/lib/clientRow";
-import { applyFilters, type Filters } from "@/lib/logic";
-import { useHydrated, useUserData } from "@/lib/store";
+import { applyFilters, filtersFromParams, filtersToParams, type Filters } from "@/lib/logic";
 import { TournamentCard } from "./TournamentCard";
 
 type Props = { rows: ClientRow[]; today: string; regions: string[] };
 
 const MONTHS = ["tammi", "helmi", "maalis", "huhti", "touko", "kesä", "heinä", "elo", "syys", "loka", "marras", "joulu"];
 
+/** Filters live in the URL (nothing is stored on the device), so a filtered view can be bookmarked or shared. */
 export function TournamentBrowser({ rows, today, regions }: Props) {
-  const { team } = useUserData();
-  const hydrated = useHydrated();
-  const [q, setQ] = useState("");
-  const [teamOn, setTeamOn] = useState<boolean | null>(null); // null = follow team setting
-  const [own, setOwn] = useState<Pick<Filters, "birthYear" | "gender" | "region" | "month">>({});
-  const [openOnly, setOpenOnly] = useState(false);
-  const [surface, setSurface] = useState<Filters["surface"]>();
+  const filters = filtersFromParams(useSearchParams());
   const [sheet, setSheet] = useState(false);
-
-  const hasTeam = !!(team.birthYear || team.gender || team.region);
-  const useTeam = hydrated && hasTeam && (teamOn ?? team.useAsFilter);
-  const filters: Filters = {
-    q,
-    openOnly,
-    surface,
-    month: own.month,
-    birthYear: own.birthYear ?? (useTeam ? team.birthYear : undefined),
-    gender: own.gender ?? (useTeam ? team.gender : undefined),
-    region: own.region ?? (useTeam ? team.region : undefined),
+  const set = (patch: Partial<Filters>) => {
+    const qs = filtersToParams({ ...filters, ...patch }).toString();
+    window.history.replaceState(null, "", qs ? `?${qs}` : window.location.pathname);
   };
   const shown = useMemo(() => applyFilters(rows, filters, today), [rows, today, filters.q, filters.openOnly, filters.surface, filters.month, filters.birthYear, filters.gender, filters.region]); // eslint-disable-line react-hooks/exhaustive-deps
 
@@ -43,11 +29,10 @@ export function TournamentBrowser({ rows, today, regions }: Props) {
   }, [today]);
   const thisYear = Number(today.slice(0, 4));
   const birthYears = Array.from({ length: 14 }, (_, i) => thisYear - 6 - i);
-  const extra = [own.birthYear, own.gender, own.region, own.month].filter(Boolean).length;
+  const extra = [filters.birthYear, filters.gender, filters.region, filters.month].filter(Boolean).length;
 
   const chip = (active: boolean) =>
     `shrink-0 rounded-full border px-3 py-1.5 text-sm ${active ? "border-emerald-700 bg-emerald-700 text-white" : "border-slate-300 bg-white text-slate-700"}`;
-  const teamLabel = [team.gender && team.birthYear ? `${team.gender}${team.birthYear}` : team.birthYear ?? team.gender, team.region].filter(Boolean).join(" · ");
 
   return (
     <div>
@@ -55,8 +40,8 @@ export function TournamentBrowser({ rows, today, regions }: Props) {
         <div className="flex gap-2">
           <input
             type="search"
-            value={q}
-            onChange={(e) => setQ(e.target.value)}
+            value={filters.q ?? ""}
+            onChange={(e) => set({ q: e.target.value || undefined })}
             placeholder="Hae turnausta tai paikkakuntaa"
             enterKeyHint="search"
             className="h-11 min-w-0 flex-1 rounded-xl border border-slate-300 bg-white px-3 text-base"
@@ -66,21 +51,14 @@ export function TournamentBrowser({ rows, today, regions }: Props) {
           </button>
         </div>
         <div className="-mx-4 flex gap-2 overflow-x-auto px-4 pb-1 [scrollbar-width:none]">
-          {hydrated && hasTeam ? (
-            <button className={chip(useTeam)} onClick={() => setTeamOn(!useTeam)}>
-              👕 {team.name || teamLabel || "Oma joukkue"}
-            </button>
-          ) : (
-            <Link href="/joukkue" className={chip(false)}>👕 Aseta oma joukkue</Link>
-          )}
-          <button className={chip(openOnly)} onClick={() => setOpenOnly(!openOnly)}>Ilmo auki</button>
-          <button className={chip(surface === "indoor")} onClick={() => setSurface(surface === "indoor" ? undefined : "indoor")}>Halli</button>
-          <button className={chip(surface === "outdoor")} onClick={() => setSurface(surface === "outdoor" ? undefined : "outdoor")}>Ulkona</button>
+          <button className={chip(!!filters.openOnly)} onClick={() => set({ openOnly: !filters.openOnly || undefined })}>Ilmo auki</button>
+          <button className={chip(filters.surface === "indoor")} onClick={() => set({ surface: filters.surface === "indoor" ? undefined : "indoor" })}>Halli</button>
+          <button className={chip(filters.surface === "outdoor")} onClick={() => set({ surface: filters.surface === "outdoor" ? undefined : "outdoor" })}>Ulkona</button>
         </div>
       </div>
 
       <p className="mb-2 mt-1 text-sm text-slate-500">
-        {shown.length} turnausta{useTeam && teamLabel ? ` joukkueelle ${teamLabel}` : ""}
+        {shown.length} turnausta
       </p>
       <ul className="space-y-2">
         {shown.map((r) => <TournamentCard key={r.id} row={r} today={today} />)}
@@ -100,19 +78,19 @@ export function TournamentBrowser({ rows, today, regions }: Props) {
             <Field label="Ikäluokka (syntymävuosi)">
               <div className="flex flex-wrap gap-2">
                 {birthYears.map((y) => (
-                  <button key={y} className={chip(filters.birthYear === y)} onClick={() => setOwn({ ...own, birthYear: own.birthYear === y ? undefined : y })}>{y}</button>
+                  <button key={y} className={chip(filters.birthYear === y)} onClick={() => set({ birthYear: filters.birthYear === y ? undefined : y })}>{y}</button>
                 ))}
               </div>
             </Field>
             <Field label="Joukkue">
               <div className="flex gap-2">
                 {(["P", "T"] as const).map((g) => (
-                  <button key={g} className={chip(filters.gender === g)} onClick={() => setOwn({ ...own, gender: own.gender === g ? undefined : g })}>{g === "P" ? "Pojat" : "Tytöt"}</button>
+                  <button key={g} className={chip(filters.gender === g)} onClick={() => set({ gender: filters.gender === g ? undefined : g })}>{g === "P" ? "Pojat" : "Tytöt"}</button>
                 ))}
               </div>
             </Field>
             <Field label="Maakunta">
-              <select value={filters.region ?? ""} onChange={(e) => setOwn({ ...own, region: e.target.value || undefined })} className="h-11 w-full rounded-xl border border-slate-300 bg-white px-3 text-base">
+              <select value={filters.region ?? ""} onChange={(e) => set({ region: e.target.value || undefined })} className="h-11 w-full rounded-xl border border-slate-300 bg-white px-3 text-base">
                 <option value="">Koko Suomi</option>
                 {regions.map((r) => <option key={r}>{r}</option>)}
               </select>
@@ -120,12 +98,12 @@ export function TournamentBrowser({ rows, today, regions }: Props) {
             <Field label="Kuukausi">
               <div className="flex flex-wrap gap-2">
                 {months.map((m) => (
-                  <button key={m.value} className={chip(own.month === m.value)} onClick={() => setOwn({ ...own, month: own.month === m.value ? undefined : m.value })}>{m.label}</button>
+                  <button key={m.value} className={chip(filters.month === m.value)} onClick={() => set({ month: filters.month === m.value ? undefined : m.value })}>{m.label}</button>
                 ))}
               </div>
             </Field>
             <div className="flex gap-2 pt-2">
-              <button onClick={() => { setOwn({}); setTeamOn(false); }} className="h-12 flex-1 rounded-xl border border-slate-300 font-medium">Tyhjennä</button>
+              <button onClick={() => set({ birthYear: undefined, gender: undefined, region: undefined, month: undefined })} className="h-12 flex-1 rounded-xl border border-slate-300 font-medium">Tyhjennä</button>
               <button onClick={() => setSheet(false)} className="h-12 flex-1 rounded-xl bg-emerald-700 font-medium text-white">Näytä {shown.length}</button>
             </div>
           </div>

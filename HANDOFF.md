@@ -11,11 +11,9 @@ then improve data quality. Steps below.
 
 ## What exists
 - **App** (Finnish UI, mobile-first): tournament list with search, chips and a filter bottom sheet
-  (birth year, boys/girls, region, month, indoor/outdoor, registration open); "Oma joukkue" (my team)
-  saved as default filter; tournament pages with sticky "Seuraa / Ilmoittaudu" bar; follow (★) with
-  status Kiinnostaa/Ilmoittauduttu and notes; "Seuratut" view grouped into Vaatii huomiota (deadline
-  ≤14 days or data changed since last seen) / Ilmoittauduttu / Kiinnostaa / Odottaa tietoja; .ics export;
-  share link `/seuratut?jaa=id1,id2`. User data in localStorage.
+  (birth year, boys/girls, region, month, indoor/outdoor, registration open); filters live in the URL
+  so a team's view can be bookmarked; tournament pages with .ics export and a sticky "Ilmoittaudu" bar.
+  Saves nothing, not even in the browser (see decisions).
 - **Data**: `data/tournaments/*.json`, one file per tournament, editions per year, sources per edition.
   `npm run data:validate` checks everything.
 - **Supabase migration** `supabase/migrations/20261219000000_tournaments.sql`: tables `tournaments`,
@@ -56,28 +54,29 @@ League-style winter series from the register (talvisarjat, Winterliiga) were lef
 - Same stack as matchOps; product name **MatchOps-Manager**; site UI in Finnish.
 - Git JSON = source of truth, reviewed via PRs; Supabase = synced copy + history.
 - Knowledge base that grows over time (editions + change log); league series (sarjat) later.
-- Follow/organize features and mobile-first design (owner: "used a lot with phone").
+- Mobile-first design (owner: "used a lot with phone").
+- 2026-12-19: **no Supabase for now.** The owner's free org already has 2 active projects (matchOps
+  prod + staging); a paused project doesn't free a slot. Supabase gets added when needed, on a
+  separate Supabase account (Claude's MCP then gets a second, project-local `supabase-manager` server).
+- 2026-12-19: **save nothing in the browser.** Without login, follows/notes/team can't sync between a
+  manager's phone and desktop, so they were removed (in git history). They return with login in Phase 1.5.
 - Cloud environment **jojo-turnaukset** (owner's personal Claude Code cloud environment) has
   unrestricted network so research runs can open the 130+ club/tournament domains.
 
 ## Next steps (in order)
-1. **Supabase.** Ask the owner: new project, or reuse an existing org? (Free tier = 2 active projects;
-   matchOps already uses `matchops-cloud` (prod) and `matchops-staging` — never touch those.)
-   Create the project in region eu-north-1 and apply the migration
-   (`supabase db push`, or the SQL editor / Management API).
-2. **GitHub secrets** on VillePajala/matchops-manager: `SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY`.
-   Run the "Sync tournaments to Supabase" workflow once (workflow_dispatch) and check row counts.
-3. **Vercel**: import the repo, env `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY`
-   (production + preview). Without them the site reads the JSON files, which also works.
-4. **Scheduled research run**: a Claude Code scheduled task on this repo, cloud environment
+1. **Vercel**: import the repo, no env vars (the site reads the JSON files).
+2. **Scheduled research run**: a Claude Code scheduled task on this repo, cloud environment
    **jojo-turnaukset**, weekly (twice a week Jan–Apr and Aug–Oct), prompt = "Follow RESEARCH_RUN.md".
    Each run opens a PR "Turnausdata <date>" for the owner to review and merge.
-5. **Data quality**: some round-1 text fields are English (should be Finnish as on the source);
+3. **Data quality**: some round-1 text fields are English (should be Finnish as on the source);
    check low-confidence records; refresh the Tulospalvelu snapshot in each run.
 
 ## Backlog / ideas
 - "Ilmoita virheestä" (report an error) button per tournament; organizer claim/correct flow.
-- Login + sync of follows; deadline/change/new-match alerts (email, later push).
+- When needed: Supabase on a separate account (create project in eu-north-1, apply the migration,
+  GitHub secrets `SUPABASE_URL` + `SUPABASE_SERVICE_ROLE_KEY`, re-enable the push trigger in `sync.yml`,
+  Vercel env `NEXT_PUBLIC_SUPABASE_URL` + `NEXT_PUBLIC_SUPABASE_ANON_KEY`).
+- Login + follows/notes/team synced across devices; deadline/change/new-match alerts (email, later push).
 - Map/distance filter from home town; price filter; level filter (harraste/kilpa) once categories are rich.
 - Tournament history page (editions, how fast it filled) from `tournament_changes`.
 - Featured listings + sponsor slots (clearly labelled, never affect ranking). See `docs/VISION.md`.

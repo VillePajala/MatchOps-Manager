@@ -1,4 +1,6 @@
+import { Suspense } from "react";
 import { TournamentBrowser } from "@/components/TournamentBrowser";
+import { TournamentCard } from "@/components/TournamentCard";
 import { toClientRow } from "@/lib/clientRow";
 import { loadTournaments } from "@/lib/data";
 import { todayHelsinki, toRows } from "@/lib/logic";
@@ -12,8 +14,16 @@ export default async function Home() {
   return (
     <div>
       <h1 className="text-xl font-bold md:text-2xl">Jalkapalloturnaukset</h1>
-      <p className="text-sm text-slate-600">Ikäluokat, päivämäärät, hinnat ja ilmoittautumislinkit. Seuraa ★ kiinnostavia.</p>
-      <TournamentBrowser rows={rows} today={today} regions={regions} />
+      <p className="text-sm text-slate-600">Ikäluokat, päivämäärät, hinnat ja ilmoittautumislinkit. Tallenna suodatettu näkymä kirjanmerkiksi.</p>
+      <Suspense
+        fallback={
+          <ul className="mt-14 space-y-2">
+            {rows.map((r) => <TournamentCard key={r.id} row={r} today={today} />)}
+          </ul>
+        }
+      >
+        <TournamentBrowser rows={rows} today={today} regions={regions} />
+      </Suspense>
     </div>
   );
 }

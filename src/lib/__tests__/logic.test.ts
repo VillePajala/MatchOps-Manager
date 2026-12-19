@@ -1,4 +1,4 @@
-import { applyFilters, formatDateRange, registrationState, toRows } from "../logic";
+import { applyFilters, filtersFromParams, filtersToParams, formatDateRange, registrationState, toRows } from "../logic";
 import { toClientRow } from "../clientRow";
 import { TournamentSchema, type Tournament } from "../schema";
 
@@ -41,4 +41,15 @@ describe("filters", () => {
 it("formats Finnish date ranges", () => {
   expect(formatDateRange("2027-06-10", "2027-06-13")).toBe("10.–13.6.2027");
   expect(formatDateRange(null, null)).toBe("Päivämäärä ei vielä tiedossa");
+});
+
+describe("filters in the URL", () => {
+  it("round-trips every filter", () => {
+    const f = { q: "cup", birthYear: 2015, gender: "T" as const, region: "Uusimaa", month: "2027-06", surface: "indoor" as const, openOnly: true };
+    expect(filtersToParams(f).toString()).toBe("q=cup&v=2015&s=T&m=Uusimaa&kk=2027-06&pinta=halli&auki=1");
+    expect(filtersFromParams(filtersToParams(f))).toEqual(f);
+  });
+  it("ignores invalid values", () => {
+    expect(filtersFromParams(new URLSearchParams("v=abc&s=X&kk=kesa&pinta=?"))).toEqual({});
+  });
 });

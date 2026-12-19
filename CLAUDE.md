@@ -12,22 +12,25 @@ Next.js 16 (App Router) + React 19 + TypeScript + Tailwind 4 + Supabase + zod, J
    (format: `data/research/SCHEMA.md`), merges it with `scripts/import-research.ts` into
    `data/tournaments/<id>.json`, and opens a PR.
 2. A human reviews and merges. **`data/tournaments/*.json` in git is the editorial source of truth.**
-3. On push to main, `.github/workflows/sync.yml` runs `npm run data:sync`: upserts into Supabase and
-   appends field-level changes to `tournament_changes` (the knowledge base's history).
-4. The site reads Supabase, or the JSON files when Supabase env vars are absent, with hourly ISR.
+3. Merging to main deploys the site (Vercel), which reads the JSON files with hourly ISR.
+4. Supabase is **not in use yet** (decided 2026-12-19: added only when needed, on a separate Supabase
+   account). The code is ready: with `NEXT_PUBLIC_SUPABASE_*` set the site reads Supabase instead, and
+   `.github/workflows/sync.yml` (manual-only until then) upserts the JSON and appends field-level
+   changes to `tournament_changes`.
 
 ## Concepts
 - **Tournament** = a recurring event (one cup); file `data/tournaments/<id>.json`; table `tournaments`.
 - **Edition** = one year of it (`editions[]`; table `tournament_editions`). Past editions are kept forever.
 - **Series** is reserved for **league series (sarjat)**, a planned later addition with its own tables.
-- User data (team, follows, notes) is **local-first** in localStorage (`src/lib/store.ts`), like matchOps
-  local mode; Supabase sync with login comes later.
+- **No user data is saved anywhere**, not even in the browser (decided 2026-12-19: without login there
+  is no phone/desktop sync, so no follows/notes/team). Filters live in the URL (`/?v=2015&s=T&m=Uusimaa`,
+  keys in `logic.ts` `filtersFromParams`) so a team's view can be bookmarked or shared.
 
 ## Code map
-- `src/lib/schema.ts` zod schemas · `logic.ts` filters/registration state/dates · `snapshot.ts` change
-  detection · `store.ts` local user data · `ics.ts` calendar export · `data.ts` server data loading.
-- `src/app/` pages: `/` list, `/turnaus/[id]`, `/seuratut` (followed), `/joukkue` (my team).
-- `src/components/` client UI (browser + filter sheet, card, star, follow bar, bottom nav).
+- `src/lib/schema.ts` zod schemas · `logic.ts` filters (incl. URL params)/registration state/dates ·
+  `ics.ts` calendar export · `data.ts` server data loading.
+- `src/app/` pages: `/` list, `/turnaus/[id]`.
+- `src/components/` client UI (browser + filter sheet, card, action bar with calendar + registration link).
 - `scripts/` validate, import research, sync to Supabase. `supabase/migrations/` schema + RLS.
 
 ## Commands

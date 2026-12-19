@@ -1,8 +1,7 @@
 name: Sync tournaments to Supabase
+# Manual-only until Supabase is set up (decision 2026-12-19, see HANDOFF.md). Then restore:
+#   push: { branches: [main], paths: ["data/tournaments/**"] }
 on:
-  push:
-    branches: [main]
-    paths: ["data/tournaments/**"]
   workflow_dispatch:
 jobs:
   sync:

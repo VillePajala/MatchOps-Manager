@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { loadTournaments } from "@/lib/data";
 import { formatDateRange, registrationState, todayHelsinki, toRows } from "@/lib/logic";
 import { RegistrationBadge } from "../../RegistrationBadge";
-import { FollowBar } from "@/components/FollowBar";
+import { ActionBar } from "@/components/ActionBar";
 import { toClientRow } from "@/lib/clientRow";
 
 export const revalidate = 3600;
@@ -53,7 +53,7 @@ export default async function TournamentPage({ params }: { params: Promise<{ id:
             <Field label="Lisätietoja" value={e.notes} />
           </dl>
           <div className="mt-4">
-            <FollowBar row={toClientRow(row)} />
+            <ActionBar row={toClientRow(row)} />
           </div>
         </section>
       )}

@@ -55,6 +55,35 @@ export type Filters = {
   openOnly?: boolean;
 };
 
+/** URL keys (Finnish, short): q=haku, v=syntymävuosi, s=P/T, m=maakunta, kk=YYYY-MM, pinta=halli/ulko, auki=1. */
+export function filtersFromParams(p: { get(key: string): string | null }): Filters {
+  const v = Number(p.get("v"));
+  const s = p.get("s");
+  const pinta = p.get("pinta");
+  const kk = p.get("kk");
+  return {
+    q: p.get("q") || undefined,
+    birthYear: Number.isInteger(v) && v > 1900 ? v : undefined,
+    gender: s === "P" || s === "T" ? s : undefined,
+    region: p.get("m") || undefined,
+    month: kk && /^\d{4}-\d{2}$/.test(kk) ? kk : undefined,
+    surface: pinta === "halli" ? "indoor" : pinta === "ulko" ? "outdoor" : undefined,
+    openOnly: p.get("auki") === "1" || undefined,
+  };
+}
+
+export function filtersToParams(f: Filters): URLSearchParams {
+  const p = new URLSearchParams();
+  if (f.q) p.set("q", f.q);
+  if (f.birthYear) p.set("v", String(f.birthYear));
+  if (f.gender) p.set("s", f.gender);
+  if (f.region) p.set("m", f.region);
+  if (f.month) p.set("kk", f.month);
+  if (f.surface) p.set("pinta", f.surface === "indoor" ? "halli" : "ulko");
+  if (f.openOnly) p.set("auki", "1");
+  return p;
+}
+
 export function applyFilters(rows: ClientRow[], f: Filters, today: string): ClientRow[] {
   const q = f.q?.trim().toLowerCase();
   return rows.filter((r) => {

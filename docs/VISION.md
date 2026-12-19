@@ -18,10 +18,13 @@ share teams/rosters.
 ## Phases
 - **Phase 1 (now): tournament calendar website.** All Finnish football tournaments with dates,
   age groups, fees, packages and registration links, kept current by a scheduled Claude research run.
-  Features: filters, "Oma joukkue" default filter, follow (★) with status and notes, "Seuratut"
-  view (deadlines, changes since last seen, waiting for info), .ics export, share link. Mobile-first.
-- **Phase 1.5:** login (Supabase auth) + sync follows across devices; email/push alerts for
-  deadlines, changes and new tournaments matching the saved team; organizer "claim/correct listing".
+  Features: search and filters (bookmarkable in the URL), tournament pages, .ics export. Mobile-first.
+  Nothing is saved, not even in the browser (decided 2026-12-19): a JoJo uses both phone and desktop,
+  and on-device saving without sync would split their list.
+- **Phase 1.5:** login (Supabase auth, separate Supabase account) + follow (★) with status and notes,
+  my team, followed view (deadlines, changes since last seen) synced across devices; email/push alerts
+  for deadlines, changes and new tournaments matching the saved team; organizer "claim/correct listing".
+  A first local-only version of follows/team existed before 2026-12-19 (see git history).
 - **Phase 2: the JoJo app** (matchOps for team managers): tournament planner with cost-per-player
   calculator, parent RSVP and payment tracking, carpools and room allocation, per-tournament
   checklists, season budget and fundraising, shared roster with matchOps.
@@ -52,4 +55,4 @@ Rule: **sponsors never affect what is listed or how it ranks; paid placement is 
 - Data accuracy is the whole product (sources + check dates everywhere, "report error" button planned).
 - Scraping terms: link out and summarise; prefer official data access; respect robots.txt.
 - Seasonality: traffic peaks Jan–Apr and Aug–Oct (registration seasons).
-- GDPR: trivial in Phase 1 (follows are on-device); Phase 2 handles player/parent data like matchOps does.
+- GDPR: trivial in Phase 1 (no user data at all); Phase 2 handles player/parent data like matchOps does.
