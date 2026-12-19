@@ -144,3 +144,7 @@ The rating is usefulness for a weekly automated crawl, from 1 (low) to 5 (high).
 - Confirm whether the Tulospalvelu tournament list renders server-side or through an API call, and capture that call.
 - Ask Palloliitto or Torneopal about official data access or an API key. This could also open a partnership, given the sponsor and monetisation plans.
 - Confirm whether a public Torneopal index of tournaments exists (www.torneopal.fi was unreachable).
+
+## Clubs checked
+Kept by the research runs (RESEARCH_RUN.md step 3d): club · town · tournaments page · last checked.
+- Käpylä United · Helsinki · https://kevatturnaus.fi/ · 2026-12-20

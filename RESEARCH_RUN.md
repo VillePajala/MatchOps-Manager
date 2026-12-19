@@ -15,8 +15,24 @@ Each run starts in a fresh session on this repository.
    page / registration page and look for changes: dates, deadlines, status (full, cancelled), fees,
    categories, registration link. Also check whether the next year's edition has been announced for
    tournaments whose current edition has finished.
-3. **Discover new tournaments** from the seed sources in SOURCES.md and searches (Finnish and Swedish),
-   e.g. "turnaus <next year> jalkapallo", "halliturnaus", "tyttöturnaus", "cup P<birth year>".
+3. **Discover new tournaments.** Palloliitto's register misses many tournaments (e.g. Helsingin Kevätturnaus,
+   which has its own domain and Torneopal site), so do this sweep on every run, not only the seed sources.
+   Give it at least a third of the run. A run told to cover one area searches only that area's towns.
+   a. **Season names**: search `<name> <year> jalkapallo` for kevätturnaus, kesäturnaus, syysturnaus,
+      talviturnaus, halliturnaus, loppiaisturnaus, pääsiäisturnaus, jouluturnaus, tyttöturnaus, futsal cup,
+      for this year and next. Swedish too: vårturnering, cup fotboll juniorer.
+   b. **Towns**: for each of the area's 10 biggest towns, search `<town> turnaus <year> juniori` and
+      `<town> cup <year> jalkapallo`.
+   c. **Torneopal**: search `torneopal.fi <year> turnaus` and `"ilmoitajoukkue.php" <year>`; every new
+      `<name>.torneopal.fi` subdomain is a candidate.
+   d. **Clubs**: open the "turnaukset" / "tapahtumat" page of the area's biggest junior clubs, at least
+      five per run, oldest-checked first. Keep the list in SOURCES.md under "Clubs checked"
+      (club · town · tournaments page · last checked date) and add every club you find.
+   e. Other lists in SOURCES.md (fudisturnaus.com API, Palloliitto register).
+   For each candidate, check by name, city and month that it isn't already in `data/tournaments/` before
+   adding it. A new tournament needs its own page or registration page as a source. A search result
+   alone is not enough. Add every new source domain to SOURCES.md (that change goes in the
+   same PR, under `data/`). In the PR body, list the searches run and how many new tournaments each found.
 4. Write everything found or changed into `data/research/batch-run-<YYYY-MM-DD>.json` in the SCHEMA format.
    Reuse the existing id (file name) as `series_id` for known tournaments.
 5. Run `npx tsx scripts/import-research.ts data/research/batch-run-<date>.json` (a run told to cover one
