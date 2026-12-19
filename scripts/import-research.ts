@@ -5,6 +5,7 @@
  * - New tournaments are created; existing ones keep their history.
  * - An edition from research replaces the same year's edition field by field,
  *   but a null from research never erases a known value.
+ * - The string "__null__" clears a field (used when verification finds a value wrong).
  * - past_editions_seen become historical editions if we don't have that year.
  * Usage: npx tsx scripts/import-research.ts [files...]
  */
@@ -26,11 +27,14 @@ mkdirSync(TOURNAMENT_DIR, { recursive: true });
 const slug = (s: string) =>
   s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
+const CLEAR = "__null__";
+
 function mergeObj<T extends Record<string, unknown>>(base: T, incoming: Partial<T>): T {
   const out: Record<string, unknown> = { ...base };
   for (const [k, v] of Object.entries(incoming)) {
     if (v === null || v === undefined || (Array.isArray(v) && v.length === 0)) continue;
-    out[k] = v;
+    // Verification runs write "__null__" to clear a value found to be wrong.
+    out[k] = v === CLEAR ? null : v;
   }
   return out as T;
 }

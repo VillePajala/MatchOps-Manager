@@ -44,3 +44,9 @@ Rules
 - If only the previous year's edition (2026) is documented, still record the tournament: put 2026 data in `past_editions_seen`, set edition.year to the next expected year with null dates, confidence "low". This tells us the series exists.
 - Every record needs at least one source URL.
 - Finnish football (jalkapallo) and futsal only if clearly marked; set notes "futsal" for futsal. Focus on junior (juniori) tournaments; include adult/veteran ones too if you find them, but don't hunt for them.
+
+Verification runs
+- To update a tournament already in `data/tournaments/<id>.json`, use that file name (without .json) as `series_id`.
+- Include the full current edition object with every field you verified. A field you could not check may stay null (null never erases existing data).
+- If an existing value is WRONG and the right value is unknown, write the string "__null__" to clear it.
+- Put the page you actually read in `sources` with today's `accessed` date and list in `supports` which fields it confirms.
