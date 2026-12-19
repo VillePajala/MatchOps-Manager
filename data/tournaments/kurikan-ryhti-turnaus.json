@@ -1,0 +1,50 @@
+{
+  "id": "kurikan-ryhti-turnaus",
+  "name": "Ryhti turnaus",
+  "organizer": {
+    "name": "Kurikan Ryhti",
+    "website": "https://www.kurikanryhti.fi/jalkapallo"
+  },
+  "city": "Kurikka",
+  "region": "Etelä-Pohjanmaa",
+  "venues": [],
+  "surface": "unknown",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.kurikanryhti.fi/jalkapallo/jaosto/7661/ryhti-turnaus-2027",
+      "contacts": [],
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "Seura ilmoittaa Ryhti turnauksen järjestettävän jälleen kaudella 2027; päivämääriä ja sarjoja ei vielä julkaistu.",
+      "sources": [
+        {
+          "url": "https://www.kurikanryhti.fi/jalkapallo/jaosto/7661/ryhti-turnaus-2027",
+          "accessed": "2026-12-20",
+          "supports": [
+            "existence"
+          ]
+        }
+      ]
+    }
+  ]
+}

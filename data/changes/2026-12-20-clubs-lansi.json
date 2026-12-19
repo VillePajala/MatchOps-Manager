@@ -14,5 +14,85 @@
     "kind": "new",
     "year": 2027,
     "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "toejoen-veikot-minispereturnaus",
+    "name": "Minispereturnaus",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "oriveden-tuisku-syysturnaus",
+    "name": "Oriveden Tuisku junioreiden syysturnaus",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "leki-katepal-turnaus",
+    "name": "Katepal-turnaus",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "viipv-saastopankkiturnaus",
+    "name": "Säästöpankkiturnaus",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "naasliiga",
+    "name": "NääsLiiga",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "next-year-cup",
+    "name": "Next Year Cup",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "milectria-cup",
+    "name": "Milectria Cup",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "talvisemi",
+    "name": "TalviSeMi",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "kurikan-ryhti-turnaus",
+    "name": "Ryhti turnaus",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "jik-para-cup",
+    "name": "Para Cup",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
   }
 ]

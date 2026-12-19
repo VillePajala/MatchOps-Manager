@@ -1,0 +1,111 @@
+{
+  "id": "toejoen-veikot-minispereturnaus",
+  "name": "Minispereturnaus",
+  "organizer": {
+    "name": "Toejoen Veikot",
+    "website": "https://www.toejoenveikot.fi"
+  },
+  "city": "Pori",
+  "region": "Satakunta",
+  "venues": [
+    "Toejoen kenttä"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-07-10",
+      "end_date": "2027-07-11",
+      "registration_opens": null,
+      "registration_deadline": "2027-05-31",
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2019,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": null,
+          "format": "4v4"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2020,
+          "level": null,
+          "format": "4v4"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2021,
+          "level": null,
+          "format": "4v4"
+        }
+      ],
+      "categories_text": "10.7. P2017 5v5; 10.7. T2017 5v5; 10.7. T2018–2019 5v5; 11.7. P2018 5v5; 11.7. P2019 5v5; 11.7. P2020 4v4; 11.7. T2020–2021 4v4",
+      "fee_text": "150 €/joukkue",
+      "fee_min_eur": 150,
+      "fee_max_eur": 150,
+      "packages_text": null,
+      "level_text": "Tason 2 ja 3 joukkueille",
+      "games_text": "Neljä ottelua/joukkue; P2017–P2019 ja T2017–2019: 1 × 25 min; P2020 ja T2020–2021: 1 × 20 min",
+      "results_text": "P2017–P2019 ja T2017–2019: alkulohkot, sijoitusottelut ja finaali; P2020 ja T2020–2021: sijoituksia ei lasketa",
+      "terms_text": "Ilmoittautuminen auki 31.5. tai kunnes sarja täynnä; Maksuton peruutus 31.5. mennessä; Lasku ilmoittautumisen yhteydessä annettuun osoitteeseen",
+      "team_count_text": "8 joukkuetta/ikäluokka",
+      "registration_url": null,
+      "official_url": "https://www.toejoenveikot.fi/minispereturnaus/",
+      "contacts": [],
+      "status": "announced",
+      "confidence": "high",
+      "notes": "Yksipäiväinen turnaus kullekin ikäluokalle. Mitalit kaikille joukkueille (max 10); finaalin voittajalle pokaali P2017–P2019 ja T2017–2019 -sarjoissa.",
+      "sources": [
+        {
+          "url": "https://www.toejoenveikot.fi/minispereturnaus/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "fee",
+            "categories",
+            "games",
+            "terms"
+          ]
+        }
+      ]
+    }
+  ]
+}

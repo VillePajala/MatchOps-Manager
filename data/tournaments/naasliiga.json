@@ -1,0 +1,81 @@
+{
+  "id": "naasliiga",
+  "name": "NääsLiiga",
+  "organizer": {
+    "name": "Ylöjärven Ilves",
+    "website": "https://www.ylojarvenilves.fi"
+  },
+  "city": "Ylöjärvi",
+  "region": "Pirkanmaa",
+  "venues": [
+    "Ylöjärven Ilves Areena",
+    "Tammelan Stadion"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2026-10-24",
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": "Kilpa (taso 1–2) / Haaste (taso 2–3)",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "Kilpa (taso 1) / Haaste (taso 2)",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "Kilpa (taso 1) / Haaste (taso 2)",
+          "format": null
+        }
+      ],
+      "categories_text": "Pojat: P2014, P2015, P2016 (P11–P13)",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": "P2014: Kilpa (taso 1–2); Haaste (taso 2–3); P2015: Kilpa (taso 1); Haaste (taso 2); P2016: Kilpa (taso 1); Haaste (taso 2)",
+      "games_text": "4 pelipäivää ja yhteensä 11 peliä/joukkue; runkosarja 3 pelipäivää lauantaisin klo 13–21 sisähallissa; päätöspäivä huhtikuussa 2 sijoitusottelua (2 × 20 min)",
+      "results_text": null,
+      "terms_text": "Ilmoittautuminen päättyi 4.10.",
+      "team_count_text": "10 joukkuetta/sarja",
+      "registration_url": null,
+      "official_url": "https://naasliiga.torneopal.fi/",
+      "contacts": [],
+      "status": "unknown",
+      "confidence": "medium",
+      "notes": "Talvisarja (ei yksittäinen turnaus). Pelipäivät: P2014 Kilpa 5.12., 30.1., 13.3.; P2014 Haaste 14.11., 9.1., 3.4.; P2015 Kilpa 7.11., 12.12., 6.2.; P2015 Haaste 31.10., 19.12., 13.2.; P2016 Kilpa 21.11., 16.1., 20.3.; P2016 Haaste 24.10., 28.11., 23.1., 20.2. Yhteinen päätöspäivä Tammelan stadionilla 17./18.4. tai 24./25.4.2027 (vahvistetaan alkuvuodesta).",
+      "sources": [
+        {
+          "url": "https://naasliiga.torneopal.fi/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "description"
+          ]
+        },
+        {
+          "url": "https://naasliiga.torneopal.fi/taso/infot.php?info=622",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "categories",
+            "games"
+          ]
+        }
+      ]
+    }
+  ]
+}

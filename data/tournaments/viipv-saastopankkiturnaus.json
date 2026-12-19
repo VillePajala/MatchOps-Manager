@@ -1,0 +1,89 @@
+{
+  "id": "viipv-saastopankkiturnaus",
+  "name": "Säästöpankkiturnaus",
+  "organizer": {
+    "name": "Viialan Peli-Veikot",
+    "website": "https://viipv.fi"
+  },
+  "city": "Akaa",
+  "region": "Pirkanmaa",
+  "venues": [
+    "Viialan tekonurmi"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-08-09",
+      "end_date": "2026-08-09",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://viipv.fi/saastopankkiturnaus-2026/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "past edition",
+            "fee",
+            "categories"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://viipv.fi/saastopankkiturnaus-2026/",
+      "contacts": [],
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "Vuoden 2026 turnaus 9.8. P7–P9 (2017–2019), 5v5, neljä ottelua/joukkue, 85 €/joukkue, tavoitetaso 2. Vuoden 2027 tietoja ei vielä julkaistu.",
+      "sources": [
+        {
+          "url": "https://viipv.fi/saastopankkiturnaus-2026/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "past edition",
+            "fee",
+            "categories"
+          ]
+        }
+      ]
+    }
+  ]
+}

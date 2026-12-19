@@ -1,0 +1,102 @@
+{
+  "id": "talvisemi",
+  "name": "TalviSeMi",
+  "organizer": {
+    "name": "Seinäjoen Mimmiliiga",
+    "website": "https://semi.fi"
+  },
+  "city": "Seinäjoki",
+  "region": "Etelä-Pohjanmaa",
+  "venues": [
+    "WallSport Areena",
+    "Seinäjoki Areena"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-01-10",
+      "end_date": "2026-01-11",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": "B tytöt 6; C tytöt 12; D tytöt 6 joukkuetta",
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://semi.fi/turnaukset/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "description"
+          ]
+        },
+        {
+          "url": "https://talvisemi.torneopal.fi/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "past edition",
+            "fee"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://semi.fi/turnaukset/",
+      "contacts": [],
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "Tyttöjen talviturnaus tammikuussa. Vuoden 2026 turnaus 10.–11.1.: B tytöt 2008–2010 (11v11), C tytöt 2011–2012 (11v11), D tytöt 2013–2014 (8v8); turnausmaksu B ja C 750 €, D 550 €. Ilmoittautuminen seuraavaan avataan syksyllä.",
+      "sources": [
+        {
+          "url": "https://semi.fi/turnaukset/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "description"
+          ]
+        },
+        {
+          "url": "https://talvisemi.torneopal.fi/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "past edition",
+            "fee"
+          ]
+        }
+      ]
+    }
+  ]
+}
