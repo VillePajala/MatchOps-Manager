@@ -1,0 +1,77 @@
+{
+  "id": "outokumpu-tornio-cup",
+  "name": "Outokumpu Tornio Cup",
+  "organizer": {
+    "name": "Tornion Pallo -47 ry (TP-47)",
+    "website": "https://tp47.com/"
+  },
+  "city": "Tornio",
+  "region": "Lappi",
+  "venues": [],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-07-23",
+      "end_date": "2026-07-26",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://tp47.com/seura/5076/outokumpu-tornio-cup-2026",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "categories",
+            "registration"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": "2026: pojat ja tytöt 6–15-vuotiaat, kilpa- ja yleiset sarjat",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://tp47.com/seura/5076/outokumpu-tornio-cup-2026",
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "Kahden valtakunnan (Tornio–Haaparanta) alueella pelattava junioriturnaus heinäkuun lopulla. 2026: 23.–26.7.2026, ilmoittautuminen Sevenbeach-tulospalvelussa (tulospalvelu.sevenbeach.fi/outokumpu-tornio-cup-2026). 2027 päiviä tai sivua ei vielä löytynyt (19.12.2026). Ei Palloliiton 2027-listauksessa. Yhteys Antti Smeds, office@tp47.com.",
+      "sources": [
+        {
+          "url": "https://tp47.com/seura/5076/outokumpu-tornio-cup-2026",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "categories",
+            "registration"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -19,18 +19,151 @@
       "end_date": "2027-07-11",
       "registration_opens": "2026-10-15",
       "registration_deadline": null,
-      "categories": [],
-      "categories_text": "Pojat ja tytöt 6–16 v: G6/B6 (2021 tai myöhemmin, 5v5) ... B15-16 (2011 tai myöhemmin, alkulohko + finaalit, 11v11). 2027: Boys 10 ja Girls 10 pelaavat 8v8.",
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2021,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2013,
+          "level": null,
+          "format": "11v11"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2011,
+          "level": null,
+          "format": "11v11"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2021,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2020,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2019,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2015,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2014,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2013,
+          "level": null,
+          "format": "11v11"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2011,
+          "level": null,
+          "format": "11v11"
+        }
+      ],
+      "categories_text": "Girls/Boys 6 (2021 tai myöhemmin, 5v5, kaksipäiväinen la–su), 7 (2020), 8 (2019), 9 (2018) 5v5 ilman pisteitä; 10 (2017) 8v8 turnausmuoto TAI 5v5 lohkomuoto; 11 (2016), 12 (2015), 13 (2014) 8v8; 14 (2013) ja 15-16 (2011 tai myöhemmin) 11v11. Vähintään 5 ottelua/joukkue.",
       "fee_text": "Ilmoittautumismaksu: 11v11 ja 8v8 280 €, 5v5 180 € (31.12.2026 mennessä ilmoittautuneille -50 %: 140 € / 90 €). Saman sarjan lisäjoukkueet 150 € (2026 hinnasto). Osallistumismaksu 35 €/pelaaja, maksettava 4.6.2027 mennessä. Ilmoittautumismaksua ei palauteta, jos joukkue peruu 21.5.2027 jälkeen.",
       "fee_min_eur": 90,
       "fee_max_eur": 280,
       "packages_text": null,
       "team_count_text": "411 joukkuetta (ennätys; vuosi ei täysin selvä lähteestä)",
-      "registration_url": null,
+      "registration_url": "https://wasafootballcup.com/j/public/reg",
       "official_url": "https://wasafootballcup.com/",
       "status": "registration_open",
       "confidence": "high",
-      "notes": "39. kerta 2027. Kansainvälinen turnaus, järjestetään yhteistyössä Palloliiton kanssa. Varhaisilmoittautumisalennus -50 % 31.12.2026 asti (kannattaa toimia heti!). Ilmoittautumisjärjestelmä todennäköisesti wasafootballcup.cups.nu (ei vahvistettu). Kaksikielinen (fi/sv/en).",
+      "notes": "39. kerta. -50 % ilmoittautumismaksusta, kun ilmoittautuu 31.12.2026 mennessä – toimi heti! Ilmoittautumismaksu maksettava viikon sisällä ilmoittautumisesta; ei palautusta jos joukkue peruu 21.5.2027 jälkeen. Osallistumismaksu pelaajilta (ei G6/B6) maksettava 4.6.2027 mennessä. Hinnaston eurosummat eivät näkyneet sivun tekstissä (aiempi fee_text perustuu 2026-hinnastoon, ei varmistettu 19.12.2026). Uutta 2027: B10/G10 voi ilmoittaa sekä 8v8- että 5v5-sarjaan. Ei Palloliiton turnauslistauksessa. Kolmikielinen (fi/sv/en).",
       "sources": [
         {
           "url": "https://wasafootballcup.com/en/wasa-footballcup-2027--registration-opens-on-octob",
@@ -67,6 +200,37 @@
           "accessed": "2026-12-19",
           "supports": [
             "organizer"
+          ]
+        },
+        {
+          "url": "https://wasafootballcup.com/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "registration_url",
+            "status"
+          ]
+        },
+        {
+          "url": "https://wasafootballcup.com/en/agegroups",
+          "accessed": "2026-12-19",
+          "supports": [
+            "categories"
+          ]
+        },
+        {
+          "url": "https://wasafootballcup.com/wasa-footballcup-2027--registration-opens-on-octob",
+          "accessed": "2026-12-19",
+          "supports": [
+            "registration_opens",
+            "discount"
+          ]
+        },
+        {
+          "url": "https://wasafootballcup.com/weve-listened-to-your-wishes-changes-to-b10-and-g1",
+          "accessed": "2026-12-19",
+          "supports": [
+            "categories"
           ]
         }
       ]

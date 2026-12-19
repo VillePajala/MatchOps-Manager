@@ -1,0 +1,49 @@
+{
+  "id": "messucup-kauhajoki",
+  "name": "MessuCup 2027",
+  "organizer": {
+    "name": "Kauhajoen Karhu",
+    "website": null
+  },
+  "city": "Kauhajoki",
+  "region": "Etelä-Pohjanmaa",
+  "venues": [
+    "Kauhajoen keskuskenttä"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-09-04",
+      "end_date": "2027-09-05",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "status": "announced",
+      "confidence": "low",
+      "notes": "Vain Palloliiton turnauslistauksesta (4.–5.9.2027, Kauhajoen keskuskenttä, Kauhajoen Karhu). Sarjat, maksut ja ilmoittautuminen eivät selvinneet.",
+      "sources": [
+        {
+          "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "venue",
+            "organizer"
+          ]
+        }
+      ]
+    }
+  ]
+}

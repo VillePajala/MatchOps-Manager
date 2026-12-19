@@ -2,13 +2,15 @@
   "id": "sjk-cup-p12",
   "name": "SJK CUP 2027 P12",
   "organizer": {
-    "name": "SJK-juniorit",
+    "name": "SJK-juniorit ry (yhteistyössä Kuortaneen Urheiluopiston kanssa)",
     "website": "https://sjk-juniorit.fi/"
   },
   "city": "Kuortane",
   "region": "Etelä-Pohjanmaa",
-  "venues": [],
-  "surface": "unknown",
+  "venues": [
+    "Ilkka Pohjalainen Areena (Kuortaneen Urheiluopisto)"
+  ],
+  "surface": "indoor",
   "recurring": true,
   "first_held_year": null,
   "notes": null,
@@ -18,26 +20,32 @@
       "start_date": "2027-04-10",
       "end_date": "2027-04-11",
       "registration_opens": null,
-      "registration_deadline": null,
+      "registration_deadline": "2027-02-26",
       "categories": [
         {
           "gender": "P",
-          "birth_year": null,
-          "level": null,
+          "birth_year": 2015,
+          "level": "kilpa",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "haaste",
           "format": null
         }
       ],
-      "categories_text": "P12",
-      "fee_text": null,
-      "fee_min_eur": null,
-      "fee_max_eur": null,
-      "packages_text": null,
-      "team_count_text": "16 joukkuetta",
-      "registration_url": null,
+      "categories_text": "P12 (2015 synt.): kilpa, haaste; Kilpa- ja Haastesarja, kumpaankin 8 joukkuetta, 5 ottelua/joukkue",
+      "fee_text": "Ilmoittautumismaksu 200 €/joukkue, laskutetaan etukäteen ilmoittautumisen päätyttyä; peruutus maksutta viimeiseen ilmoittautumispäivään asti",
+      "fee_min_eur": 200,
+      "fee_max_eur": 200,
+      "packages_text": "Turnauspaketti 119 €/hlö (ilman majoitusta 90 €/hlö), 169 €/hlö jos majoittuminen jo edellisenä päivänä; sis. majoitus Kuortaneen Urheiluopistolla, ruokailut buffet-ravintolassa ja luentotilat; laskutetaan turnauksen jälkeen",
+      "team_count_text": "Kilpa- ja Haastesarja, kumpaankin 8 joukkuetta, 5 ottelua/joukkue",
+      "registration_url": "https://www.gameresultsonline.com/sjk/sjk-cup-2027-p12/join",
       "official_url": "https://www.gameresultsonline.com/sjk/sjk-cup-2027-p12",
-      "status": "announced",
-      "confidence": "medium",
-      "notes": "SJK CUP -talviturnaussarja (P11–P18, T11–T18) Kuortaneella kaudella 2026–27; P18/T18 jo joulukuussa 2026. Tiedot vain GameResultsOnline-listauksesta; osassa sarjoja myös erillinen haastesarja. Maksua ja ilmoittautumista ei löytynyt. Kuortane = todennäköisesti Kuortaneen Urheiluopisto (halli), ei vahvistettu.",
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "SJK CUP on SJK-juniorien talviturnaussarja Kuortaneen Urheiluopiston Ilkka Pohjalainen Areenassa (halli, n. 13 °C). Jokainen ikäluokka on erillinen tapahtuma omilla päivillään, ilmoittautumisellaan ja maksuillaan – siksi omat tietueet ikäluokittain. Ilmoittautuminen vain kutsun saaneille joukkueille; kutsua voi pyytää ikäluokan sähköpostista. Bussikuljetus Seinäjoen rautatieasemalta tilattavissa (turnaukset@sjk-juniorit.fi). Viimeinen ilmoittautumispäivä 26.2.2027.",
       "sources": [
         {
           "url": "https://www.gameresultsonline.com/sjk/sjk-cup-2027-p12",
@@ -53,6 +61,33 @@
           "accessed": "2026-12-19",
           "supports": [
             "organizer"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/sjk/sjk-cup-2027-p12/pages/ilmoittautuminen-ja-hinnat",
+          "accessed": "2026-12-19",
+          "supports": [
+            "fee",
+            "registration_deadline",
+            "packages",
+            "registration_url"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/sjk/sjk-cup-2027-p12/pages/tietoa-turnauksesta",
+          "accessed": "2026-12-19",
+          "supports": [
+            "categories",
+            "venue",
+            "team_count"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/sjk",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "venue"
           ]
         }
       ]

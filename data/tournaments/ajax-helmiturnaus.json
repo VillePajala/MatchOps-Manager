@@ -8,10 +8,9 @@
   "city": "Kempele",
   "region": "Pohjois-Pohjanmaa",
   "venues": [
-    "Kempele Areena",
-    "Linnakangas"
+    "Kempele Areena"
   ],
-  "surface": "unknown",
+  "surface": "indoor",
   "recurring": true,
   "first_held_year": null,
   "notes": null,
@@ -77,21 +76,39 @@
         {
           "gender": "P",
           "birth_year": 2015,
-          "level": null,
-          "format": null
+          "level": "Liiga",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "Ykkönen",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "Kakkonen",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "Kolmonen",
+          "format": "8v8"
         }
       ],
-      "categories_text": "P12 (2015)",
-      "fee_text": null,
-      "fee_min_eur": null,
-      "fee_max_eur": null,
+      "categories_text": "P12 (2015 synt.), sarjat Liiga, Ykkönen, Kakkonen ja Kolmonen; enintään 8 joukkuetta/sarja; 8v8, 5 ottelua, 1 x 25 min",
+      "fee_text": "Osallistumismaksu 300 € / joukkue (laskutetaan ilmoittautumisen päätyttyä, eräpäivä 7.2.2027)",
+      "fee_min_eur": 300,
+      "fee_max_eur": 300,
       "packages_text": null,
-      "team_count_text": null,
-      "registration_url": null,
-      "official_url": "https://ajaxsarkkiranta.jopox.fi/seura/400/turnausinfo",
+      "team_count_text": "enintään 32 joukkuetta (4 sarjaa x 8)",
+      "registration_url": "https://www.ajaxsarkkiranta.fi/lomakkeet/14355/ilmoittautuminen-jouluturnaus-2911-tai-joulusarkkis-3011-tam",
+      "official_url": "https://www.ajaxsarkkiranta.fi/seura/1483/info-saannot-ja-ilmoittautuminen",
       "status": "registration_open",
-      "confidence": "medium",
-      "notes": "HUOM: Palloliiton listaus antaa 12.–13.2.2027 (Linnakangas), seuran sivu ja turnaussivusto 13.–14.2.2027. 2027 maksua ei löytynyt.",
+      "confidence": "high",
+      "notes": "Kempele Areena (Pelaajapolku 3). Liiga ja Ykkönen la, Kakkonen ja Kolmonen su. Sitova ilmoittautuminen/peruminen 31.1.2027 mennessä. Ilmoittautuneita 17.12.2026 mm. Hercules, KuPS, OLS, FC Ylivieska – kaikissa sarjoissa vielä tilaa. Lomake on yhteinen seuran muiden turnausten kanssa (pois käytöstä hetken 12.1. alkaen). Palloliiton listaus: 13.–14.2.2027 Linnakangas.",
       "sources": [
         {
           "url": "https://ajaxsarkkiranta.jopox.fi/seura/400/turnausinfo",
@@ -121,6 +138,19 @@
           "supports": [
             "dates",
             "venues"
+          ]
+        },
+        {
+          "url": "https://www.ajaxsarkkiranta.fi/seura/1483/info-saannot-ja-ilmoittautuminen",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "venue",
+            "fee",
+            "categories",
+            "registration_deadline",
+            "registration_url",
+            "status"
           ]
         }
       ]

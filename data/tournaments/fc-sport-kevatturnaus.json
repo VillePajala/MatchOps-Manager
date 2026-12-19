@@ -1,6 +1,6 @@
 {
   "id": "fc-sport-kevatturnaus",
-  "name": "FC Sport Kevätturnaus 2027",
+  "name": "FC Sportin Kevätturnaus",
   "organizer": {
     "name": "FC Sport Vaasa ry",
     "website": "https://fcsport.fi/"
@@ -9,7 +9,8 @@
   "region": "Pohjanmaa",
   "venues": [
     "Variskan tekonurmi",
-    "Isolahden tekonurmi"
+    "Isolahden tekonurmi",
+    "Kamratvallen"
   ],
   "surface": "outdoor",
   "recurring": true,
@@ -17,9 +18,9 @@
   "notes": null,
   "editions": [
     {
-      "year": 2027,
-      "start_date": "2027-04-24",
-      "end_date": "2027-04-25",
+      "year": 2025,
+      "start_date": "2025-04-26",
+      "end_date": "2025-04-27",
       "registration_opens": null,
       "registration_deadline": null,
       "categories": [],
@@ -30,10 +31,86 @@
       "packages_text": null,
       "team_count_text": "80 joukkuetta",
       "registration_url": null,
-      "official_url": "https://www.gameresultsonline.com/",
-      "status": "announced",
+      "official_url": null,
+      "status": "finished",
       "confidence": "medium",
-      "notes": "Päivämäärät GameResultsOnline-listauksesta; seuran oma sivu näytti vanhempaa vuotta (25.–26.4., myös Kamratvallen). Sarjat ja maksut eivät selvinneet.",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://fcsport.fi/turnaus/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "recurring",
+            "timing"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/fc-sport",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_dates",
+            "categories",
+            "team_count"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2026,
+      "start_date": "2026-04-25",
+      "end_date": "2026-04-26",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": "80 joukkuetta",
+      "registration_url": null,
+      "official_url": null,
+      "status": "finished",
+      "confidence": "medium",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://fcsport.fi/turnaus/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "recurring",
+            "timing"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/fc-sport",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_dates",
+            "categories",
+            "team_count"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": "Tyttöturnaus. 2026: 2018 ja nuoremmat, 2017 enemmän/vähemmän pelanneet, 2016–2013 haaste ja harraste",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": "80 joukkuetta",
+      "registration_url": null,
+      "official_url": "https://fcsport.fi/turnaus/",
+      "status": "unknown",
+      "confidence": "medium",
+      "notes": "Tyttöjen kevätturnaus, pelataan seuran mukaan vuosittain huhtikuun lopulla (#ylihyväätyttöfutista). KORJATTU: aiemmat 2027-päivät (24.–25.4.2027) eivät perustuneet lähteeseen – GameResultsOnline-listaus koski vuoden 2026 turnausta 25.–26.4.2026 (80 joukkuetta). 2027 päiviä ei vielä julkaistu. FC Sport järjestää myös joulun futsalturnauksen tytöille (futsal).",
       "sources": [
         {
           "url": "https://www.gameresultsonline.com/",
@@ -50,6 +127,23 @@
           "supports": [
             "organizer",
             "venues"
+          ]
+        },
+        {
+          "url": "https://fcsport.fi/turnaus/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "recurring",
+            "timing"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/fc-sport",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_dates",
+            "categories",
+            "team_count"
           ]
         }
       ]

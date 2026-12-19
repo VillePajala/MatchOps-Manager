@@ -2,12 +2,14 @@
   "id": "kaleva-cup",
   "name": "Kaleva Cup 2027",
   "organizer": {
-    "name": "Oulun Naisfutis (ONS) / Palloliitto Pohjoinen alue",
+    "name": "Oulun Naisfutis (ONS) / Palloliitto Pohjoinen alue / Kaleva",
     "website": "https://www.onssi.fi/turnaukset/kaleva-cup/"
   },
   "city": "Oulu",
   "region": "Pohjois-Pohjanmaa",
-  "venues": [],
+  "venues": [
+    "Heinäpää"
+  ],
   "surface": "outdoor",
   "recurring": true,
   "first_held_year": null,
@@ -29,7 +31,7 @@
       "registration_url": null,
       "official_url": null,
       "status": "finished",
-      "confidence": "low",
+      "confidence": "medium",
       "notes": null,
       "sources": [
         {
@@ -54,6 +56,14 @@
           "supports": [
             "past_edition"
           ]
+        },
+        {
+          "url": "https://www.palloliitto.fi/kaleva-cup",
+          "accessed": "2026-12-19",
+          "supports": [
+            "categories",
+            "registration"
+          ]
         }
       ]
     },
@@ -66,28 +76,28 @@
       "categories": [
         {
           "gender": "P",
-          "birth_year": null,
-          "level": "kilpa",
+          "birth_year": 2015,
+          "level": null,
           "format": null
         },
         {
           "gender": "T",
-          "birth_year": null,
-          "level": "kilpa",
+          "birth_year": 2015,
+          "level": null,
           "format": null
         }
       ],
-      "categories_text": "P12 ja T12 (2026); karsinta Pohjoisen alueen P12/T12 Ykkösen kautta",
+      "categories_text": "P12 ja T12 – kutsuturnaus Pohjoisen alueen sarjoissa pelaaville P/T12-joukkueille (paikat Ykkösen kevätkierroksen sijoitusten mukaan)",
       "fee_text": null,
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
       "team_count_text": null,
       "registration_url": null,
-      "official_url": "https://www.onssi.fi/turnaukset/kaleva-cup/",
+      "official_url": "https://www.palloliitto.fi/kaleva-cup",
       "status": "unknown",
-      "confidence": "low",
-      "notes": "Suomen vanhin yhtäjaksoisesti pelattu junioriturnaus (57. kerta 2026). EI avoin ilmoittautuminen: paikat ansaitaan Pohjoisen alueen Ykkösen sarjasijoituksella. ONS valittu järjestäjäksi 2026 ja 2027. 2026 pelattiin poikkeuksellisesti kahtena viikonloppuna.",
+      "confidence": "medium",
+      "notes": "Pohjois-Suomen P/T12-mestaruusturnaus vuodesta 1970. EI avointa ilmoittautumista: Palloliiton mukaan P12-kilpailuun osallistuvat Pohjoisen alueen P12 Ykkösen yhdeksän parasta (10 joukkuetta). ONS järjestäjänä myös 2027. 2026 pelattiin tytöt 29.–30.8. ja pojat 5.–6.9. 2027 päiviä ei vielä julkaistu. birth_year 2015 = 12-vuotiaat 2027 (päätelty ikäluokasta).",
       "sources": [
         {
           "url": "https://www.onssi.fi/turnaukset/kaleva-cup/",
@@ -110,6 +120,14 @@
           "accessed": "2026-12-19",
           "supports": [
             "past_edition"
+          ]
+        },
+        {
+          "url": "https://www.palloliitto.fi/kaleva-cup",
+          "accessed": "2026-12-19",
+          "supports": [
+            "categories",
+            "registration"
           ]
         }
       ]

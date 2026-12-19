@@ -2,13 +2,14 @@
   "id": "saaga-travel-cup",
   "name": "Saaga Travel Cup",
   "organizer": {
-    "name": null,
-    "website": null
+    "name": "Ajax-Sarkkiranta ry",
+    "website": "https://www.ajaxsarkkiranta.fi/"
   },
   "city": "Kempele",
   "region": "Pohjois-Pohjanmaa",
   "venues": [
-    "Sarkkirannan urheilukeskus"
+    "Sarkkirannan urheilukeskus",
+    "Linnakankaan tekonurmi"
   ],
   "surface": "outdoor",
   "recurring": true,
@@ -31,7 +32,7 @@
       "registration_url": null,
       "official_url": null,
       "status": "finished",
-      "confidence": "low",
+      "confidence": "medium",
       "notes": null,
       "sources": [
         {
@@ -40,6 +41,29 @@
           "supports": [
             "past_edition",
             "venue"
+          ]
+        },
+        {
+          "url": "https://www.ajaxsarkkiranta.fi/seura/157/saaga-travel-cup-2026",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "organizer"
+          ]
+        },
+        {
+          "url": "https://ajaxsarkkiranta.jopox.fi/seura/400/turnausinfo",
+          "accessed": "2026-12-19",
+          "supports": [
+            "categories",
+            "venue"
+          ]
+        },
+        {
+          "url": "https://www.ajaxsarkkiranta.fi/seura/399/ilmoittautuminen",
+          "accessed": "2026-12-19",
+          "supports": [
+            "registration_deadline"
           ]
         }
       ]
@@ -51,17 +75,17 @@
       "registration_opens": null,
       "registration_deadline": null,
       "categories": [],
-      "categories_text": null,
+      "categories_text": "2026: P11 8v8 (2015 ja nuoremmat) EP/VP, P10–P7 5v5 EP/VP, T11 8v8, T10–T7 5v5 EP/VP, PT6 (2020) – yksipäiväiset sarjat, 5 ottelua x 25 min",
       "fee_text": null,
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
       "team_count_text": null,
       "registration_url": null,
-      "official_url": "https://www.fudisturnaus.com/t/saaga-travel-cup-2026",
+      "official_url": "https://www.ajaxsarkkiranta.fi/seura/157/saaga-travel-cup-2026",
       "status": "unknown",
-      "confidence": "low",
-      "notes": "Sarkkirannassa (Ajax-Sarkkirannan kotikenttä) pelattu kesäturnaus 2026; järjestäjä ja sarjat eivät selvinneet. 2027 tietoja ei vielä.",
+      "confidence": "medium",
+      "notes": "Ajax-Sarkkirannan kesäturnaus (aiemmin Ajax Cup) juhannuksen jälkeisenä viikonloppuna Sarkkirannan urheilukeskuksessa ja Linnakankaalla. 2026: 27.–28.6., ilmoittautuminen 31.5.2026 asti, peruutukset 7.6. mennessä. 2027 päiviä ei vielä julkaistu.",
       "sources": [
         {
           "url": "https://www.fudisturnaus.com/t/saaga-travel-cup-2026",
@@ -69,6 +93,29 @@
           "supports": [
             "past_edition",
             "venue"
+          ]
+        },
+        {
+          "url": "https://www.ajaxsarkkiranta.fi/seura/157/saaga-travel-cup-2026",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "organizer"
+          ]
+        },
+        {
+          "url": "https://ajaxsarkkiranta.jopox.fi/seura/400/turnausinfo",
+          "accessed": "2026-12-19",
+          "supports": [
+            "categories",
+            "venue"
+          ]
+        },
+        {
+          "url": "https://www.ajaxsarkkiranta.fi/seura/399/ilmoittautuminen",
+          "accessed": "2026-12-19",
+          "supports": [
+            "registration_deadline"
           ]
         }
       ]

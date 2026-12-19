@@ -59,32 +59,44 @@
       "start_date": "2027-01-06",
       "end_date": "2027-01-06",
       "registration_opens": null,
-      "registration_deadline": null,
+      "registration_deadline": "2026-12-15",
       "categories": [
         {
           "gender": "P",
-          "birth_year": 2018,
-          "level": null,
+          "birth_year": 2017,
+          "level": "EP",
           "format": "5v5"
         },
         {
           "gender": "P",
           "birth_year": 2017,
-          "level": null,
+          "level": "VP",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "EP",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "VP",
           "format": "5v5"
         }
       ],
-      "categories_text": "P9 (2018) ja P10 (2017), tasot EP ja VP, 5v5",
-      "fee_text": "120 €/joukkue, laskutetaan ilmoittautumisen päätyttyä; peruutus maksutta 15.12.2026 asti",
+      "categories_text": "P10 (2017) EP ja VP, P9 (2018) EP ja VP; 5v5, 1 x 25 min",
+      "fee_text": "Osallistumismaksu 120 €/joukkue, laskutetaan ilmoittautumisen päätyttyä; peruminen 15.12.2026 mennessä maksutta",
       "fee_min_eur": 120,
       "fee_max_eur": 120,
       "packages_text": null,
       "team_count_text": null,
-      "registration_url": null,
+      "registration_url": "https://www.herculesjuniorit.fi/lomakkeet/12340/ilmoittautuminen-loppiaiscupiin-2025",
       "official_url": "https://www.herculesjuniorit.fi/seura/4219/loppiaiscup-2026-2016-2017-5v5-p9p10",
-      "status": "unknown",
+      "status": "registration_closed",
       "confidence": "high",
-      "notes": "Halliturnaus, pelit klo 9.00–18.30. Joukkuelistalla jo ilmoittautuneita joukkueita. 2025 maksu oli 80 €/joukkue (P9, T8-9).",
+      "notes": "Halliturnaus Kempele Areenalla klo 9.00–18.30 (varakenttä Kurikkahaantien halli). Ilmoittautuminen päättyi 15.12.2026; sarjat lähes täynnä (mm. OLS, Ajax, Tervarit, LiPK, FC Raahe, KajHa). Yhteys Pekka Kainu, toimisto@herculesjuniorit.fi.",
       "sources": [
         {
           "url": "https://www.herculesjuniorit.fi/seura/4219/loppiaiscup-2026-2016-2017-5v5-p9p10",

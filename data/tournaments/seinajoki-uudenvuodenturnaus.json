@@ -1,9 +1,9 @@
 {
   "id": "seinajoki-uudenvuodenturnaus",
-  "name": "Uudenvuodenturnaus 2027",
+  "name": "Uudenvuodenturnaus 2027 (P2017)",
   "organizer": {
-    "name": null,
-    "website": null
+    "name": "SJK-juniorit ry",
+    "website": "https://sjk-juniorit.fi/"
   },
   "city": "Seinäjoki",
   "region": "Etelä-Pohjanmaa",
@@ -11,7 +11,7 @@
     "Seinäjoki Areena"
   ],
   "surface": "indoor",
-  "recurring": null,
+  "recurring": true,
   "first_held_year": null,
   "notes": null,
   "editions": [
@@ -21,18 +21,31 @@
       "end_date": "2027-01-02",
       "registration_opens": null,
       "registration_deadline": null,
-      "categories": [],
-      "categories_text": null,
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "Taso 1",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "Taso 2",
+          "format": null
+        }
+      ],
+      "categories_text": "P2017 Taso1 ja P2017 Taso2",
       "fee_text": null,
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
-      "team_count_text": null,
+      "team_count_text": "10 joukkuetta",
       "registration_url": null,
-      "official_url": null,
-      "status": "announced",
-      "confidence": "low",
-      "notes": "Vain fudisturnaus.com-listauksesta, jonka asettelu oli osin sekava. Kohderyhmä mahdollisesti aikuiset/nuoret. Järjestäjä ei selvinnyt.",
+      "official_url": "https://www.fudisturnaus.com/t/uudenvuodenturnaus",
+      "status": "registration_closed",
+      "confidence": "medium",
+      "notes": "Junioriturnaus 2017-syntyneille pojille Seinäjoki Areenassa (Kirkkokatu 23). Otteluohjelma jo julkaistu fudisturnaus.comissa (joukkueina mm. SJK-j, WFA, MuSa, VPS), joten ilmoittautuminen käytännössä päättynyt. KORJATTU: järjestäjä SJK-juniorit, kohderyhmä juniorit (ei aikuiset). Maksua ei löytynyt; järjestäjän omaa turnaussivua ei löytynyt.",
       "sources": [
         {
           "url": "https://www.fudisturnaus.com/",
@@ -40,6 +53,17 @@
           "supports": [
             "dates",
             "venue"
+          ]
+        },
+        {
+          "url": "https://www.fudisturnaus.com/api/v1/public/tournaments/uudenvuodenturnaus",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "venue",
+            "organizer",
+            "categories",
+            "team_count"
           ]
         }
       ]

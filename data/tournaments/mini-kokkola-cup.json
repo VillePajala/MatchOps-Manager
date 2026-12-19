@@ -2,7 +2,7 @@
   "id": "mini-kokkola-cup",
   "name": "Mini Kokkola Cup 2027",
   "organizer": {
-    "name": "GBK (Gamlakarleby Bollklubb) / Kokkola Cup",
+    "name": "Gamlakarleby Bollklubb (GBK) / Kokkola Cup",
     "website": "https://www.kokkolacup.fi/"
   },
   "city": "Kokkola",
@@ -10,7 +10,7 @@
   "venues": [
     "Kokkola Areena"
   ],
-  "surface": "unknown",
+  "surface": "indoor",
   "recurring": true,
   "first_held_year": null,
   "notes": null,
@@ -25,21 +25,21 @@
         {
           "gender": "S",
           "birth_year": null,
-          "level": "harraste",
-          "format": null
+          "level": null,
+          "format": "4v4"
         }
       ],
-      "categories_text": "Kaikki 6-vuotiaat ja nuoremmat tytöt ja pojat",
-      "fee_text": "40 €/joukkue",
+      "categories_text": "Kaikki 6-vuotiaat ja nuoremmat tytöt ja pojat (4v4)",
+      "fee_text": "Ilmoittautuminen maksaa 40 €/joukkue",
       "fee_min_eur": 40,
       "fee_max_eur": 40,
       "packages_text": null,
       "team_count_text": null,
-      "registration_url": null,
+      "registration_url": "https://kokkolacup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=GBK_0012",
       "official_url": "https://www.kokkolacup.fi/seura/2082/mini-kokkola-cup",
-      "status": "unknown",
-      "confidence": "medium",
-      "notes": "Kokkola Cupin yhteydessä pelattava miniturnaus (alle 7-vuotiaat). Hyvä ensimmäinen turnauskokemus pienimmille.",
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "Pelataan lauantaina 24.7.2027 uudella Kokkolan Areenalla Kokkola Cupin yhteydessä. Ilmoittautuminen todennäköisesti samassa Torneopal-järjestelmässä kuin Kokkola Cup (MINI-sarja Ikäluokat-sivulla) – erillistä linkkiä ei sivulla. Hyvä ensimmäinen turnauskokemus pienimmille.",
       "sources": [
         {
           "url": "https://www.kokkolacup.fi/seura/2082/mini-kokkola-cup",
@@ -49,6 +49,13 @@
             "fee",
             "categories",
             "venue"
+          ]
+        },
+        {
+          "url": "https://www.kokkolacup.fi/seura/1070/ikaluokat",
+          "accessed": "2026-12-19",
+          "supports": [
+            "categories"
           ]
         }
       ]

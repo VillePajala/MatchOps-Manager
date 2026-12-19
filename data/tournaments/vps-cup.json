@@ -2,13 +2,21 @@
   "id": "vps-cup",
   "name": "VPS Cup 2027",
   "organizer": {
-    "name": "Vaasan Palloseura – VPS Juniorit",
-    "website": "https://vpscup.fi/"
+    "name": "VPS Juniorit ry",
+    "website": "https://www.vpscup.fi/"
   },
   "city": "Vaasa",
   "region": "Pohjanmaa",
-  "venues": [],
-  "surface": "unknown",
+  "venues": [
+    "Escarmat Areena",
+    "Botniahalli",
+    "Isolahti",
+    "Variska",
+    "Kamratvallen",
+    "Ehnvallen",
+    "Lemonsoft Stadion"
+  ],
+  "surface": "outdoor",
   "recurring": true,
   "first_held_year": null,
   "notes": null,
@@ -67,22 +75,40 @@
       "categories": [
         {
           "gender": "P",
-          "birth_year": null,
+          "birth_year": 2015,
           "level": null,
-          "format": null
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": null,
+          "format": "5v5"
         }
       ],
-      "categories_text": "U9–U12 pojat",
-      "fee_text": null,
-      "fee_min_eur": null,
-      "fee_max_eur": null,
-      "packages_text": null,
+      "categories_text": "Pojat U12 (2015) 8v8, U11 (2016) 8v8, U10 (2017) 5v5, U9 (2018) 5v5; jokaisessa kolme tasoa (Taso 1–3); 5–6 peliä/joukkue, 2 x 15 min; max 14 pelaajaa",
+      "fee_text": "U11–U12: 300 €/joukkue, U9–U10 (5v5): 180 €/joukkue; ei palautusta 15.3.2027 jälkeen",
+      "fee_min_eur": 180,
+      "fee_max_eur": 300,
+      "packages_text": "Koulumajoitus 2 yötä 110 €/hlö (sis. lounaat la&su, päivällinen la, ilta- ja aamupalat), 1 yö 90 €/hlö; ruokailu 10 €/hlö (vain ennakkoon)",
       "team_count_text": null,
-      "registration_url": null,
-      "official_url": "https://vpscup.fi/",
-      "status": "announced",
-      "confidence": "medium",
-      "notes": "HUOM: Palloliiton listaus antaa 16.–17.4.2027, virallinen sivu 17.–18.4.2027. 2026 sarjat pojat 2014–2017. Yhteys info@vpscup.fi.",
+      "registration_url": "https://vpscup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=VPS_0006",
+      "official_url": "https://www.vpscup.fi/",
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "Kaikki pelit tekonurmilla Vaasassa ja lähialueella (mm. Escarmat Areena, Botniahalli, Isolahti, Variska, Kamratvallen, Ehnvallen, Lemonsoft Stadion). Sitovat ilmoittautumiset ja pakettien osallistujamäärät 15.3.2027 mennessä. Turnausvastaava Sama Hassan, info@vpscup.fi. Kolmikielinen (fi/sv/en).",
       "sources": [
         {
           "url": "https://vpscup.fi/",
@@ -106,6 +132,33 @@
           "accessed": "2026-12-19",
           "supports": [
             "dates"
+          ]
+        },
+        {
+          "url": "https://www.vpscup.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "status",
+            "registration_deadline"
+          ]
+        },
+        {
+          "url": "https://www.vpscup.fi/turnausinfo",
+          "accessed": "2026-12-19",
+          "supports": [
+            "fee",
+            "categories",
+            "packages"
+          ]
+        },
+        {
+          "url": "https://vpscup.torneopal.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "categories",
+            "registration_url",
+            "venue"
           ]
         }
       ]

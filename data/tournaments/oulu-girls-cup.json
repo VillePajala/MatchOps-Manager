@@ -2,7 +2,7 @@
   "id": "oulu-girls-cup",
   "name": "Oulu Girls Cup 2027",
   "organizer": {
-    "name": "Oulun Naisfutis (ONS)",
+    "name": "Oulun Naisfutis ry (ONS)",
     "website": "https://www.onssi.fi/"
   },
   "city": "Oulu",
@@ -10,7 +10,7 @@
   "venues": [
     "Heinäpää"
   ],
-  "surface": "unknown",
+  "surface": "indoor",
   "recurring": true,
   "first_held_year": null,
   "notes": null,
@@ -20,26 +20,74 @@
       "start_date": "2027-01-08",
       "end_date": "2027-01-17",
       "registration_opens": null,
-      "registration_deadline": null,
+      "registration_deadline": "2026-11-30",
       "categories": [
         {
           "gender": "T",
-          "birth_year": null,
+          "birth_year": 2012,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2013,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2014,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2015,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2019,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2020,
           "level": null,
           "format": null
         }
       ],
-      "categories_text": "T15-T14: 8.-10.1.2027, T13-T10: 15.-17.1.2027, T9-T7: 16.1.2027",
-      "fee_text": null,
-      "fee_min_eur": null,
-      "fee_max_eur": null,
-      "packages_text": "Nallikari Lomakylä majoitustarjous OGC 2027 -joukkueille ja kannattajille (8.–10.1. ja 15.–17.1.2027)",
+      "categories_text": "T15–T14: 8.–10.1.2027; T13–T10: 15.–17.1.2027; T9/P8–T7/P6: 16.1.2027",
+      "fee_text": "T14–15: 390 € (ilm. 8.11.2026 mennessä) / 450 € (9.–30.11.); T10–13: 290 € / 330 €; T7–9: 40 € / 70 €; T7–9 lisäjoukkueet samasta seurasta 40 €/joukkue",
+      "fee_min_eur": 40,
+      "fee_max_eur": 450,
+      "packages_text": "Koulumajoitus- ja ruokailupaketit (laskutus 16.12.2026; määrät ilmoitettava 15.12. mennessä ogcpostit@onssi.fi). Majoitustarjous Nallikarin lomakylästä (PDF sivulla).",
       "team_count_text": null,
       "registration_url": null,
       "official_url": "https://www.onssi.fi/turnaukset/oulu-girls-cup/",
-      "status": "announced",
-      "confidence": "medium",
-      "notes": "Tyttöjen talviturnaus, joukkueita koko Suomesta. Ilmoittautumis- ja maksutiedot 'julkaistaan pian' (sivu). Palloliiton listaus: Heinäpää, Oulu 7.–15.1.2027 (eri päivät kuin OGC-sivulla). Ilmoittautuminen todennäköisesti jo kiireellinen tai suljettu.",
+      "status": "registration_closed",
+      "confidence": "high",
+      "notes": "Tyttöjen talviturnaus Heinäpään hallissa, joukkueita koko Suomesta. Ilmoittautumisaika päättyi 30.11.2026 (peruutus maksutta siihen asti); maksut laskutettu 1.12.2026. Tulospalvelu: ogc2027.torneopal.fi. Palloliiton listauksessa kaksi riviä: 8.–16.1. ja 8.–17.1.2027.",
       "sources": [
         {
           "url": "https://www.onssi.fi/turnaukset/oulu-girls-cup/",

@@ -16,23 +16,53 @@
   "notes": null,
   "editions": [
     {
-      "year": 2027,
-      "start_date": null,
-      "end_date": null,
+      "year": 2026,
+      "start_date": "2026-05-16",
+      "end_date": "2026-05-17",
       "registration_opens": null,
       "registration_deadline": null,
       "categories": [],
-      "categories_text": "F6–7 ... F11 (tytöt)",
+      "categories_text": null,
       "fee_text": null,
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
       "team_count_text": null,
       "registration_url": null,
+      "official_url": null,
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://junior.ffjaro.fi/seura/5177/ff-jaro-girls-cup",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "categories",
+            "venue"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": "2026: F6-7 / T6-7 (la 16.5. ap), F8 / T8 (su 17.5. ip), F9 / T9 (la 16.5. ip), F10 / T10 (la–su), F11 / T11 (la–su)",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": "https://junior.ffjaro.fi/lomakkeet",
       "official_url": "https://junior.ffjaro.fi/seura/5177/ff-jaro-girls-cup",
       "status": "unknown",
       "confidence": "low",
-      "notes": "Tyttöjen turnaus; ensimmäinen kerta pelattiin 16.–17.5. (vuosi ei selvinnyt lähteestä, todennäköisesti 2026). 2027 tietoja ei vielä.",
+      "notes": "Premiärupplaga / ensimmäinen turnaus pelattiin 16.–17.5.2026 Tellushallenissa (vuosi päätelty viikonpäivistä: la 16.5. = 2026). Maksua ei mainita. 2027 tietoja ei vielä. Yhteys juniorinfo@ffjaro.fi, Jessica Korva.",
       "sources": [
         {
           "url": "https://junior.ffjaro.fi/seura/5177/ff-jaro-girls-cup",

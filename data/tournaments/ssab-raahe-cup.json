@@ -2,8 +2,8 @@
   "id": "ssab-raahe-cup",
   "name": "SSAB Raahe Cup 2027",
   "organizer": {
-    "name": null,
-    "website": null
+    "name": "FC Raahe",
+    "website": "https://www.fcraahe.fi/"
   },
   "city": "Raahe",
   "region": "Pohjois-Pohjanmaa",
@@ -31,7 +31,7 @@
       "registration_url": null,
       "official_url": null,
       "status": "finished",
-      "confidence": "medium",
+      "confidence": "high",
       "notes": null,
       "sources": [
         {
@@ -56,27 +56,132 @@
           "supports": [
             "past_edition"
           ]
+        },
+        {
+          "url": "https://www.fcraahe.fi/seura/3716/ssab-raahe-cup-2027",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "categories",
+            "registration_url"
+          ]
+        },
+        {
+          "url": "https://www.fcraahe.fi/seura/3717/info-ja-saannot",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "fee",
+            "categories",
+            "registration_deadline",
+            "venue"
+          ]
         }
       ]
     },
     {
       "year": 2027,
-      "start_date": "2027-07-16",
-      "end_date": "2027-07-17",
+      "start_date": "2027-07-17",
+      "end_date": "2027-07-18",
       "registration_opens": null,
-      "registration_deadline": null,
-      "categories": [],
-      "categories_text": null,
-      "fee_text": null,
-      "fee_min_eur": null,
-      "fee_max_eur": null,
+      "registration_deadline": "2027-06-12",
+      "categories": [
+        {
+          "gender": "T",
+          "birth_year": 2015,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2019,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2020,
+          "level": null,
+          "format": "4v4"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2014,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": null,
+          "format": "4v4"
+        }
+      ],
+      "categories_text": "La 17.7.: 8v8 T2015, P2014; 5v5 T2019, T2018, T2017, P2018, P2017; 4v4 T2020. Su 18.7.: 8v8 T2016 ja T2014, P2016 ja P2015; 5v5 P2019; 4v4 P2020. 8v8 väh. 4 ottelua 2 x 15 min; 5v5 4 ottelua 1 x 25 min.",
+      "fee_text": "8v8: 120 € (saman seuran useampi joukkue samassa sarjassa 100 €); 5v5: 100 € (80 €); laskutetaan ilmoittautumisen päätyttyä",
+      "fee_min_eur": 80,
+      "fee_max_eur": 120,
       "packages_text": null,
       "team_count_text": null,
-      "registration_url": null,
-      "official_url": null,
-      "status": "announced",
-      "confidence": "medium",
-      "notes": "Junioriturnaus. 2027 päivät vain Palloliiton turnauslistauksesta. Järjestäjä todennäköisesti FC Raahe (turnaus seuran Nappulaliiga-kalenterissa), ei vahvistettu. Sarjat ja maksut eivät selvinneet.",
+      "registration_url": "https://www.fcraahe.fi/lomakkeet/17611/raahe-cup-2027-ilmoittautuminen",
+      "official_url": "https://www.fcraahe.fi/seura/3716/ssab-raahe-cup-2027",
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "Raahe Cup III. KORJATTU: päivät 17.–18.7.2027 (ei 16.–17.7.). Pelipaikka Koivuluodon urheilupuisto (Ollinkalliontie 9). Ilmoittautuminen 12.6.2027 mennessä. 5v5-sarjoissa joukkue voi ilmoittaa tasonsa. 8v8 kolme parasta pokaali, 5v5 kaikille mitali. Turnauspäällikkö Jani Sillanpää, 044 283 2627.",
       "sources": [
         {
           "url": "https://tulospalvelu.palloliitto.fi/tournaments",
@@ -99,6 +204,26 @@
           "accessed": "2026-12-19",
           "supports": [
             "past_edition"
+          ]
+        },
+        {
+          "url": "https://www.fcraahe.fi/seura/3716/ssab-raahe-cup-2027",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "categories",
+            "registration_url"
+          ]
+        },
+        {
+          "url": "https://www.fcraahe.fi/seura/3717/info-ja-saannot",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "fee",
+            "categories",
+            "registration_deadline",
+            "venue"
           ]
         }
       ]

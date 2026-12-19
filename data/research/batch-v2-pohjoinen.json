@@ -1,0 +1,2816 @@
+[
+  {
+    "series_id": "ajax-tammiturnaus",
+    "name": "Tammiturnaus P11 2027",
+    "organizer": {
+      "name": "Ajax-Sarkkiranta ry",
+      "website": "https://www.ajaxsarkkiranta.fi/"
+    },
+    "city": "Kempele",
+    "region": "Pohjois-Pohjanmaa",
+    "venues": [
+      "Kempele Areena"
+    ],
+    "surface": "indoor",
+    "recurring": true,
+    "first_held_year": null,
+    "edition": {
+      "year": 2027,
+      "start_date": "2027-01-23",
+      "end_date": "2027-01-24",
+      "registration_opens": null,
+      "registration_deadline": "2027-01-10",
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "Liiga",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "Ykkönen",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "Kakkonen",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "Kolmonen",
+          "format": "8v8"
+        }
+      ],
+      "categories_text": "P11 (2016 synt.), sarjat Liiga, Ykkönen, Kakkonen ja Kolmonen; enintään 8 joukkuetta/sarja; 8v8, 5 ottelua, 1 x 25 min",
+      "fee_text": "Osallistumismaksu 300 € / joukkue (laskutetaan ilmoittautumisen päätyttyä, eräpäivä 17.1.2027)",
+      "fee_min_eur": 300,
+      "fee_max_eur": 300,
+      "packages_text": null,
+      "team_count_text": "enintään 32 joukkuetta (4 sarjaa x 8)",
+      "registration_url": "https://www.ajaxsarkkiranta.fi/lomakkeet/14355/ilmoittautuminen-jouluturnaus-2911-tai-joulusarkkis-3011-tam",
+      "official_url": "https://www.ajaxsarkkiranta.fi/seura/1378/info-saannot-ja-ilmoittautuminen",
+      "status": "registration_open"
+    },
+    "past_editions_seen": [],
+    "sources": [
+      {
+        "url": "https://www.ajaxsarkkiranta.fi/seura/1378/info-saannot-ja-ilmoittautuminen",
+        "accessed": "2026-12-19",
+        "supports": [
+          "dates",
+          "venue",
+          "fee",
+          "categories",
+          "registration_deadline",
+          "registration_url",
+          "status"
+        ]
+      },
+      {
+        "url": "https://www.fudisturnaus.com/api/v1/public/tournaments",
+        "accessed": "2026-12-19",
+        "supports": [
+          "dates",
+          "venue"
+        ]
+      },
+      {
+        "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+        "accessed": "2026-12-19",
+        "supports": [
+          "dates"
+        ]
+      }
+    ],
+    "confidence": "high",
+    "notes": "Pelataan Kempele Areenalla (Pelaajapolku 3). Liiga ja Ykkönen la 8–20, Kakkonen ja Kolmonen su 8–18. Seuran sivulla (päivitetty 30.11.2026) Liiga, Ykkönen ja Kakkonen täynnä; Kolmosessa tilaa. Sitova ilmoittautuminen/peruminen viimeistään 10.1.2027. Ilmoittautumislomake on yhteinen seuran muiden turnausten kanssa. HUOM: Palloliiton listaus 23.–24.1.2027 Linnakangas (päivät täsmäävät, paikka eri). Yhteys Ville Rautio / Raine Pernu."
+  },
+  {
+    "series_id": "ajax-helmiturnaus",
+    "name": "Helmiturnaus P12 2027",
+    "organizer": {
+      "name": "Ajax-Sarkkiranta ry",
+      "website": "https://www.ajaxsarkkiranta.fi/"
+    },
+    "city": "Kempele",
+    "region": "Pohjois-Pohjanmaa",
+    "venues": [
+      "Kempele Areena"
+    ],
+    "surface": "indoor",
+    "recurring": true,
+    "first_held_year": null,
+    "edition": {
+      "year": 2027,
+      "start_date": "2027-02-13",
+      "end_date": "2027-02-14",
+      "registration_opens": null,
+      "registration_deadline": "2027-01-31",
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "Liiga",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "Ykkönen",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "Kakkonen",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "Kolmonen",
+          "format": "8v8"
+        }
+      ],
+      "categories_text": "P12 (2015 synt.), sarjat Liiga, Ykkönen, Kakkonen ja Kolmonen; enintään 8 joukkuetta/sarja; 8v8, 5 ottelua, 1 x 25 min",
+      "fee_text": "Osallistumismaksu 300 € / joukkue (laskutetaan ilmoittautumisen päätyttyä, eräpäivä 7.2.2027)",
+      "fee_min_eur": 300,
+      "fee_max_eur": 300,
+      "packages_text": null,
+      "team_count_text": "enintään 32 joukkuetta (4 sarjaa x 8)",
+      "registration_url": "https://www.ajaxsarkkiranta.fi/lomakkeet/14355/ilmoittautuminen-jouluturnaus-2911-tai-joulusarkkis-3011-tam",
+      "official_url": "https://www.ajaxsarkkiranta.fi/seura/1483/info-saannot-ja-ilmoittautuminen",
+      "status": "registration_open"
+    },
+    "past_editions_seen": [],
+    "sources": [
+      {
+        "url": "https://www.ajaxsarkkiranta.fi/seura/1483/info-saannot-ja-ilmoittautuminen",
+        "accessed": "2026-12-19",
+        "supports": [
+          "dates",
+          "venue",
+          "fee",
+          "categories",
+          "registration_deadline",
+          "registration_url",
+          "status"
+        ]
+      },
+      {
+        "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+        "accessed": "2026-12-19",
+        "supports": [
+          "dates"
+        ]
+      }
+    ],
+    "confidence": "high",
+    "notes": "Kempele Areena (Pelaajapolku 3). Liiga ja Ykkönen la, Kakkonen ja Kolmonen su. Sitova ilmoittautuminen/peruminen 31.1.2027 mennessä. Ilmoittautuneita 17.12.2026 mm. Hercules, KuPS, OLS, FC Ylivieska – kaikissa sarjoissa vielä tilaa. Lomake on yhteinen seuran muiden turnausten kanssa (pois käytöstä hetken 12.1. alkaen). Palloliiton listaus: 13.–14.2.2027 Linnakangas."
+  },
+  {
+    "series_id": "saaga-travel-cup",
+    "name": "Saaga Travel Cup",
+    "organizer": {
+      "name": "Ajax-Sarkkiranta ry",
+      "website": "https://www.ajaxsarkkiranta.fi/"
+    },
+    "city": "Kempele",
+    "region": "Pohjois-Pohjanmaa",
+    "venues": [
+      "Sarkkirannan urheilukeskus",
+      "Linnakankaan tekonurmi"
+    ],
+    "surface": "outdoor",
+    "recurring": true,
+    "first_held_year": null,
+    "edition": {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": "2026: P11 8v8 (2015 ja nuoremmat) EP/VP, P10–P7 5v5 EP/VP, T11 8v8, T10–T7 5v5 EP/VP, PT6 (2020) – yksipäiväiset sarjat, 5 ottelua x 25 min",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.ajaxsarkkiranta.fi/seura/157/saaga-travel-cup-2026",
+      "status": "unknown"
+    },
+    "past_editions_seen": [
+      {
+        "year": 2026,
+        "start_date": "2026-06-27",
+        "end_date": "2026-06-28",
+        "team_count_text": null
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.ajaxsarkkiranta.fi/seura/157/saaga-travel-cup-2026",
+        "accessed": "2026-12-19",
+        "supports": [
+          "dates",
+          "organizer"
+        ]
+      },
+      {
+        "url": "https://ajaxsarkkiranta.jopox.fi/seura/400/turnausinfo",
+        "accessed": "2026-12-19",
+        "supports": [
+          "categories",
+          "venue"
+        ]
+      },
+      {
+        "url": "https://www.ajaxsarkkiranta.fi/seura/399/ilmoittautuminen",
+        "accessed": "2026-12-19",
+        "supports": [
+          "registration_deadline"
+        ]
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Ajax-Sarkkirannan kesäturnaus (aiemmin Ajax Cup) juhannuksen jälkeisenä viikonloppuna Sarkkirannan urheilukeskuksessa ja Linnakankaalla. 2026: 27.–28.6., ilmoittautuminen 31.5.2026 asti, peruutukset 7.6. mennessä. 2027 päiviä ei vielä julkaistu."
+  },
+  {
+    "series_id": "hercules-loppiaiscup",
+    "name": "Loppiaiscup 2027 (5v5, P9 & P10)",
+    "organizer": {
+      "name": "Hercules Juniorit ry",
+      "website": "https://www.herculesjuniorit.fi/"
+    },
+    "city": "Kempele",
+    "region": "Pohjois-Pohjanmaa",
+    "venues": [
+      "Kempele Areena",
+      "Kurikkahaantien halli (varakenttä)"
+    ],
+    "surface": "indoor",
+    "recurring": true,
+    "first_held_year": null,
+    "edition": {
+      "year": 2027,
+      "start_date": "2027-01-06",
+      "end_date": "2027-01-06",
+      "registration_opens": null,
+      "registration_deadline": "2026-12-15",
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "EP",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "VP",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "EP",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "VP",
+          "format": "5v5"
+        }
+      ],
+      "categories_text": "P10 (2017) EP ja VP, P9 (2018) EP ja VP; 5v5, 1 x 25 min",
+      "fee_text": "Osallistumismaksu 120 €/joukkue, laskutetaan ilmoittautumisen päätyttyä; peruminen 15.12.2026 mennessä maksutta",
+      "fee_min_eur": 120,
+      "fee_max_eur": 120,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": "https://www.herculesjuniorit.fi/lomakkeet/12340/ilmoittautuminen-loppiaiscupiin-2025",
+      "official_url": "https://www.herculesjuniorit.fi/seura/4219/loppiaiscup-2026-2016-2017-5v5-p9p10",
+      "status": "registration_closed"
+    },
+    "past_editions_seen": [],
+    "sources": [
+      {
+        "url": "https://www.herculesjuniorit.fi/seura/4219/loppiaiscup-2026-2016-2017-5v5-p9p10",
+        "accessed": "2026-12-19",
+        "supports": [
+          "dates",
+          "venue",
+          "fee",
+          "categories",
+          "registration_deadline",
+          "registration_url"
+        ]
+      }
+    ],
+    "confidence": "high",
+    "notes": "Halliturnaus Kempele Areenalla klo 9.00–18.30 (varakenttä Kurikkahaantien halli). Ilmoittautuminen päättyi 15.12.2026; sarjat lähes täynnä (mm. OLS, Ajax, Tervarit, LiPK, FC Raahe, KajHa). Yhteys Pekka Kainu, toimisto@herculesjuniorit.fi."
+  },
+  {
+    "series_id": "herculescup",
+    "name": "Herculescup 2027",
+    "organizer": {
+      "name": "Hercules Juniorit ry",
+      "website": "https://www.herculesjuniorit.fi/"
+    },
+    "city": "Kempele",
+    "region": "Pohjois-Pohjanmaa",
+    "venues": [
+      "Linnakankaan tekonurmi",
+      "Kempele Areena",
+      "Sarkkirannan tekonurmi"
+    ],
+    "surface": "mixed",
+    "recurring": true,
+    "first_held_year": null,
+    "edition": {
+      "year": 2027,
+      "start_date": "2027-05-02",
+      "end_date": "2027-05-09",
+      "registration_opens": null,
+      "registration_deadline": "2027-04-15",
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": "haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "kilpa",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "kilpa",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "kilpa",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "haaste",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": null,
+          "format": "5v5"
+        }
+      ],
+      "categories_text": "U10–U13 (2013–2019 synt. sivun mukaan): P13 (2014) 2.5. vain haaste; P12 (2015) 8.5. Kilpa 1, Kilpa 2, Haaste; P11 (2016) 9.5. Kilpa 1, Kilpa 2, Haaste; P10 (2017), P9 (2018), P8 (2019), P7 (2020) 2.5. Kilpa ja haaste. Tytöt voivat osallistua vuotta nuorempien poikien sarjoihin tai omanikäisiin.",
+      "fee_text": "Osallistumismaksu 8v8-sarjoissa 180 € (5v5 90 €), laskutetaan ilmoittautumisen päätyttyä; peruminen maksutta 6.4.2027 mennessä",
+      "fee_min_eur": 90,
+      "fee_max_eur": 180,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": "https://www.herculesjuniorit.fi/lomakkeet/17449/ilmoittautuminen-hercules-cup-2027-turnaukseen",
+      "official_url": "https://www.herculesjuniorit.fi/seura/3979/herculescup-2027",
+      "status": "registration_open"
+    },
+    "past_editions_seen": [],
+    "sources": [
+      {
+        "url": "https://www.herculesjuniorit.fi/seura/3581/info",
+        "accessed": "2026-12-19",
+        "supports": [
+          "dates",
+          "fee",
+          "categories",
+          "registration_deadline",
+          "registration_url",
+          "status"
+        ]
+      },
+      {
+        "url": "https://www.herculesjuniorit.fi/seura/3979/herculescup-2027",
+        "accessed": "2026-12-19",
+        "supports": [
+          "dates",
+          "venue"
+        ]
+      }
+    ],
+    "confidence": "high",
+    "notes": "Yksipäiväiset sarjat: pelipäivät su 2.5. sekä la–su 8.–9.5.2027 (start/end kattaa molemmat). Pelipaikat Linnakankaan tekonurmi, Kempele Areena ja Sarkkirannan tekonurmi (Kempele). 8v8-sarjoissa 8 joukkuetta, 4 ottelua. Ilmoittautuminen 15.4.2027 mennessä (herculescup-2027-sivulla mainittu myös 6.4.2027 = maksuton peruutusraja). Majoitus- ja ruokailuinfo seuran sivuilla."
+  },
+  {
+    "series_id": "oulu-girls-cup",
+    "name": "Oulu Girls Cup 2027",
+    "organizer": {
+      "name": "Oulun Naisfutis ry (ONS)",
+      "website": "https://www.onssi.fi/"
+    },
+    "city": "Oulu",
+    "region": "Pohjois-Pohjanmaa",
+    "venues": [
+      "Heinäpää"
+    ],
+    "surface": "indoor",
+    "recurring": true,
+    "first_held_year": null,
+    "edition": {
+      "year": 2027,
+      "start_date": "2027-01-08",
+      "end_date": "2027-01-17",
+      "registration_opens": null,
+      "registration_deadline": "2026-11-30",
+      "categories": [
+        {
+          "gender": "T",
+          "birth_year": 2012,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2013,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2014,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2015,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2019,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2020,
+          "level": null,
+          "format": null
+        }
+      ],
+      "categories_text": "T15–T14: 8.–10.1.2027; T13–T10: 15.–17.1.2027; T9/P8–T7/P6: 16.1.2027",
+      "fee_text": "T14–15: 390 € (ilm. 8.11.2026 mennessä) / 450 € (9.–30.11.); T10–13: 290 € / 330 €; T7–9: 40 € / 70 €; T7–9 lisäjoukkueet samasta seurasta 40 €/joukkue",
+      "fee_min_eur": 40,
+      "fee_max_eur": 450,
+      "packages_text": "Koulumajoitus- ja ruokailupaketit (laskutus 16.12.2026; määrät ilmoitettava 15.12. mennessä ogcpostit@onssi.fi). Majoitustarjous Nallikarin lomakylästä (PDF sivulla).",
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.onssi.fi/turnaukset/oulu-girls-cup/",
+      "status": "registration_closed"
+    },
+    "past_editions_seen": [],
+    "sources": [
+      {
+        "url": "https://www.onssi.fi/turnaukset/oulu-girls-cup/",
+        "accessed": "2026-12-19",
+        "supports": [
+          "dates",
+          "fee",
+          "categories",
+          "registration_deadline",
+          "packages"
+        ]
+      },
+      {
+        "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+        "accessed": "2026-12-19",
+        "supports": [
+          "dates",
+          "venue"
+        ]
+      }
+    ],
+    "confidence": "high",
+    "notes": "Tyttöjen talviturnaus Heinäpään hallissa, joukkueita koko Suomesta. Ilmoittautumisaika päättyi 30.11.2026 (peruutus maksutta siihen asti); maksut laskutettu 1.12.2026. Tulospalvelu: ogc2027.torneopal.fi. Palloliiton listauksessa kaksi riviä: 8.–16.1. ja 8.–17.1.2027."
+  },
+  {
+    "series_id": "kaleva-cup",
+    "name": "Kaleva Cup 2027",
+    "organizer": {
+      "name": "Oulun Naisfutis (ONS) / Palloliitto Pohjoinen alue / Kaleva",
+      "website": "https://www.onssi.fi/turnaukset/kaleva-cup/"
+    },
+    "city": "Oulu",
+    "region": "Pohjois-Pohjanmaa",
+    "venues": [
+      "Heinäpää"
+    ],
+    "surface": "outdoor",
+    "recurring": true,
+    "first_held_year": null,
+    "edition": {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2015,
+          "level": null,
+          "format": null
+        }
+      ],
+      "categories_text": "P12 ja T12 – kutsuturnaus Pohjoisen alueen sarjoissa pelaaville P/T12-joukkueille (paikat Ykkösen kevätkierroksen sijoitusten mukaan)",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.palloliitto.fi/kaleva-cup",
+      "status": "unknown"
+    },
+    "past_editions_seen": [
+      {
+        "year": 2026,
+        "start_date": "2026-08-29",
+        "end_date": "2026-09-06",
+        "team_count_text": null
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.onssi.fi/turnaukset/kaleva-cup/",
+        "accessed": "2026-12-19",
+        "supports": [
+          "organizer",
+          "categories"
+        ]
+      },
+      {
+        "url": "https://www.palloliitto.fi/kaleva-cup",
+        "accessed": "2026-12-19",
+        "supports": [
+          "categories",
+          "registration"
+        ]
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Pohjois-Suomen P/T12-mestaruusturnaus vuodesta 1970. EI avointa ilmoittautumista: Palloliiton mukaan P12-kilpailuun osallistuvat Pohjoisen alueen P12 Ykkösen yhdeksän parasta (10 joukkuetta). ONS järjestäjänä myös 2027. 2026 pelattiin tytöt 29.–30.8. ja pojat 5.–6.9. 2027 päiviä ei vielä julkaistu. birth_year 2015 = 12-vuotiaat 2027 (päätelty ikäluokasta)."
+  },
+  {
+    "series_id": "kokkola-cup",
+    "name": "Kokkola Cup 2027",
+    "organizer": {
+      "name": "Gamlakarleby Bollklubb (GBK) / Kokkola Cup",
+      "website": "https://www.kokkolacup.fi/"
+    },
+    "city": "Kokkola",
+    "region": "Keski-Pohjanmaa",
+    "venues": [
+      "Santahaka",
+      "Kokkola Areena",
+      "Nynäs Park",
+      "Pellas"
+    ],
+    "surface": "outdoor",
+    "recurring": true,
+    "first_held_year": null,
+    "edition": {
+      "year": 2027,
+      "start_date": "2027-07-22",
+      "end_date": "2027-07-25",
+      "registration_opens": "2026-09-17",
+      "registration_deadline": "2027-04-30",
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2009,
+          "level": null,
+          "format": "11v11"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2010,
+          "level": null,
+          "format": "11v11"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2011,
+          "level": null,
+          "format": "11v11"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2012,
+          "level": null,
+          "format": "11v11"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2013,
+          "level": null,
+          "format": "11v11"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": null,
+          "format": "4v4"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2009,
+          "level": null,
+          "format": "11v11"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2010,
+          "level": null,
+          "format": "11v11"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2011,
+          "level": null,
+          "format": "11v11"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2012,
+          "level": null,
+          "format": "11v11"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2013,
+          "level": null,
+          "format": "11v11"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2014,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2015,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2019,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2020,
+          "level": null,
+          "format": "4v4"
+        }
+      ],
+      "categories_text": "Pojat: B18 (2009–10) 11v11, B16 (2011), B15 (2012), B14 (2013) 11v11; B13 (2014), B12 (2015), B11 (2016) 8v8; B10 (2017), B9 (2018), B8 (2019) 5v5; B7 (2020) 4v4; MINI 4v4; erityisryhmät 8v8. Tytöt: G16/18 (2009–11), G15 (2012), G14 (2013) 11v11; G13 (2014), G12 (2015), G11 (2016) 8v8; G10 (2017), G9 (2018), G8 (2019) 5v5; G7 (2020) 4v4; MINI CUP 4v4.",
+      "fee_text": "Ilmoittautumismaksu: 11v11 490 €/joukkue, 8v8 460 €, 5v5 360 €, 4v4 280 €; pelioikeusmaksu 10 €/pelaaja (sisältyy ruokailupaketteihin). Majoitus- ja ruokailupaketin (koulu/oppilasasuntola) varanneet saavat 50 % alennuksen ilmoittautumismaksusta.",
+      "fee_min_eur": 280,
+      "fee_max_eur": 490,
+      "packages_text": "Koulumajoitus- ja ruokailupaketti 145 €/hlö; oppilasasuntolamajoitus- ja ruokailupaketti 210 €/hlö (rajoitetusti); ruokailupaketti ilman majoitusta 126 €/hlö. Koulumajoitus ke-illasta sunnuntaihin, oma makuupussi ja -alusta. Maksut 15.6.2027 mennessä.",
+      "team_count_text": null,
+      "registration_url": "https://kokkolacup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=GBK_0012",
+      "official_url": "https://www.kokkolacup.fi/",
+      "status": "registration_open"
+    },
+    "past_editions_seen": [],
+    "sources": [
+      {
+        "url": "https://www.kokkolacup.fi/uutiset/150986/ilmoittautuminen-avattuanmalan-har-oppnats",
+        "accessed": "2026-12-19",
+        "supports": [
+          "dates",
+          "registration_opens",
+          "registration_url"
+        ]
+      },
+      {
+        "url": "https://www.kokkolacup.fi/seura/1048/maksut",
+        "accessed": "2026-12-19",
+        "supports": [
+          "fee",
+          "packages",
+          "registration_deadline"
+        ]
+      },
+      {
+        "url": "https://www.kokkolacup.fi/seura/1070/ikaluokat",
+        "accessed": "2026-12-19",
+        "supports": [
+          "categories"
+        ]
+      },
+      {
+        "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+        "accessed": "2026-12-19",
+        "supports": [
+          "dates",
+          "venue"
+        ]
+      }
+    ],
+    "confidence": "high",
+    "notes": "46. Kokkola Cup. Ilmoittautuminen Torneopalissa (linkki seuran etusivulla ja uutisessa 17.9.2026). Viimeinen ilmoittautumis- ja maksupäivä 30.4.2027; ilmoittautuminen vahvistuu kun maksu saapunut, ei palautusta 30.4. jälkeen. 10-v ja vanhemmat: alkulohkot + A/B-loppusarjat; 9-v ja nuoremmat ilman sarjataulukoita. 5v5/4v4 pelataan to–la. Pelitapa uudistettu 2027 (uutinen 17.9.2026). Kaksikielinen (fi/sv). Yhteys info@kokkolacup.fi."
+  },
+  {
+    "series_id": "mini-kokkola-cup",
+    "name": "Mini Kokkola Cup 2027",
+    "organizer": {
+      "name": "Gamlakarleby Bollklubb (GBK) / Kokkola Cup",
+      "website": "https://www.kokkolacup.fi/"
+    },
+    "city": "Kokkola",
+    "region": "Keski-Pohjanmaa",
+    "venues": [
+      "Kokkola Areena"
+    ],
+    "surface": "indoor",
+    "recurring": true,
+    "first_held_year": null,
+    "edition": {
+      "year": 2027,
+      "start_date": "2027-07-24",
+      "end_date": "2027-07-24",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "S",
+          "birth_year": null,
+          "level": null,
+          "format": "4v4"
+        }
+      ],
+      "categories_text": "Kaikki 6-vuotiaat ja nuoremmat tytöt ja pojat (4v4)",
+      "fee_text": "Ilmoittautuminen maksaa 40 €/joukkue",
+      "fee_min_eur": 40,
+      "fee_max_eur": 40,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": "https://kokkolacup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=GBK_0012",
+      "official_url": "https://www.kokkolacup.fi/seura/2082/mini-kokkola-cup",
+      "status": "registration_open"
+    },
+    "past_editions_seen": [],
+    "sources": [
+      {
+        "url": "https://www.kokkolacup.fi/seura/2082/mini-kokkola-cup",
+        "accessed": "2026-12-19",
+        "supports": [
+          "dates",
+          "fee",
+          "categories",
+          "venue"
+        ]
+      },
+      {
+        "url": "https://www.kokkolacup.fi/seura/1070/ikaluokat",
+        "accessed": "2026-12-19",
+        "supports": [
+          "categories"
+        ]
+      }
+    ],
+    "confidence": "high",
+    "notes": "Pelataan lauantaina 24.7.2027 uudella Kokkolan Areenalla Kokkola Cupin yhteydessä. Ilmoittautuminen todennäköisesti samassa Torneopal-järjestelmässä kuin Kokkola Cup (MINI-sarja Ikäluokat-sivulla) – erillistä linkkiä ei sivulla. Hyvä ensimmäinen turnauskokemus pienimmille."
+  },
+  {
+    "series_id": "jussin-cup",
+    "name": "Jussin Cup 2027",
+    "organizer": {
+      "name": "Gamlakarleby Bollklubb (GBK)",
+      "website": "https://www.gbk.fi/"
+    },
+    "city": "Kokkola",
+    "region": "Keski-Pohjanmaa",
+    "venues": [
+      "Nynäs Park"
+    ],
+    "surface": "outdoor",
+    "recurring": true,
+    "first_held_year": null,
+    "edition": {
+      "year": 2027,
+      "start_date": "2027-06-12",
+      "end_date": "2027-06-12",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "status": "announced"
+    },
+    "past_editions_seen": [],
+    "sources": [
+      {
+        "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+        "accessed": "2026-12-19",
+        "supports": [
+          "dates",
+          "venue",
+          "organizer"
+        ]
+      },
+      {
+        "url": "https://www.gbk.fi/seura/206/tapahtumat",
+        "accessed": "2026-12-19",
+        "supports": [
+          "organizer"
+        ]
+      }
+    ],
+    "confidence": "low",
+    "notes": "Vain Palloliiton turnauslistauksesta (12.6.2027, Nynäs Park, järjestäjä GBK). Aiempi tieto 11.6.2027 korjattu listauksen mukaiseksi. GBK:n sivuilta ei löytynyt turnaussivua; sarjat ja maksut eivät selvinneet."
+  },
+  {
+    "series_id": "ruska-cup",
+    "name": "Ruska Cup 2027",
+    "organizer": {
+      "name": "Kemin Palloseura ry (KePS)",
+      "website": "https://www.keps.fi/"
+    },
+    "city": "Kemi",
+    "region": "Lappi",
+    "venues": [
+      "Sauvosaaren urheilupuisto"
+    ],
+    "surface": "outdoor",
+    "recurring": true,
+    "first_held_year": null,
+    "edition": {
+      "year": 2027,
+      "start_date": "2027-09-18",
+      "end_date": "2027-09-19",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "S",
+          "birth_year": 2020,
+          "level": null,
+          "format": "4v4"
+        },
+        {
+          "gender": "S",
+          "birth_year": 2021,
+          "level": null,
+          "format": "4v4"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2014,
+          "level": null,
+          "format": "8v8"
+        }
+      ],
+      "categories_text": "PT 6-7 (2020 & 2021) 4v4; P8 (2019), P9 (2018), T9 (2018) 5v5; P10 (2017), P11 (2016), T11 (2016), P12 (2015), P13 (2014), T13 (2014) 8v8. La 18.9. 4v4- ja 5v5-sarjat, su 19.9. 8v8-sarjat.",
+      "fee_text": "Super earlybird vuoden 2026 loppuun: 4v4 75 €, 5v5 100 €, 8v8 150 €; earlybird 1.1.–30.4.2027: 100 € / 150 € / 200 €; normaalihinnat 1.5.–31.8.2027: 125 € / 200 € / 250 €",
+      "fee_min_eur": 75,
+      "fee_max_eur": 250,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": "https://tulospalvelu.sevenbeach.fi/ruska-cup-2027/",
+      "official_url": "https://www.keps.fi/ruskacup2027/",
+      "status": "registration_open"
+    },
+    "past_editions_seen": [
+      {
+        "year": 2026,
+        "start_date": "2026-09-19",
+        "end_date": "2026-09-20",
+        "team_count_text": "noin 100 joukkuetta"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.keps.fi/ruskacup2027/",
+        "accessed": "2026-12-19",
+        "supports": [
+          "dates",
+          "venue",
+          "fee",
+          "categories",
+          "registration_url"
+        ]
+      },
+      {
+        "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+        "accessed": "2026-12-19",
+        "supports": [
+          "dates",
+          "venue"
+        ]
+      }
+    ],
+    "confidence": "high",
+    "notes": "Pohjoisen alueen suuri syysturnaus Sauvosaaren urheilupuistossa meren äärellä. Hinnat nousevat porrastetusti: halvin hinta 31.12.2026 asti, joten kannattaa ilmoittautua heti. Ilmoittautumisaika näyttää päättyvän 31.8.2027 (normaalihintakausi). Päivät nyt yhtäpitävät Palloliiton listauksen kanssa (18.–19.9.2027)."
+  },
+  {
+    "series_id": "ff-jaro-dobra-cup",
+    "name": "FF Jaro Dobra Cup",
+    "organizer": {
+      "name": "FF Jaro junior",
+      "website": "https://junior.ffjaro.fi/"
+    },
+    "city": "Pietarsaari",
+    "region": "Pohjanmaa",
+    "venues": [
+      "Project Liv Arena",
+      "Tellushallen"
+    ],
+    "surface": "indoor",
+    "recurring": true,
+    "first_held_year": null,
+    "edition": {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": "2026: P6, P7, P8 Taso 1, P8 Taso 2, P9 Taso 1, P9 Taso 2 – 5v5, 2 x 15 min, 3 ottelua/joukkue",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": "https://junior.ffjaro.fi/lomakkeet",
+      "official_url": "https://junior.ffjaro.fi/seura/1760/ff-jaro-dobra-cup",
+      "status": "unknown"
+    },
+    "past_editions_seen": [
+      {
+        "year": 2026,
+        "start_date": "2026-04-26",
+        "end_date": "2026-04-26",
+        "team_count_text": null
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://junior.ffjaro.fi/seura/1760/ff-jaro-dobra-cup",
+        "accessed": "2026-12-19",
+        "supports": [
+          "dates",
+          "fee",
+          "categories",
+          "venue"
+        ]
+      }
+    ],
+    "confidence": "low",
+    "notes": "Tvåspråkig turnering / kaksikielinen. 2026: sunnuntai 26.4.2026, Project Liv Arena ja Tellushallen; anmälningsavgift / ilmoittautumismaksu 130 €; kaikille mitali. Ilmoittautuminen seuran lomakkeet-sivulla. 2027 tietoja ei vielä (sivu näyttää 2026). Yhteys juniorinfo@ffjaro.fi."
+  },
+  {
+    "series_id": "ff-jaro-girls-cup",
+    "name": "FF Jaro Girls Cup",
+    "organizer": {
+      "name": "FF Jaro junior",
+      "website": "https://junior.ffjaro.fi/"
+    },
+    "city": "Pietarsaari",
+    "region": "Pohjanmaa",
+    "venues": [
+      "Tellushallen"
+    ],
+    "surface": "indoor",
+    "recurring": true,
+    "first_held_year": null,
+    "edition": {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": "2026: F6-7 / T6-7 (la 16.5. ap), F8 / T8 (su 17.5. ip), F9 / T9 (la 16.5. ip), F10 / T10 (la–su), F11 / T11 (la–su)",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": "https://junior.ffjaro.fi/lomakkeet",
+      "official_url": "https://junior.ffjaro.fi/seura/5177/ff-jaro-girls-cup",
+      "status": "unknown"
+    },
+    "past_editions_seen": [
+      {
+        "year": 2026,
+        "start_date": "2026-05-16",
+        "end_date": "2026-05-17",
+        "team_count_text": null
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://junior.ffjaro.fi/seura/5177/ff-jaro-girls-cup",
+        "accessed": "2026-12-19",
+        "supports": [
+          "dates",
+          "categories",
+          "venue"
+        ]
+      }
+    ],
+    "confidence": "low",
+    "notes": "Premiärupplaga / ensimmäinen turnaus pelattiin 16.–17.5.2026 Tellushallenissa (vuosi päätelty viikonpäivistä: la 16.5. = 2026). Maksua ei mainita. 2027 tietoja ei vielä. Yhteys juniorinfo@ffjaro.fi, Jessica Korva."
+  },
+  {
+    "series_id": "vps-cup",
+    "name": "VPS Cup 2027",
+    "organizer": {
+      "name": "VPS Juniorit ry",
+      "website": "https://www.vpscup.fi/"
+    },
+    "city": "Vaasa",
+    "region": "Pohjanmaa",
+    "venues": [
+      "Escarmat Areena",
+      "Botniahalli",
+      "Isolahti",
+      "Variska",
+      "Kamratvallen",
+      "Ehnvallen",
+      "Lemonsoft Stadion"
+    ],
+    "surface": "outdoor",
+    "recurring": true,
+    "first_held_year": null,
+    "edition": {
+      "year": 2027,
+      "start_date": "2027-04-17",
+      "end_date": "2027-04-18",
+      "registration_opens": null,
+      "registration_deadline": "2027-03-15",
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": null,
+          "format": "5v5"
+        }
+      ],
+      "categories_text": "Pojat U12 (2015) 8v8, U11 (2016) 8v8, U10 (2017) 5v5, U9 (2018) 5v5; jokaisessa kolme tasoa (Taso 1–3); 5–6 peliä/joukkue, 2 x 15 min; max 14 pelaajaa",
+      "fee_text": "U11–U12: 300 €/joukkue, U9–U10 (5v5): 180 €/joukkue; ei palautusta 15.3.2027 jälkeen",
+      "fee_min_eur": 180,
+      "fee_max_eur": 300,
+      "packages_text": "Koulumajoitus 2 yötä 110 €/hlö (sis. lounaat la&su, päivällinen la, ilta- ja aamupalat), 1 yö 90 €/hlö; ruokailu 10 €/hlö (vain ennakkoon)",
+      "team_count_text": null,
+      "registration_url": "https://vpscup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=VPS_0006",
+      "official_url": "https://www.vpscup.fi/",
+      "status": "registration_open"
+    },
+    "past_editions_seen": [],
+    "sources": [
+      {
+        "url": "https://www.vpscup.fi/",
+        "accessed": "2026-12-19",
+        "supports": [
+          "dates",
+          "status",
+          "registration_deadline"
+        ]
+      },
+      {
+        "url": "https://www.vpscup.fi/turnausinfo",
+        "accessed": "2026-12-19",
+        "supports": [
+          "fee",
+          "categories",
+          "packages"
+        ]
+      },
+      {
+        "url": "https://vpscup.torneopal.fi/",
+        "accessed": "2026-12-19",
+        "supports": [
+          "categories",
+          "registration_url",
+          "venue"
+        ]
+      },
+      {
+        "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+        "accessed": "2026-12-19",
+        "supports": [
+          "dates"
+        ]
+      }
+    ],
+    "confidence": "high",
+    "notes": "Kaikki pelit tekonurmilla Vaasassa ja lähialueella (mm. Escarmat Areena, Botniahalli, Isolahti, Variska, Kamratvallen, Ehnvallen, Lemonsoft Stadion). Sitovat ilmoittautumiset ja pakettien osallistujamäärät 15.3.2027 mennessä. Turnausvastaava Sama Hassan, info@vpscup.fi. Kolmikielinen (fi/sv/en)."
+  },
+  {
+    "series_id": "wasa-footballcup",
+    "name": "Wasa Footballcup 2027",
+    "organizer": {
+      "name": "Wasa Youth Footballcup ry",
+      "website": "https://wasafootballcup.com/"
+    },
+    "city": "Vaasa",
+    "region": "Pohjanmaa",
+    "venues": [],
+    "surface": "outdoor",
+    "recurring": true,
+    "first_held_year": null,
+    "edition": {
+      "year": 2027,
+      "start_date": "2027-07-09",
+      "end_date": "2027-07-11",
+      "registration_opens": "2026-10-15",
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2021,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2013,
+          "level": null,
+          "format": "11v11"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2011,
+          "level": null,
+          "format": "11v11"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2021,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2020,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2019,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2015,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2014,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2013,
+          "level": null,
+          "format": "11v11"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2011,
+          "level": null,
+          "format": "11v11"
+        }
+      ],
+      "categories_text": "Girls/Boys 6 (2021 tai myöhemmin, 5v5, kaksipäiväinen la–su), 7 (2020), 8 (2019), 9 (2018) 5v5 ilman pisteitä; 10 (2017) 8v8 turnausmuoto TAI 5v5 lohkomuoto; 11 (2016), 12 (2015), 13 (2014) 8v8; 14 (2013) ja 15-16 (2011 tai myöhemmin) 11v11. Vähintään 5 ottelua/joukkue.",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": "https://wasafootballcup.com/j/public/reg",
+      "official_url": "https://wasafootballcup.com/",
+      "status": "registration_open"
+    },
+    "past_editions_seen": [],
+    "sources": [
+      {
+        "url": "https://wasafootballcup.com/",
+        "accessed": "2026-12-19",
+        "supports": [
+          "dates",
+          "registration_url",
+          "status"
+        ]
+      },
+      {
+        "url": "https://wasafootballcup.com/en/agegroups",
+        "accessed": "2026-12-19",
+        "supports": [
+          "categories"
+        ]
+      },
+      {
+        "url": "https://www.wasafootballcup.com/en/fees-and-payment",
+        "accessed": "2026-12-19",
+        "supports": [
+          "fee_rules"
+        ]
+      },
+      {
+        "url": "https://wasafootballcup.com/wasa-footballcup-2027--registration-opens-on-octob",
+        "accessed": "2026-12-19",
+        "supports": [
+          "registration_opens",
+          "discount"
+        ]
+      },
+      {
+        "url": "https://wasafootballcup.com/weve-listened-to-your-wishes-changes-to-b10-and-g1",
+        "accessed": "2026-12-19",
+        "supports": [
+          "categories"
+        ]
+      }
+    ],
+    "confidence": "high",
+    "notes": "39. kerta. -50 % ilmoittautumismaksusta, kun ilmoittautuu 31.12.2026 mennessä – toimi heti! Ilmoittautumismaksu maksettava viikon sisällä ilmoittautumisesta; ei palautusta jos joukkue peruu 21.5.2027 jälkeen. Osallistumismaksu pelaajilta (ei G6/B6) maksettava 4.6.2027 mennessä. Hinnaston eurosummat eivät näkyneet sivun tekstissä (aiempi fee_text perustuu 2026-hinnastoon, ei varmistettu 19.12.2026). Uutta 2027: B10/G10 voi ilmoittaa sekä 8v8- että 5v5-sarjaan. Ei Palloliiton turnauslistauksessa. Kolmikielinen (fi/sv/en)."
+  },
+  {
+    "series_id": "fc-sport-kevatturnaus",
+    "name": "FC Sportin Kevätturnaus",
+    "organizer": {
+      "name": "FC Sport Vaasa ry",
+      "website": "https://fcsport.fi/"
+    },
+    "city": "Vaasa",
+    "region": "Pohjanmaa",
+    "venues": [
+      "Variskan tekonurmi",
+      "Isolahden tekonurmi",
+      "Kamratvallen"
+    ],
+    "surface": "outdoor",
+    "recurring": true,
+    "first_held_year": null,
+    "edition": {
+      "year": 2027,
+      "start_date": "__null__",
+      "end_date": "__null__",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": "Tyttöturnaus. 2026: 2018 ja nuoremmat, 2017 enemmän/vähemmän pelanneet, 2016–2013 haaste ja harraste",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://fcsport.fi/turnaus/",
+      "status": "unknown"
+    },
+    "past_editions_seen": [
+      {
+        "year": 2026,
+        "start_date": "2026-04-25",
+        "end_date": "2026-04-26",
+        "team_count_text": "80 joukkuetta"
+      },
+      {
+        "year": 2025,
+        "start_date": "2025-04-26",
+        "end_date": "2025-04-27",
+        "team_count_text": "80 joukkuetta"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://fcsport.fi/turnaus/",
+        "accessed": "2026-12-19",
+        "supports": [
+          "recurring",
+          "timing"
+        ]
+      },
+      {
+        "url": "https://www.gameresultsonline.com/fc-sport",
+        "accessed": "2026-12-19",
+        "supports": [
+          "past_dates",
+          "categories",
+          "team_count"
+        ]
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Tyttöjen kevätturnaus, pelataan seuran mukaan vuosittain huhtikuun lopulla (#ylihyväätyttöfutista). KORJATTU: aiemmat 2027-päivät (24.–25.4.2027) eivät perustuneet lähteeseen – GameResultsOnline-listaus koski vuoden 2026 turnausta 25.–26.4.2026 (80 joukkuetta). 2027 päiviä ei vielä julkaistu. FC Sport järjestää myös joulun futsalturnauksen tytöille (futsal)."
+  },
+  {
+    "series_id": "ssab-raahe-cup",
+    "name": "SSAB Raahe Cup 2027",
+    "organizer": {
+      "name": "FC Raahe",
+      "website": "https://www.fcraahe.fi/"
+    },
+    "city": "Raahe",
+    "region": "Pohjois-Pohjanmaa",
+    "venues": [
+      "Koivuluodon urheilupuisto"
+    ],
+    "surface": "outdoor",
+    "recurring": true,
+    "first_held_year": null,
+    "edition": {
+      "year": 2027,
+      "start_date": "2027-07-17",
+      "end_date": "2027-07-18",
+      "registration_opens": null,
+      "registration_deadline": "2027-06-12",
+      "categories": [
+        {
+          "gender": "T",
+          "birth_year": 2015,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2019,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2020,
+          "level": null,
+          "format": "4v4"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2014,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": null,
+          "format": "4v4"
+        }
+      ],
+      "categories_text": "La 17.7.: 8v8 T2015, P2014; 5v5 T2019, T2018, T2017, P2018, P2017; 4v4 T2020. Su 18.7.: 8v8 T2016 ja T2014, P2016 ja P2015; 5v5 P2019; 4v4 P2020. 8v8 väh. 4 ottelua 2 x 15 min; 5v5 4 ottelua 1 x 25 min.",
+      "fee_text": "8v8: 120 € (saman seuran useampi joukkue samassa sarjassa 100 €); 5v5: 100 € (80 €); laskutetaan ilmoittautumisen päätyttyä",
+      "fee_min_eur": 80,
+      "fee_max_eur": 120,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": "https://www.fcraahe.fi/lomakkeet/17611/raahe-cup-2027-ilmoittautuminen",
+      "official_url": "https://www.fcraahe.fi/seura/3716/ssab-raahe-cup-2027",
+      "status": "registration_open"
+    },
+    "past_editions_seen": [
+      {
+        "year": 2026,
+        "start_date": "2026-07-11",
+        "end_date": "2026-07-12",
+        "team_count_text": null
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.fcraahe.fi/seura/3716/ssab-raahe-cup-2027",
+        "accessed": "2026-12-19",
+        "supports": [
+          "dates",
+          "categories",
+          "registration_url"
+        ]
+      },
+      {
+        "url": "https://www.fcraahe.fi/seura/3717/info-ja-saannot",
+        "accessed": "2026-12-19",
+        "supports": [
+          "dates",
+          "fee",
+          "categories",
+          "registration_deadline",
+          "venue"
+        ]
+      },
+      {
+        "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+        "accessed": "2026-12-19",
+        "supports": [
+          "dates",
+          "venue",
+          "organizer"
+        ]
+      }
+    ],
+    "confidence": "high",
+    "notes": "Raahe Cup III. KORJATTU: päivät 17.–18.7.2027 (ei 16.–17.7.). Pelipaikka Koivuluodon urheilupuisto (Ollinkalliontie 9). Ilmoittautuminen 12.6.2027 mennessä. 5v5-sarjoissa joukkue voi ilmoittaa tasonsa. 8v8 kolme parasta pokaali, 5v5 kaikille mitali. Turnauspäällikkö Jani Sillanpää, 044 283 2627."
+  },
+  {
+    "series_id": "sjk-cup-p11",
+    "name": "SJK CUP 2027 P11",
+    "organizer": {
+      "name": "SJK-juniorit ry (yhteistyössä Kuortaneen Urheiluopiston kanssa)",
+      "website": "https://sjk-juniorit.fi/"
+    },
+    "city": "Kuortane",
+    "region": "Etelä-Pohjanmaa",
+    "venues": [
+      "Ilkka Pohjalainen Areena (Kuortaneen Urheiluopisto)"
+    ],
+    "surface": "indoor",
+    "recurring": true,
+    "first_held_year": null,
+    "edition": {
+      "year": 2027,
+      "start_date": "2027-01-02",
+      "end_date": "2027-01-02",
+      "registration_opens": null,
+      "registration_deadline": "2026-11-27",
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "kilpa/haaste (yhdistetty)",
+          "format": null
+        }
+      ],
+      "categories_text": "P11 (2016 synt.): kilpa/haaste (yhdistetty); 6 joukkuetta, 5 ottelua/joukkue",
+      "fee_text": "Ilmoittautumismaksu 200 €/joukkue, laskutetaan etukäteen ilmoittautumisen päätyttyä; peruutus maksutta viimeiseen ilmoittautumispäivään asti",
+      "fee_min_eur": 200,
+      "fee_max_eur": 200,
+      "packages_text": "Turnauspaketti 40 €/hlö (lounas ja päivällinen opiston buffet-ravintolassa)",
+      "team_count_text": "6 joukkuetta, 5 ottelua/joukkue",
+      "registration_url": "https://www.gameresultsonline.com/sjk/sjk-cup-2027-p11/join",
+      "official_url": "https://www.gameresultsonline.com/sjk/sjk-cup-2027-p11",
+      "status": "registration_closed"
+    },
+    "past_editions_seen": [],
+    "sources": [
+      {
+        "url": "https://www.gameresultsonline.com/sjk/sjk-cup-2027-p11/pages/ilmoittautuminen-ja-hinnat",
+        "accessed": "2026-12-19",
+        "supports": [
+          "fee",
+          "registration_deadline",
+          "packages",
+          "registration_url"
+        ]
+      },
+      {
+        "url": "https://www.gameresultsonline.com/sjk/sjk-cup-2027-p11/pages/tietoa-turnauksesta",
+        "accessed": "2026-12-19",
+        "supports": [
+          "categories",
+          "venue",
+          "team_count"
+        ]
+      },
+      {
+        "url": "https://www.gameresultsonline.com/sjk",
+        "accessed": "2026-12-19",
+        "supports": [
+          "dates",
+          "venue"
+        ]
+      }
+    ],
+    "confidence": "high",
+    "notes": "SJK CUP on SJK-juniorien talviturnaussarja Kuortaneen Urheiluopiston Ilkka Pohjalainen Areenassa (halli, n. 13 °C). Jokainen ikäluokka on erillinen tapahtuma omilla päivillään, ilmoittautumisellaan ja maksuillaan – siksi omat tietueet ikäluokittain. Ilmoittautuminen vain kutsun saaneille joukkueille; kutsua voi pyytää ikäluokan sähköpostista. Bussikuljetus Seinäjoen rautatieasemalta tilattavissa (turnaukset@sjk-juniorit.fi). KORJATTU: yksipäiväinen la 2.1.2027 (ei 2.–3.1.). Ilmoittautuminen päättyi 27.11.2026."
+  },
+  {
+    "series_id": "sjk-cup-t13",
+    "name": "SJK CUP 2027 T13",
+    "organizer": {
+      "name": "SJK-juniorit ry (yhteistyössä Kuortaneen Urheiluopiston kanssa)",
+      "website": "https://sjk-juniorit.fi/"
+    },
+    "city": "Kuortane",
+    "region": "Etelä-Pohjanmaa",
+    "venues": [
+      "Ilkka Pohjalainen Areena (Kuortaneen Urheiluopisto)"
+    ],
+    "surface": "indoor",
+    "recurring": true,
+    "first_held_year": null,
+    "edition": {
+      "year": 2027,
+      "start_date": "2027-01-30",
+      "end_date": "2027-01-31",
+      "registration_opens": null,
+      "registration_deadline": "2026-12-16",
+      "categories": [
+        {
+          "gender": "T",
+          "birth_year": 2014,
+          "level": "kilpa",
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2014,
+          "level": "haaste",
+          "format": null
+        }
+      ],
+      "categories_text": "T13 (2014 synt.): kilpa, haaste; Kilpa- ja Haastesarja, kumpaankin 8 joukkuetta, 5 ottelua/joukkue",
+      "fee_text": "Ilmoittautumismaksu 200 €/joukkue, laskutetaan etukäteen ilmoittautumisen päätyttyä; peruutus maksutta viimeiseen ilmoittautumispäivään asti",
+      "fee_min_eur": 200,
+      "fee_max_eur": 200,
+      "packages_text": "Turnauspaketti 119 €/hlö (ilman majoitusta 90 €/hlö), 169 €/hlö jos majoittuminen jo edellisenä päivänä; sis. majoitus Kuortaneen Urheiluopistolla, ruokailut buffet-ravintolassa ja luentotilat; laskutetaan turnauksen jälkeen",
+      "team_count_text": "Kilpa- ja Haastesarja, kumpaankin 8 joukkuetta, 5 ottelua/joukkue",
+      "registration_url": "https://www.gameresultsonline.com/sjk/sjk-cup-2027-t13/join",
+      "official_url": "https://www.gameresultsonline.com/sjk/sjk-cup-2027-t13",
+      "status": "registration_closed"
+    },
+    "past_editions_seen": [],
+    "sources": [
+      {
+        "url": "https://www.gameresultsonline.com/sjk/sjk-cup-2027-t13/pages/ilmoittautuminen-ja-hinnat",
+        "accessed": "2026-12-19",
+        "supports": [
+          "fee",
+          "registration_deadline",
+          "packages",
+          "registration_url"
+        ]
+      },
+      {
+        "url": "https://www.gameresultsonline.com/sjk/sjk-cup-2027-t13/pages/tietoa-turnauksesta",
+        "accessed": "2026-12-19",
+        "supports": [
+          "categories",
+          "venue",
+          "team_count"
+        ]
+      },
+      {
+        "url": "https://www.gameresultsonline.com/sjk",
+        "accessed": "2026-12-19",
+        "supports": [
+          "dates",
+          "venue"
+        ]
+      }
+    ],
+    "confidence": "high",
+    "notes": "SJK CUP on SJK-juniorien talviturnaussarja Kuortaneen Urheiluopiston Ilkka Pohjalainen Areenassa (halli, n. 13 °C). Jokainen ikäluokka on erillinen tapahtuma omilla päivillään, ilmoittautumisellaan ja maksuillaan – siksi omat tietueet ikäluokittain. Ilmoittautuminen vain kutsun saaneille joukkueille; kutsua voi pyytää ikäluokan sähköpostista. Bussikuljetus Seinäjoen rautatieasemalta tilattavissa (turnaukset@sjk-juniorit.fi). Ilmoittautuminen päättyi 16.12.2026."
+  },
+  {
+    "series_id": "sjk-cup-p13",
+    "name": "SJK CUP 2027 P13",
+    "organizer": {
+      "name": "SJK-juniorit ry (yhteistyössä Kuortaneen Urheiluopiston kanssa)",
+      "website": "https://sjk-juniorit.fi/"
+    },
+    "city": "Kuortane",
+    "region": "Etelä-Pohjanmaa",
+    "venues": [
+      "Ilkka Pohjalainen Areena (Kuortaneen Urheiluopisto)"
+    ],
+    "surface": "indoor",
+    "recurring": true,
+    "first_held_year": null,
+    "edition": {
+      "year": 2027,
+      "start_date": "2027-02-20",
+      "end_date": "2027-02-21",
+      "registration_opens": null,
+      "registration_deadline": "2027-01-08",
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": "kilpa",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": "haaste",
+          "format": null
+        }
+      ],
+      "categories_text": "P13 (2014 synt.): kilpa, haaste; Kilpa- ja Haastesarja, kumpaankin 8 joukkuetta, 5 ottelua/joukkue",
+      "fee_text": "Ilmoittautumismaksu 200 €/joukkue, laskutetaan etukäteen ilmoittautumisen päätyttyä; peruutus maksutta viimeiseen ilmoittautumispäivään asti",
+      "fee_min_eur": 200,
+      "fee_max_eur": 200,
+      "packages_text": "Turnauspaketti 119 €/hlö (ilman majoitusta 90 €/hlö), 169 €/hlö jos majoittuminen jo edellisenä päivänä; sis. majoitus Kuortaneen Urheiluopistolla, ruokailut buffet-ravintolassa ja luentotilat; laskutetaan turnauksen jälkeen",
+      "team_count_text": "Kilpa- ja Haastesarja, kumpaankin 8 joukkuetta, 5 ottelua/joukkue",
+      "registration_url": "https://www.gameresultsonline.com/sjk/sjk-cup-2027-p13/join",
+      "official_url": "https://www.gameresultsonline.com/sjk/sjk-cup-2027-p13",
+      "status": "registration_open"
+    },
+    "past_editions_seen": [],
+    "sources": [
+      {
+        "url": "https://www.gameresultsonline.com/sjk/sjk-cup-2027-p13/pages/ilmoittautuminen-ja-hinnat",
+        "accessed": "2026-12-19",
+        "supports": [
+          "fee",
+          "registration_deadline",
+          "packages",
+          "registration_url"
+        ]
+      },
+      {
+        "url": "https://www.gameresultsonline.com/sjk/sjk-cup-2027-p13/pages/tietoa-turnauksesta",
+        "accessed": "2026-12-19",
+        "supports": [
+          "categories",
+          "venue",
+          "team_count"
+        ]
+      },
+      {
+        "url": "https://www.gameresultsonline.com/sjk",
+        "accessed": "2026-12-19",
+        "supports": [
+          "dates",
+          "venue"
+        ]
+      }
+    ],
+    "confidence": "high",
+    "notes": "SJK CUP on SJK-juniorien talviturnaussarja Kuortaneen Urheiluopiston Ilkka Pohjalainen Areenassa (halli, n. 13 °C). Jokainen ikäluokka on erillinen tapahtuma omilla päivillään, ilmoittautumisellaan ja maksuillaan – siksi omat tietueet ikäluokittain. Ilmoittautuminen vain kutsun saaneille joukkueille; kutsua voi pyytää ikäluokan sähköpostista. Bussikuljetus Seinäjoen rautatieasemalta tilattavissa (turnaukset@sjk-juniorit.fi). Viimeinen ilmoittautumispäivä 8.1.2027."
+  },
+  {
+    "series_id": "sjk-cup-p14",
+    "name": "SJK CUP 2027 P14",
+    "organizer": {
+      "name": "SJK-juniorit ry (yhteistyössä Kuortaneen Urheiluopiston kanssa)",
+      "website": "https://sjk-juniorit.fi/"
+    },
+    "city": "Kuortane",
+    "region": "Etelä-Pohjanmaa",
+    "venues": [
+      "Ilkka Pohjalainen Areena (Kuortaneen Urheiluopisto)"
+    ],
+    "surface": "indoor",
+    "recurring": true,
+    "first_held_year": null,
+    "edition": {
+      "year": 2027,
+      "start_date": "2027-03-12",
+      "end_date": "2027-03-14",
+      "registration_opens": null,
+      "registration_deadline": "2027-01-29",
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2013,
+          "level": "kilpa",
+          "format": null
+        }
+      ],
+      "categories_text": "P14 (2013 synt.): kilpa; 8 joukkuetta, 4 ottelua (pe 1, la 2, su 1)",
+      "fee_text": "Ilmoittautumismaksu 300 €/joukkue, laskutetaan etukäteen ilmoittautumisen päätyttyä; peruutus maksutta viimeiseen ilmoittautumispäivään asti",
+      "fee_min_eur": 300,
+      "fee_max_eur": 300,
+      "packages_text": "Turnauspaketti 169 €/hlö (ilman majoitusta 120 €/hlö); sis. majoitus Kuortaneen Urheiluopistolla, kaikki ruokailut pe–su ja luentotilat; laskutetaan turnauksen jälkeen",
+      "team_count_text": "8 joukkuetta, 4 ottelua (pe 1, la 2, su 1)",
+      "registration_url": "https://www.gameresultsonline.com/sjk/sjk-cup-2027-p14/join",
+      "official_url": "https://www.gameresultsonline.com/sjk/sjk-cup-2027-p14",
+      "status": "registration_open"
+    },
+    "past_editions_seen": [],
+    "sources": [
+      {
+        "url": "https://www.gameresultsonline.com/sjk/sjk-cup-2027-p14/pages/ilmoittautuminen-ja-hinnat",
+        "accessed": "2026-12-19",
+        "supports": [
+          "fee",
+          "registration_deadline",
+          "packages",
+          "registration_url"
+        ]
+      },
+      {
+        "url": "https://www.gameresultsonline.com/sjk/sjk-cup-2027-p14/pages/tietoa-turnauksesta",
+        "accessed": "2026-12-19",
+        "supports": [
+          "categories",
+          "venue",
+          "team_count"
+        ]
+      },
+      {
+        "url": "https://www.gameresultsonline.com/sjk",
+        "accessed": "2026-12-19",
+        "supports": [
+          "dates",
+          "venue"
+        ]
+      }
+    ],
+    "confidence": "high",
+    "notes": "SJK CUP on SJK-juniorien talviturnaussarja Kuortaneen Urheiluopiston Ilkka Pohjalainen Areenassa (halli, n. 13 °C). Jokainen ikäluokka on erillinen tapahtuma omilla päivillään, ilmoittautumisellaan ja maksuillaan – siksi omat tietueet ikäluokittain. Ilmoittautuminen vain kutsun saaneille joukkueille; kutsua voi pyytää ikäluokan sähköpostista. Bussikuljetus Seinäjoen rautatieasemalta tilattavissa (turnaukset@sjk-juniorit.fi). Viimeinen ilmoittautumispäivä 29.1.2027."
+  },
+  {
+    "series_id": "sjk-cup-t11",
+    "name": "SJK CUP 2027 T11",
+    "organizer": {
+      "name": "SJK-juniorit ry (yhteistyössä Kuortaneen Urheiluopiston kanssa)",
+      "website": "https://sjk-juniorit.fi/"
+    },
+    "city": "Kuortane",
+    "region": "Etelä-Pohjanmaa",
+    "venues": [
+      "Ilkka Pohjalainen Areena (Kuortaneen Urheiluopisto)"
+    ],
+    "surface": "indoor",
+    "recurring": true,
+    "first_held_year": null,
+    "edition": {
+      "year": 2027,
+      "start_date": "2027-03-28",
+      "end_date": "2027-03-29",
+      "registration_opens": null,
+      "registration_deadline": "2027-02-12",
+      "categories": [
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": "kilpa",
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": "haaste",
+          "format": null
+        }
+      ],
+      "categories_text": "T11 (2016 synt.): kilpa, haaste; Kilpa- ja Haastesarja, kumpaankin 8 joukkuetta, 5 ottelua/joukkue",
+      "fee_text": "Ilmoittautumismaksu 200 €/joukkue, laskutetaan etukäteen ilmoittautumisen päätyttyä; peruutus maksutta viimeiseen ilmoittautumispäivään asti",
+      "fee_min_eur": 200,
+      "fee_max_eur": 200,
+      "packages_text": "Turnauspaketti 119 €/hlö (ilman majoitusta 90 €/hlö), 169 €/hlö jos majoittuminen jo lauantaina; sis. majoitus Kuortaneen Urheiluopistolla, ruokailut buffet-ravintolassa (su–ma) ja luentotilat; laskutetaan turnauksen jälkeen",
+      "team_count_text": "Kilpa- ja Haastesarja, kumpaankin 8 joukkuetta, 5 ottelua/joukkue",
+      "registration_url": "https://www.gameresultsonline.com/sjk/sjk-cup-2027-t11/join",
+      "official_url": "https://www.gameresultsonline.com/sjk/sjk-cup-2027-t11",
+      "status": "registration_open"
+    },
+    "past_editions_seen": [],
+    "sources": [
+      {
+        "url": "https://www.gameresultsonline.com/sjk/sjk-cup-2027-t11/pages/ilmoittautuminen-ja-hinnat",
+        "accessed": "2026-12-19",
+        "supports": [
+          "fee",
+          "registration_deadline",
+          "packages",
+          "registration_url"
+        ]
+      },
+      {
+        "url": "https://www.gameresultsonline.com/sjk/sjk-cup-2027-t11/pages/tietoa-turnauksesta",
+        "accessed": "2026-12-19",
+        "supports": [
+          "categories",
+          "venue",
+          "team_count"
+        ]
+      },
+      {
+        "url": "https://www.gameresultsonline.com/sjk",
+        "accessed": "2026-12-19",
+        "supports": [
+          "dates",
+          "venue"
+        ]
+      }
+    ],
+    "confidence": "high",
+    "notes": "SJK CUP on SJK-juniorien talviturnaussarja Kuortaneen Urheiluopiston Ilkka Pohjalainen Areenassa (halli, n. 13 °C). Jokainen ikäluokka on erillinen tapahtuma omilla päivillään, ilmoittautumisellaan ja maksuillaan – siksi omat tietueet ikäluokittain. Ilmoittautuminen vain kutsun saaneille joukkueille; kutsua voi pyytää ikäluokan sähköpostista. Bussikuljetus Seinäjoen rautatieasemalta tilattavissa (turnaukset@sjk-juniorit.fi). Pelipäivät su–ma 28.–29.3.2027. Viimeinen ilmoittautumispäivä 12.2.2027."
+  },
+  {
+    "series_id": "sjk-cup-p12",
+    "name": "SJK CUP 2027 P12",
+    "organizer": {
+      "name": "SJK-juniorit ry (yhteistyössä Kuortaneen Urheiluopiston kanssa)",
+      "website": "https://sjk-juniorit.fi/"
+    },
+    "city": "Kuortane",
+    "region": "Etelä-Pohjanmaa",
+    "venues": [
+      "Ilkka Pohjalainen Areena (Kuortaneen Urheiluopisto)"
+    ],
+    "surface": "indoor",
+    "recurring": true,
+    "first_held_year": null,
+    "edition": {
+      "year": 2027,
+      "start_date": "2027-04-10",
+      "end_date": "2027-04-11",
+      "registration_opens": null,
+      "registration_deadline": "2027-02-26",
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "kilpa",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "haaste",
+          "format": null
+        }
+      ],
+      "categories_text": "P12 (2015 synt.): kilpa, haaste; Kilpa- ja Haastesarja, kumpaankin 8 joukkuetta, 5 ottelua/joukkue",
+      "fee_text": "Ilmoittautumismaksu 200 €/joukkue, laskutetaan etukäteen ilmoittautumisen päätyttyä; peruutus maksutta viimeiseen ilmoittautumispäivään asti",
+      "fee_min_eur": 200,
+      "fee_max_eur": 200,
+      "packages_text": "Turnauspaketti 119 €/hlö (ilman majoitusta 90 €/hlö), 169 €/hlö jos majoittuminen jo edellisenä päivänä; sis. majoitus Kuortaneen Urheiluopistolla, ruokailut buffet-ravintolassa ja luentotilat; laskutetaan turnauksen jälkeen",
+      "team_count_text": "Kilpa- ja Haastesarja, kumpaankin 8 joukkuetta, 5 ottelua/joukkue",
+      "registration_url": "https://www.gameresultsonline.com/sjk/sjk-cup-2027-p12/join",
+      "official_url": "https://www.gameresultsonline.com/sjk/sjk-cup-2027-p12",
+      "status": "registration_open"
+    },
+    "past_editions_seen": [],
+    "sources": [
+      {
+        "url": "https://www.gameresultsonline.com/sjk/sjk-cup-2027-p12/pages/ilmoittautuminen-ja-hinnat",
+        "accessed": "2026-12-19",
+        "supports": [
+          "fee",
+          "registration_deadline",
+          "packages",
+          "registration_url"
+        ]
+      },
+      {
+        "url": "https://www.gameresultsonline.com/sjk/sjk-cup-2027-p12/pages/tietoa-turnauksesta",
+        "accessed": "2026-12-19",
+        "supports": [
+          "categories",
+          "venue",
+          "team_count"
+        ]
+      },
+      {
+        "url": "https://www.gameresultsonline.com/sjk",
+        "accessed": "2026-12-19",
+        "supports": [
+          "dates",
+          "venue"
+        ]
+      }
+    ],
+    "confidence": "high",
+    "notes": "SJK CUP on SJK-juniorien talviturnaussarja Kuortaneen Urheiluopiston Ilkka Pohjalainen Areenassa (halli, n. 13 °C). Jokainen ikäluokka on erillinen tapahtuma omilla päivillään, ilmoittautumisellaan ja maksuillaan – siksi omat tietueet ikäluokittain. Ilmoittautuminen vain kutsun saaneille joukkueille; kutsua voi pyytää ikäluokan sähköpostista. Bussikuljetus Seinäjoen rautatieasemalta tilattavissa (turnaukset@sjk-juniorit.fi). Viimeinen ilmoittautumispäivä 26.2.2027."
+  },
+  {
+    "series_id": "sjk-cup-t12",
+    "name": "SJK CUP 2027 T12",
+    "organizer": {
+      "name": "SJK-juniorit ry (yhteistyössä Kuortaneen Urheiluopiston kanssa)",
+      "website": "https://sjk-juniorit.fi/"
+    },
+    "city": "Kuortane",
+    "region": "Etelä-Pohjanmaa",
+    "venues": [
+      "Ilkka Pohjalainen Areena (Kuortaneen Urheiluopisto)"
+    ],
+    "surface": "indoor",
+    "recurring": true,
+    "first_held_year": null,
+    "edition": {
+      "year": 2027,
+      "start_date": "2027-03-26",
+      "end_date": "2027-03-27",
+      "registration_opens": null,
+      "registration_deadline": "2027-02-12",
+      "categories": [
+        {
+          "gender": "T",
+          "birth_year": 2015,
+          "level": "kilpa",
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2015,
+          "level": "haaste",
+          "format": null
+        }
+      ],
+      "categories_text": "T12 (2015 synt.): kilpa, haaste; Kilpa- ja Haastesarja, kumpaankin 8 joukkuetta, 5 ottelua/joukkue",
+      "fee_text": "Ilmoittautumismaksu 200 €/joukkue, laskutetaan etukäteen ilmoittautumisen päätyttyä; peruutus maksutta viimeiseen ilmoittautumispäivään asti",
+      "fee_min_eur": 200,
+      "fee_max_eur": 200,
+      "packages_text": "Turnauspaketti 119 €/hlö (ilman majoitusta 90 €/hlö), 169 €/hlö jos majoittuminen jo torstaina; sis. majoitus Kuortaneen Urheiluopistolla, ruokailut buffet-ravintolassa ja luentotilat; laskutetaan turnauksen jälkeen",
+      "team_count_text": "Kilpa- ja Haastesarja, kumpaankin 8 joukkuetta, 5 ottelua/joukkue",
+      "registration_url": "https://www.gameresultsonline.com/sjk/sjk-cup-2027-t12/join",
+      "official_url": "https://www.gameresultsonline.com/sjk/sjk-cup-2027-t12",
+      "status": "registration_open"
+    },
+    "past_editions_seen": [],
+    "sources": [
+      {
+        "url": "https://www.gameresultsonline.com/sjk/sjk-cup-2027-t12/pages/ilmoittautuminen-ja-hinnat",
+        "accessed": "2026-12-19",
+        "supports": [
+          "fee",
+          "registration_deadline",
+          "packages",
+          "registration_url"
+        ]
+      },
+      {
+        "url": "https://www.gameresultsonline.com/sjk/sjk-cup-2027-t12/pages/tietoa-turnauksesta",
+        "accessed": "2026-12-19",
+        "supports": [
+          "categories",
+          "venue",
+          "team_count"
+        ]
+      },
+      {
+        "url": "https://www.gameresultsonline.com/sjk",
+        "accessed": "2026-12-19",
+        "supports": [
+          "dates",
+          "venue"
+        ]
+      }
+    ],
+    "confidence": "high",
+    "notes": "SJK CUP on SJK-juniorien talviturnaussarja Kuortaneen Urheiluopiston Ilkka Pohjalainen Areenassa (halli, n. 13 °C). Jokainen ikäluokka on erillinen tapahtuma omilla päivillään, ilmoittautumisellaan ja maksuillaan – siksi omat tietueet ikäluokittain. Ilmoittautuminen vain kutsun saaneille joukkueille; kutsua voi pyytää ikäluokan sähköpostista. Bussikuljetus Seinäjoen rautatieasemalta tilattavissa (turnaukset@sjk-juniorit.fi). Pelipäivät pe–la 26.–27.3.2027. Viimeinen ilmoittautumispäivä 12.2.2027."
+  },
+  {
+    "series_id": "sjk-cup-p15",
+    "name": "SJK CUP 2027 P15",
+    "organizer": {
+      "name": "SJK-juniorit ry (yhteistyössä Kuortaneen Urheiluopiston kanssa)",
+      "website": "https://sjk-juniorit.fi/"
+    },
+    "city": "Kuortane",
+    "region": "Etelä-Pohjanmaa",
+    "venues": [
+      "Ilkka Pohjalainen Areena (Kuortaneen Urheiluopisto)"
+    ],
+    "surface": "indoor",
+    "recurring": true,
+    "first_held_year": null,
+    "edition": {
+      "year": 2027,
+      "start_date": "2027-02-05",
+      "end_date": "2027-02-07",
+      "registration_opens": null,
+      "registration_deadline": "2026-12-16",
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2012,
+          "level": "kilpa",
+          "format": null
+        }
+      ],
+      "categories_text": "P15 (2012 synt.): kilpa; 8 joukkuetta, 4 ottelua (pe 1, la 2, su 1)",
+      "fee_text": "Ilmoittautumismaksu 300 €/joukkue, laskutetaan etukäteen ilmoittautumisen päätyttyä; peruutus maksutta viimeiseen ilmoittautumispäivään asti",
+      "fee_min_eur": 300,
+      "fee_max_eur": 300,
+      "packages_text": "Turnauspaketti 169 €/hlö (ilman majoitusta 120 €/hlö); sis. majoitus Kuortaneen Urheiluopistolla, kaikki ruokailut pe–su ja luentotilat; laskutetaan turnauksen jälkeen",
+      "team_count_text": "8 joukkuetta, 4 ottelua (pe 1, la 2, su 1)",
+      "registration_url": "https://www.gameresultsonline.com/sjk/sjk-cup-2027-p15/join",
+      "official_url": "https://www.gameresultsonline.com/sjk/sjk-cup-2027-p15",
+      "status": "registration_closed"
+    },
+    "past_editions_seen": [],
+    "sources": [
+      {
+        "url": "https://www.gameresultsonline.com/sjk/sjk-cup-2027-p15/pages/ilmoittautuminen-ja-hinnat",
+        "accessed": "2026-12-19",
+        "supports": [
+          "fee",
+          "registration_deadline",
+          "packages",
+          "registration_url"
+        ]
+      },
+      {
+        "url": "https://www.gameresultsonline.com/sjk/sjk-cup-2027-p15/pages/tietoa-turnauksesta",
+        "accessed": "2026-12-19",
+        "supports": [
+          "categories",
+          "venue",
+          "team_count"
+        ]
+      },
+      {
+        "url": "https://www.gameresultsonline.com/sjk",
+        "accessed": "2026-12-19",
+        "supports": [
+          "dates",
+          "venue"
+        ]
+      }
+    ],
+    "confidence": "high",
+    "notes": "SJK CUP on SJK-juniorien talviturnaussarja Kuortaneen Urheiluopiston Ilkka Pohjalainen Areenassa (halli, n. 13 °C). Jokainen ikäluokka on erillinen tapahtuma omilla päivillään, ilmoittautumisellaan ja maksuillaan – siksi omat tietueet ikäluokittain. Ilmoittautuminen vain kutsun saaneille joukkueille; kutsua voi pyytää ikäluokan sähköpostista. Bussikuljetus Seinäjoen rautatieasemalta tilattavissa (turnaukset@sjk-juniorit.fi). Ilmoittautuminen päättyi 16.12.2026."
+  },
+  {
+    "series_id": "sjk-cup-t14",
+    "name": "SJK CUP 2027 T14",
+    "organizer": {
+      "name": "SJK-juniorit ry (yhteistyössä Kuortaneen Urheiluopiston kanssa)",
+      "website": "https://sjk-juniorit.fi/"
+    },
+    "city": "Kuortane",
+    "region": "Etelä-Pohjanmaa",
+    "venues": [
+      "Ilkka Pohjalainen Areena (Kuortaneen Urheiluopisto)"
+    ],
+    "surface": "indoor",
+    "recurring": true,
+    "first_held_year": null,
+    "edition": {
+      "year": 2027,
+      "start_date": "2027-01-22",
+      "end_date": "2027-01-24",
+      "registration_opens": null,
+      "registration_deadline": "2026-12-11",
+      "categories": [
+        {
+          "gender": "T",
+          "birth_year": 2013,
+          "level": "kilpa",
+          "format": null
+        }
+      ],
+      "categories_text": "T14 (2013 synt.): kilpa; 8 joukkuetta, 4 ottelua (pe 1, la 2, su 1)",
+      "fee_text": "Ilmoittautumismaksu 300 €/joukkue, laskutetaan etukäteen ilmoittautumisen päätyttyä; peruutus maksutta viimeiseen ilmoittautumispäivään asti",
+      "fee_min_eur": 300,
+      "fee_max_eur": 300,
+      "packages_text": "Turnauspaketti 169 €/hlö (ilman majoitusta 120 €/hlö); sis. majoitus Kuortaneen Urheiluopistolla, kaikki ruokailut pe–su ja luentotilat; laskutetaan turnauksen jälkeen",
+      "team_count_text": "8 joukkuetta, 4 ottelua (pe 1, la 2, su 1)",
+      "registration_url": "https://www.gameresultsonline.com/sjk/sjk-cup-2027-t14/join",
+      "official_url": "https://www.gameresultsonline.com/sjk/sjk-cup-2027-t14",
+      "status": "registration_closed"
+    },
+    "past_editions_seen": [],
+    "sources": [
+      {
+        "url": "https://www.gameresultsonline.com/sjk/sjk-cup-2027-t14/pages/ilmoittautuminen-ja-hinnat",
+        "accessed": "2026-12-19",
+        "supports": [
+          "fee",
+          "registration_deadline",
+          "packages",
+          "registration_url"
+        ]
+      },
+      {
+        "url": "https://www.gameresultsonline.com/sjk/sjk-cup-2027-t14/pages/tietoa-turnauksesta",
+        "accessed": "2026-12-19",
+        "supports": [
+          "categories",
+          "venue",
+          "team_count"
+        ]
+      },
+      {
+        "url": "https://www.gameresultsonline.com/sjk",
+        "accessed": "2026-12-19",
+        "supports": [
+          "dates",
+          "venue"
+        ]
+      }
+    ],
+    "confidence": "high",
+    "notes": "SJK CUP on SJK-juniorien talviturnaussarja Kuortaneen Urheiluopiston Ilkka Pohjalainen Areenassa (halli, n. 13 °C). Jokainen ikäluokka on erillinen tapahtuma omilla päivillään, ilmoittautumisellaan ja maksuillaan – siksi omat tietueet ikäluokittain. Ilmoittautuminen vain kutsun saaneille joukkueille; kutsua voi pyytää ikäluokan sähköpostista. Bussikuljetus Seinäjoen rautatieasemalta tilattavissa (turnaukset@sjk-juniorit.fi). Ilmoittautuminen päättyi 11.12.2026."
+  },
+  {
+    "series_id": "sjk-cup-t15",
+    "name": "SJK CUP 2027 T15",
+    "organizer": {
+      "name": "SJK-juniorit ry (yhteistyössä Kuortaneen Urheiluopiston kanssa)",
+      "website": "https://sjk-juniorit.fi/"
+    },
+    "city": "Kuortane",
+    "region": "Etelä-Pohjanmaa",
+    "venues": [
+      "Ilkka Pohjalainen Areena (Kuortaneen Urheiluopisto)"
+    ],
+    "surface": "indoor",
+    "recurring": true,
+    "first_held_year": null,
+    "edition": {
+      "year": 2027,
+      "start_date": "2027-01-15",
+      "end_date": "2027-01-17",
+      "registration_opens": null,
+      "registration_deadline": "2026-12-03",
+      "categories": [
+        {
+          "gender": "T",
+          "birth_year": 2012,
+          "level": "kilpa",
+          "format": null
+        }
+      ],
+      "categories_text": "T15 (2012 synt.): kilpa; 8 joukkuetta, 4 ottelua (pe 1, la 2, su 1)",
+      "fee_text": "Ilmoittautumismaksu 300 €/joukkue, laskutetaan etukäteen ilmoittautumisen päätyttyä; peruutus maksutta viimeiseen ilmoittautumispäivään asti",
+      "fee_min_eur": 300,
+      "fee_max_eur": 300,
+      "packages_text": "Turnauspaketti 169 €/hlö (ilman majoitusta 120 €/hlö); sis. majoitus Kuortaneen Urheiluopistolla, kaikki ruokailut pe–su ja luentotilat; laskutetaan turnauksen jälkeen",
+      "team_count_text": "8 joukkuetta, 4 ottelua (pe 1, la 2, su 1)",
+      "registration_url": "https://www.gameresultsonline.com/sjk/sjk-cup-2027-t15/join",
+      "official_url": "https://www.gameresultsonline.com/sjk/sjk-cup-2027-t15",
+      "status": "registration_closed"
+    },
+    "past_editions_seen": [],
+    "sources": [
+      {
+        "url": "https://www.gameresultsonline.com/sjk/sjk-cup-2027-t15/pages/ilmoittautuminen-ja-hinnat",
+        "accessed": "2026-12-19",
+        "supports": [
+          "fee",
+          "registration_deadline",
+          "packages",
+          "registration_url"
+        ]
+      },
+      {
+        "url": "https://www.gameresultsonline.com/sjk/sjk-cup-2027-t15/pages/tietoa-turnauksesta",
+        "accessed": "2026-12-19",
+        "supports": [
+          "categories",
+          "venue",
+          "team_count"
+        ]
+      },
+      {
+        "url": "https://www.gameresultsonline.com/sjk",
+        "accessed": "2026-12-19",
+        "supports": [
+          "dates",
+          "venue"
+        ]
+      }
+    ],
+    "confidence": "high",
+    "notes": "SJK CUP on SJK-juniorien talviturnaussarja Kuortaneen Urheiluopiston Ilkka Pohjalainen Areenassa (halli, n. 13 °C). Jokainen ikäluokka on erillinen tapahtuma omilla päivillään, ilmoittautumisellaan ja maksuillaan – siksi omat tietueet ikäluokittain. Ilmoittautuminen vain kutsun saaneille joukkueille; kutsua voi pyytää ikäluokan sähköpostista. Bussikuljetus Seinäjoen rautatieasemalta tilattavissa (turnaukset@sjk-juniorit.fi). Ilmoittautuminen päättyi 3.12.2026."
+  },
+  {
+    "series_id": "seinajoki-uudenvuodenturnaus",
+    "name": "Uudenvuodenturnaus 2027 (P2017)",
+    "organizer": {
+      "name": "SJK-juniorit ry",
+      "website": "https://sjk-juniorit.fi/"
+    },
+    "city": "Seinäjoki",
+    "region": "Etelä-Pohjanmaa",
+    "venues": [
+      "Seinäjoki Areena"
+    ],
+    "surface": "indoor",
+    "recurring": true,
+    "first_held_year": null,
+    "edition": {
+      "year": 2027,
+      "start_date": "2027-01-02",
+      "end_date": "2027-01-02",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "Taso 1",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "Taso 2",
+          "format": null
+        }
+      ],
+      "categories_text": "P2017 Taso1 ja P2017 Taso2",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": "10 joukkuetta",
+      "registration_url": null,
+      "official_url": "https://www.fudisturnaus.com/t/uudenvuodenturnaus",
+      "status": "registration_closed"
+    },
+    "past_editions_seen": [],
+    "sources": [
+      {
+        "url": "https://www.fudisturnaus.com/api/v1/public/tournaments/uudenvuodenturnaus",
+        "accessed": "2026-12-19",
+        "supports": [
+          "dates",
+          "venue",
+          "organizer",
+          "categories",
+          "team_count"
+        ]
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Junioriturnaus 2017-syntyneille pojille Seinäjoki Areenassa (Kirkkokatu 23). Otteluohjelma jo julkaistu fudisturnaus.comissa (joukkueina mm. SJK-j, WFA, MuSa, VPS), joten ilmoittautuminen käytännössä päättynyt. KORJATTU: järjestäjä SJK-juniorit, kohderyhmä juniorit (ei aikuiset). Maksua ei löytynyt; järjestäjän omaa turnaussivua ei löytynyt."
+  },
+  {
+    "series_id": "outokumpu-tornio-cup",
+    "name": "Outokumpu Tornio Cup",
+    "organizer": {
+      "name": "Tornion Pallo -47 ry (TP-47)",
+      "website": "https://tp47.com/"
+    },
+    "city": "Tornio",
+    "region": "Lappi",
+    "venues": [],
+    "surface": "outdoor",
+    "recurring": true,
+    "first_held_year": null,
+    "edition": {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": "2026: pojat ja tytöt 6–15-vuotiaat, kilpa- ja yleiset sarjat",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://tp47.com/seura/5076/outokumpu-tornio-cup-2026",
+      "status": "unknown"
+    },
+    "past_editions_seen": [
+      {
+        "year": 2026,
+        "start_date": "2026-07-23",
+        "end_date": "2026-07-26",
+        "team_count_text": null
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://tp47.com/seura/5076/outokumpu-tornio-cup-2026",
+        "accessed": "2026-12-19",
+        "supports": [
+          "dates",
+          "categories",
+          "registration"
+        ]
+      }
+    ],
+    "confidence": "low",
+    "notes": "Kahden valtakunnan (Tornio–Haaparanta) alueella pelattava junioriturnaus heinäkuun lopulla. 2026: 23.–26.7.2026, ilmoittautuminen Sevenbeach-tulospalvelussa (tulospalvelu.sevenbeach.fi/outokumpu-tornio-cup-2026). 2027 päiviä tai sivua ei vielä löytynyt (19.12.2026). Ei Palloliiton 2027-listauksessa. Yhteys Antti Smeds, office@tp47.com."
+  },
+  {
+    "series_id": "kauhajoen-talviturnaukset",
+    "name": "Kauhajoen talviturnaukset 2027",
+    "organizer": {
+      "name": "Kauhajoen Karhu",
+      "website": null
+    },
+    "city": "Kauhajoki",
+    "region": "Etelä-Pohjanmaa",
+    "venues": [
+      "Kauhajoen keskuskenttä"
+    ],
+    "surface": "unknown",
+    "recurring": true,
+    "first_held_year": null,
+    "edition": {
+      "year": 2027,
+      "start_date": "2027-01-09",
+      "end_date": "2027-04-10",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "T",
+          "birth_year": 2014,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2015,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2012,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2012,
+          "level": null,
+          "format": null
+        }
+      ],
+      "categories_text": "Palloliiton listauksen mukaan yksipäiväiset ikäluokkaturnaukset: T13 9.1., P13 16.1., P9 23.1., T11 30.1., P12 6.2., T12 13.2., T9 20.2., P8 13.3., P10 20.3., P15 3.4., T15 10.4.2027",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "status": "announced"
+    },
+    "past_editions_seen": [],
+    "sources": [
+      {
+        "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+        "accessed": "2026-12-19",
+        "supports": [
+          "dates",
+          "venue",
+          "organizer",
+          "categories"
+        ]
+      }
+    ],
+    "confidence": "low",
+    "notes": "Vain Palloliiton turnauslistauksesta: 11 erillistä yksipäiväistä turnausta Kauhajoen keskuskentällä (halli/talviolosuhde ei selvinnyt). Listauksessa myös 'Karhun talviturnaus' 9.1.–18.4.2027 Kauhajoki – todennäköisesti sama sarja (yläotsikko). birth_year päätelty ikäluokista (P13 = 2014 jne.). Seuran sivuilta (kauhajoenkarhu.fi) ei löytynyt jalkapallotietoja; maksut ja ilmoittautuminen eivät selvinneet."
+  },
+  {
+    "series_id": "messucup-kauhajoki",
+    "name": "MessuCup 2027",
+    "organizer": {
+      "name": "Kauhajoen Karhu",
+      "website": null
+    },
+    "city": "Kauhajoki",
+    "region": "Etelä-Pohjanmaa",
+    "venues": [
+      "Kauhajoen keskuskenttä"
+    ],
+    "surface": "outdoor",
+    "recurring": true,
+    "first_held_year": null,
+    "edition": {
+      "year": 2027,
+      "start_date": "2027-09-04",
+      "end_date": "2027-09-05",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "status": "announced"
+    },
+    "past_editions_seen": [],
+    "sources": [
+      {
+        "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+        "accessed": "2026-12-19",
+        "supports": [
+          "dates",
+          "venue",
+          "organizer"
+        ]
+      }
+    ],
+    "confidence": "low",
+    "notes": "Vain Palloliiton turnauslistauksesta (4.–5.9.2027, Kauhajoen keskuskenttä, Kauhajoen Karhu). Sarjat, maksut ja ilmoittautuminen eivät selvinneet."
+  },
+  {
+    "series_id": "kalajoen-talviliiga",
+    "name": "Kalajoen Talviliiga 2026–27",
+    "organizer": {
+      "name": "Kalajoen Pallo",
+      "website": null
+    },
+    "city": "Kalajoki",
+    "region": "Pohjois-Pohjanmaa",
+    "venues": [
+      "Hiekkasärkät Areena"
+    ],
+    "surface": "indoor",
+    "recurring": null,
+    "first_held_year": null,
+    "edition": {
+      "year": 2026,
+      "start_date": "2026-09-01",
+      "end_date": "2027-04-25",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "status": "unknown"
+    },
+    "past_editions_seen": [],
+    "sources": [
+      {
+        "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+        "accessed": "2026-12-19",
+        "supports": [
+          "dates",
+          "venue",
+          "organizer"
+        ]
+      }
+    ],
+    "confidence": "low",
+    "notes": "Talvisarja (ei yksittäinen turnaus) Hiekkasärkät Areenassa 1.9.2026–25.4.2027; vain Palloliiton turnauslistauksesta. Seuran sivusto ei vastannut (19.12.2026); ikäluokat, maksut ja ilmoittautuminen eivät selvinneet."
+  }
+]

@@ -2,7 +2,7 @@
   "id": "kokkola-cup",
   "name": "Kokkola Cup 2027",
   "organizer": {
-    "name": "GBK (Gamlakarleby Bollklubb)",
+    "name": "Gamlakarleby Bollklubb (GBK) / Kokkola Cup",
     "website": "https://www.kokkolacup.fi/"
   },
   "city": "Kokkola",
@@ -100,18 +100,163 @@
       "end_date": "2027-07-25",
       "registration_opens": "2026-09-17",
       "registration_deadline": "2027-04-30",
-      "categories": [],
-      "categories_text": "Pojat ja tytöt, juniori-ikäluokat (B7 ... G12 jne.); 11v11, 8v8, 5v5 ja 4v4 -sarjat. Tarkka 2027 ikäluokkajako: kokkolacup.fi/seura/1070/ikaluokat",
-      "fee_text": "Ilmoittautumismaksu: 11v11 490 €/joukkue, 8v8 460 €/joukkue, 5v5 360 €/joukkue, 4v4 280 €/joukkue + 10 €/pelaaja. 50 % alennus ilmoittautumismaksusta, jos joukkue varaa majoitus- ja ruokailupaketin (koulu- tai oppilasasuntolamajoitus).",
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2009,
+          "level": null,
+          "format": "11v11"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2010,
+          "level": null,
+          "format": "11v11"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2011,
+          "level": null,
+          "format": "11v11"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2012,
+          "level": null,
+          "format": "11v11"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2013,
+          "level": null,
+          "format": "11v11"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": null,
+          "format": "4v4"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2009,
+          "level": null,
+          "format": "11v11"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2010,
+          "level": null,
+          "format": "11v11"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2011,
+          "level": null,
+          "format": "11v11"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2012,
+          "level": null,
+          "format": "11v11"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2013,
+          "level": null,
+          "format": "11v11"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2014,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2015,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2019,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2020,
+          "level": null,
+          "format": "4v4"
+        }
+      ],
+      "categories_text": "Pojat: B18 (2009–10) 11v11, B16 (2011), B15 (2012), B14 (2013) 11v11; B13 (2014), B12 (2015), B11 (2016) 8v8; B10 (2017), B9 (2018), B8 (2019) 5v5; B7 (2020) 4v4; MINI 4v4; erityisryhmät 8v8. Tytöt: G16/18 (2009–11), G15 (2012), G14 (2013) 11v11; G13 (2014), G12 (2015), G11 (2016) 8v8; G10 (2017), G9 (2018), G8 (2019) 5v5; G7 (2020) 4v4; MINI CUP 4v4.",
+      "fee_text": "Ilmoittautumismaksu: 11v11 490 €/joukkue, 8v8 460 €, 5v5 360 €, 4v4 280 €; pelioikeusmaksu 10 €/pelaaja (sisältyy ruokailupaketteihin). Majoitus- ja ruokailupaketin (koulu/oppilasasuntola) varanneet saavat 50 % alennuksen ilmoittautumismaksusta.",
       "fee_min_eur": 280,
       "fee_max_eur": 490,
-      "packages_text": "Majoitus- ja ruokailupaketit (koulumajoitus, oppilasasuntola); majoituskoulut ilmoitetaan alustavasti 15.6.2027 mennessä; pelaajamaksu ja paketit maksettava viimeistään 15.6.2027.",
+      "packages_text": "Koulumajoitus- ja ruokailupaketti 145 €/hlö; oppilasasuntolamajoitus- ja ruokailupaketti 210 €/hlö (rajoitetusti); ruokailupaketti ilman majoitusta 126 €/hlö. Koulumajoitus ke-illasta sunnuntaihin, oma makuupussi ja -alusta. Maksut 15.6.2027 mennessä.",
       "team_count_text": "Yli 400 joukkuetta 4–6 maasta (tormatch); yli 10 000 osallistujaa vuosittain (kokkolacup.fi)",
-      "registration_url": null,
+      "registration_url": "https://kokkolacup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=GBK_0012",
       "official_url": "https://www.kokkolacup.fi/",
       "status": "registration_open",
       "confidence": "high",
-      "notes": "46. turnaus 2027. Suomen toiseksi suurin junioriturnaus; jokaiselle joukkueelle vähintään 5 ottelua. Joukkueet saapuvat ja ilmoittautuvat Cup-toimistoon ke 21.7. ja to 22.7.; pelaajalistat järjestelmään viimeistään 18.7.2027. Ilmoittautumismaksua ei palauteta 30.4.2027 jälkeen. HUOM: Palloliiton turnauslistaus antaa 21.–24.7.2027, virallinen sivu 22.–25.7.2027. Ilmoittautuminen ilmeisesti Torneopalissa (kokkolacup.torneopal.fi) – ei vahvistettu suoraksi ilmoittautumislinkiksi. Kaksikielinen (suomi/ruotsi). Yhteys info@kokkolacup.fi, majoitus@kokkolacup.fi.",
+      "notes": "46. Kokkola Cup. Ilmoittautuminen Torneopalissa (linkki seuran etusivulla ja uutisessa 17.9.2026). Viimeinen ilmoittautumis- ja maksupäivä 30.4.2027; ilmoittautuminen vahvistuu kun maksu saapunut, ei palautusta 30.4. jälkeen. 10-v ja vanhemmat: alkulohkot + A/B-loppusarjat; 9-v ja nuoremmat ilman sarjataulukoita. 5v5/4v4 pelataan to–la. Pelitapa uudistettu 2027 (uutinen 17.9.2026). Kaksikielinen (fi/sv). Yhteys info@kokkolacup.fi.",
       "sources": [
         {
           "url": "https://www.kokkolacup.fi/uutiset/150986/ilmoittautuminen-avattuanmalan-har-oppnats",
@@ -166,6 +311,13 @@
           "accessed": "2026-12-19",
           "supports": [
             "past_edition"
+          ]
+        },
+        {
+          "url": "https://www.kokkolacup.fi/seura/1070/ikaluokat",
+          "accessed": "2026-12-19",
+          "supports": [
+            "categories"
           ]
         }
       ]

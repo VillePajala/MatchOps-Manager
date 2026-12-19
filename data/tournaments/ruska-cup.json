@@ -2,7 +2,7 @@
   "id": "ruska-cup",
   "name": "Ruska Cup 2027",
   "organizer": {
-    "name": "Kemin Palloseura (KePS)",
+    "name": "Kemin Palloseura ry (KePS)",
     "website": "https://www.keps.fi/"
   },
   "city": "Kemi",
@@ -27,11 +27,11 @@
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
-      "team_count_text": null,
+      "team_count_text": "noin 100 joukkuetta",
       "registration_url": null,
       "official_url": null,
       "status": "finished",
-      "confidence": "medium",
+      "confidence": "high",
       "notes": null,
       "sources": [
         {
@@ -57,27 +57,105 @@
             "dates",
             "registration_deadline"
           ]
+        },
+        {
+          "url": "https://www.keps.fi/ruskacup2027/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "venue",
+            "fee",
+            "categories",
+            "registration_url"
+          ]
         }
       ]
     },
     {
       "year": 2027,
-      "start_date": null,
-      "end_date": null,
+      "start_date": "2027-09-18",
+      "end_date": "2027-09-19",
       "registration_opens": null,
       "registration_deadline": null,
-      "categories": [],
-      "categories_text": null,
-      "fee_text": null,
-      "fee_min_eur": null,
-      "fee_max_eur": null,
+      "categories": [
+        {
+          "gender": "S",
+          "birth_year": 2020,
+          "level": null,
+          "format": "4v4"
+        },
+        {
+          "gender": "S",
+          "birth_year": 2021,
+          "level": null,
+          "format": "4v4"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2014,
+          "level": null,
+          "format": "8v8"
+        }
+      ],
+      "categories_text": "PT 6-7 (2020 & 2021) 4v4; P8 (2019), P9 (2018), T9 (2018) 5v5; P10 (2017), P11 (2016), T11 (2016), P12 (2015), P13 (2014), T13 (2014) 8v8. La 18.9. 4v4- ja 5v5-sarjat, su 19.9. 8v8-sarjat.",
+      "fee_text": "Super earlybird vuoden 2026 loppuun: 4v4 75 €, 5v5 100 €, 8v8 150 €; earlybird 1.1.–30.4.2027: 100 € / 150 € / 200 €; normaalihinnat 1.5.–31.8.2027: 125 € / 200 € / 250 €",
+      "fee_min_eur": 75,
+      "fee_max_eur": 250,
       "packages_text": null,
       "team_count_text": null,
-      "registration_url": null,
-      "official_url": "https://www.keps.fi/",
-      "status": "announced",
-      "confidence": "medium",
-      "notes": "Pohjoisen alueen suurin kansainvälinen junioriturnaus, noin 100 joukkuetta. 2027 päivät ristiriidassa: Palloliiton listaus 17.–18.9.2027 (Sauvosaari, KePS), toinen tulospalvelusivu 18.–19.9.2027 ja ilmoittautuminen 31.8.2027 mennessä – siksi päivät jätetty tyhjiksi. Syyskuun puolivälin viikonloppu.",
+      "registration_url": "https://tulospalvelu.sevenbeach.fi/ruska-cup-2027/",
+      "official_url": "https://www.keps.fi/ruskacup2027/",
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "Pohjoisen alueen suuri syysturnaus Sauvosaaren urheilupuistossa meren äärellä. Hinnat nousevat porrastetusti: halvin hinta 31.12.2026 asti, joten kannattaa ilmoittautua heti. Ilmoittautumisaika näyttää päättyvän 31.8.2027 (normaalihintakausi). Päivät nyt yhtäpitävät Palloliiton listauksen kanssa (18.–19.9.2027).",
       "sources": [
         {
           "url": "https://www.keps.fi/",
@@ -101,6 +179,17 @@
           "supports": [
             "dates",
             "registration_deadline"
+          ]
+        },
+        {
+          "url": "https://www.keps.fi/ruskacup2027/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "venue",
+            "fee",
+            "categories",
+            "registration_url"
           ]
         }
       ]

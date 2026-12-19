@@ -1,0 +1,117 @@
+{
+  "id": "kauhajoen-talviturnaukset",
+  "name": "Kauhajoen talviturnaukset 2027",
+  "organizer": {
+    "name": "Kauhajoen Karhu",
+    "website": null
+  },
+  "city": "Kauhajoki",
+  "region": "Etelä-Pohjanmaa",
+  "venues": [
+    "Kauhajoen keskuskenttä"
+  ],
+  "surface": "unknown",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-01-09",
+      "end_date": "2027-04-10",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "T",
+          "birth_year": 2014,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2015,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2012,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2012,
+          "level": null,
+          "format": null
+        }
+      ],
+      "categories_text": "Palloliiton listauksen mukaan yksipäiväiset ikäluokkaturnaukset: T13 9.1., P13 16.1., P9 23.1., T11 30.1., P12 6.2., T12 13.2., T9 20.2., P8 13.3., P10 20.3., P15 3.4., T15 10.4.2027",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "status": "announced",
+      "confidence": "low",
+      "notes": "Vain Palloliiton turnauslistauksesta: 11 erillistä yksipäiväistä turnausta Kauhajoen keskuskentällä (halli/talviolosuhde ei selvinnyt). Listauksessa myös 'Karhun talviturnaus' 9.1.–18.4.2027 Kauhajoki – todennäköisesti sama sarja (yläotsikko). birth_year päätelty ikäluokista (P13 = 2014 jne.). Seuran sivuilta (kauhajoenkarhu.fi) ei löytynyt jalkapallotietoja; maksut ja ilmoittautuminen eivät selvinneet.",
+      "sources": [
+        {
+          "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "venue",
+            "organizer",
+            "categories"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -2,8 +2,8 @@
   "id": "jussin-cup",
   "name": "Jussin Cup 2027",
   "organizer": {
-    "name": null,
-    "website": null
+    "name": "Gamlakarleby Bollklubb (GBK)",
+    "website": "https://www.gbk.fi/"
   },
   "city": "Kokkola",
   "region": "Keski-Pohjanmaa",
@@ -11,14 +11,14 @@
     "Nynäs Park"
   ],
   "surface": "outdoor",
-  "recurring": null,
+  "recurring": true,
   "first_held_year": null,
   "notes": null,
   "editions": [
     {
       "year": 2027,
-      "start_date": "2027-06-11",
-      "end_date": "2027-06-11",
+      "start_date": "2027-06-12",
+      "end_date": "2027-06-12",
       "registration_opens": null,
       "registration_deadline": null,
       "categories": [],
@@ -32,7 +32,7 @@
       "official_url": null,
       "status": "announced",
       "confidence": "low",
-      "notes": "Löytyi vain Palloliiton turnauslistauksesta; järjestäjä, sarjat ja maksut eivät selvinneet.",
+      "notes": "Vain Palloliiton turnauslistauksesta (12.6.2027, Nynäs Park, järjestäjä GBK). Aiempi tieto 11.6.2027 korjattu listauksen mukaiseksi. GBK:n sivuilta ei löytynyt turnaussivua; sarjat ja maksut eivät selvinneet.",
       "sources": [
         {
           "url": "https://tulospalvelu.palloliitto.fi/tournaments",
@@ -40,6 +40,13 @@
           "supports": [
             "dates",
             "venue"
+          ]
+        },
+        {
+          "url": "https://www.gbk.fi/seura/206/tapahtumat",
+          "accessed": "2026-12-19",
+          "supports": [
+            "organizer"
           ]
         }
       ]
