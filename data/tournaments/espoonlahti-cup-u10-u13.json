@@ -8,7 +8,8 @@
   "city": "Espoo",
   "region": "Uusimaa",
   "venues": [
-    "Espoonlahden urheilupuisto (tekonurmet), Espoonlahdentie 2"
+    "Espoonlahden urheilupuisto",
+    "Kivenlahti TN"
   ],
   "surface": "outdoor",
   "recurring": true,
@@ -21,18 +22,79 @@
       "end_date": "2027-05-09",
       "registration_opens": null,
       "registration_deadline": "2027-04-11",
-      "categories": [],
-      "categories_text": "U10–U13 7v7–8v8 series; U10 5v5 series",
-      "fee_text": "U10–U13 7v7–8v8: 230 €/joukkue (early bird 200 € until 13.12.2026); U10 5v5: 180 € (early bird 150 €)",
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "kilpa",
+          "format": "7v7"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": "haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": "harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": "haaste",
+          "format": "5v5"
+        }
+      ],
+      "categories_text": "Pojat U10 (2017): Kilpa 7v7, Haaste ja Harraste 5v5; Pojat U11–U13 (2016–2014) 8v8 Haaste ja Harraste ; Tytöt U10 (2017) 5v5 Haaste. 1 x 25 min, 5 ottelua / joukkue.",
+      "fee_text": "U10–U13 7v7–8v8 sarjat: Early Bird 200 €/joukkue (norm. 230 €/joukkue); U10 5v5 sarjat: Early Bird 150 €/joukkue (norm. 180 €/joukkue). Early Bird 31.12.2026 asti.",
       "fee_min_eur": 150,
       "fee_max_eur": 230,
       "packages_text": null,
       "team_count_text": null,
-      "registration_url": "https://espoonlahticupu10_u13.torneopal.fi/",
+      "registration_url": "https://espoonlahticupu10_u13.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=eps_0049",
       "official_url": "https://espoonlahticupu10_u13.torneopal.fi/",
       "status": "registration_open",
       "confidence": "high",
-      "notes": "Free cancellation until 28.2.2027, after that 100 % fee. Palloliitto list shows 7.–8.5.2027 (that list appears to show dates one day early).",
+      "notes": "Ilmoittautumiset peruttavissa kuluitta 28.2.2027 saakka, sen jälkeen 100 % maksusta. Ilmoittautuminen sulkeutuu 11.4.2027. Kentille pääsee metrolla (Espoonlahti). Yhteys tapahtumat@espoonpalloseura.fi.",
       "sources": [
         {
           "url": "https://espoonlahticupu10_u13.torneopal.fi/",

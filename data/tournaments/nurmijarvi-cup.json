@@ -8,37 +8,66 @@
   "city": "Nurmijärvi",
   "region": "Uusimaa",
   "venues": [
-    "Klaukkala"
+    "Klaukkalan urheilupuisto"
   ],
   "surface": "outdoor",
-  "recurring": null,
+  "recurring": true,
   "first_held_year": null,
   "notes": null,
   "editions": [
     {
       "year": 2027,
-      "start_date": null,
-      "end_date": null,
+      "start_date": "2027-05-08",
+      "end_date": "2027-05-09",
       "registration_opens": null,
       "registration_deadline": null,
-      "categories": [],
-      "categories_text": null,
-      "fee_text": null,
-      "fee_min_eur": null,
-      "fee_max_eur": null,
-      "packages_text": null,
-      "team_count_text": null,
-      "registration_url": null,
-      "official_url": null,
-      "status": "unknown",
-      "confidence": "low",
-      "notes": "Palloliitto list shows 7.–8.5.2027 in Klaukkala (Fri–Sat; list seems to show dates one day early). No organiser page found.",
+      "categories": [
+        {
+          "gender": "T",
+          "birth_year": 2014,
+          "level": "kilpa",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2014,
+          "level": "haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2014,
+          "level": "harraste",
+          "format": "8v8"
+        }
+      ],
+      "categories_text": "2014-syntyneiden tyttöjen turnaus: T2014 Kilpa, Haaste ja Harraste, 8v8, 1 x 25 min, 6 peliä, la–su.",
+      "fee_text": "Early Bird hinta 200 € (30.11.2026 asti), minkä jälkeen 240 €",
+      "fee_min_eur": 200,
+      "fee_max_eur": 240,
+      "packages_text": "Torneopal-sivulla osio 'Majoitus ja ruokailut'.",
+      "team_count_text": "Viime vuonna lähes 50 joukkuetta.",
+      "registration_url": "https://nurmijarvicup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=njs_0045",
+      "official_url": "https://nurmijarvicup.torneopal.fi/",
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "Ajoitettu Eteläisen alueen sarjapelivapaalle viikonlopulle. Kaikista sijoista pelataan loppuun asti. Yhteys t2014@njs.fi. Tulospalvelun listassa 8.–9.5.2027 (sama).",
       "sources": [
         {
           "url": "https://tulospalvelu.palloliitto.fi/tournaments",
           "accessed": "2026-12-19",
           "supports": [
             "existence"
+          ]
+        },
+        {
+          "url": "https://nurmijarvicup.torneopal.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "fee",
+            "categories",
+            "registration_url"
           ]
         }
       ]

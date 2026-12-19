@@ -3,12 +3,18 @@
   "name": "Helsinki Open",
   "organizer": {
     "name": "PK-35 Juniorit",
-    "website": "https://juniorit.pk-35.fi/toiminta/turnaukset/"
+    "website": "https://juniorit.pk-35.fi/"
   },
   "city": "Helsinki",
   "region": "Uusimaa",
   "venues": [
-    "Pihlajamäki"
+    "Pihlajamäki",
+    "Myllypuro",
+    "Vuosaari",
+    "Kontula",
+    "Käpylä",
+    "Pukinmäki",
+    "Latokartano"
   ],
   "surface": "outdoor",
   "recurring": true,
@@ -21,18 +27,307 @@
       "end_date": "2027-04-25",
       "registration_opens": null,
       "registration_deadline": null,
-      "categories": [],
-      "categories_text": "Boys and girls 2014–2021; 8v8 on 17.–18.4.2027, 5v5 on 24.–25.4.2027",
-      "fee_text": "5v5 99 €, 8v8 169 € (gameresultsonline listing); older PK-35 page says 90 €",
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": "kilpa",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": "haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": "harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "kilpa",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "kilpa",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "kilpa",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "kilpa",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": "kilpa",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": "harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": "kilpa",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": "harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2021,
+          "level": "kilpa",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2021,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2021,
+          "level": "harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2014,
+          "level": "kilpa",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2014,
+          "level": "haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2014,
+          "level": "harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2015,
+          "level": "kilpa",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2015,
+          "level": "haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2015,
+          "level": "harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": "kilpa",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": "haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": "harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": "kilpa",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": "harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": "kilpa",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": "harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2019,
+          "level": "kilpa",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2019,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2019,
+          "level": "harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2020,
+          "level": "kilpa",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2020,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2020,
+          "level": "harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2021,
+          "level": "kilpa",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2021,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2021,
+          "level": "harraste",
+          "format": "5v5"
+        }
+      ],
+      "categories_text": "Pojat 2014–2017 Kilpa, Haaste ja Harraste 8vs8 la–su 17.–18.4.; Pojat P2019 ja P2021 5vs5 la 24.4. ja P2018 ja P2020 5vs5 su 25.4. (Pihlajamäki); Tytöt 2014–2016 Kilpa, Haaste ja Harraste 8vs8 la–su 17.–18.4.; Tytöt 2017–2021 Kilpa, Haaste ja Harraste 5vs5 la 24.4. (Pihlajamäki).",
+      "fee_text": "5v5: 99 €; 8v8: 169 €",
       "fee_min_eur": 99,
       "fee_max_eur": 169,
       "packages_text": null,
       "team_count_text": "30th edition had 348 teams",
-      "registration_url": "https://www.gameresultsonline.com/pk35/helsinki-open-2027",
+      "registration_url": "https://www.gameresultsonline.com/pk35/helsinki-open-2027/join",
       "official_url": "https://juniorit.pk-35.fi/toiminta/turnaukset/",
       "status": "registration_open",
-      "confidence": "medium",
-      "notes": "32nd edition, two weekends. Free cancellation until 15.2.2027, then full fee. Contact sami.vehvilainen@pk-35.fi. Venue Pihlajamäki per Palloliitto list.",
+      "confidence": "high",
+      "notes": "32. Helsinki Open. 5v5-sarjat yksipäiväisiä (3 peliä), 8v8-sarjat kaksipäiväisiä (5 peliä), peliaika 1 x 25 min. Kuluton peruutus 15.2.2027 mennessä (maksetusta 25 € käsittelymaksu), 16.2.2027 alkaen täysi maksu. Ilmoittautuminen GameResultsOnline-palvelussa. Tulospalvelun listassa 17.–25.4.2027.",
       "sources": [
         {
           "url": "https://www.gameresultsonline.com/pk35/helsinki-open-2027",

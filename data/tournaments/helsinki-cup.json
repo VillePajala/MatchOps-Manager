@@ -3,14 +3,17 @@
   "name": "Helsinki Cup",
   "organizer": {
     "name": "Helsinki Cup",
-    "website": "https://helsinkicup.fi"
+    "website": "https://helsinkicup.fi/"
   },
   "city": "Helsinki",
   "region": "Uusimaa",
-  "venues": [],
+  "venues": [
+    "Käpylän urheilupuisto",
+    "kenttiä Helsingissä, Espoossa ja Vantaalla"
+  ],
   "surface": "outdoor",
   "recurring": true,
-  "first_held_year": null,
+  "first_held_year": 1976,
   "notes": null,
   "editions": [
     {
@@ -19,18 +22,205 @@
       "end_date": "2027-07-17",
       "registration_opens": "2026-09-15",
       "registration_deadline": "2027-04-30",
-      "categories": [],
-      "categories_text": "Boys B7–B16, girls G7–G18 (2027 brochure). New B9 Trophy (5v5) for 9-year-old boys; youngest age group moves from 5v5 to 4v4; B18 series discontinued.",
-      "fee_text": "2027 brochure: B7 4v4 240 €, B8–B10 5v5 415 €, B10 7v7 450 €, B11–B13 485 €, B14–B16 545 €, G14–G18 500 € per team. Early Bird benefits for registrations by 31.12.2026.",
-      "fee_min_eur": 240,
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": null,
+          "format": "4v4"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "Trophy",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "Trophy",
+          "format": "7v7"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2013,
+          "level": null,
+          "format": "11v11"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2012,
+          "level": null,
+          "format": "11v11"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2011,
+          "level": null,
+          "format": "11v11"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2020,
+          "level": null,
+          "format": "4v4"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2019,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": "Trophy",
+          "format": "7v7"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": "kilpa",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": "yleis/harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2015,
+          "level": "kilpa",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2015,
+          "level": "yleis/harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2014,
+          "level": "kilpa",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2014,
+          "level": "yleis/harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2013,
+          "level": null,
+          "format": "11v11"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2013,
+          "level": "harraste",
+          "format": "11v11"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2012,
+          "level": null,
+          "format": "11v11"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2012,
+          "level": "harraste",
+          "format": "11v11"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2011,
+          "level": null,
+          "format": "11v11"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2011,
+          "level": "harraste",
+          "format": "11v11"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2009,
+          "level": null,
+          "format": "11v11"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2009,
+          "level": "harraste",
+          "format": "11v11"
+        }
+      ],
+      "categories_text": "Pojat B7–B16 (2020–2011): B7 4v4, B8–B10 5v5, B9 Trophy 5v5, B10 Trophy 7v7, B11–B13 8v8, B14–B16 11v11, lisäksi harrastesarjat B11H–B15H. Tytöt G7–G18 (2020–2009): G7 4v4, G8–G10 5v5, G10 7v7 Trophy, G11–G13 kilpa (K) sekä yleis & harraste (Y/H) 8v8, G14–G18 ja G14H–G18H 11v11. B7–B10 tasot: Kilpa (liiton tasot 1–2), Yleis (3–4), Harraste (5).",
+      "fee_text": "Early Bird 31.12.2026 asti: G7 4v4 240 € (EB 220 €); G8–10 5v5 415 € (EB 315 €); G10 7v7 Trophy 450 € (EB 350 €); G11–G13 460 € (EB 360 €); G14–G18 500 € (EB 400 €); B7 4v4 240 € (EB 220 €); B8–B10 5v5 415 € (EB 395 €); B10 Trophy 7v7 450 € (EB 430 €); B11–B13 & B11H–B15H 8v8 485 € (EB 465 €); B14–B16 11v11 & B14H–15H 545 € (EB 525 €).",
+      "fee_min_eur": 220,
       "fee_max_eur": 545,
-      "packages_text": null,
-      "team_count_text": "Nearly 30 000 junior players (press releases about recent editions)",
-      "registration_url": "https://helsinkicup.torneopal.fi/",
+      "packages_text": "Turnauspaketit ja hotellivaihtoehdot: https://helsinkicup.fi/turnauspaketti-ja-majoitus/turnauspaketit/",
+      "team_count_text": "2026: 1 729 joukkuetta 18 maasta.",
+      "registration_url": "https://helsinkicup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=hc2027",
       "official_url": "https://helsinkicup.fi/",
       "status": "registration_open",
       "confidence": "high",
-      "notes": "52nd edition. Played across Helsinki (also Espoo/Vantaa venues mentioned). Team level chosen at registration, changeable until 30.4.2027. Early Bird deadline 31.12.2026. The site's 'Categories and prices' page shows older (2026) prices that differ from the 2027 brochure. Fee/early-bird details read from search snippets because helsinkicup.fi could not be fetched directly; verify.",
+      "notes": "Yksi maailman tunnetuimmista juniorijalkapalloturnauksista, järjestetty vuodesta 1976. Ilmoittautuminen auki 15.9.2026–30.4.2027 ja voimassa vasta, kun maksu on maksettu. B7–B10: kuusi ottelua, ei sarjataulukoita (paitsi Trophy-sarjat). Tyttöjen early bird -alennus on suurempi kuin poikien.",
       "sources": [
         {
           "url": "https://helsinkicup.fi/en/helsinki-cup-2027-gets-an-update-changes-to-playing-formats-and-age-groups/",
@@ -63,6 +253,25 @@
           "accessed": "2026-12-19",
           "supports": [
             "registration_url"
+          ]
+        },
+        {
+          "url": "https://helsinkicup.fi/turnausinfo/sarjat-ja-hinnat/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "fee",
+            "categories",
+            "registration_opens",
+            "registration_deadline"
+          ]
+        },
+        {
+          "url": "https://helsinkicup.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "status"
           ]
         }
       ]

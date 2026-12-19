@@ -2,15 +2,17 @@
   "id": "stadi-cup",
   "name": "Stadi Cup",
   "organizer": {
-    "name": "Stadi Cup",
+    "name": "Stadi Cup ry",
     "website": "https://stadicup.fi/"
   },
   "city": "Helsinki",
   "region": "Uusimaa",
-  "venues": [],
+  "venues": [
+    "Talin liikuntapuisto"
+  ],
   "surface": "outdoor",
   "recurring": true,
-  "first_held_year": null,
+  "first_held_year": 1986,
   "notes": null,
   "editions": [
     {
@@ -21,41 +23,83 @@
       "registration_deadline": null,
       "categories": [
         {
-          "gender": "N",
+          "gender": "T",
           "birth_year": null,
-          "level": "harraste",
-          "format": "11v11"
+          "level": "T7",
+          "format": "4v4"
         },
         {
-          "gender": "N",
+          "gender": "T",
           "birth_year": null,
-          "level": "kilpa",
-          "format": "11v11"
+          "level": "T8",
+          "format": "5v5"
         },
         {
-          "gender": "N",
+          "gender": "T",
           "birth_year": null,
-          "level": "harraste",
+          "level": "T9",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": null,
+          "level": "T10 harraste/haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": null,
+          "level": "T10 kilpa",
           "format": "7v7"
         },
         {
+          "gender": "T",
+          "birth_year": null,
+          "level": "T11",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": null,
+          "level": "T12",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": null,
+          "level": "T13",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": null,
+          "level": "T14-T18",
+          "format": "11v11"
+        },
+        {
           "gender": "N",
           "birth_year": null,
-          "level": "haaste",
+          "level": "harraste/kilpa",
+          "format": "11v11"
+        },
+        {
+          "gender": "N",
+          "birth_year": null,
+          "level": "harraste/haaste",
           "format": "7v7"
         }
       ],
-      "categories_text": "Girls' and women's tournament. Women: 11v11 Harraste, 11v11 Kilpa, 7v7 Harraste, 7v7 Haaste; girls' junior series (e.g. T10).",
-      "fee_text": "Turnausinfo shows (T10) Harraste/Haaste 239 € early bird (until 31.12.2026), 299 € normal",
-      "fee_min_eur": null,
-      "fee_max_eur": null,
+      "categories_text": "T7 4v4 ja T8–T9 5v5 (vähemmän/enemmän pelanneet, ei jatkopelejä); T10 Harraste/Haaste 5v5, Kilpa 7v7; T11–T13 8v8 Harraste/Haaste/Kilpa; T14–T18 11v11 (T14–T15 Harraste 8v8); Naiset 11v11 Harraste/Kilpa; Naiset 7v7 Harraste/Haaste.",
+      "fee_text": "Early Bird 31.12.2026 asti / normaali: T7 199 € / 259 €; T8–T9 225 € / 285 €; T10 Harraste ja Haaste 239 € / 299 €; T10 Kilpa, T11–T18 ja Naiset 278 € / 338 € per joukkue.",
+      "fee_min_eur": 199,
+      "fee_max_eur": 338,
       "packages_text": null,
-      "team_count_text": null,
-      "registration_url": "https://stadicup.torneopal.fi/",
+      "team_count_text": "2025: ennätykselliset 463 joukkuetta.",
+      "registration_url": "https://stadicup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=sc2027",
       "official_url": "https://stadicup.fi/fi/turnausinfo/",
-      "status": "unknown",
-      "confidence": "medium",
-      "notes": "Large girls'/women's tournament (Wed–Sun). Women's 11v11 series for players at most in Naisten Nelonen. Full fee table not verified.",
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "Maailman suurin tyttöjen ja naisten jalkapalloturnaus, järjestetty vuodesta 1986. 2027 ke–su 9.–13.6., finaalit su 13.6. T7–T9 pelipäivät torstaista lauantaihin. Ikäluokkien syntymävuosia ei ilmoitettu sivulla.",
       "sources": [
         {
           "url": "https://stadicup.torneopal.fi/",

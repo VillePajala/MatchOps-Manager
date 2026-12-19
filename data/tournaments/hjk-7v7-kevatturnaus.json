@@ -1,0 +1,87 @@
+{
+  "id": "hjk-7v7-kevatturnaus",
+  "name": "HJK 7v7 kevätturnaus",
+  "organizer": {
+    "name": "HJK Juniorit",
+    "website": "https://www.hjk-j.fi/palvelut/turnaukset-ja-sarjat/7v7-turnaukset/"
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [
+    "Pajamäen 7v7-tekonurmikentät"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-04-03",
+      "end_date": "2027-04-04",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "kilpa",
+          "format": "7v7"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "haaste",
+          "format": "7v7"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "kilpa",
+          "format": "7v7"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "haaste",
+          "format": "7v7"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "harraste",
+          "format": "7v7"
+        }
+      ],
+      "categories_text": "Torneopalissa sarjat P11 / 2015 Kilpa ja Haaste sekä P10 / 2016 Kilpa, Haaste ja Harraste. Yksipäiväinen 7v7-turnaus, 1 x 20 min, ei paitsioita.",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": "https://hjkkevat.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=hjk_0045",
+      "official_url": "https://www.hjk-j.fi/palvelut/turnaukset-ja-sarjat/7v7-turnaukset/",
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "HJK:n mukaan ilmoittautuminen aukeaa joulukuussa 2026. Osallistumismaksua ei vielä julkaistu. Tulospalvelun listassa 3.–4.4.2027 Pajamäki.",
+      "sources": [
+        {
+          "url": "https://hjkkevat.torneopal.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "categories",
+            "registration_url"
+          ]
+        },
+        {
+          "url": "https://www.hjk-j.fi/palvelut/turnaukset-ja-sarjat/7v7-turnaukset/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "status"
+          ]
+        }
+      ]
+    }
+  ]
+}

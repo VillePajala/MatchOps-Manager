@@ -1,0 +1,100 @@
+{
+  "id": "simo-syrjavaara-futsal-cup",
+  "name": "Simo Syrjävaara Futsal Cup",
+  "organizer": {
+    "name": "Suomen Palloliitto",
+    "website": "https://www.palloliitto.fi/kilpailut/turnaukset-ja-lopputurnaukset/simo-syrjavaara-futsal-cup"
+  },
+  "city": "Espoo",
+  "region": "Uusimaa",
+  "venues": [
+    "Esport Arena, Koivu-Mankkaan tie 5"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-04-10",
+      "end_date": "2027-04-11",
+      "registration_opens": null,
+      "registration_deadline": "2027-03-11",
+      "categories": [
+        {
+          "gender": "M",
+          "birth_year": null,
+          "level": "kilpa (avoin)",
+          "format": null
+        },
+        {
+          "gender": "M",
+          "birth_year": null,
+          "level": "harraste",
+          "format": null
+        },
+        {
+          "gender": "M",
+          "birth_year": null,
+          "level": "Fair Play",
+          "format": null
+        },
+        {
+          "gender": "N",
+          "birth_year": null,
+          "level": "kilpa (avoin)",
+          "format": null
+        },
+        {
+          "gender": "N",
+          "birth_year": null,
+          "level": "harraste",
+          "format": null
+        },
+        {
+          "gender": "N",
+          "birth_year": null,
+          "level": "Fair Play",
+          "format": null
+        },
+        {
+          "gender": "S",
+          "birth_year": null,
+          "level": "Universal kilpa/harraste",
+          "format": null
+        },
+        {
+          "gender": "S",
+          "birth_year": null,
+          "level": "soveltava A–E",
+          "format": null
+        }
+      ],
+      "categories_text": "Miesten ja naisten kilpasarjat (avoin), harrastesarjat ja Fair Play -sarjat; Universal kilpa- ja harrastesarjat (kentällä 2 miestä ja 2 naista); Soveltava sarja tasoille A–E. Kuluvan vuoden aikana 18 vuotta täyttävät.",
+      "fee_text": "Hinta 258 €",
+      "fee_min_eur": 258,
+      "fee_max_eur": 258,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": "https://taso.palloliitto.fi/taso/ilmoitajoukkue.php?turnaus=SiSy27",
+      "official_url": "https://www.palloliitto.fi/tapahtumat/harrastejoukkueiden-sm-turnaus-simo-syrjavaara-futsal-cup-2027",
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "Futsal. Futsalin harrastejoukkueiden SM-turnaus, aikuisille. Ilmoittautuminen käynnistyy marras–joulukuussa ja päättyy 11.3.2027 (seurajoukkueet Tasossa, kaverijoukkueet linkistä).",
+      "sources": [
+        {
+          "url": "https://www.palloliitto.fi/tapahtumat/harrastejoukkueiden-sm-turnaus-simo-syrjavaara-futsal-cup-2027",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "fee",
+            "categories",
+            "registration_deadline",
+            "registration_url"
+          ]
+        }
+      ]
+    }
+  ]
+}

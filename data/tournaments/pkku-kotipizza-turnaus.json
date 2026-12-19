@@ -1,0 +1,124 @@
+{
+  "id": "pkku-kotipizza-turnaus",
+  "name": "Kotipizza turnaus",
+  "organizer": {
+    "name": "Pallokerho Keski-Uusimaa (PKKU)",
+    "website": "https://www.pkku.fi/"
+  },
+  "city": "Kerava",
+  "region": "Uusimaa",
+  "venues": [
+    "Keravan tekonurmet (Kaleva UP, Ahjo)"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-04-17",
+      "end_date": "2027-04-18",
+      "registration_opens": null,
+      "registration_deadline": "2027-03-15",
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": "kilpa",
+          "format": "4v4"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": "haaste",
+          "format": "4v4"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": "harraste",
+          "format": "4v4"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": "kilpa",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": "harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "kilpa",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "kilpa",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "harraste",
+          "format": "5v5"
+        }
+      ],
+      "categories_text": "P7 (2020) 4v4 kilpa, haaste ja harraste la; P8 (2019) 5v5 la; P9 (2018) 5v5 su; P10 (2017) 5v5 kaksipäiväinen la–su. Peliaika 1 x 25 min; P7–P9 kolme ottelua, P10 viisi ottelua.",
+      "fee_text": "P7 sarjat 85 €/joukkue; P8 ja P9 sarjat 110 €/joukkue; P10 sarjat 180 €/joukkue.",
+      "fee_min_eur": 85,
+      "fee_max_eur": 180,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": "https://kotipizzaturnaus.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=pkku_0002",
+      "official_url": "https://kotipizzaturnaus.torneopal.fi/",
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "Ilmoittautuminen 15.3.2027 mennessä, paikat täytetään ilmoittautumisjärjestyksessä; kuluton peruutus 15.3.2027 asti. Lisätiedot turnaus@pkku.fi.",
+      "sources": [
+        {
+          "url": "https://kotipizzaturnaus.torneopal.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "fee",
+            "categories",
+            "registration_deadline",
+            "registration_url"
+          ]
+        }
+      ]
+    }
+  ]
+}

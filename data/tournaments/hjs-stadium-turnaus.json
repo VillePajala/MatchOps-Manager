@@ -7,7 +7,9 @@
   },
   "city": "Hämeenlinna",
   "region": "Kanta-Häme",
-  "venues": [],
+  "venues": [
+    "Pullerin kentät"
+  ],
   "surface": "outdoor",
   "recurring": true,
   "first_held_year": null,
@@ -51,22 +53,95 @@
     },
     {
       "year": 2027,
-      "start_date": null,
-      "end_date": null,
+      "start_date": "2027-06-19",
+      "end_date": "2027-06-20",
       "registration_opens": null,
-      "registration_deadline": null,
-      "categories": [],
-      "categories_text": null,
-      "fee_text": null,
-      "fee_min_eur": null,
-      "fee_max_eur": null,
-      "packages_text": null,
+      "registration_deadline": "2027-05-24",
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": "kilpa",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": "harraste",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "kilpa",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "harraste",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "kilpa",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "harraste",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "kilpa",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "harraste",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "kilpa",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": "kilpa",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": "harraste",
+          "format": "5v5"
+        }
+      ],
+      "categories_text": "Poikien ikäluokat F8–D13 (2014–2019-syntyneet), jokaisessa harraste- ja kilpasarjat. Tyttöjoukkueet voivat ilmoittautua vuotta nuorempien tai oman ikäisten poikien sarjaan. F-ikäluokissa yksipäiväinen (2018 la 19.6., 2019 su 20.6.), muissa kaksipäiväinen.",
+      "fee_text": "F8–F9 (2018–2019) 125 €; E10 (2017) 195 €; E11 (2016) 225 €; D12 (2015) 275 €; D13 (2014) 275 €. Sisältää Stadium-treenipaketin (10 liiviä, merkkikartiosetti, varustekassi, arvo n. 70 €).",
+      "fee_min_eur": 125,
+      "fee_max_eur": 275,
+      "packages_text": "Turnausruokailu 11 €/hlö/ruokailu. Koulumajoitus Kaurialan koululla 32 €/hlö/yö sis. iltapala ja aamupala (pe–la ja la–su). Varaukset 24.5.2027 mennessä.",
       "team_count_text": null,
-      "registration_url": "https://kevatturnaus.hjs.fi/",
-      "official_url": "https://www.hjs.fi/",
-      "status": "unknown",
-      "confidence": "low",
-      "notes": "HJS front page: 'Tervetuloa Stadium-turnaukseen kesäkuussa!' (June). kevatturnaus.hjs.fi shows the 2026 edition.",
+      "registration_url": "https://kevatturnaus.hjs.fi/taso/ilmoitajoukkue.php?turnaus=hjs_0038",
+      "official_url": "https://kevatturnaus.hjs.fi/",
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "Peliaika F8–F9 1 x 25 min (4 ottelua), E10–D13 2 x 20 min (5 ottelua). Ilmoittautuminen sitova; kuluton peruutus 2 kk ennen turnausta. Ilmoittautuminen sekä majoitus- ja ruokailutilaukset 24.5.2027 mennessä. Ei Palloliiton tulospalvelun turnauslistalla (tarkistettu 19.12.2026). Ilmoittautumislinkki päätelty Torneopalin vakiomuodosta turnauskoodilla hjs_0038.",
       "sources": [
         {
           "url": "https://www.hjs.fi/",

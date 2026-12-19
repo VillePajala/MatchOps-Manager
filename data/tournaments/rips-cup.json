@@ -1,49 +1,88 @@
 {
   "id": "rips-cup",
-  "name": "RiPS Cup (jalkapallo)",
+  "name": "RiPS Cup (futsal, futis, beachfutis)",
   "organizer": {
     "name": "Riihimäen Palloseura (RiPS)",
     "website": "https://www.riihimaenpalloseura.fi/turnaukset-ja-leirit/rips-cup/"
   },
   "city": "Riihimäki",
   "region": "Kanta-Häme",
-  "venues": [],
-  "surface": "outdoor",
-  "recurring": null,
+  "venues": [
+    "Riihimäki Areena",
+    "Riihimäen urheilupuisto"
+  ],
+  "surface": "mixed",
+  "recurring": true,
   "first_held_year": null,
   "notes": null,
   "editions": [
     {
       "year": 2027,
-      "start_date": "2027-04-24",
-      "end_date": "2027-04-24",
+      "start_date": "2027-01-10",
+      "end_date": "2027-08-07",
       "registration_opens": null,
       "registration_deadline": null,
       "categories": [
         {
           "gender": "N",
           "birth_year": null,
-          "level": null,
+          "level": "vähemmän pelanneet",
+          "format": "5v5"
+        },
+        {
+          "gender": "N",
+          "birth_year": null,
+          "level": "enemmän pelanneet",
           "format": "5v5"
         },
         {
           "gender": "M",
           "birth_year": null,
-          "level": null,
+          "level": "vähemmän pelanneet",
           "format": "5v5"
+        },
+        {
+          "gender": "M",
+          "birth_year": null,
+          "level": "enemmän pelanneet",
+          "format": "5v5"
+        },
+        {
+          "gender": "N",
+          "birth_year": null,
+          "level": "vähemmän pelanneet",
+          "format": "4v4"
+        },
+        {
+          "gender": "N",
+          "birth_year": null,
+          "level": "enemmän pelanneet",
+          "format": "4v4"
+        },
+        {
+          "gender": "M",
+          "birth_year": null,
+          "level": "vähemmän pelanneet",
+          "format": "4v4"
+        },
+        {
+          "gender": "M",
+          "birth_year": null,
+          "level": "enemmän pelanneet",
+          "format": "4v4"
         }
       ],
-      "categories_text": "Adults: women (less-played and more-played teams), men (less-played teams); 5v5 on artificial turf",
-      "fee_text": "150€/joukkue",
+      "categories_text": "Kolme turnausta: Su 10.1.2027 futsalturnaus 5v5 (massalattia), La 24.4.2027 futisturnaus 5v5 (tekonurmi), La 7.8.2027 beachfutisturnaus 4v4 (hiekka). Sarjat: Naiset ja Miehet, vähemmän pelanneet / enemmän pelanneet.",
+      "fee_text": "Turnausmaksu jokaisessa turnauksessa 150 €/joukkue.",
       "fee_min_eur": 150,
       "fee_max_eur": 150,
       "packages_text": null,
       "team_count_text": "4 teams per series",
-      "registration_url": "https://ripscup.torneopal.fi/",
-      "official_url": "https://www.riihimaenpalloseura.fi/turnaukset-ja-leirit/rips-cup/",
-      "status": "unknown",
-      "confidence": "medium",
-      "notes": "Adult recreational series. RiPS Cup 2027 also includes a futsal event Sun 10.1.2027 (futsal, 5v5 hall) and beach football Sat 7.8.2027 (4v4, 6 teams per series), same 150 € fee. Registration closes a month before each event. Palloliitto list shows dates one day earlier.",
+      "registration_url": "https://ripscup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=rips_0077",
+      "official_url": "https://ripscup.torneopal.fi/",
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "Aikuisten harraste-/kuntofutisturnaukset (myös futsal ja beachfutis), ei junioriturnaus. Ilmoittautuminen päättyy kuukautta ennen kunkin turnauksen päivää. Tulospalvelussa erikseen RiPS Cup Futsal 10.1., RiPS Cup Futis 5v5 24.4. ja RiPS Cup Beachfutis 7.8.2027. Pelaajia ei ole vakuutettu järjestäjän toimesta.",
       "sources": [
         {
           "url": "https://www.riihimaenpalloseura.fi/turnaukset-ja-leirit/rips-cup/",

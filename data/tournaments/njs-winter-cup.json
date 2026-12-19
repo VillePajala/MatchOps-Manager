@@ -8,10 +8,10 @@
   "city": "Nurmijärvi",
   "region": "Uusimaa",
   "venues": [
-    "Klaukkala"
+    "Nurmijärven Sähkö Areena, Klaukkala"
   ],
-  "surface": "unknown",
-  "recurring": null,
+  "surface": "indoor",
+  "recurring": true,
   "first_held_year": null,
   "notes": null,
   "editions": [
@@ -19,27 +19,33 @@
       "year": 2027,
       "start_date": "2027-02-13",
       "end_date": "2027-02-14",
-      "registration_opens": null,
+      "registration_opens": "2026-10-16",
       "registration_deadline": null,
       "categories": [
         {
           "gender": "P",
-          "birth_year": null,
-          "level": null,
+          "birth_year": 2016,
+          "level": "harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": "harraste",
           "format": null
         }
       ],
-      "categories_text": "P11 and P13",
-      "fee_text": "220 EUR (two-day tournament)",
+      "categories_text": "P11 (2016) Harraste 12 joukkuetta, 2-päiväinen (la alkusarja, su loppusarja), 8v8, 1 x 25 min, 3 peliä/päivä. Lisäksi P13 (2014) miniturnaus la 13.2.",
+      "fee_text": "Kaksipäiväisen turnauksen hinta on 220 EUR.",
       "fee_min_eur": 220,
       "fee_max_eur": 220,
       "packages_text": null,
-      "team_count_text": "12 teams",
-      "registration_url": "https://njs.jopox.fi/seura/5072/njs-winter-cup-2027",
-      "official_url": "https://njs.jopox.fi/seura/5072/njs-winter-cup-2027",
-      "status": "unknown",
-      "confidence": "medium",
-      "notes": "Palloliitto list shows 12.–13.2.2027; club page 13.–14.2.2027 (used).",
+      "team_count_text": "P11: 12 joukkuetta.",
+      "registration_url": "https://njswintercup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=njs_0044",
+      "official_url": "https://njswintercup.torneopal.fi/",
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "Harrastetason halliturnaus Klaukkalassa (Kisatie 9). Seuran Jopox-sivulla sarjoina P10 (2017) ja P11 (2016); Torneopal-sivulla P11 (2016) ja P13 (2014) miniturnaus – tarkista ajantasainen tieto Torneopalista. Lisätietoja turnaukset@njs.fi.",
       "sources": [
         {
           "url": "https://njs.jopox.fi/seura/5072/njs-winter-cup-2027",
@@ -56,6 +62,17 @@
           "accessed": "2026-12-19",
           "supports": [
             "existence"
+          ]
+        },
+        {
+          "url": "https://njswintercup.torneopal.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "fee",
+            "categories",
+            "registration_opens",
+            "registration_url"
           ]
         }
       ]

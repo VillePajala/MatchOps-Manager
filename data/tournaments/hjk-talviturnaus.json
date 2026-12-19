@@ -3,13 +3,13 @@
   "name": "HJK Talviturnaus",
   "organizer": {
     "name": "HJK Juniorit",
-    "website": "https://www.hjk-j.fi/palvelut/turnaukset-ja-sarjat/talviturnaus/"
+    "website": "https://www.hjk-j.fi/"
   },
   "city": "Helsinki",
   "region": "Uusimaa",
   "venues": [
-    "Töölö (kuplahalli)",
-    "Pajamäki (kuplahalli)"
+    "Töölön kuplahalli",
+    "Pajamäen kuplahalli"
   ],
   "surface": "indoor",
   "recurring": true,
@@ -22,18 +22,115 @@
       "end_date": "2027-01-31",
       "registration_opens": null,
       "registration_deadline": null,
-      "categories": [],
-      "categories_text": "Girls' and boys' series, kilpa/haaste/harraste; birth years 2017–2020 (page also says 2017–2021)",
-      "fee_text": "Early Bird 105 €/joukkue until 15.11.2026, after that 125 €/joukkue",
-      "fee_min_eur": 105,
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "kilpa",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": "kilpa",
+          "format": "4v4"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": "haaste",
+          "format": "4v4"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": "harraste",
+          "format": "4v4"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": "kilpa",
+          "format": "4v4"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": "haaste",
+          "format": "4v4"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": "harraste",
+          "format": "4v4"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": "kilpa",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": "haaste+harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2019,
+          "level": "kilpa",
+          "format": "4v4"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2019,
+          "level": "haaste+harraste",
+          "format": "4v4"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2020,
+          "level": "kilpa",
+          "format": "4v4"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2020,
+          "level": "haaste+harraste",
+          "format": "4v4"
+        }
+      ],
+      "categories_text": "4v4- ja 5v5-turnaus ikäluokille 2017–2020(2021), tytöille ja pojille omat sarjat. La 30.1.2027 Töölön kuplahalli: 2018 kilpa, haaste ja harrastesarjat + 2017 harrastesarja (5v5). La 30.1.2027 Pajamäen kuplahalli: 2019 kilpa, haaste ja harrastesarjat (4v4). Su 31.1.2027 Pajamäen kuplahalli: 2020–2021 syntyneet (4v4). Torneopalissa tytöille kilpa- ja haaste+harrastesarjat T7–T9.",
+      "fee_text": "Early Bird 105 €/joukkue 15.11.2026 asti. Tämän jälkeen 125 €/joukkue.",
+      "fee_min_eur": 125,
       "fee_max_eur": 125,
       "packages_text": null,
       "team_count_text": null,
-      "registration_url": null,
+      "registration_url": "https://hjktalvi.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=hjk_0041",
       "official_url": "https://www.hjk-j.fi/palvelut/turnaukset-ja-sarjat/talviturnaus/",
-      "status": "unknown",
-      "confidence": "medium",
-      "notes": "Indoor bubble halls. Free cancellation until 30.11.2026, 50 % refund until 31.12.2026. Page has some outdated text.",
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "Peliaika 25 min / peli; 2017–2018 syntyneille 4 peliä, 2019–2020(2021) syntyneille 3 peliä. Maksuton peruuttaminen 30.11.2026 asti, 50 % maksusta 31.12.2026 asti. Tulospalvelussa 'HJK talviturnaus' 30.–31.1.2027 Töölö.",
       "sources": [
         {
           "url": "https://www.hjk-j.fi/palvelut/turnaukset-ja-sarjat/talviturnaus/",
@@ -50,6 +147,15 @@
           "accessed": "2026-12-19",
           "supports": [
             "recurring"
+          ]
+        },
+        {
+          "url": "https://hjktalvi.torneopal.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "categories",
+            "registration_url"
           ]
         }
       ]

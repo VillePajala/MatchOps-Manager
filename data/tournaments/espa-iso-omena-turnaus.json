@@ -3,7 +3,7 @@
   "name": "EsPa-turnaus (Iso Omena -turnaus)",
   "organizer": {
     "name": "Etelä-Espoon Pallo (EsPa)",
-    "website": "https://www.etelaespoonpallo.fi/espa-turnaus"
+    "website": "https://www.etelaespoonpallo.fi/"
   },
   "city": "Espoo",
   "region": "Uusimaa",
@@ -65,7 +65,7 @@
       "official_url": "https://www.etelaespoonpallo.fi/espa-turnaus",
       "status": "announced",
       "confidence": "low",
-      "notes": "Organiser: 'nähdään taas elokuussa 2027' (August 2027, exact dates not announced). Traditionally played over two weekends in August.",
+      "notes": "Seuran sivun mukaan EsPa-turnaus järjestettiin elokuussa 2026 ja seuraava on elokuussa 2027; tarkkoja päiviä ei vielä julkaistu.",
       "sources": [
         {
           "url": "https://www.etelaespoonpallo.fi/espa-turnaus",

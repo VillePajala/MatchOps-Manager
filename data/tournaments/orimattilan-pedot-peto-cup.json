@@ -1,0 +1,47 @@
+{
+  "id": "orimattilan-pedot-peto-cup",
+  "name": "Petojen 60-vuotisjuhlaturnaus (VI Peto Cup)",
+  "organizer": {
+    "name": "Orimattilan Pedot",
+    "website": "https://www.orimattilanpedot.fi/"
+  },
+  "city": "Orimattila",
+  "region": "Päijät-Häme",
+  "venues": [
+    "Opintien tekonurmikenttä"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-05-22",
+      "end_date": "2027-05-23",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "status": "announced",
+      "confidence": "low",
+      "notes": "Seuran 60-vuotisjuhlaturnaus. Löytyi vain Palloliiton tulospalvelun turnauslistalta (22.–23.5.2027); seuran sivu ei auennut.",
+      "sources": [
+        {
+          "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -8,7 +8,11 @@
   "city": "Porvoo",
   "region": "Uusimaa",
   "venues": [
-    "Uusimaa Areena"
+    "Uusimaa Areena",
+    "Kokonniemi",
+    "Hamari",
+    "Myllymäki",
+    "Porvoon pallokenttä"
   ],
   "surface": "outdoor",
   "recurring": true,
@@ -21,18 +25,133 @@
       "end_date": "2027-06-13",
       "registration_opens": null,
       "registration_deadline": null,
-      "categories": [],
-      "categories_text": "Boys; 5v5 (2017–2020) mainly Saturday, 8v8 mainly Sunday",
-      "fee_text": "5v5 180 € (Early Bird 120 € until 31.12.2026); 8v8 210 € (Early Bird 180 €)",
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": "kilpa",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": "haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": "harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "kilpa",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "kilpa",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "kilpa",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "kilpa",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": "kilpa",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": "harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": "yleis",
+          "format": "5v5"
+        }
+      ],
+      "categories_text": "Sarjat P2014–P2019 Kilpa / Haaste / Harraste, P2020 Yleis. 5v5 ikäluokat 2017–2020 (pääosin lauantaina), 8v8 ikäluokat 2014–2016 (pääosin sunnuntaina).",
+      "fee_text": "5v5 180 €, Early Bird 120 € 31.12.2026 asti; 8v8 210 €, Early Bird 180 € 31.12.2026 asti.",
       "fee_min_eur": 120,
       "fee_max_eur": 210,
       "packages_text": null,
       "team_count_text": null,
-      "registration_url": "https://porvoocup.torneopal.fi/",
-      "official_url": "https://www.fcfj.fi/%F0%9F%8F%86-porvoo-cup-2027-ilmoittautuminen-on-nyt-avoinna/",
+      "registration_url": "https://porvoocup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=%C2%A7110_0010",
+      "official_url": "https://porvoocup.torneopal.fi/",
       "status": "registration_open",
       "confidence": "high",
-      "notes": "Porvoo's largest junior football event. Palloliitto list shows 11.–12.6.2027 (one day earlier).",
+      "notes": "Porvoon suurin juniorijalkapallotapahtuma. Varaa koko viikonloppu, osa sarjoista voidaan pelata eri päivänä. Tulospalvelun listassa 12.–13.6.2027 (sama). Yhteys porvoocup@fcfj.fi.",
       "sources": [
         {
           "url": "https://www.fcfj.fi/%F0%9F%8F%86-porvoo-cup-2027-ilmoittautuminen-on-nyt-avoinna/",

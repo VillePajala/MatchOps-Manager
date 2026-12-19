@@ -21,18 +21,67 @@
       "end_date": "2027-05-23",
       "registration_opens": null,
       "registration_deadline": null,
-      "categories": [],
-      "categories_text": "Girls' teams",
-      "fee_text": "Early Bird price until 31.12.2026 (amounts not verified for girls)",
-      "fee_min_eur": null,
-      "fee_max_eur": null,
+      "categories": [
+        {
+          "gender": "T",
+          "birth_year": 2014,
+          "level": "haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2014,
+          "level": "harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2015,
+          "level": "haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2015,
+          "level": "harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": "haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": "harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": "harraste",
+          "format": "5v5"
+        }
+      ],
+      "categories_text": "Sarjat T2014–T2017 Haaste / Harraste. 5v5 ikäluokka 2017, 8v8 ikäluokat 2014–2016.",
+      "fee_text": "5v5 180 €, Early Bird 120 € 31.12.2026 asti; 8v8 210 €, Early Bird 180 € 31.12.2026 asti.",
+      "fee_min_eur": 120,
+      "fee_max_eur": 210,
       "packages_text": null,
       "team_count_text": null,
-      "registration_url": "https://porvoocuptytot.torneopal.fi/",
-      "official_url": "https://www.fcfj.fi/%F0%9F%8F%86-porvoo-cup-2027-ilmoittautuminen-on-nyt-avoinna/",
+      "registration_url": "https://porvoocuptytot.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=%C2%A7110_0011",
+      "official_url": "https://porvoocuptytot.torneopal.fi/",
       "status": "registration_open",
-      "confidence": "medium",
-      "notes": "Palloliitto list shows 21.–22.5.2027 (one day earlier).",
+      "confidence": "high",
+      "notes": "Tyttöjoukkueiden Porvoo Cup. Tulospalvelun listassa 22.–23.5.2027 (sama). Yhteys porvoocup@fcfj.fi.",
       "sources": [
         {
           "url": "https://www.fcfj.fi/%F0%9F%8F%86-porvoo-cup-2027-ilmoittautuminen-on-nyt-avoinna/",
@@ -48,6 +97,17 @@
           "accessed": "2026-12-19",
           "supports": [
             "dates"
+          ]
+        },
+        {
+          "url": "https://porvoocuptytot.torneopal.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "fee",
+            "categories",
+            "registration_url",
+            "status"
           ]
         }
       ]

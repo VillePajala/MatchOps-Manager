@@ -7,7 +7,9 @@
   },
   "city": "Lahti",
   "region": "Päijät-Häme",
-  "venues": [],
+  "venues": [
+    "Pajulahden urheiluopisto"
+  ],
   "surface": "outdoor",
   "recurring": true,
   "first_held_year": null,
@@ -43,8 +45,8 @@
     },
     {
       "year": 2027,
-      "start_date": null,
-      "end_date": null,
+      "start_date": "2027-09-04",
+      "end_date": "2027-09-19",
       "registration_opens": null,
       "registration_deadline": null,
       "categories": [],
@@ -56,15 +58,22 @@
       "team_count_text": null,
       "registration_url": null,
       "official_url": "https://www.fclahtijuniorit.fi/",
-      "status": "unknown",
-      "confidence": "low",
-      "notes": "One search summary mentioned 'Tyttö Soccer 4.-5.9. ja 18.-19.9.2027' on the FC Lahti juniors page, but another found only 2026 dates; not confirmed, so 2027 dates left null.",
+      "status": "announced",
+      "confidence": "medium",
+      "notes": "Päivät Palloliiton tulospalvelun listasta (4.–19.9.2027 Pajulahti); todennäköisesti useampi ikäluokkaturnaus eri viikonloppuina. Seuran sivuilla ei vielä vuoden 2027 tietoja.",
       "sources": [
         {
           "url": "https://www.fclahtijuniorit.fi/seura/307/lahti-soccer-7-882027",
           "accessed": "2026-12-19",
           "supports": [
             "past_edition"
+          ]
+        },
+        {
+          "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates"
           ]
         }
       ]

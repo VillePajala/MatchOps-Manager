@@ -1,0 +1,71 @@
+{
+  "id": "masto-cup-talvi-soveltava",
+  "name": "Masto Cup Soveltavan jalkapallon talviturnaus",
+  "organizer": {
+    "name": "FC Lahti ry (juniorit)",
+    "website": "https://fclahtijuniorit.fi/seura/4182/talvi-masto-cupit"
+  },
+  "city": "Lahti",
+  "region": "Päijät-Häme",
+  "venues": [
+    "Liikuntakeskus Pajulahti (halli)"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-01-22",
+      "end_date": "2027-01-24",
+      "registration_opens": null,
+      "registration_deadline": "2026-11-30",
+      "categories": [
+        {
+          "gender": "S",
+          "birth_year": null,
+          "level": "A-taso",
+          "format": "8v8"
+        },
+        {
+          "gender": "S",
+          "birth_year": null,
+          "level": "D/E-taso",
+          "format": "8v8"
+        }
+      ],
+      "categories_text": "Soveltava jalkapallo; alustavasti neljä sarjatasoa A, B/C, D/E, F/E (SM-sarjan luokittelu). Torneopalissa sarjat Lohko 1 (A taso) ja Lohko 3 (D ja E taso). 8 v 8, 2 x 15 min, 5 peliä / joukkue.",
+      "fee_text": "Osallistumismaksu 190 € per joukkue.",
+      "fee_min_eur": 190,
+      "fee_max_eur": 190,
+      "packages_text": "Osallistuminen edellyttää majoittumista Pajulahdessa: PE–SU 179 €/hlö (alle 16-v) tai 189 €/hlö (yli 16-v); LA–SU 111 €/hlö tai 124 €/hlö.",
+      "team_count_text": null,
+      "registration_url": "https://mastocup2027talvi-soveltavajalkapallo.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=fclahti_0034",
+      "official_url": "https://mastocup2027talvi-soveltavajalkapallo.torneopal.fi/",
+      "status": "registration_closed",
+      "confidence": "high",
+      "notes": "Soveltavan jalkapallon (erityisryhmät) talviturnaus. Ilmoittautuminen päättyi 30.11.2026. Seuran sivulla 23.–24.1.2027, turnaussivulla 22.–24.1.2027 (pe saapuville treenivuoro). Lauantaina maksuton Palloliiton valmentajakoulutus. Ei Palloliiton tulospalvelun turnauslistalla.",
+      "sources": [
+        {
+          "url": "https://mastocup2027talvi-soveltavajalkapallo.torneopal.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "fee",
+            "categories",
+            "registration_deadline",
+            "packages"
+          ]
+        },
+        {
+          "url": "https://fclahtijuniorit.fi/seura/4182/talvi-masto-cupit",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates"
+          ]
+        }
+      ]
+    }
+  ]
+}

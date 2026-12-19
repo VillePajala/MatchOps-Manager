@@ -3,7 +3,7 @@
   "name": "Intersport Hyvinkää Kevätturnaus",
   "organizer": {
     "name": "Hyvinkään Palloseura (HyPS)",
-    "website": "https://www.hyps.fi/kevatturnaus/"
+    "website": "https://www.hyps.fi/"
   },
   "city": "Hyvinkää",
   "region": "Uusimaa",
@@ -21,18 +21,91 @@
       "end_date": "2027-05-23",
       "registration_opens": null,
       "registration_deadline": "2027-05-02",
-      "categories": [],
-      "categories_text": "Girls' and boys' series for players born 2018–2021. Sat 22.5.: 5v5 Taso 1 (EP) and Taso 2 (VP), 1x25 min, 4 matches; 4v4 mixed series 1x15 min. Sun 23.5.: 4v4 Taso 1/Taso 2, 1x25 min, 4 matches.",
-      "fee_text": "U6: 90 € per play group (other prices not verified)",
-      "fee_min_eur": null,
-      "fee_max_eur": null,
+      "categories": [
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": "taso 1 (EP)",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": "taso 2 (VP)",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "taso 1 (EP)",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "taso 2 (VP)",
+          "format": "5v5"
+        },
+        {
+          "gender": "S",
+          "birth_year": 2021,
+          "level": null,
+          "format": "4v4"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2019,
+          "level": "taso 1 (EP)",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2019,
+          "level": "taso 2 (VP)",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": "taso 1 (EP)",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": "taso 2 (VP)",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2020,
+          "level": "avoin",
+          "format": "4v4"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": "taso 1 (EP)",
+          "format": "4v4"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": "taso 2 (VP)",
+          "format": "4v4"
+        }
+      ],
+      "categories_text": "La 22.5.2027: Tytöt 2018 (T9) ja Pojat 2018 (P9) 5v5 Taso 1 (EP) / Taso 2 (VP); Tytöt & pojat 2021 (TP6) 4v4 yksi sarja (sekajoukkueet). Su 23.5.2027: Tytöt 2019 (T8) ja Pojat 2019 (P8) 5v5 Taso 1 (EP) / Taso 2 (VP); Tytöt 2020 (T7) 4v4 avoin; Pojat 2020 (P7) 4v4 Taso 1 (EP) / Taso 2 (VP). 4 ottelua / joukkue.",
+      "fee_text": "U6: 90 €/peliryhmä; U7: 105 €/peliryhmä; U8 & U9: 120 €/peliryhmä.",
+      "fee_min_eur": 90,
+      "fee_max_eur": 120,
       "packages_text": null,
       "team_count_text": null,
-      "registration_url": "https://hypskevat.torneopal.fi/",
+      "registration_url": "https://hypskevat.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=hyps_0081",
       "official_url": "https://www.hyps.fi/kevatturnaus/",
       "status": "registration_open",
       "confidence": "high",
-      "notes": "Registration closes when series fill, at latest 2.5.2027.",
+      "notes": "Ilmoittautuminen sulkeutuu sarjojen täyttyessä, viimeistään 2.5.2027. Osallistuminen vahvistuu, kun maksu on maksettu. Turnaussivun peruutus- ja eräpäivätiedoissa on vielä vuoden 2026 päivämäärät. Kaikille osallistumismitalit.",
       "sources": [
         {
           "url": "https://hypskevat.torneopal.fi/",

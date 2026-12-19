@@ -8,31 +8,44 @@
   "city": "Espoo",
   "region": "Uusimaa",
   "venues": [
-    "Myntinsyrjän halli"
+    "Myntinsyrjän jalkapallohalli"
   ],
   "surface": "indoor",
-  "recurring": null,
+  "recurring": true,
   "first_held_year": null,
   "notes": null,
   "editions": [
     {
       "year": 2027,
-      "start_date": null,
-      "end_date": null,
+      "start_date": "2027-01-06",
+      "end_date": "2027-01-06",
       "registration_opens": null,
-      "registration_deadline": null,
-      "categories": [],
-      "categories_text": "Adults",
-      "fee_text": null,
-      "fee_min_eur": null,
-      "fee_max_eur": null,
+      "registration_deadline": "2026-12-10",
+      "categories": [
+        {
+          "gender": "N",
+          "birth_year": null,
+          "level": "harraste (taso 2)",
+          "format": "5v5"
+        },
+        {
+          "gender": "M",
+          "birth_year": null,
+          "level": "harraste (taso 2)",
+          "format": "5v5"
+        }
+      ],
+      "categories_text": "Naiset (5v5) ja Miehet (5v5): kuntofutisryhmät, kaveri- ja firmaporukat sekä alimpien harrastesarjojen joukkueet (mm. Kotikenttäsarjan tasot 4–5, Etelän 7v7 harraste tasot 5–6, futsal harraste Nelonen ja Vitonen).",
+      "fee_text": "5v5 sarjat 195 €/joukkue",
+      "fee_min_eur": 195,
+      "fee_max_eur": 195,
       "packages_text": null,
       "team_count_text": null,
-      "registration_url": null,
-      "official_url": null,
-      "status": "unknown",
-      "confidence": "low",
-      "notes": "Adult tournament. Palloliitto list shows 5.1.2027 (Loppiainen is 6.1.; the list seems to display dates one day early), so date left null.",
+      "registration_url": "https://epsloppiasturnaus.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=eps_0048",
+      "official_url": "https://epsloppiasturnaus.torneopal.fi/",
+      "status": "registration_closed",
+      "confidence": "high",
+      "notes": "Aikuisten harrasteturnaus. Naiset klo 8.30–12, miehet klo 12–16. Ilmoittautuminen päättyi 10.12. tai kun sarjat täynnä; otteluohjelma on jo julkaistu. Ilmoittautumiset sitovia. Järjestäjä ei vakuuta pelaajia.",
       "sources": [
         {
           "url": "https://tulospalvelu.palloliitto.fi/tournaments",
@@ -40,6 +53,23 @@
           "supports": [
             "existence",
             "venue"
+          ]
+        },
+        {
+          "url": "https://epsloppiasturnaus.torneopal.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "fee",
+            "categories",
+            "registration_deadline"
+          ]
+        },
+        {
+          "url": "https://www.espoonpalloseura.fi/tapahtumat/turnaukset/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates"
           ]
         }
       ]

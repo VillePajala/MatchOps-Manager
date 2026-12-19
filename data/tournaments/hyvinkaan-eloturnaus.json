@@ -3,15 +3,18 @@
   "name": "Hyvinkään Eloturnaus",
   "organizer": {
     "name": "Hyvinkään Palloseura (HyPS)",
-    "website": "https://www.hyps.fi/turnaukset-ja-tapahtumat/eloturnaus/"
+    "website": "https://www.hyps.fi/"
   },
   "city": "Hyvinkää",
   "region": "Uusimaa",
   "venues": [
-    "Hyvinkää",
-    "Rajamäki",
-    "Jokela",
-    "Riihimäki"
+    "Kankurin liikuntapuisto",
+    "Metsäkaltevan tekonurmi",
+    "Perttulan nurmet",
+    "Hyvinkään urheilupuisto",
+    "Rajamäen urheilualue",
+    "Jokelan kentät",
+    "Riihimäen keskuskenttä"
   ],
   "surface": "outdoor",
   "recurring": true,
@@ -24,18 +27,139 @@
       "end_date": "2027-08-01",
       "registration_opens": "2026-09-04",
       "registration_deadline": null,
-      "categories": [],
-      "categories_text": "All series two-day 31.7.–1.8.2027; Friday 30.7. matches optional",
-      "fee_text": null,
-      "fee_min_eur": null,
-      "fee_max_eur": null,
-      "packages_text": null,
-      "team_count_text": "Previous edition nearly 2 500 young players",
-      "registration_url": "https://eloturnaus.torneopal.fi/",
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": "taso 1",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": "taso 2",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": "taso 3",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "taso 1",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "taso 2",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "taso 3",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "taso 1",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "taso 2",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "taso 3",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "taso 1",
+          "format": "7v7"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "taso 2",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "taso 3",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2014,
+          "level": "taso 1",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2014,
+          "level": "taso 2",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2015,
+          "level": "taso 1",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2015,
+          "level": "taso 2",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": "taso 1",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": "taso 2",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": "taso 1",
+          "format": "7v7"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": "taso 2",
+          "format": "5v5"
+        }
+      ],
+      "categories_text": "2014–2017-syntyneet tytöt ja pojat. Pojat 2014–2016: Taso 1 (Etelän tasot 1–2), Taso 2 (3–4), Taso 3 (5–6), 8v8. Pojat 2017: Taso 1 7v7, Tasot 2–3 5v5. Tytöt 2014–2016: Taso 1 (Etelän tasot 2–3) ja Taso 2 (4–5), 8v8. Tytöt 2017: Taso 1 7v7, Taso 2 5v5. 3 ottelua / päivä.",
+      "fee_text": "Early Bird (4 ensimmäistä paikkaa, ei HyPS, kussakin sarjassa tai 31.12.2026 saakka): 1-taso U13 & U12 279 €, muut 8v8 259 €, U10 1-taso 7v7 229 €, U10 2- & 3-taso 5v5 209 €. Normaalihinnat: 329 € / 299 € / 269 € / 239 €. Kahden yön koulumajoituksen varanneille 100 % ja yhden yön 50 % alennus osallistumismaksusta (31.12.2026 mennessä).",
+      "fee_min_eur": 209,
+      "fee_max_eur": 329,
+      "packages_text": "Koulumajoituspaketit (sis. lämpimät ateriat saapumispäivän päivällisestä lähtöpäivän lounaaseen), kuljetuspaketit ja joukkueruokailupaketit (myyntiin viimeistään keväällä 2027) Torneopalin kautta. Passit vahvistettava 31.5.2027 mennessä.",
+      "team_count_text": "2026: 218 joukkuetta, joista 21 ulkomaalaista.",
+      "registration_url": "https://eloturnaus.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=hyps_0080",
       "official_url": "https://www.hyps.fi/turnaukset-ja-tapahtumat/eloturnaus/",
       "status": "registration_open",
-      "confidence": "medium",
-      "notes": "Registration opened 4.9.2026 first for mailing-list teams, then for everyone. Categories/fees not verified.",
+      "confidence": "high",
+      "notes": "Sarjat kaksipäiväisiä 31.7.–1.8.2027; halutessaan joukkue voi aloittaa yhdellä ottelulla jo pe 30.7. Ilmoittautuminen sulkeutuu sarjojen täyttyessä, sarjakoot vahvistetaan huhtikuussa 2027; täydessä sarjassa kannattaa ilmoittautua jonoon. Kuluton peruutus 31.3.2027 asti (jos laskua ei maksettu).",
       "sources": [
         {
           "url": "https://www.hyps.fi/turnaukset-ja-tapahtumat/eloturnaus/",

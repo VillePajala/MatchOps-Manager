@@ -1,0 +1,47 @@
+{
+  "id": "flambo-futsal-cup",
+  "name": "Flambo Futsal Cup",
+  "organizer": {
+    "name": "Flamingo United",
+    "website": null
+  },
+  "city": "Lahti",
+  "region": "Päijät-Häme",
+  "venues": [
+    "Paavolan Kampus"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-02-20",
+      "end_date": "2027-02-27",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "status": "announced",
+      "confidence": "low",
+      "notes": "Futsal. Löytyi vain Palloliiton tulospalvelun turnauslistalta (20.–27.2.2027 Paavolan Kampus, Lahti); järjestäjän sivua ei löytynyt.",
+      "sources": [
+        {
+          "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -8,10 +8,10 @@
   "city": "Tammela",
   "region": "Kanta-Häme",
   "venues": [
-    "Eerikkilä"
+    "Eerikkilän ulkotekonurmikentät"
   ],
-  "surface": "unknown",
-  "recurring": null,
+  "surface": "outdoor",
+  "recurring": true,
   "first_held_year": null,
   "notes": null,
   "editions": [
@@ -20,19 +20,32 @@
       "start_date": "2027-05-22",
       "end_date": "2027-05-23",
       "registration_opens": null,
-      "registration_deadline": null,
-      "categories": [],
-      "categories_text": "T10 and T11",
-      "fee_text": null,
-      "fee_min_eur": null,
-      "fee_max_eur": null,
-      "packages_text": null,
-      "team_count_text": "Max 16 teams per tournament",
-      "registration_url": null,
+      "registration_deadline": "2027-02-28",
+      "categories": [
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": "haaste/kilpa",
+          "format": "7v7"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": "haaste/kilpa",
+          "format": "7v7"
+        }
+      ],
+      "categories_text": "T10 ja T11; kilpailullisille haastejoukkueille ja oman alueen ylimmillä tai keskimmäisillä tasoilla pelaaville (esim. Etelän tasot 1–3). 7 vs. 7, 2 x 20 min, 5–6 ottelua / joukkue.",
+      "fee_text": "Joukkueen turnausmaksu 195 € / joukkue (laskutetaan marras–joulukuussa 2026) + osallistujamaksu 129 € / henkilö (laskutetaan tapahtuman jälkeen).",
+      "fee_min_eur": 195,
+      "fee_max_eur": 195,
+      "packages_text": "Osallistuminen edellyttää majoitusta ja täysihoitoa Eerikkilässä: osallistujamaksu 129 € / henkilö (1 yön majoitus, täysihoito, lisälounas, lisäpäivällinen). Majoitus Players' House (3–5 hh) tai Frenckell Economy (2–4 hh). Saunavuoro 60 € alv 0 % / tunti.",
+      "team_count_text": "Mukaan mahtuu vain 16 joukkuetta per turnaus.",
+      "registration_url": "https://eerikkilachallengercup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=eerikkila_0001",
       "official_url": "https://eerikkila.fi/tuote/eerikkila-challenger-jalkapalloturnaus/",
-      "status": "announced",
-      "confidence": "medium",
-      "notes": "Girls' edition of the Eerikkilä Challenger Cup.",
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "Ilmoittautuminen Torneopalin kautta, päättyy 28.2.2027. Osallistujat ilmoitetaan myöhemmin Lyytin kautta. Turnaus on VST-toimintaa, joten osallistuminen ilman majoitusta ei ole mahdollista. Ikäluokan syntymävuosi (2017/2016) päätelty ikäluokista P/T10–11.",
       "sources": [
         {
           "url": "https://eerikkila.fi/tuote/eerikkila-challenger-jalkapalloturnaus/",

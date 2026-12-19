@@ -2,16 +2,14 @@
   "id": "saimaa-turnaus",
   "name": "Juniorijalkapallon Saimaa Turnaus",
   "organizer": {
-    "name": "Palloliitto Itäinen alue, Lappeenranta & Imatra cities and local clubs",
+    "name": "Palloliitto Itäinen alue",
     "website": "https://www.palloliitto.fi/juniorijalkapallon-saimaa-turnaus"
   },
   "city": "Lappeenranta",
   "region": "Etelä-Karjala",
   "venues": [
     "Lauritsalan urheilukenttä",
-    "Lappeenranta city fields",
-    "Joutseno",
-    "Imatra"
+    "Lappeenrannan ja Imatran kentät"
   ],
   "surface": "outdoor",
   "recurring": true,
@@ -34,7 +32,7 @@
       "registration_url": null,
       "official_url": null,
       "status": "finished",
-      "confidence": "low",
+      "confidence": "medium",
       "notes": null,
       "sources": [
         {
@@ -70,8 +68,8 @@
     },
     {
       "year": 2027,
-      "start_date": null,
-      "end_date": null,
+      "start_date": "2027-10-09",
+      "end_date": "2027-10-10",
       "registration_opens": null,
       "registration_deadline": null,
       "categories": [],
@@ -83,9 +81,9 @@
       "team_count_text": "Over 1 500 young players (earlier edition)",
       "registration_url": null,
       "official_url": "https://www.palloliitto.fi/juniorijalkapallon-saimaa-turnaus",
-      "status": "unknown",
-      "confidence": "low",
-      "notes": "52nd edition in 2027. Palloliitto list shows 8.–9.10.2027 (Fri–Sat; list seems to show dates one day early), so dates left null. Autumn tournament uses the following year's age limits (2026 edition used 2027 limits; P10/T10 5v5).",
+      "status": "announced",
+      "confidence": "medium",
+      "notes": "52. Saimaa Turnaus 9.–10.10.2027 Palloliiton tulospalvelun turnauslistan mukaan; turnaussivulla vielä vuoden 2026 tiedot. 2026: P16–P10 ja T18 kaksipäiväisinä, P8–P9 ja T9–T15 yksipäiväisinä; osallistumismaksut 2026: kaksipäiväiset 280 €/joukkue, yksipäiväiset 120 €/joukkue; ilmoittautuminen Tasossa 31.8. mennessä. Turnaus pelataan aina seuraavan vuoden ikärajoilla.",
       "sources": [
         {
           "url": "https://www.palloliitto.fi/ajankohtaista/saimaa-turnaus-jarjestetaan-3-4102026-suojelijana-toimii-eveliina-summanen",

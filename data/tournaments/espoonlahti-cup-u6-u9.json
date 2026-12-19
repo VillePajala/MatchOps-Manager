@@ -8,7 +8,7 @@
   "city": "Espoo",
   "region": "Uusimaa",
   "venues": [
-    "Espoonlahti"
+    "Espoonlahden urheilupuisto"
   ],
   "surface": "outdoor",
   "recurring": true,
@@ -17,22 +17,137 @@
   "editions": [
     {
       "year": 2027,
-      "start_date": null,
-      "end_date": null,
+      "start_date": "2027-09-04",
+      "end_date": "2027-09-05",
       "registration_opens": null,
-      "registration_deadline": null,
-      "categories": [],
-      "categories_text": "U6–U9",
-      "fee_text": null,
-      "fee_min_eur": null,
-      "fee_max_eur": null,
+      "registration_deadline": "2027-08-08",
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "eliitti",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "kilpa",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": "eliitti",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": "kilpa",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": "harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": "kilpa",
+          "format": "4v4"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": "haaste",
+          "format": "4v4"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": "harraste",
+          "format": "4v4"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": "kilpa",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2019,
+          "level": "kilpa",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2019,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2020,
+          "level": "enemmän pelanneet",
+          "format": "4v4"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2020,
+          "level": "vähemmän pelanneet",
+          "format": "4v4"
+        },
+        {
+          "gender": "S",
+          "birth_year": 2021,
+          "level": "enemmän pelanneet",
+          "format": "4v4"
+        },
+        {
+          "gender": "S",
+          "birth_year": 2021,
+          "level": "vähemmän pelanneet",
+          "format": "4v4"
+        }
+      ],
+      "categories_text": "La 4.9.2027: Pojat U9 (2018) 5v5 Eliitti/Kilpa/Haaste/Harraste; Pojat U7 (2020) 4v4 Kilpa/Haaste/Harraste; Tytöt U7 (2020) 4v4 Enemmän/Vähemmän pelanneet. Su 5.9.2027: Pojat U8 (2019) 5v5 Eliitti/Kilpa/Haaste/Harraste; Tytöt U9 (2018) ja U8 (2019) 5v5 Kilpa/Haaste; Pojat ja tytöt U6 (2021) 4v4 Enemmän/Vähemmän pelanneet.",
+      "fee_text": "U9–U8 sarjat: Early Bird 110 €/joukkue (norm. 130 €/joukkue); U7 ja U6 sarjat: Early Bird 95 € (norm. 110 €/joukkue). Early Bird 15.2.2027 asti.",
+      "fee_min_eur": 95,
+      "fee_max_eur": 130,
       "packages_text": null,
-      "team_count_text": null,
-      "registration_url": null,
-      "official_url": "https://www.espoonpalloseura.fi/tapahtumat/turnaukset/",
-      "status": "announced",
-      "confidence": "low",
-      "notes": "EPS page reportedly says 2.–3.9.2027, Palloliitto list says 3.–4.9.2027; sources conflict, so dates left null. 2024 prices were U8–U9 125 €, U6–U7 110 € (not 2027).",
+      "team_count_text": "Viime vuonna mukana yli 200 joukkuetta.",
+      "registration_url": "https://espoonlahticupu6_u9.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=eps_0051",
+      "official_url": "https://espoonlahticupu6_u9.torneopal.fi/",
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "Jokainen ikäluokka pelaa yksipäiväisen turnauksen. U8–U9 1 x 20 min, 4 ottelua; U6–U7 1 x 20 min, 3 ottelua. Ilmoittautuminen sulkeutuu 8.8.2027 tai kun sarja on täynnä. Kuluton peruutus 13.6.2027 asti, sen jälkeen 50 % palautus; 25.7.2027 jälkeen 100 % maksusta.",
       "sources": [
         {
           "url": "https://www.espoonpalloseura.fi/tapahtumat/turnaukset/",
@@ -46,6 +161,17 @@
           "accessed": "2026-12-19",
           "supports": [
             "dates"
+          ]
+        },
+        {
+          "url": "https://espoonlahticupu6_u9.torneopal.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "fee",
+            "categories",
+            "registration_deadline",
+            "registration_url"
           ]
         }
       ]

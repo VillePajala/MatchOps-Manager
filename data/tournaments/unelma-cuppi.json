@@ -1,0 +1,76 @@
+{
+  "id": "unelma-cuppi",
+  "name": "Unelma Cuppi",
+  "organizer": {
+    "name": "Suomen Palloliitto",
+    "website": "https://www.palloliitto.fi/kilpailut/turnaukset-ja-lopputurnaukset/unelma-cuppi"
+  },
+  "city": "Vantaa",
+  "region": "Uusimaa",
+  "venues": [
+    "Myyrmäen jalkapallostadion"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-09-11",
+      "end_date": "2027-09-11",
+      "registration_opens": null,
+      "registration_deadline": "2027-08-28",
+      "categories": [
+        {
+          "gender": "N",
+          "birth_year": null,
+          "level": "A-Cup",
+          "format": null
+        },
+        {
+          "gender": "N",
+          "birth_year": null,
+          "level": "B-Cup",
+          "format": null
+        },
+        {
+          "gender": "N",
+          "birth_year": null,
+          "level": "C-Cup",
+          "format": null
+        },
+        {
+          "gender": "N",
+          "birth_year": null,
+          "level": "D-Cup",
+          "format": null
+        }
+      ],
+      "categories_text": "Aikuisten naisten tapahtuma (vähintään 18 v). A-Cup: vähäisen pelikokemuksen harrastajat; B-Cup: ylemmän harrastetason naiset; C-Cup: kaikki pelitaustasta riippumatta; D-Cup: elämänkokemusta omaavat naiset.",
+      "fee_text": "Hinta 246 €",
+      "fee_min_eur": 246,
+      "fee_max_eur": 246,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": "https://taso.palloliitto.fi/taso/ilmoitajoukkue.php?turnaus=UC2027",
+      "official_url": "https://www.palloliitto.fi/tapahtumat/unelma-cuppi-2027",
+      "status": "announced",
+      "confidence": "high",
+      "notes": "Naisten harrasteturnaus, ei junioriturnaus. Ilmoittautuminen käynnistyy keväällä 2027 ja päättyy 28.8.2027 (seurajoukkueet Tasossa, kaverijoukkueet linkistä). Sivun otsikossa vielä 'Unelma Cuppi 2025'.",
+      "sources": [
+        {
+          "url": "https://www.palloliitto.fi/tapahtumat/unelma-cuppi-2027",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "fee",
+            "categories",
+            "registration_deadline",
+            "registration_url"
+          ]
+        }
+      ]
+    }
+  ]
+}

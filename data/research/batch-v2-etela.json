@@ -1,0 +1,6629 @@
+[
+ {
+  "series_id": "eerikkila-challenger-cup-pojat",
+  "name": "Eerikkilä Challenger Cup (P10/P11)",
+  "organizer": {
+   "name": "Eerikkilä Sport & Outdoor Resort",
+   "website": "https://eerikkila.fi/tuote/eerikkila-challenger-jalkapalloturnaus/"
+  },
+  "city": "Tammela",
+  "region": "Kanta-Häme",
+  "venues": [
+   "Eerikkilän ulkotekonurmikentät"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-05-08",
+   "end_date": "2027-05-09",
+   "registration_opens": null,
+   "registration_deadline": "2027-02-28",
+   "categories": [
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "haaste/kilpa",
+     "format": "7v7"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "haaste/kilpa",
+     "format": "7v7"
+    }
+   ],
+   "categories_text": "P10 ja P11; kilpailullisille haastejoukkueille ja oman alueen ylimmillä tai keskimmäisillä tasoilla pelaaville (esim. Etelän tasot 1–3). 7 vs. 7, 2 x 20 min, 5–6 ottelua / joukkue.",
+   "fee_text": "Joukkueen turnausmaksu 195 € / joukkue (laskutetaan marras–joulukuussa 2026) + osallistujamaksu 129 € / henkilö (laskutetaan tapahtuman jälkeen).",
+   "fee_min_eur": 195,
+   "fee_max_eur": 195,
+   "packages_text": "Osallistuminen edellyttää majoitusta ja täysihoitoa Eerikkilässä: osallistujamaksu 129 € / henkilö (1 yön majoitus, täysihoito, lisälounas, lisäpäivällinen). Majoitus Players' House (3–5 hh) tai Frenckell Economy (2–4 hh). Saunavuoro 60 € alv 0 % / tunti.",
+   "team_count_text": "Mukaan mahtuu vain 16 joukkuetta per turnaus.",
+   "registration_url": "https://eerikkilachallengercup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=eerikkila_0001",
+   "official_url": "https://eerikkila.fi/tuote/eerikkila-challenger-jalkapalloturnaus/",
+   "status": "registration_open"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://eerikkila.fi/tuote/eerikkila-challenger-jalkapalloturnaus/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "fee",
+     "categories",
+     "registration_deadline",
+     "registration_url",
+     "packages"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Ilmoittautuminen Torneopalin kautta, päättyy 28.2.2027. Osallistujat ilmoitetaan myöhemmin Lyytin kautta. Turnaus on VST-toimintaa, joten osallistuminen ilman majoitusta ei ole mahdollista. Ikäluokan syntymävuosi (2017/2016) päätelty ikäluokista P/T10–11."
+ },
+ {
+  "series_id": "eerikkila-challenger-cup-tytot",
+  "name": "Eerikkilä Challenger Cup (T10/T11)",
+  "organizer": {
+   "name": "Eerikkilä Sport & Outdoor Resort",
+   "website": "https://eerikkila.fi/tuote/eerikkila-challenger-jalkapalloturnaus/"
+  },
+  "city": "Tammela",
+  "region": "Kanta-Häme",
+  "venues": [
+   "Eerikkilän ulkotekonurmikentät"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-05-22",
+   "end_date": "2027-05-23",
+   "registration_opens": null,
+   "registration_deadline": "2027-02-28",
+   "categories": [
+    {
+     "gender": "T",
+     "birth_year": 2017,
+     "level": "haaste/kilpa",
+     "format": "7v7"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2016,
+     "level": "haaste/kilpa",
+     "format": "7v7"
+    }
+   ],
+   "categories_text": "T10 ja T11; kilpailullisille haastejoukkueille ja oman alueen ylimmillä tai keskimmäisillä tasoilla pelaaville (esim. Etelän tasot 1–3). 7 vs. 7, 2 x 20 min, 5–6 ottelua / joukkue.",
+   "fee_text": "Joukkueen turnausmaksu 195 € / joukkue (laskutetaan marras–joulukuussa 2026) + osallistujamaksu 129 € / henkilö (laskutetaan tapahtuman jälkeen).",
+   "fee_min_eur": 195,
+   "fee_max_eur": 195,
+   "packages_text": "Osallistuminen edellyttää majoitusta ja täysihoitoa Eerikkilässä: osallistujamaksu 129 € / henkilö (1 yön majoitus, täysihoito, lisälounas, lisäpäivällinen). Majoitus Players' House (3–5 hh) tai Frenckell Economy (2–4 hh). Saunavuoro 60 € alv 0 % / tunti.",
+   "team_count_text": "Mukaan mahtuu vain 16 joukkuetta per turnaus.",
+   "registration_url": "https://eerikkilachallengercup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=eerikkila_0001",
+   "official_url": "https://eerikkila.fi/tuote/eerikkila-challenger-jalkapalloturnaus/",
+   "status": "registration_open"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://eerikkila.fi/tuote/eerikkila-challenger-jalkapalloturnaus/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "fee",
+     "categories",
+     "registration_deadline",
+     "registration_url",
+     "packages"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Ilmoittautuminen Torneopalin kautta, päättyy 28.2.2027. Osallistujat ilmoitetaan myöhemmin Lyytin kautta. Turnaus on VST-toimintaa, joten osallistuminen ilman majoitusta ei ole mahdollista. Ikäluokan syntymävuosi (2017/2016) päätelty ikäluokista P/T10–11."
+ },
+ {
+  "series_id": "porvoo-cup",
+  "name": "Porvoo Cup (pojat)",
+  "organizer": {
+   "name": "FC Futura Juniorit",
+   "website": "https://www.fcfj.fi/"
+  },
+  "city": "Porvoo",
+  "region": "Uusimaa",
+  "venues": [
+   "Uusimaa Areena",
+   "Kokonniemi",
+   "Hamari",
+   "Myllymäki",
+   "Porvoon pallokenttä"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-06-12",
+   "end_date": "2027-06-13",
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": "kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": "haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": "harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "kilpa",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "haaste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "harraste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "kilpa",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "haaste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "harraste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "kilpa",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "haaste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "harraste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2020,
+     "level": "yleis",
+     "format": "5v5"
+    }
+   ],
+   "categories_text": "Sarjat P2014–P2019 Kilpa / Haaste / Harraste, P2020 Yleis. 5v5 ikäluokat 2017–2020 (pääosin lauantaina), 8v8 ikäluokat 2014–2016 (pääosin sunnuntaina).",
+   "fee_text": "5v5 180 €, Early Bird 120 € 31.12.2026 asti; 8v8 210 €, Early Bird 180 € 31.12.2026 asti.",
+   "fee_min_eur": 120,
+   "fee_max_eur": 210,
+   "packages_text": null,
+   "team_count_text": null,
+   "registration_url": "https://porvoocup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=%C2%A7110_0010",
+   "official_url": "https://porvoocup.torneopal.fi/",
+   "status": "registration_open"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://porvoocup.torneopal.fi/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "fee",
+     "categories",
+     "registration_url",
+     "status"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Porvoon suurin juniorijalkapallotapahtuma. Varaa koko viikonloppu, osa sarjoista voidaan pelata eri päivänä. Tulospalvelun listassa 12.–13.6.2027 (sama). Yhteys porvoocup@fcfj.fi."
+ },
+ {
+  "series_id": "porvoo-cup-tytot",
+  "name": "Porvoo Cup (tytöt)",
+  "organizer": {
+   "name": "FC Futura Juniorit",
+   "website": "https://www.fcfj.fi/"
+  },
+  "city": "Porvoo",
+  "region": "Uusimaa",
+  "venues": [
+   "Uusimaa Areena"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-05-22",
+   "end_date": "2027-05-23",
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [
+    {
+     "gender": "T",
+     "birth_year": 2014,
+     "level": "haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2014,
+     "level": "harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2015,
+     "level": "haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2015,
+     "level": "harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2016,
+     "level": "haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2016,
+     "level": "harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2017,
+     "level": "haaste",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2017,
+     "level": "harraste",
+     "format": "5v5"
+    }
+   ],
+   "categories_text": "Sarjat T2014–T2017 Haaste / Harraste. 5v5 ikäluokka 2017, 8v8 ikäluokat 2014–2016.",
+   "fee_text": "5v5 180 €, Early Bird 120 € 31.12.2026 asti; 8v8 210 €, Early Bird 180 € 31.12.2026 asti.",
+   "fee_min_eur": 120,
+   "fee_max_eur": 210,
+   "packages_text": null,
+   "team_count_text": null,
+   "registration_url": "https://porvoocuptytot.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=%C2%A7110_0011",
+   "official_url": "https://porvoocuptytot.torneopal.fi/",
+   "status": "registration_open"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://porvoocuptytot.torneopal.fi/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "fee",
+     "categories",
+     "registration_url",
+     "status"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Tyttöjoukkueiden Porvoo Cup. Tulospalvelun listassa 22.–23.5.2027 (sama). Yhteys porvoocup@fcfj.fi."
+ },
+ {
+  "series_id": "espoonlahti-cup-u10-u13",
+  "name": "Espoonlahti Cup U10–U13",
+  "organizer": {
+   "name": "Espoon Palloseura (EPS)",
+   "website": "https://www.espoonpalloseura.fi/tapahtumat/turnaukset/"
+  },
+  "city": "Espoo",
+  "region": "Uusimaa",
+  "venues": [
+   "Espoonlahden urheilupuisto",
+   "Kivenlahti TN"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-05-08",
+   "end_date": "2027-05-09",
+   "registration_opens": null,
+   "registration_deadline": "2027-04-11",
+   "categories": [
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "kilpa",
+     "format": "7v7"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "haaste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "harraste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": "haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": "harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2017,
+     "level": "haaste",
+     "format": "5v5"
+    }
+   ],
+   "categories_text": "Pojat U10 (2017): Kilpa 7v7, Haaste ja Harraste 5v5; Pojat U11–U13 (2016–2014) 8v8 Haaste ja Harraste ; Tytöt U10 (2017) 5v5 Haaste. 1 x 25 min, 5 ottelua / joukkue.",
+   "fee_text": "U10–U13 7v7–8v8 sarjat: Early Bird 200 €/joukkue (norm. 230 €/joukkue); U10 5v5 sarjat: Early Bird 150 €/joukkue (norm. 180 €/joukkue). Early Bird 31.12.2026 asti.",
+   "fee_min_eur": 150,
+   "fee_max_eur": 230,
+   "packages_text": null,
+   "team_count_text": null,
+   "registration_url": "https://espoonlahticupu10_u13.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=eps_0049",
+   "official_url": "https://espoonlahticupu10_u13.torneopal.fi/",
+   "status": "registration_open"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://espoonlahticupu10_u13.torneopal.fi/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "fee",
+     "categories",
+     "registration_deadline",
+     "registration_url"
+    ]
+   },
+   {
+    "url": "https://www.espoonpalloseura.fi/tapahtumat/turnaukset/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "status"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Ilmoittautumiset peruttavissa kuluitta 28.2.2027 saakka, sen jälkeen 100 % maksusta. Ilmoittautuminen sulkeutuu 11.4.2027. Kentille pääsee metrolla (Espoonlahti). Yhteys tapahtumat@espoonpalloseura.fi."
+ },
+ {
+  "series_id": "espoonlahti-cup-u6-u9",
+  "name": "Espoonlahti Cup U6–U9",
+  "organizer": {
+   "name": "Espoon Palloseura (EPS)",
+   "website": "https://www.espoonpalloseura.fi/tapahtumat/turnaukset/"
+  },
+  "city": "Espoo",
+  "region": "Uusimaa",
+  "venues": [
+   "Espoonlahden urheilupuisto"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-09-04",
+   "end_date": "2027-09-05",
+   "registration_opens": null,
+   "registration_deadline": "2027-08-08",
+   "categories": [
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "eliitti",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "kilpa",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "haaste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "harraste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "eliitti",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "kilpa",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "haaste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "harraste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2020,
+     "level": "kilpa",
+     "format": "4v4"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2020,
+     "level": "haaste",
+     "format": "4v4"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2020,
+     "level": "harraste",
+     "format": "4v4"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2018,
+     "level": "kilpa",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2018,
+     "level": "haaste",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2019,
+     "level": "kilpa",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2019,
+     "level": "haaste",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2020,
+     "level": "enemmän pelanneet",
+     "format": "4v4"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2020,
+     "level": "vähemmän pelanneet",
+     "format": "4v4"
+    },
+    {
+     "gender": "S",
+     "birth_year": 2021,
+     "level": "enemmän pelanneet",
+     "format": "4v4"
+    },
+    {
+     "gender": "S",
+     "birth_year": 2021,
+     "level": "vähemmän pelanneet",
+     "format": "4v4"
+    }
+   ],
+   "categories_text": "La 4.9.2027: Pojat U9 (2018) 5v5 Eliitti/Kilpa/Haaste/Harraste; Pojat U7 (2020) 4v4 Kilpa/Haaste/Harraste; Tytöt U7 (2020) 4v4 Enemmän/Vähemmän pelanneet. Su 5.9.2027: Pojat U8 (2019) 5v5 Eliitti/Kilpa/Haaste/Harraste; Tytöt U9 (2018) ja U8 (2019) 5v5 Kilpa/Haaste; Pojat ja tytöt U6 (2021) 4v4 Enemmän/Vähemmän pelanneet.",
+   "fee_text": "U9–U8 sarjat: Early Bird 110 €/joukkue (norm. 130 €/joukkue); U7 ja U6 sarjat: Early Bird 95 € (norm. 110 €/joukkue). Early Bird 15.2.2027 asti.",
+   "fee_min_eur": 95,
+   "fee_max_eur": 130,
+   "packages_text": null,
+   "team_count_text": "Viime vuonna mukana yli 200 joukkuetta.",
+   "registration_url": "https://espoonlahticupu6_u9.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=eps_0051",
+   "official_url": "https://espoonlahticupu6_u9.torneopal.fi/",
+   "status": "registration_open"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://espoonlahticupu6_u9.torneopal.fi/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "fee",
+     "categories",
+     "registration_deadline",
+     "registration_url"
+    ]
+   },
+   {
+    "url": "https://www.espoonpalloseura.fi/tapahtumat/turnaukset/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "status"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Jokainen ikäluokka pelaa yksipäiväisen turnauksen. U8–U9 1 x 20 min, 4 ottelua; U6–U7 1 x 20 min, 3 ottelua. Ilmoittautuminen sulkeutuu 8.8.2027 tai kun sarja on täynnä. Kuluton peruutus 13.6.2027 asti, sen jälkeen 50 % palautus; 25.7.2027 jälkeen 100 % maksusta."
+ },
+ {
+  "series_id": "eps-aikuisten-loppiaisturnaus",
+  "name": "EPS Aikuisten Loppiaisturnaus",
+  "organizer": {
+   "name": "Espoon Palloseura (EPS)",
+   "website": "https://www.espoonpalloseura.fi/tapahtumat/turnaukset/"
+  },
+  "city": "Espoo",
+  "region": "Uusimaa",
+  "venues": [
+   "Myntinsyrjän jalkapallohalli"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-01-06",
+   "end_date": "2027-01-06",
+   "registration_opens": null,
+   "registration_deadline": "2026-12-10",
+   "categories": [
+    {
+     "gender": "N",
+     "birth_year": null,
+     "level": "harraste (taso 2)",
+     "format": "5v5"
+    },
+    {
+     "gender": "M",
+     "birth_year": null,
+     "level": "harraste (taso 2)",
+     "format": "5v5"
+    }
+   ],
+   "categories_text": "Naiset (5v5) ja Miehet (5v5): kuntofutisryhmät, kaveri- ja firmaporukat sekä alimpien harrastesarjojen joukkueet (mm. Kotikenttäsarjan tasot 4–5, Etelän 7v7 harraste tasot 5–6, futsal harraste Nelonen ja Vitonen).",
+   "fee_text": "5v5 sarjat 195 €/joukkue",
+   "fee_min_eur": 195,
+   "fee_max_eur": 195,
+   "packages_text": null,
+   "team_count_text": null,
+   "registration_url": "https://epsloppiasturnaus.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=eps_0048",
+   "official_url": "https://epsloppiasturnaus.torneopal.fi/",
+   "status": "registration_closed"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://epsloppiasturnaus.torneopal.fi/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "fee",
+     "categories",
+     "registration_deadline"
+    ]
+   },
+   {
+    "url": "https://www.espoonpalloseura.fi/tapahtumat/turnaukset/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Aikuisten harrasteturnaus. Naiset klo 8.30–12, miehet klo 12–16. Ilmoittautuminen päättyi 10.12. tai kun sarjat täynnä; otteluohjelma on jo julkaistu. Ilmoittautumiset sitovia. Järjestäjä ei vakuuta pelaajia."
+ },
+ {
+  "series_id": "eps-aikuisten-harrasteturnaus",
+  "name": "EPS Aikuisten harrasteturnaus",
+  "organizer": {
+   "name": "Espoon Palloseura (EPS)",
+   "website": "https://www.espoonpalloseura.fi/tapahtumat/turnaukset/"
+  },
+  "city": "Espoo",
+  "region": "Uusimaa",
+  "venues": [
+   "Espoonlahden urheilupuisto"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-08-21",
+   "end_date": "2027-08-21",
+   "registration_opens": null,
+   "registration_deadline": "2027-08-01",
+   "categories": [
+    {
+     "gender": "N",
+     "birth_year": null,
+     "level": "taso 1",
+     "format": "7v7"
+    },
+    {
+     "gender": "N",
+     "birth_year": null,
+     "level": "taso 2",
+     "format": "5v5"
+    },
+    {
+     "gender": "M",
+     "birth_year": null,
+     "level": "taso 1",
+     "format": "7v7"
+    },
+    {
+     "gender": "M",
+     "birth_year": null,
+     "level": "taso 2",
+     "format": "5v5"
+    }
+   ],
+   "categories_text": "Kaikki sarjat yli 18-vuotiaille. Naiset Taso 1 (7v7) ja Taso 2 (5v5); Miehet Taso 1 (7v7) ja Taso 2 (5v5). Alimpien sarjatasojen harrastejoukkueet, kuntofutisryhmät, kaveri- ja firmaporukat.",
+   "fee_text": "7v7 sarjat Early Bird 195 € (norm. 225 €/joukkue); 5v5 sarjat Early Bird 170 € (norm. 195 €/joukkue). Early Bird 28.2.2027 asti.",
+   "fee_min_eur": 170,
+   "fee_max_eur": 225,
+   "packages_text": null,
+   "team_count_text": null,
+   "registration_url": "https://epsharrasteturnaus.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=eps_0050",
+   "official_url": "https://epsharrasteturnaus.torneopal.fi/",
+   "status": "registration_open"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://epsharrasteturnaus.torneopal.fi/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "fee",
+     "categories",
+     "registration_deadline",
+     "registration_url"
+    ]
+   },
+   {
+    "url": "https://www.espoonpalloseura.fi/tapahtumat/turnaukset/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "status"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Aikuisten harrasteturnaus, ei Palloliiton tulospalvelun turnauslistalla. Ottelut klo 9–18, 1 x 20 min, 4 ottelua / joukkue. Kuluton peruutus 31.5.2027 asti, 50 % palautus; 20.6.2027 jälkeen 100 %. Ilmoittautuminen päättyy 1.8. tai kun sarja täynnä."
+ },
+ {
+  "series_id": "kivenlahti-cup",
+  "name": "Kivenlahti Cup",
+  "organizer": {
+   "name": "Espoon Palloseura (EPS)",
+   "website": "https://www.espoonpalloseura.fi/tapahtumat/turnaukset/"
+  },
+  "city": "Espoo",
+  "region": "Uusimaa",
+  "venues": [
+   "Kivenlahden tekonurmi"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-10-02",
+   "end_date": "2027-10-10",
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [
+    {
+     "gender": "T",
+     "birth_year": 2017,
+     "level": "eliitti",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "eliitti",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2016,
+     "level": "eliitti",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "eliitti",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "kilpa",
+     "format": "8v8"
+    }
+   ],
+   "categories_text": "Kutsuturnaus U10–U11. U10 (2017) la–su 2.–3.10.2027: Tytöt Elite 8 joukkuetta, Pojat Elite 12 ja Kilpa 12 joukkuetta. U11 (2016) la–su 9.–10.10.2027: Tytöt Elite 8, Pojat Elite 12 ja Kilpa 12 joukkuetta. 8v8, 1 x 25 min, 6 ottelua.",
+   "fee_text": "Kaikkien sarjojen hinta 275 €/joukkue.",
+   "fee_min_eur": 275,
+   "fee_max_eur": 275,
+   "packages_text": null,
+   "team_count_text": "Tytöt 8 ja pojat 12 joukkuetta per sarja.",
+   "registration_url": null,
+   "official_url": "https://kivenlahticup.torneopal.fi/",
+   "status": "announced"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://kivenlahticup.torneopal.fi/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "fee",
+     "categories"
+    ]
+   },
+   {
+    "url": "https://www.espoonpalloseura.fi/tapahtumat/turnaukset/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "status"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Kutsuturnaus ikäluokan kärkijoukkueille, pelataan kahtena viikonloppuna (U10 2.–3.10., U11 9.–10.10.2027). EPS:n turnaussivulla tila 'TULOSSA'; ilmoittautumislinkkiä ei vielä ole. Kuluton peruutus 2.5.2027 asti."
+ },
+ {
+  "series_id": "kjp-kevat-cup",
+  "name": "KJP Kevät Cup",
+  "organizer": {
+   "name": "Kouvolan Jalkapallo (KJP)",
+   "website": "https://www.kouvolanjalkapallo.fi/"
+  },
+  "city": "Kouvola",
+  "region": "Kymenlaakso",
+  "venues": [
+   "KSOY Stadion",
+   "Sarkola",
+   "Lehtomäki",
+   "Valkeala"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-04-17",
+   "end_date": "2027-04-18",
+   "registration_opens": null,
+   "registration_deadline": "2027-03-14",
+   "categories": [
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": "kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": "haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": "harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2014,
+     "level": "haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2014,
+     "level": "harraste",
+     "format": "8v8"
+    }
+   ],
+   "categories_text": "P13 (2014), P12 (2015), P11 (2016) Kilpa / Haaste / Harraste; T13 (2014) Haaste / Harraste. Kaikki 8v8, 2 x 20 min, 5–6 ottelua / joukkue.",
+   "fee_text": "Osallistumismaksu 230 euroa/joukkue.",
+   "fee_min_eur": 230,
+   "fee_max_eur": 230,
+   "packages_text": "Torneopal-sivulla 'Pakettien tilaaminen' -osio.",
+   "team_count_text": null,
+   "registration_url": "https://kevatcup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=kjp_0028",
+   "official_url": "https://kevatcup.torneopal.fi/",
+   "status": "registration_open"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://kevatcup.torneopal.fi/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "fee",
+     "categories",
+     "registration_deadline",
+     "registration_url"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Kaksipäiväinen turnaus KSOY Stadionin, Sarkolan, Lehtomäen ja Valkealan tekonurmilla. Tyttöjoukkueet voivat pelata myös vuotta nuorempien poikien sarjassa. Viimeinen ilmoittautumispäivä 14.3.2027. Yhteys turnaukset@kouvolanjalkapallo.fi."
+ },
+ {
+  "series_id": "masto-cup-talvi-t12",
+  "name": "Masto Cup T12 (2015) Talviturnaus",
+  "organizer": {
+   "name": "FC Lahti ry (juniorit)",
+   "website": "https://fclahtijuniorit.fi/seura/4182/talvi-masto-cupit"
+  },
+  "city": "Lahti",
+  "region": "Päijät-Häme",
+  "venues": [
+   "Liikuntakeskus Pajulahti (halli)"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-02-06",
+   "end_date": "2027-02-07",
+   "registration_opens": null,
+   "registration_deadline": "2026-12-27",
+   "categories": [
+    {
+     "gender": "T",
+     "birth_year": 2015,
+     "level": "kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2015,
+     "level": "haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2015,
+     "level": "harraste",
+     "format": "8v8"
+    }
+   ],
+   "categories_text": "T12 (2015) kolmessa sarjatasossa: kilpa, haaste ja harraste. Pelimuoto 8 v 8, peliaika 1 x 30 min, 5 peliä / joukkue (3 la & 2 su).",
+   "fee_text": "Osallistumismaksu 249 € per joukkue",
+   "fee_min_eur": 249,
+   "fee_max_eur": 249,
+   "packages_text": "Osallistuminen edellyttää majoittumista Liikuntakeskus Pajulahdessa. Opistotason majoitus (2–6 hh): PE–SU 179 €/hlö (alle 16-v) tai 189 €/hlö (yli 16-v), sis. pe päivällinen ja iltapala, la täysihoito, su aamupala ja lounas; LA–SU 111 €/hlö (alle 16-v) tai 124 €/hlö (yli 16-v).",
+   "team_count_text": null,
+   "registration_url": "https://mastocup2027talvi-t12.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=fclahti_0031",
+   "official_url": "https://mastocup2027talvi-t12.torneopal.fi/",
+   "status": "registration_open"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://mastocup2027talvi-t12.torneopal.fi/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "fee",
+     "categories",
+     "registration_deadline",
+     "registration_url",
+     "packages"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Pajulahti-hallin tekonurmi (n. +19 °C). Ilmoittautuminen päättyy 27.12.2026. Osallistumismaksuja ei palauteta peruutustapauksissa. Mukana veloituksetta opiston oheistoimintaa ja perjantaina saapuville treenivuoro. Aiempi 125 € ennakkohinta (syyskuu 2026) ei enää voimassa."
+ },
+ {
+  "series_id": "masto-cup-talvi-t13",
+  "name": "Masto Cup T13 (2014) Talviturnaus",
+  "organizer": {
+   "name": "FC Lahti ry (juniorit)",
+   "website": "https://fclahtijuniorit.fi/seura/4182/talvi-masto-cupit"
+  },
+  "city": "Lahti",
+  "region": "Päijät-Häme",
+  "venues": [
+   "Liikuntakeskus Pajulahti (halli)"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-02-20",
+   "end_date": "2027-02-21",
+   "registration_opens": null,
+   "registration_deadline": "2026-12-27",
+   "categories": [
+    {
+     "gender": "T",
+     "birth_year": 2014,
+     "level": "kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2014,
+     "level": "haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2014,
+     "level": "harraste",
+     "format": "8v8"
+    }
+   ],
+   "categories_text": "T13 (2014) kolmessa sarjatasossa: kilpa, haaste ja harraste. Pelimuoto 8 v 8, peliaika 1 x 30 min, 5 peliä / joukkue (3 la & 2 su).",
+   "fee_text": "Osallistumismaksu 249 € per joukkue",
+   "fee_min_eur": 249,
+   "fee_max_eur": 249,
+   "packages_text": "Osallistuminen edellyttää majoittumista Liikuntakeskus Pajulahdessa. Opistotason majoitus (2–6 hh): PE–SU 179 €/hlö (alle 16-v) tai 189 €/hlö (yli 16-v), sis. pe päivällinen ja iltapala, la täysihoito, su aamupala ja lounas; LA–SU 111 €/hlö (alle 16-v) tai 124 €/hlö (yli 16-v).",
+   "team_count_text": null,
+   "registration_url": "https://mastocup2027talvi-t13.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=fclahti_0032",
+   "official_url": "https://mastocup2027talvi-t13.torneopal.fi/",
+   "status": "registration_open"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://mastocup2027talvi-t13.torneopal.fi/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "fee",
+     "categories",
+     "registration_deadline",
+     "registration_url",
+     "packages"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Pajulahti-hallin tekonurmi (n. +19 °C). Ilmoittautuminen päättyy 27.12.2026. Osallistumismaksuja ei palauteta peruutustapauksissa. Mukana veloituksetta opiston oheistoimintaa ja perjantaina saapuville treenivuoro. Aiempi 125 € ennakkohinta (syyskuu 2026) ei enää voimassa."
+ },
+ {
+  "series_id": "ppj-girls-cup",
+  "name": "PPJ Girls' Cup",
+  "organizer": {
+   "name": "Pallo-Pojat Juniorit (PPJ)",
+   "website": "https://ppj.fi/"
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [
+   "Lauttasaari",
+   "Ruukinlahti",
+   "Jätkäsaari",
+   "Väinämöinen (Töölö)"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-08-28",
+   "end_date": "2027-08-29",
+   "registration_opens": "2026-11-11",
+   "registration_deadline": "2027-06-30",
+   "categories": [
+    {
+     "gender": "T",
+     "birth_year": 2013,
+     "level": "yleis",
+     "format": "11v11"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2014,
+     "level": "kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2014,
+     "level": "haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2014,
+     "level": "harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2015,
+     "level": "kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2015,
+     "level": "haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2015,
+     "level": "harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2016,
+     "level": "kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2016,
+     "level": "haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2016,
+     "level": "harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2017,
+     "level": "kilpa",
+     "format": "7v7"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2017,
+     "level": "haaste",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2017,
+     "level": "harraste",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2018,
+     "level": "enemmän pelanneet",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2018,
+     "level": "vähemmän pelanneet",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2019,
+     "level": "enemmän pelanneet",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2019,
+     "level": "vähemmän pelanneet",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2020,
+     "level": "yleis",
+     "format": "5v5"
+    },
+    {
+     "gender": "N",
+     "birth_year": null,
+     "level": "harraste 40+",
+     "format": "7v7"
+    }
+   ],
+   "categories_text": "T2013: Yleis (11v11); T2014–T2016: Kilpa, haaste & harraste (8v8); T2017: Kilpa (7v7), haaste & harraste (5v5); T2018 ja T2019: Enemmän pelanneet & vähemmän pelanneet (5v5); T2020: yksi sarja (5v5) la, yksipäiväinen; Naisten harraste 40+: yksi sarja (7v7) su, yksipäiväinen.",
+   "fee_text": "Early bird (31.12.2026 mennessä) / normaali: 11v11 200 € / 220 €; 8v8 150 € / 180 €; 7v7 130 € / 150 €; 5v5 120 € / 140 €; 5v5 (T20) 90 € / 110 €.",
+   "fee_min_eur": 90,
+   "fee_max_eur": 220,
+   "packages_text": "Kysy turnaushinnat yhteistyökumppanihotelleista (mm. Clarion Hotel Helsinki ja Holiday Inn Ruoholahti) turnausvastaavalta girlscup@ppj.fi.",
+   "team_count_text": null,
+   "registration_url": "https://girlscup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=ppj_0107",
+   "official_url": "https://www.girlscup.fi/en/",
+   "status": "registration_open"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://girlscup.torneopal.fi/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "fee",
+     "categories",
+     "registration_opens",
+     "registration_deadline",
+     "registration_url",
+     "packages"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Kuluton peruutus 30.5.2027 asti, sen jälkeen 50 % palautus; 26.6.2027 jälkeen 100 % maksusta. Laskun eräpäivä 30.3.2027. Peliajat: 11v11 2 x 20 min, 8v8 ja 7v7 1 x 25 min, 5v5 1 x 20 min."
+ },
+ {
+  "series_id": "rips-cup",
+  "name": "RiPS Cup (futsal, futis, beachfutis)",
+  "organizer": {
+   "name": "Riihimäen Palloseura (RiPS)",
+   "website": "https://www.riihimaenpalloseura.fi/turnaukset-ja-leirit/rips-cup/"
+  },
+  "city": "Riihimäki",
+  "region": "Kanta-Häme",
+  "venues": [
+   "Riihimäki Areena",
+   "Riihimäen urheilupuisto"
+  ],
+  "surface": "mixed",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-01-10",
+   "end_date": "2027-08-07",
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [
+    {
+     "gender": "N",
+     "birth_year": null,
+     "level": "vähemmän pelanneet",
+     "format": "5v5"
+    },
+    {
+     "gender": "N",
+     "birth_year": null,
+     "level": "enemmän pelanneet",
+     "format": "5v5"
+    },
+    {
+     "gender": "M",
+     "birth_year": null,
+     "level": "vähemmän pelanneet",
+     "format": "5v5"
+    },
+    {
+     "gender": "M",
+     "birth_year": null,
+     "level": "enemmän pelanneet",
+     "format": "5v5"
+    },
+    {
+     "gender": "N",
+     "birth_year": null,
+     "level": "vähemmän pelanneet",
+     "format": "4v4"
+    },
+    {
+     "gender": "N",
+     "birth_year": null,
+     "level": "enemmän pelanneet",
+     "format": "4v4"
+    },
+    {
+     "gender": "M",
+     "birth_year": null,
+     "level": "vähemmän pelanneet",
+     "format": "4v4"
+    },
+    {
+     "gender": "M",
+     "birth_year": null,
+     "level": "enemmän pelanneet",
+     "format": "4v4"
+    }
+   ],
+   "categories_text": "Kolme turnausta: Su 10.1.2027 futsalturnaus 5v5 (massalattia), La 24.4.2027 futisturnaus 5v5 (tekonurmi), La 7.8.2027 beachfutisturnaus 4v4 (hiekka). Sarjat: Naiset ja Miehet, vähemmän pelanneet / enemmän pelanneet.",
+   "fee_text": "Turnausmaksu jokaisessa turnauksessa 150 €/joukkue.",
+   "fee_min_eur": 150,
+   "fee_max_eur": 150,
+   "packages_text": null,
+   "team_count_text": null,
+   "registration_url": "https://ripscup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=rips_0077",
+   "official_url": "https://ripscup.torneopal.fi/",
+   "status": "registration_open"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://ripscup.torneopal.fi/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "fee",
+     "categories",
+     "registration_url"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Aikuisten harraste-/kuntofutisturnaukset (myös futsal ja beachfutis), ei junioriturnaus. Ilmoittautuminen päättyy kuukautta ennen kunkin turnauksen päivää. Tulospalvelussa erikseen RiPS Cup Futsal 10.1., RiPS Cup Futis 5v5 24.4. ja RiPS Cup Beachfutis 7.8.2027. Pelaajia ei ole vakuutettu järjestäjän toimesta."
+ },
+ {
+  "series_id": "stadi-cup",
+  "name": "Stadi Cup",
+  "organizer": {
+   "name": "Stadi Cup ry",
+   "website": "https://stadicup.fi/"
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [
+   "Talin liikuntapuisto"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": 1986,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-06-09",
+   "end_date": "2027-06-13",
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [
+    {
+     "gender": "T",
+     "birth_year": null,
+     "level": "T7",
+     "format": "4v4"
+    },
+    {
+     "gender": "T",
+     "birth_year": null,
+     "level": "T8",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": null,
+     "level": "T9",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": null,
+     "level": "T10 harraste/haaste",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": null,
+     "level": "T10 kilpa",
+     "format": "7v7"
+    },
+    {
+     "gender": "T",
+     "birth_year": null,
+     "level": "T11",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": null,
+     "level": "T12",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": null,
+     "level": "T13",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": null,
+     "level": "T14-T18",
+     "format": "11v11"
+    },
+    {
+     "gender": "N",
+     "birth_year": null,
+     "level": "harraste/kilpa",
+     "format": "11v11"
+    },
+    {
+     "gender": "N",
+     "birth_year": null,
+     "level": "harraste/haaste",
+     "format": "7v7"
+    }
+   ],
+   "categories_text": "T7 4v4 ja T8–T9 5v5 (vähemmän/enemmän pelanneet, ei jatkopelejä); T10 Harraste/Haaste 5v5, Kilpa 7v7; T11–T13 8v8 Harraste/Haaste/Kilpa; T14–T18 11v11 (T14–T15 Harraste 8v8); Naiset 11v11 Harraste/Kilpa; Naiset 7v7 Harraste/Haaste.",
+   "fee_text": "Early Bird 31.12.2026 asti / normaali: T7 199 € / 259 €; T8–T9 225 € / 285 €; T10 Harraste ja Haaste 239 € / 299 €; T10 Kilpa, T11–T18 ja Naiset 278 € / 338 € per joukkue.",
+   "fee_min_eur": 199,
+   "fee_max_eur": 338,
+   "packages_text": null,
+   "team_count_text": "2025: ennätykselliset 463 joukkuetta.",
+   "registration_url": "https://stadicup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=sc2027",
+   "official_url": "https://stadicup.fi/fi/turnausinfo/",
+   "status": "registration_open"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://stadicup.fi/fi/turnausinfo/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "fee",
+     "categories"
+    ]
+   },
+   {
+    "url": "https://stadicup.torneopal.fi/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "categories",
+     "registration_url"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Maailman suurin tyttöjen ja naisten jalkapalloturnaus, järjestetty vuodesta 1986. 2027 ke–su 9.–13.6., finaalit su 13.6. T7–T9 pelipäivät torstaista lauantaihin. Ikäluokkien syntymävuosia ei ilmoitettu sivulla."
+ },
+ {
+  "series_id": "hjk-talviturnaus",
+  "name": "HJK Talviturnaus",
+  "organizer": {
+   "name": "HJK Juniorit",
+   "website": "https://www.hjk-j.fi/"
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [
+   "Töölön kuplahalli",
+   "Pajamäen kuplahalli"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-01-30",
+   "end_date": "2027-01-31",
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "kilpa",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "haaste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "harraste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "harraste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "kilpa",
+     "format": "4v4"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "haaste",
+     "format": "4v4"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "harraste",
+     "format": "4v4"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2020,
+     "level": "kilpa",
+     "format": "4v4"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2020,
+     "level": "haaste",
+     "format": "4v4"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2020,
+     "level": "harraste",
+     "format": "4v4"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2018,
+     "level": "kilpa",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2018,
+     "level": "haaste+harraste",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2019,
+     "level": "kilpa",
+     "format": "4v4"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2019,
+     "level": "haaste+harraste",
+     "format": "4v4"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2020,
+     "level": "kilpa",
+     "format": "4v4"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2020,
+     "level": "haaste+harraste",
+     "format": "4v4"
+    }
+   ],
+   "categories_text": "4v4- ja 5v5-turnaus ikäluokille 2017–2020(2021), tytöille ja pojille omat sarjat. La 30.1.2027 Töölön kuplahalli: 2018 kilpa, haaste ja harrastesarjat + 2017 harrastesarja (5v5). La 30.1.2027 Pajamäen kuplahalli: 2019 kilpa, haaste ja harrastesarjat (4v4). Su 31.1.2027 Pajamäen kuplahalli: 2020–2021 syntyneet (4v4). Torneopalissa tytöille kilpa- ja haaste+harrastesarjat T7–T9.",
+   "fee_text": "Early Bird 105 €/joukkue 15.11.2026 asti. Tämän jälkeen 125 €/joukkue.",
+   "fee_min_eur": 125,
+   "fee_max_eur": 125,
+   "packages_text": null,
+   "team_count_text": null,
+   "registration_url": "https://hjktalvi.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=hjk_0041",
+   "official_url": "https://www.hjk-j.fi/palvelut/turnaukset-ja-sarjat/talviturnaus/",
+   "status": "registration_open"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://www.hjk-j.fi/palvelut/turnaukset-ja-sarjat/talviturnaus/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "fee",
+     "categories"
+    ]
+   },
+   {
+    "url": "https://hjktalvi.torneopal.fi/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "categories",
+     "registration_url"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Peliaika 25 min / peli; 2017–2018 syntyneille 4 peliä, 2019–2020(2021) syntyneille 3 peliä. Maksuton peruuttaminen 30.11.2026 asti, 50 % maksusta 31.12.2026 asti. Tulospalvelussa 'HJK talviturnaus' 30.–31.1.2027 Töölö."
+ },
+ {
+  "series_id": "hjs-saastopankki-turnaus",
+  "name": "Säästöpankki-turnaus (HJS talviturnaus)",
+  "organizer": {
+   "name": "Hämeenlinnan Jalkapalloseura (HJS)",
+   "website": "https://www.hjs.fi/"
+  },
+  "city": "Hämeenlinna",
+  "region": "Kanta-Häme",
+  "venues": [
+   "Säästöpankki-areena (Pulleri)"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2026-11-21",
+   "end_date": "2027-03-20",
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": "kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": "harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "kilpa",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "harraste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "kilpa",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "harraste",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2014,
+     "level": "kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2014,
+     "level": "harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2015,
+     "level": "kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2015,
+     "level": "harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2016,
+     "level": "kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2016,
+     "level": "harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2018,
+     "level": "kilpa",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2018,
+     "level": "harraste",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2019,
+     "level": "kilpa",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2019,
+     "level": "harraste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "harraste",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2017,
+     "level": "kilpa",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2017,
+     "level": "harraste",
+     "format": "5v5"
+    }
+   ],
+   "categories_text": "Pelipäivät: 21.11.2026 2017-pojat kilpa (8v8) ja harraste (5v5); 28.11.2026 2017-tytöt (5v5) peruttu, uusi päivä 20.3.2027; 5.12.2026 2016-pojat (8v8); 12.12.2026 2016-tytöt (8v8) peruttu; 16.1.2027 2015-pojat (8v8); 23.1.2027 2015-tytöt (8v8); 6.2.2027 2014-pojat (8v8); 13.2.2027 2014-tytöt (8v8); 13.3.2027 2018- ja 2019-pojat (5v5); 20.3.2027 2017-, 2018- ja 2019-tytöt (5v5). Jokaisessa ikäluokassa harraste- ja kilpasarjat.",
+   "fee_text": "2019–2018 pojat ja tytöt (F8–F9): 195 €/joukkue; 2017 pojat harraste (E10): 195 €; 2017 tytöt (E10): 195 €; 2017 pojat kilpa (E10): 245 €; 2016 pojat ja tytöt (E11): 245 €; 2015–2014 pojat ja tytöt (D12–D13): 295 €/joukkue.",
+   "fee_min_eur": 195,
+   "fee_max_eur": 295,
+   "packages_text": null,
+   "team_count_text": null,
+   "registration_url": "https://talviturnaus.hjs.fi/taso/ilmoitajoukkue.php?turnaus=hjs_0037",
+   "official_url": "https://talviturnaus.hjs.fi/",
+   "status": "registration_open"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://talviturnaus.hjs.fi/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "fee",
+     "categories",
+     "registration_url",
+     "status"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Yksipäiväisiä ikäluokkaturnauksia talven aikana Säästöpankki-areenan tekonurmella (n. 18 °C). 4 ottelua / joukkue, 1 x 25 min. Ilmoittautuminen auki, myös varapaikoille. Kuluton peruutus viimeistään 2 kk ennen turnausta. Tulospalvelussa erilliset rivit 16.1., 23.1., 6.2., 13.2., 13.3. ja 20.3.2027."
+ },
+ {
+  "series_id": "hjs-stadium-turnaus",
+  "name": "Stadium-turnaus (HJS)",
+  "organizer": {
+   "name": "Hämeenlinnan Jalkapalloseura (HJS)",
+   "website": "https://www.hjs.fi/"
+  },
+  "city": "Hämeenlinna",
+  "region": "Kanta-Häme",
+  "venues": [
+   "Pullerin kentät"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-06-19",
+   "end_date": "2027-06-20",
+   "registration_opens": null,
+   "registration_deadline": "2027-05-24",
+   "categories": [
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": "kilpa",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": "harraste",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "kilpa",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "harraste",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "kilpa",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "harraste",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "kilpa",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "harraste",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "kilpa",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "harraste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "kilpa",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "harraste",
+     "format": "5v5"
+    }
+   ],
+   "categories_text": "Poikien ikäluokat F8–D13 (2014–2019-syntyneet), jokaisessa harraste- ja kilpasarjat. Tyttöjoukkueet voivat ilmoittautua vuotta nuorempien tai oman ikäisten poikien sarjaan. F-ikäluokissa yksipäiväinen (2018 la 19.6., 2019 su 20.6.), muissa kaksipäiväinen.",
+   "fee_text": "F8–F9 (2018–2019) 125 €; E10 (2017) 195 €; E11 (2016) 225 €; D12 (2015) 275 €; D13 (2014) 275 €. Sisältää Stadium-treenipaketin (10 liiviä, merkkikartiosetti, varustekassi, arvo n. 70 €).",
+   "fee_min_eur": 125,
+   "fee_max_eur": 275,
+   "packages_text": "Turnausruokailu 11 €/hlö/ruokailu. Koulumajoitus Kaurialan koululla 32 €/hlö/yö sis. iltapala ja aamupala (pe–la ja la–su). Varaukset 24.5.2027 mennessä.",
+   "team_count_text": null,
+   "registration_url": "https://kevatturnaus.hjs.fi/taso/ilmoitajoukkue.php?turnaus=hjs_0038",
+   "official_url": "https://kevatturnaus.hjs.fi/",
+   "status": "registration_open"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://kevatturnaus.hjs.fi/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "fee",
+     "categories",
+     "packages",
+     "registration_deadline"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Peliaika F8–F9 1 x 25 min (4 ottelua), E10–D13 2 x 20 min (5 ottelua). Ilmoittautuminen sitova; kuluton peruutus 2 kk ennen turnausta. Ilmoittautuminen sekä majoitus- ja ruokailutilaukset 24.5.2027 mennessä. Ei Palloliiton tulospalvelun turnauslistalla (tarkistettu 19.12.2026). Ilmoittautumislinkki päätelty Torneopalin vakiomuodosta turnauskoodilla hjs_0038."
+ },
+ {
+  "series_id": "intersport-hyvinkaa-kevatturnaus",
+  "name": "Intersport Hyvinkää Kevätturnaus",
+  "organizer": {
+   "name": "Hyvinkään Palloseura (HyPS)",
+   "website": "https://www.hyps.fi/"
+  },
+  "city": "Hyvinkää",
+  "region": "Uusimaa",
+  "venues": [
+   "Kankurin liikuntapuisto"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-05-22",
+   "end_date": "2027-05-23",
+   "registration_opens": null,
+   "registration_deadline": "2027-05-02",
+   "categories": [
+    {
+     "gender": "T",
+     "birth_year": 2018,
+     "level": "taso 1 (EP)",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2018,
+     "level": "taso 2 (VP)",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "taso 1 (EP)",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "taso 2 (VP)",
+     "format": "5v5"
+    },
+    {
+     "gender": "S",
+     "birth_year": 2021,
+     "level": null,
+     "format": "4v4"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2019,
+     "level": "taso 1 (EP)",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2019,
+     "level": "taso 2 (VP)",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "taso 1 (EP)",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "taso 2 (VP)",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2020,
+     "level": "avoin",
+     "format": "4v4"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2020,
+     "level": "taso 1 (EP)",
+     "format": "4v4"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2020,
+     "level": "taso 2 (VP)",
+     "format": "4v4"
+    }
+   ],
+   "categories_text": "La 22.5.2027: Tytöt 2018 (T9) ja Pojat 2018 (P9) 5v5 Taso 1 (EP) / Taso 2 (VP); Tytöt & pojat 2021 (TP6) 4v4 yksi sarja (sekajoukkueet). Su 23.5.2027: Tytöt 2019 (T8) ja Pojat 2019 (P8) 5v5 Taso 1 (EP) / Taso 2 (VP); Tytöt 2020 (T7) 4v4 avoin; Pojat 2020 (P7) 4v4 Taso 1 (EP) / Taso 2 (VP). 4 ottelua / joukkue.",
+   "fee_text": "U6: 90 €/peliryhmä; U7: 105 €/peliryhmä; U8 & U9: 120 €/peliryhmä.",
+   "fee_min_eur": 90,
+   "fee_max_eur": 120,
+   "packages_text": null,
+   "team_count_text": null,
+   "registration_url": "https://hypskevat.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=hyps_0081",
+   "official_url": "https://www.hyps.fi/kevatturnaus/",
+   "status": "registration_open"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://www.hyps.fi/kevatturnaus/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "fee",
+     "categories",
+     "registration_deadline"
+    ]
+   },
+   {
+    "url": "https://hypskevat.torneopal.fi/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "registration_url"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Ilmoittautuminen sulkeutuu sarjojen täyttyessä, viimeistään 2.5.2027. Osallistuminen vahvistuu, kun maksu on maksettu. Turnaussivun peruutus- ja eräpäivätiedoissa on vielä vuoden 2026 päivämäärät. Kaikille osallistumismitalit."
+ },
+ {
+  "series_id": "hyvinkaan-eloturnaus",
+  "name": "Hyvinkään Eloturnaus",
+  "organizer": {
+   "name": "Hyvinkään Palloseura (HyPS)",
+   "website": "https://www.hyps.fi/"
+  },
+  "city": "Hyvinkää",
+  "region": "Uusimaa",
+  "venues": [
+   "Kankurin liikuntapuisto",
+   "Metsäkaltevan tekonurmi",
+   "Perttulan nurmet",
+   "Hyvinkään urheilupuisto",
+   "Rajamäen urheilualue",
+   "Jokelan kentät",
+   "Riihimäen keskuskenttä"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-07-30",
+   "end_date": "2027-08-01",
+   "registration_opens": "2026-09-04",
+   "registration_deadline": null,
+   "categories": [
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": "taso 1",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": "taso 2",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": "taso 3",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "taso 1",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "taso 2",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "taso 3",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "taso 1",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "taso 2",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "taso 3",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "taso 1",
+     "format": "7v7"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "taso 2",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "taso 3",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2014,
+     "level": "taso 1",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2014,
+     "level": "taso 2",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2015,
+     "level": "taso 1",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2015,
+     "level": "taso 2",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2016,
+     "level": "taso 1",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2016,
+     "level": "taso 2",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2017,
+     "level": "taso 1",
+     "format": "7v7"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2017,
+     "level": "taso 2",
+     "format": "5v5"
+    }
+   ],
+   "categories_text": "2014–2017-syntyneet tytöt ja pojat. Pojat 2014–2016: Taso 1 (Etelän tasot 1–2), Taso 2 (3–4), Taso 3 (5–6), 8v8. Pojat 2017: Taso 1 7v7, Tasot 2–3 5v5. Tytöt 2014–2016: Taso 1 (Etelän tasot 2–3) ja Taso 2 (4–5), 8v8. Tytöt 2017: Taso 1 7v7, Taso 2 5v5. 3 ottelua / päivä.",
+   "fee_text": "Early Bird (4 ensimmäistä paikkaa, ei HyPS, kussakin sarjassa tai 31.12.2026 saakka): 1-taso U13 & U12 279 €, muut 8v8 259 €, U10 1-taso 7v7 229 €, U10 2- & 3-taso 5v5 209 €. Normaalihinnat: 329 € / 299 € / 269 € / 239 €. Kahden yön koulumajoituksen varanneille 100 % ja yhden yön 50 % alennus osallistumismaksusta (31.12.2026 mennessä).",
+   "fee_min_eur": 209,
+   "fee_max_eur": 329,
+   "packages_text": "Koulumajoituspaketit (sis. lämpimät ateriat saapumispäivän päivällisestä lähtöpäivän lounaaseen), kuljetuspaketit ja joukkueruokailupaketit (myyntiin viimeistään keväällä 2027) Torneopalin kautta. Passit vahvistettava 31.5.2027 mennessä.",
+   "team_count_text": "2026: 218 joukkuetta, joista 21 ulkomaalaista.",
+   "registration_url": "https://eloturnaus.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=hyps_0080",
+   "official_url": "https://www.hyps.fi/turnaukset-ja-tapahtumat/eloturnaus/",
+   "status": "registration_open"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://www.hyps.fi/turnaukset-ja-tapahtumat/eloturnaus/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "fee",
+     "categories",
+     "registration_opens",
+     "packages"
+    ]
+   },
+   {
+    "url": "https://eloturnaus.torneopal.fi/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "registration_url"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Sarjat kaksipäiväisiä 31.7.–1.8.2027; halutessaan joukkue voi aloittaa yhdellä ottelulla jo pe 30.7. Ilmoittautuminen sulkeutuu sarjojen täyttyessä, sarjakoot vahvistetaan huhtikuussa 2027; täydessä sarjassa kannattaa ilmoittautua jonoon. Kuluton peruutus 31.3.2027 asti (jos laskua ei maksettu)."
+ },
+ {
+  "series_id": "hyvinkaan-5v5-eloturnaus",
+  "name": "Hyvinkään 5v5 Eloturnaus",
+  "organizer": {
+   "name": "Hyvinkään Palloseura (HyPS)",
+   "website": "https://www.hyps.fi/"
+  },
+  "city": "Hyvinkää",
+  "region": "Uusimaa",
+  "venues": [
+   "Kankurin liikuntapuisto"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-08-21",
+   "end_date": "2027-08-22",
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [
+    {
+     "gender": "T",
+     "birth_year": 2018,
+     "level": "taso 1 (EP)",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2018,
+     "level": "taso 2 (VP)",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "taso 1 (kilpa)",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "taso 2 (EP)",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "taso 3 (VP)",
+     "format": "5v5"
+    },
+    {
+     "gender": "S",
+     "birth_year": 2021,
+     "level": "yleinen",
+     "format": "4v4"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2019,
+     "level": "taso 1 (EP)",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2019,
+     "level": "taso 2 (VP)",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2020,
+     "level": "taso 1 (EP)",
+     "format": "4v4"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2020,
+     "level": "taso 2 (VP)",
+     "format": "4v4"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "taso 1 (EP)",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "taso 2 (VP)",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2020,
+     "level": "taso 1 (EP)",
+     "format": "4v4"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2020,
+     "level": "taso 2 (VP)",
+     "format": "4v4"
+    }
+   ],
+   "categories_text": "La 21.8.2027: Tytöt 2018 (T9) 5v5 EP/VP; Pojat 2018 (P9) 5v5 Taso 1 (kilpa), Taso 2 (EP), Taso 3 (VP); Pojat & tytöt 2021 (PT6) 4v4 yksi taso. Su 22.8.2027: Tytöt 2019 (T8) 5v5 EP/VP; Tytöt 2020 (T7) 4v4 EP/VP; Pojat 2019 (P8) 5v5 EP/VP; Pojat 2020 (P7) 4v4 EP/VP. Kaikki sarjat yksipäiväisiä.",
+   "fee_text": "U6: 90 €/peliryhmä; U7: 105 €/peliryhmä; U8–U9: 120 €/peliryhmä; PU9 kilpasarja: 140 €/peliryhmä.",
+   "fee_min_eur": 90,
+   "fee_max_eur": 140,
+   "packages_text": null,
+   "team_count_text": "Kolmena ensimmäisenä vuonna yli 100 juniorijoukkuetta.",
+   "registration_url": "https://5v5eloturnaus.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=hyps_0051",
+   "official_url": "https://www.hyps.fi/eloturnaus5vs5/",
+   "status": "registration_open"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://www.hyps.fi/eloturnaus5vs5/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "fee",
+     "categories",
+     "registration_url"
+    ]
+   },
+   {
+    "url": "https://www.hyps.fi/turnaukset2027/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "status"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Tulospalvelun listassa vain 21.8.2027; järjestäjän sivun mukaan 21.–22.8.2027. Sivulla ilmoittautumisen sulkeutuminen 'viimeistään 2.8.2026' (todennäköisesti kirjoitusvirhe, 2027). Kuluton peruutus maksetusta osallistumisesta 18.7.2027 asti (15 € käsittelykulu)."
+ },
+ {
+  "series_id": "ktp-cup",
+  "name": "KTP Cup",
+  "organizer": {
+   "name": "FC KTP Juniorit",
+   "website": "https://fcktpjuniorit.fi/"
+  },
+  "city": "Kotka",
+  "region": "Kymenlaakso",
+  "venues": [
+   "Kotkan alueen kentät"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-08-07",
+   "end_date": "2027-08-08",
+   "registration_opens": null,
+   "registration_deadline": "2027-06-14",
+   "categories": [
+    {
+     "gender": "P",
+     "birth_year": 2020,
+     "level": null,
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": null,
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "vähemmän pelanneet",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "enemmän pelanneet",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "kilpa",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "haaste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "harraste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": "kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": "haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": "harraste",
+     "format": "8v8"
+    }
+   ],
+   "categories_text": "P7 (2020), P8 (2019) 5v5; P9 (2018) vähemmän/enemmän pelanneet 5v5; P10 (2017) Kilpa/Haaste/Harraste 5v5 (pelkät lohkopelit, ≥ 4 peliä); P11 (2016), P12 (2015), P13 (2014) Kilpa/Haaste/Harraste 8v8 (lohkot + sijoituspelit, ≥ 5 peliä). Kussakin sarjassa 12 paikkaa.",
+   "fee_text": "5v5-sarjat 75 € (Early bird: 12 ensimmäiselle joukkueelle tai 31.1.2027 asti), sen jälkeen 99 €; 8v8-sarjat 150 € (Early bird), sen jälkeen 199 €.",
+   "fee_min_eur": 75,
+   "fee_max_eur": 199,
+   "packages_text": null,
+   "team_count_text": "12 joukkuetta / sarja.",
+   "registration_url": "https://turnauspolku.fi/ktp-cup-2027",
+   "official_url": "https://fcktpjuniorit.fi/turnaukset/ktp-cup/",
+   "status": "registration_open"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://fcktpjuniorit.fi/turnaukset/ktp-cup/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "registration_deadline",
+     "registration_url"
+    ]
+   },
+   {
+    "url": "https://turnauspolku.fi/ktp-cup-2027",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "fee",
+     "categories",
+     "status"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Syysturnaus osana FC KTP:n 100-vuotisjuhlavuotta, poikien P7–P13 ikäluokille. Ilmoittautuminen Turnauspolku-palvelussa, sulkeutuu 14.6.2027. Ei (vielä) Palloliiton tulospalvelun turnauslistalla."
+ },
+ {
+  "series_id": "ktp-tyttoturnaus",
+  "name": "KTP Tyttöturnaus",
+  "organizer": {
+   "name": "FC KTP Juniorit",
+   "website": "https://fcktpjuniorit.fi/"
+  },
+  "city": "Kotka",
+  "region": "Kymenlaakso",
+  "venues": [
+   "Kotkan alueen kentät"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-05-15",
+   "end_date": "2027-05-16",
+   "registration_opens": null,
+   "registration_deadline": "2027-04-18",
+   "categories": [
+    {
+     "gender": "T",
+     "birth_year": 2020,
+     "level": null,
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2019,
+     "level": null,
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2018,
+     "level": "enemmän pelanneet",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2018,
+     "level": "vähemmän pelanneet",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2017,
+     "level": "enemmän pelanneet",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2017,
+     "level": "vähemmän pelanneet",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2016,
+     "level": "kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2016,
+     "level": "haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2015,
+     "level": "kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2015,
+     "level": "haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2014,
+     "level": "kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2014,
+     "level": "haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2013,
+     "level": "kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2013,
+     "level": "haaste",
+     "format": "8v8"
+    }
+   ],
+   "categories_text": "T7 (2020), T8 (2019) 5v5; T9 (2018) ja T10 (2017) enemmän/vähemmän pelanneet 5v5; T11 (2016), T12 (2015), T13 (2014), T14 (2013) Kilpa ja Haaste 8v8 (lohkot + sijoituspelit). Sarjat yksipäiväisiä, 12 paikkaa / sarja, ≥ 4 peliä / joukkue.",
+   "fee_text": "5v5-sarjat 75 € (Early bird: 12 ensimmäiselle joukkueelle tai 31.1.2027 asti), sen jälkeen 89 €; 8v8-sarjat 75 € (Early bird), sen jälkeen 99 €.",
+   "fee_min_eur": 75,
+   "fee_max_eur": 99,
+   "packages_text": null,
+   "team_count_text": "12 joukkuetta / sarja.",
+   "registration_url": "https://turnauspolku.fi/ktp-tyttoturnaus-2027",
+   "official_url": "https://fcktpjuniorit.fi/turnaukset/tyttoturnaus_kotka/",
+   "status": "registration_open"
+  },
+  "past_editions_seen": [
+   {
+    "year": 2026,
+    "start_date": "2026-05-16",
+    "end_date": "2026-05-17",
+    "team_count_text": null
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://fcktpjuniorit.fi/turnaukset/tyttoturnaus_kotka/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "registration_deadline",
+     "registration_url"
+    ]
+   },
+   {
+    "url": "https://turnauspolku.fi/ktp-tyttoturnaus-2027",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "fee",
+     "categories",
+     "status"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Yksi alueen suurimmista tyttöjalkapallotapahtumista, osa FC KTP:n 100-vuotisjuhlavuotta. Ilmoittautuminen Turnauspolku-palvelussa, viimeinen ilmoittautumispäivä 18.4.2027. Vuonna 2026 käytettiin Torneopalia (ktptyttoturnaus.torneopal.fi)."
+ },
+ {
+  "series_id": "talvi-vantaa-cup",
+  "name": "Talvi Vantaa Cup",
+  "organizer": {
+   "name": "Vantaan Jalkapalloseura (VJS)",
+   "website": "https://vjs.fi/"
+  },
+  "city": "Vantaa",
+  "region": "Uusimaa",
+  "venues": [
+   "Aktia Areena (VJS Areena), Martinkyläntie 1",
+   "Myyrmäki-halli",
+   "Myyrmäen jalkapallostadion"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-02-06",
+   "end_date": "2027-03-07",
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "taso 2",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "taso 3",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "taso 1",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "taso 2",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "taso 3",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "taso 1",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "taso 2",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "taso 3",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2020,
+     "level": "taso 1",
+     "format": "4v4"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2020,
+     "level": "taso 3",
+     "format": "4v4"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2018,
+     "level": "perustaso",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2019,
+     "level": "perustaso",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": "kutsu",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": "avoin",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "kutsu",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "avoin",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "kutsu",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "avoin",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "kutsu",
+     "format": "7v7"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2013,
+     "level": "kutsu",
+     "format": "11v11"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2012,
+     "level": "kutsu",
+     "format": "11v11"
+    }
+   ],
+   "categories_text": "Osa 1, 6.–7.2.2027, 4v4- ja 5v5-sarjat U7–U10: la U10, U7, TU8 ja TU9, su U8 ja U9. Taso 1 U7–U9 (etelän tasot 1–2), Taso 2 U8–U10 (etelän taso 3), Taso 3 U7–U10 (etelän tasot 4–5); tytöillä yksi taso (perustaso). Osa 2, 5.–7.3.2027: Kilpa U10 (7v7) ja Kutsu U11–U13 sekä Avoin U11–U13 (8v8), 5 ottelua; Kutsu PU14 ja PU15 6.–7.3.2027 ulkosarja 11v11.",
+   "fee_text": "6.–7.2.: 4v4 150 € ja 5v5 170 €/peliryhmä. 5.–7.3.: 380 €/joukkue; ulkosarja (PU14–PU15) 280 €/joukkue.",
+   "fee_min_eur": 150,
+   "fee_max_eur": 380,
+   "packages_text": "Turnaushotelli Sokos Hotel Flamingo (Jumbo): kahden yön majoituspaketti 210–225 €/henkilö huoneen koon mukaan, sis. aamiaiset, 2 Sportti-illallista hotellilla ja kaksi lounasta turnauspaikalla.",
+   "team_count_text": null,
+   "registration_url": "https://talvivantaacup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=VJS_0027",
+   "official_url": "https://vjs.fi/talvivantaacup/",
+   "status": "registration_open"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://vjs.fi/talvivantaacup/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "fee",
+     "categories",
+     "packages",
+     "registration_url",
+     "status"
+    ]
+   },
+   {
+    "url": "https://talvivantaacup.torneopal.fi/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "categories"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Kaksi erillistä turnausviikonloppua. Kutsu PU14/PU15 (2013/2012) syntymävuodet päätelty ikäluokasta. Lisätietoja vantaacup.turnaukset@vjs.fi."
+ },
+ {
+  "series_id": "vantaa-cup",
+  "name": "Vantaa Cup",
+  "organizer": {
+   "name": "Vantaan Jalkapalloseura (VJS)",
+   "website": "https://vjs.fi/"
+  },
+  "city": "Vantaa",
+  "region": "Uusimaa",
+  "venues": [
+   "Myyrmäen urheilupuisto",
+   "Tikkurilan urheilupuisto",
+   "Kartanonkosken urheilupuisto",
+   "Vapaalanaukee"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-06-19",
+   "end_date": "2027-07-04",
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [
+    {
+     "gender": "S",
+     "birth_year": 2017,
+     "level": "taso 3",
+     "format": "5v5"
+    },
+    {
+     "gender": "S",
+     "birth_year": 2018,
+     "level": "kutsu",
+     "format": "5v5"
+    },
+    {
+     "gender": "S",
+     "birth_year": 2018,
+     "level": "taso 2",
+     "format": "5v5"
+    },
+    {
+     "gender": "S",
+     "birth_year": 2018,
+     "level": "taso 3",
+     "format": "5v5"
+    },
+    {
+     "gender": "S",
+     "birth_year": 2019,
+     "level": "taso 1",
+     "format": "5v5"
+    },
+    {
+     "gender": "S",
+     "birth_year": 2019,
+     "level": "taso 2",
+     "format": "5v5"
+    },
+    {
+     "gender": "S",
+     "birth_year": 2019,
+     "level": "taso 3",
+     "format": "5v5"
+    },
+    {
+     "gender": "S",
+     "birth_year": 2020,
+     "level": "taso 1",
+     "format": "4v4"
+    },
+    {
+     "gender": "S",
+     "birth_year": 2020,
+     "level": "taso 3",
+     "format": "4v4"
+    },
+    {
+     "gender": "S",
+     "birth_year": 2021,
+     "level": "taso 1",
+     "format": "4v4"
+    },
+    {
+     "gender": "S",
+     "birth_year": 2021,
+     "level": "taso 3",
+     "format": "4v4"
+    },
+    {
+     "gender": "S",
+     "birth_year": 2014,
+     "level": "kutsu",
+     "format": "8v8"
+    },
+    {
+     "gender": "S",
+     "birth_year": 2014,
+     "level": "avoin",
+     "format": "8v8"
+    },
+    {
+     "gender": "S",
+     "birth_year": 2014,
+     "level": "harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "S",
+     "birth_year": 2015,
+     "level": "kutsu",
+     "format": "8v8"
+    },
+    {
+     "gender": "S",
+     "birth_year": 2015,
+     "level": "avoin",
+     "format": "8v8"
+    },
+    {
+     "gender": "S",
+     "birth_year": 2015,
+     "level": "harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "S",
+     "birth_year": 2016,
+     "level": "kutsu",
+     "format": "8v8"
+    },
+    {
+     "gender": "S",
+     "birth_year": 2016,
+     "level": "avoin",
+     "format": "8v8"
+    },
+    {
+     "gender": "S",
+     "birth_year": 2016,
+     "level": "harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "S",
+     "birth_year": 2017,
+     "level": "kutsu",
+     "format": "7v7"
+    },
+    {
+     "gender": "S",
+     "birth_year": 2017,
+     "level": "avoin",
+     "format": "7v7"
+    }
+   ],
+   "categories_text": "Osa 1, 19.–20.6.2027, 4v4- ja 5v5-sarjat U6–U10 (U6, U8 ja U10 la, U7 ja U9 su; U9 kutsusarja molempina päivinä). Taso 1 U6–U9 (etelän tasot 1–2), Taso 2 U8–U9 (etelän taso 3), Taso 3 U6–U10 (etelän tasot 4–5). Osa 2, 2.–4.7.2027, 7v7- ja 8v8-sarjat: Kilpa/Kutsu U10 7v7, Kutsu U11–U13 (Etelän Liiga ja taso 1), Avoin U10–U13 (tasot 2–3), Harraste U11–U13.",
+   "fee_text": "4v4 99 €/peliryhmä; 5v5 119 €/peliryhmä; U9 kutsusarja 169 €/peliryhmä (kaksipäiväinen); Kilpa U10 ja Kutsu U11–U13 325 €/peliryhmä; Avoin U10–13 285 €/peliryhmä; Harraste U11–U13 185 €/peliryhmä.",
+   "fee_min_eur": 99,
+   "fee_max_eur": 325,
+   "packages_text": "Kauttamme majoituksen varaavat joukkueet saavat osallistumismaksun kokonaan maksutta. Majoituspaketit ilmoittautumissivulla.",
+   "team_count_text": null,
+   "registration_url": "https://vantaacup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=VJS_0028",
+   "official_url": "https://vjs.fi/vantaacup/",
+   "status": "registration_open"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://vjs.fi/vantaacup/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "fee",
+     "categories",
+     "registration_url"
+    ]
+   },
+   {
+    "url": "https://vantaacup.torneopal.fi/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "categories",
+     "packages"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Kaksi osaa: pienpelit 19.–20.6. ja 7v7/8v8 2.–4.7.2027. Sarjat torneopalissa ilman sukupuolijakoa (U-ikäluokat). Tulospalvelun listassa 19.6.–4.7.2027 (sama). Lisätietoja vantaacup.turnaukset@vjs.fi."
+ },
+ {
+  "series_id": "njs-winter-cup",
+  "name": "NJS Winter Cup",
+  "organizer": {
+   "name": "Nurmijärven Jalkapalloseura (NJS)",
+   "website": "https://www.njs.fi/"
+  },
+  "city": "Nurmijärvi",
+  "region": "Uusimaa",
+  "venues": [
+   "Nurmijärven Sähkö Areena, Klaukkala"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-02-13",
+   "end_date": "2027-02-14",
+   "registration_opens": "2026-10-16",
+   "registration_deadline": null,
+   "categories": [
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": "harraste",
+     "format": null
+    }
+   ],
+   "categories_text": "P11 (2016) Harraste 12 joukkuetta, 2-päiväinen (la alkusarja, su loppusarja), 8v8, 1 x 25 min, 3 peliä/päivä. Lisäksi P13 (2014) miniturnaus la 13.2.",
+   "fee_text": "Kaksipäiväisen turnauksen hinta on 220 EUR.",
+   "fee_min_eur": 220,
+   "fee_max_eur": 220,
+   "packages_text": null,
+   "team_count_text": "P11: 12 joukkuetta.",
+   "registration_url": "https://njswintercup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=njs_0044",
+   "official_url": "https://njswintercup.torneopal.fi/",
+   "status": "registration_open"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://njswintercup.torneopal.fi/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "fee",
+     "categories",
+     "registration_opens",
+     "registration_url"
+    ]
+   },
+   {
+    "url": "https://njs.jopox.fi/seura/5072/njs-winter-cup-2027",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "fee"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Harrastetason halliturnaus Klaukkalassa (Kisatie 9). Seuran Jopox-sivulla sarjoina P10 (2017) ja P11 (2016); Torneopal-sivulla P11 (2016) ja P13 (2014) miniturnaus – tarkista ajantasainen tieto Torneopalista. Lisätietoja turnaukset@njs.fi."
+ },
+ {
+  "series_id": "saimaa-turnaus",
+  "name": "Juniorijalkapallon Saimaa Turnaus",
+  "organizer": {
+   "name": "Palloliitto Itäinen alue",
+   "website": "https://www.palloliitto.fi/juniorijalkapallon-saimaa-turnaus"
+  },
+  "city": "Lappeenranta",
+  "region": "Etelä-Karjala",
+  "venues": [
+   "Lauritsalan urheilukenttä",
+   "Lappeenrannan ja Imatran kentät"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-10-09",
+   "end_date": "2027-10-10",
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [],
+   "categories_text": null,
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": "https://www.palloliitto.fi/juniorijalkapallon-saimaa-turnaus",
+   "status": "announced"
+  },
+  "past_editions_seen": [
+   {
+    "year": 2026,
+    "start_date": "2026-10-03",
+    "end_date": "2026-10-04",
+    "team_count_text": null
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates"
+    ]
+   },
+   {
+    "url": "https://www.palloliitto.fi/juniorijalkapallon-saimaa-turnaus",
+    "accessed": "2026-12-19",
+    "supports": [
+     "fee",
+     "categories"
+    ]
+   }
+  ],
+  "confidence": "medium",
+  "notes": "52. Saimaa Turnaus 9.–10.10.2027 Palloliiton tulospalvelun turnauslistan mukaan; turnaussivulla vielä vuoden 2026 tiedot. 2026: P16–P10 ja T18 kaksipäiväisinä, P8–P9 ja T9–T15 yksipäiväisinä; osallistumismaksut 2026: kaksipäiväiset 280 €/joukkue, yksipäiväiset 120 €/joukkue; ilmoittautuminen Tasossa 31.8. mennessä. Turnaus pelataan aina seuraavan vuoden ikärajoilla."
+ },
+ {
+  "series_id": "helsinki-cup",
+  "name": "Helsinki Cup",
+  "organizer": {
+   "name": "Helsinki Cup",
+   "website": "https://helsinkicup.fi/"
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [
+   "Käpylän urheilupuisto",
+   "kenttiä Helsingissä, Espoossa ja Vantaalla"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": 1976,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-07-12",
+   "end_date": "2027-07-17",
+   "registration_opens": "2026-09-15",
+   "registration_deadline": "2027-04-30",
+   "categories": [
+    {
+     "gender": "P",
+     "birth_year": 2020,
+     "level": null,
+     "format": "4v4"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": null,
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": null,
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "Trophy",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": null,
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "Trophy",
+     "format": "7v7"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": null,
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": null,
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": null,
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2013,
+     "level": null,
+     "format": "11v11"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2012,
+     "level": null,
+     "format": "11v11"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2011,
+     "level": null,
+     "format": "11v11"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2020,
+     "level": null,
+     "format": "4v4"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2019,
+     "level": null,
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2018,
+     "level": null,
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2017,
+     "level": null,
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2017,
+     "level": "Trophy",
+     "format": "7v7"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2016,
+     "level": "kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2016,
+     "level": "yleis/harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2015,
+     "level": "kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2015,
+     "level": "yleis/harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2014,
+     "level": "kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2014,
+     "level": "yleis/harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2013,
+     "level": null,
+     "format": "11v11"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2013,
+     "level": "harraste",
+     "format": "11v11"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2012,
+     "level": null,
+     "format": "11v11"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2012,
+     "level": "harraste",
+     "format": "11v11"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2011,
+     "level": null,
+     "format": "11v11"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2011,
+     "level": "harraste",
+     "format": "11v11"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2009,
+     "level": null,
+     "format": "11v11"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2009,
+     "level": "harraste",
+     "format": "11v11"
+    }
+   ],
+   "categories_text": "Pojat B7–B16 (2020–2011): B7 4v4, B8–B10 5v5, B9 Trophy 5v5, B10 Trophy 7v7, B11–B13 8v8, B14–B16 11v11, lisäksi harrastesarjat B11H–B15H. Tytöt G7–G18 (2020–2009): G7 4v4, G8–G10 5v5, G10 7v7 Trophy, G11–G13 kilpa (K) sekä yleis & harraste (Y/H) 8v8, G14–G18 ja G14H–G18H 11v11. B7–B10 tasot: Kilpa (liiton tasot 1–2), Yleis (3–4), Harraste (5).",
+   "fee_text": "Early Bird 31.12.2026 asti: G7 4v4 240 € (EB 220 €); G8–10 5v5 415 € (EB 315 €); G10 7v7 Trophy 450 € (EB 350 €); G11–G13 460 € (EB 360 €); G14–G18 500 € (EB 400 €); B7 4v4 240 € (EB 220 €); B8–B10 5v5 415 € (EB 395 €); B10 Trophy 7v7 450 € (EB 430 €); B11–B13 & B11H–B15H 8v8 485 € (EB 465 €); B14–B16 11v11 & B14H–15H 545 € (EB 525 €).",
+   "fee_min_eur": 220,
+   "fee_max_eur": 545,
+   "packages_text": "Turnauspaketit ja hotellivaihtoehdot: https://helsinkicup.fi/turnauspaketti-ja-majoitus/turnauspaketit/",
+   "team_count_text": "2026: 1 729 joukkuetta 18 maasta.",
+   "registration_url": "https://helsinkicup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=hc2027",
+   "official_url": "https://helsinkicup.fi/",
+   "status": "registration_open"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://helsinkicup.fi/turnausinfo/sarjat-ja-hinnat/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "fee",
+     "categories",
+     "registration_opens",
+     "registration_deadline"
+    ]
+   },
+   {
+    "url": "https://helsinkicup.fi/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "status"
+    ]
+   },
+   {
+    "url": "https://helsinkicup.torneopal.fi/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "registration_url"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Yksi maailman tunnetuimmista juniorijalkapalloturnauksista, järjestetty vuodesta 1976. Ilmoittautuminen auki 15.9.2026–30.4.2027 ja voimassa vasta, kun maksu on maksettu. B7–B10: kuusi ottelua, ei sarjataulukoita (paitsi Trophy-sarjat). Tyttöjen early bird -alennus on suurempi kuin poikien."
+ },
+ {
+  "series_id": "helsinki-open-pk35",
+  "name": "Helsinki Open",
+  "organizer": {
+   "name": "PK-35 Juniorit",
+   "website": "https://juniorit.pk-35.fi/"
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [
+   "Pihlajamäki",
+   "Myllypuro",
+   "Vuosaari",
+   "Kontula",
+   "Käpylä",
+   "Pukinmäki",
+   "Latokartano"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-04-17",
+   "end_date": "2027-04-25",
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": "kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": "haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": "harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "kilpa",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "haaste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "harraste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "kilpa",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "haaste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "harraste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2020,
+     "level": "kilpa",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2020,
+     "level": "haaste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2020,
+     "level": "harraste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2021,
+     "level": "kilpa",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2021,
+     "level": "haaste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2021,
+     "level": "harraste",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2014,
+     "level": "kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2014,
+     "level": "haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2014,
+     "level": "harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2015,
+     "level": "kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2015,
+     "level": "haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2015,
+     "level": "harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2016,
+     "level": "kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2016,
+     "level": "haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2016,
+     "level": "harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2017,
+     "level": "kilpa",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2017,
+     "level": "haaste",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2017,
+     "level": "harraste",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2018,
+     "level": "kilpa",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2018,
+     "level": "haaste",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2018,
+     "level": "harraste",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2019,
+     "level": "kilpa",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2019,
+     "level": "haaste",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2019,
+     "level": "harraste",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2020,
+     "level": "kilpa",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2020,
+     "level": "haaste",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2020,
+     "level": "harraste",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2021,
+     "level": "kilpa",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2021,
+     "level": "haaste",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2021,
+     "level": "harraste",
+     "format": "5v5"
+    }
+   ],
+   "categories_text": "Pojat 2014–2017 Kilpa, Haaste ja Harraste 8vs8 la–su 17.–18.4.; Pojat P2019 ja P2021 5vs5 la 24.4. ja P2018 ja P2020 5vs5 su 25.4. (Pihlajamäki); Tytöt 2014–2016 Kilpa, Haaste ja Harraste 8vs8 la–su 17.–18.4.; Tytöt 2017–2021 Kilpa, Haaste ja Harraste 5vs5 la 24.4. (Pihlajamäki).",
+   "fee_text": "5v5: 99 €; 8v8: 169 €",
+   "fee_min_eur": 99,
+   "fee_max_eur": 169,
+   "packages_text": null,
+   "team_count_text": null,
+   "registration_url": "https://www.gameresultsonline.com/pk35/helsinki-open-2027/join",
+   "official_url": "https://juniorit.pk-35.fi/toiminta/turnaukset/",
+   "status": "registration_open"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://juniorit.pk-35.fi/toiminta/turnaukset/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "fee",
+     "categories"
+    ]
+   },
+   {
+    "url": "https://www.gameresultsonline.com/pk35/helsinki-open-2027",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "fee",
+     "registration_url"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "32. Helsinki Open. 5v5-sarjat yksipäiväisiä (3 peliä), 8v8-sarjat kaksipäiväisiä (5 peliä), peliaika 1 x 25 min. Kuluton peruutus 15.2.2027 mennessä (maksetusta 25 € käsittelymaksu), 16.2.2027 alkaen täysi maksu. Ilmoittautuminen GameResultsOnline-palvelussa. Tulospalvelun listassa 17.–25.4.2027."
+ },
+ {
+  "series_id": "kapa-kevatturnaus",
+  "name": "Kevätturnaus (Käpylän Pallo)",
+  "organizer": {
+   "name": "Käpylän Pallo (KäPa)",
+   "website": "https://kapylanpallo.fi/"
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [
+   "Käpylän urheilupuisto",
+   "KäPa Campus (Vallilanlaakso)"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-05-29",
+   "end_date": "2027-05-30",
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": "kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": "haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": "harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "elite",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "elite",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "elite",
+     "format": "7v7"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "kilpa",
+     "format": "7v7"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": null,
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": null,
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": null,
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2020,
+     "level": null,
+     "format": "4v4"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2021,
+     "level": null,
+     "format": "4v4"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2022,
+     "level": null,
+     "format": "4v4"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2014,
+     "level": "kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2014,
+     "level": "haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2015,
+     "level": "kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2015,
+     "level": "haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2016,
+     "level": "kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2016,
+     "level": "haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2017,
+     "level": "kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2017,
+     "level": "haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2018,
+     "level": null,
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2019,
+     "level": null,
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2020,
+     "level": null,
+     "format": "4v4"
+    }
+   ],
+   "categories_text": "Pojat D13 (2014) Kilpa/Haaste/Harraste 8v8; D12 (2015) ja E11 (2016) Elite/Kilpa/Haaste/Harraste 8v8; E10 (2017) Elite ja Kilpa 7v7 sekä 5v5; F9 (2018) ja F8 (2019) 5v5; F7 (2020) 4v4; H6–5 (2021–2022) 4v4. Tytöt D13–12 (2014–2015) ja E11–10 (2016–2017) Kilpa/Haaste 8v8; F9–8 (2018–2019) 5v5; F7 (2020) 4v4.",
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "team_count_text": null,
+   "registration_url": "https://kapakevat.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=kapa_0027",
+   "official_url": "https://kapylanpallo.fi/turnaukset/kevatturnaus",
+   "status": "registration_open"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://kapakevat.torneopal.fi/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "categories",
+     "registration_url",
+     "status"
+    ]
+   },
+   {
+    "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates"
+    ]
+   }
+  ],
+  "confidence": "medium",
+  "notes": "17. Kevätturnaus, kaksipäiväinen, koulujen loppumisen aikaan. Päivämäärät Palloliiton tulospalvelun listasta (Torneopal-sivulla ei päivämääriä). Peliaika 8v8 & 7v7 25 min, 5v5 & 4v4 18 min. Hintoja ei voitu tarkistaa (kevatturnaus.com ja kapylanpallo.fi eivät auenneet tässä ajossa). Yhteys info@kapylanpallo.fi."
+ },
+ {
+  "series_id": "nurmijarvi-cup",
+  "name": "Nurmijärvi Cup",
+  "organizer": {
+   "name": "Nurmijärven Jalkapalloseura (NJS)",
+   "website": "https://www.njs.fi/"
+  },
+  "city": "Nurmijärvi",
+  "region": "Uusimaa",
+  "venues": [
+   "Klaukkalan urheilupuisto"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-05-08",
+   "end_date": "2027-05-09",
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [
+    {
+     "gender": "T",
+     "birth_year": 2014,
+     "level": "kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2014,
+     "level": "haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2014,
+     "level": "harraste",
+     "format": "8v8"
+    }
+   ],
+   "categories_text": "2014-syntyneiden tyttöjen turnaus: T2014 Kilpa, Haaste ja Harraste, 8v8, 1 x 25 min, 6 peliä, la–su.",
+   "fee_text": "Early Bird hinta 200 € (30.11.2026 asti), minkä jälkeen 240 €",
+   "fee_min_eur": 200,
+   "fee_max_eur": 240,
+   "packages_text": "Torneopal-sivulla osio 'Majoitus ja ruokailut'.",
+   "team_count_text": "Viime vuonna lähes 50 joukkuetta.",
+   "registration_url": "https://nurmijarvicup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=njs_0045",
+   "official_url": "https://nurmijarvicup.torneopal.fi/",
+   "status": "registration_open"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://nurmijarvicup.torneopal.fi/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "fee",
+     "categories",
+     "registration_url"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Ajoitettu Eteläisen alueen sarjapelivapaalle viikonlopulle. Kaikista sijoista pelataan loppuun asti. Yhteys t2014@njs.fi. Tulospalvelun listassa 8.–9.5.2027 (sama)."
+ },
+ {
+  "series_id": "masto-cup-talvi-soveltava",
+  "name": "Masto Cup Soveltavan jalkapallon talviturnaus",
+  "organizer": {
+   "name": "FC Lahti ry (juniorit)",
+   "website": "https://fclahtijuniorit.fi/seura/4182/talvi-masto-cupit"
+  },
+  "city": "Lahti",
+  "region": "Päijät-Häme",
+  "venues": [
+   "Liikuntakeskus Pajulahti (halli)"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-01-22",
+   "end_date": "2027-01-24",
+   "registration_opens": null,
+   "registration_deadline": "2026-11-30",
+   "categories": [
+    {
+     "gender": "S",
+     "birth_year": null,
+     "level": "A-taso",
+     "format": "8v8"
+    },
+    {
+     "gender": "S",
+     "birth_year": null,
+     "level": "D/E-taso",
+     "format": "8v8"
+    }
+   ],
+   "categories_text": "Soveltava jalkapallo; alustavasti neljä sarjatasoa A, B/C, D/E, F/E (SM-sarjan luokittelu). Torneopalissa sarjat Lohko 1 (A taso) ja Lohko 3 (D ja E taso). 8 v 8, 2 x 15 min, 5 peliä / joukkue.",
+   "fee_text": "Osallistumismaksu 190 € per joukkue.",
+   "fee_min_eur": 190,
+   "fee_max_eur": 190,
+   "packages_text": "Osallistuminen edellyttää majoittumista Pajulahdessa: PE–SU 179 €/hlö (alle 16-v) tai 189 €/hlö (yli 16-v); LA–SU 111 €/hlö tai 124 €/hlö.",
+   "team_count_text": null,
+   "registration_url": "https://mastocup2027talvi-soveltavajalkapallo.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=fclahti_0034",
+   "official_url": "https://mastocup2027talvi-soveltavajalkapallo.torneopal.fi/",
+   "status": "registration_closed"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://mastocup2027talvi-soveltavajalkapallo.torneopal.fi/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "fee",
+     "categories",
+     "registration_deadline",
+     "packages"
+    ]
+   },
+   {
+    "url": "https://fclahtijuniorit.fi/seura/4182/talvi-masto-cupit",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Soveltavan jalkapallon (erityisryhmät) talviturnaus. Ilmoittautuminen päättyi 30.11.2026. Seuran sivulla 23.–24.1.2027, turnaussivulla 22.–24.1.2027 (pe saapuville treenivuoro). Lauantaina maksuton Palloliiton valmentajakoulutus. Ei Palloliiton tulospalvelun turnauslistalla."
+ },
+ {
+  "series_id": "lahti-soccer",
+  "name": "Lahti Soccer",
+  "organizer": {
+   "name": "FC Lahti ry (juniorit)",
+   "website": "https://www.fclahtijuniorit.fi/"
+  },
+  "city": "Lahti",
+  "region": "Päijät-Häme",
+  "venues": [
+   "Kisapuisto"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-08-07",
+   "end_date": "2027-08-08",
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [],
+   "categories_text": null,
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": "https://www.fclahtijuniorit.fi/seura/307/lahti-soccer-7-882027",
+   "status": "announced"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://www.fclahtijuniorit.fi/seura/307/lahti-soccer-7-882027",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates"
+    ]
+   },
+   {
+    "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Seuran sivu ohjaa ilmoittautumaan turnaussivustolle lahtisoccer2027.torneopal.fi, mutta sivustolla ei vielä ollut sisältöä 19.12.2026. Tulospalvelun listassa 7.–8.8.2027 Kisapuisto (sama)."
+ },
+ {
+  "series_id": "pkku-kotipizza-turnaus",
+  "name": "Kotipizza turnaus",
+  "organizer": {
+   "name": "Pallokerho Keski-Uusimaa (PKKU)",
+   "website": "https://www.pkku.fi/"
+  },
+  "city": "Kerava",
+  "region": "Uusimaa",
+  "venues": [
+   "Keravan tekonurmet (Kaleva UP, Ahjo)"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-04-17",
+   "end_date": "2027-04-18",
+   "registration_opens": null,
+   "registration_deadline": "2027-03-15",
+   "categories": [
+    {
+     "gender": "P",
+     "birth_year": 2020,
+     "level": "kilpa",
+     "format": "4v4"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2020,
+     "level": "haaste",
+     "format": "4v4"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2020,
+     "level": "harraste",
+     "format": "4v4"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "kilpa",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "haaste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "harraste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "kilpa",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "haaste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "harraste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "kilpa",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "haaste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "harraste",
+     "format": "5v5"
+    }
+   ],
+   "categories_text": "P7 (2020) 4v4 kilpa, haaste ja harraste la; P8 (2019) 5v5 la; P9 (2018) 5v5 su; P10 (2017) 5v5 kaksipäiväinen la–su. Peliaika 1 x 25 min; P7–P9 kolme ottelua, P10 viisi ottelua.",
+   "fee_text": "P7 sarjat 85 €/joukkue; P8 ja P9 sarjat 110 €/joukkue; P10 sarjat 180 €/joukkue.",
+   "fee_min_eur": 85,
+   "fee_max_eur": 180,
+   "packages_text": null,
+   "team_count_text": null,
+   "registration_url": "https://kotipizzaturnaus.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=pkku_0002",
+   "official_url": "https://kotipizzaturnaus.torneopal.fi/",
+   "status": "registration_open"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://kotipizzaturnaus.torneopal.fi/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "fee",
+     "categories",
+     "registration_deadline",
+     "registration_url"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Ilmoittautuminen 15.3.2027 mennessä, paikat täytetään ilmoittautumisjärjestyksessä; kuluton peruutus 15.3.2027 asti. Lisätiedot turnaus@pkku.fi."
+ },
+ {
+  "series_id": "fc-viikingit-kevatfestivaalit",
+  "name": "Kevätfestivaalit",
+  "organizer": {
+   "name": "FC Viikingit",
+   "website": "https://www.fcviikingit.com/"
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [
+   "Vuosaari (Kartanon tekonurmet)"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-05-22",
+   "end_date": "2027-05-23",
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "eliitti",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2016,
+     "level": "kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2016,
+     "level": "haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2016,
+     "level": "harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "eliitti",
+     "format": "7v7"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "kilpa",
+     "format": "7v7"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "haaste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "harraste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "eliitti",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "kilpa",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "haaste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "harraste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "eliitti",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "kilpa",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "haaste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "harraste",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2018,
+     "level": "kilpa",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2018,
+     "level": "haaste",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2018,
+     "level": "harraste",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2019,
+     "level": "kilpa",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2019,
+     "level": "haaste",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2019,
+     "level": "harraste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2020,
+     "level": "kilpa",
+     "format": "4v4"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2020,
+     "level": "haaste",
+     "format": "4v4"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2020,
+     "level": "harraste",
+     "format": "4v4"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2020,
+     "level": "EP",
+     "format": "4v4"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2020,
+     "level": "VP",
+     "format": "4v4"
+    },
+    {
+     "gender": "S",
+     "birth_year": 2021,
+     "level": "EP",
+     "format": "4v4"
+    },
+    {
+     "gender": "S",
+     "birth_year": 2021,
+     "level": "VP",
+     "format": "4v4"
+    }
+   ],
+   "categories_text": "8v8: P11 (P2016) Elite, kilpa, haaste ja harraste; T11–10 (T2016–2017) kilpa, haaste ja harraste (su). 7v7: P10 (P2017) Elite ja kilpa (la). 5v5: P10 (P2017) haaste ja harraste; P9 (P2018) ja P8 (P2019) Elite, kilpa, haaste ja harraste; T9 (T2018) ja T8 (T2019) kilpa, haaste ja harraste (la). 4v4: P7 (P2020) kilpa, haaste ja harraste; T7 (T2020) EP ja VP; PT6 (P2021 ja T2021) EP ja VP (su).",
+   "fee_text": "4v4 sarjat 85 €/joukkue; 5v5 sarjat 125 €/joukkue (tytöt 115 €); 8v8 / 7v7 sarjat 150 €/joukkue (tytöt 125 €).",
+   "fee_min_eur": 85,
+   "fee_max_eur": 150,
+   "packages_text": null,
+   "team_count_text": null,
+   "registration_url": "https://kevatfestivaalit.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=viikingit_0014",
+   "official_url": "https://kevatfestivaalit.torneopal.fi/",
+   "status": "registration_open"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://kevatfestivaalit.torneopal.fi/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "fee",
+     "categories",
+     "registration_url"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "FC Viikingit, Helsingin Vuosaari. 8v8 ja 7v7 1 x 25 min (väh. 4 ottelua), 5v5 ja 4v4 1 x 15 min (väh. 5 ottelua). Peruutus viimeistään 21.03. hyvitys 75 %, viimeistään 21.04. hyvitys 50 %, myöhemmin ei hyvitystä. Kysymykset fcviikingit@fcviikingit.com."
+ },
+ {
+  "series_id": "fc-viikingit-syysfestivaalit",
+  "name": "Syysfestivaalit",
+  "organizer": {
+   "name": "FC Viikingit",
+   "website": "https://www.fcviikingit.com/"
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [
+   "Vuosaari (Kartanon tekonurmet)"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-08-28",
+   "end_date": "2027-08-29",
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "eliitti",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2016,
+     "level": "kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2016,
+     "level": "haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2016,
+     "level": "harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "eliitti",
+     "format": "7v7"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "kilpa",
+     "format": "7v7"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "haaste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "harraste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "eliitti",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "kilpa",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "haaste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "harraste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "eliitti",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "kilpa",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "haaste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "harraste",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2018,
+     "level": "kilpa",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2018,
+     "level": "haaste",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2018,
+     "level": "harraste",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2019,
+     "level": "kilpa",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2019,
+     "level": "haaste",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2019,
+     "level": "harraste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2020,
+     "level": "kilpa",
+     "format": "4v4"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2020,
+     "level": "haaste",
+     "format": "4v4"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2020,
+     "level": "harraste",
+     "format": "4v4"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2020,
+     "level": "EP",
+     "format": "4v4"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2020,
+     "level": "VP",
+     "format": "4v4"
+    },
+    {
+     "gender": "S",
+     "birth_year": 2021,
+     "level": "EP",
+     "format": "4v4"
+    },
+    {
+     "gender": "S",
+     "birth_year": 2021,
+     "level": "VP",
+     "format": "4v4"
+    }
+   ],
+   "categories_text": "8v8: P11 (P2016) Elite, kilpa, haaste ja harraste; T11–10 (T2016–2017) kilpa, haaste ja harraste (su). 7v7: P10 (P2017) Elite ja kilpa (la). 5v5: P10 (P2017) haaste ja harraste; P9 (P2018) ja P8 (P2019) Elite, kilpa, haaste ja harraste; T9 (T2018) ja T8 (T2019) kilpa, haaste ja harraste (la). 4v4: P7 (P2020) kilpa, haaste ja harraste; T7 (T2020) EP ja VP; PT6 (P2021 ja T2021) EP ja VP (su).",
+   "fee_text": "4v4 sarjat 85 €/joukkue; 5v5 sarjat 125 €/joukkue (tytöt 115 €); 8v8 / 7v7 sarjat 150 €/joukkue (tytöt 125 €).",
+   "fee_min_eur": 85,
+   "fee_max_eur": 150,
+   "packages_text": null,
+   "team_count_text": null,
+   "registration_url": "https://syysfestivaalit.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=viikingit_0015",
+   "official_url": "https://syysfestivaalit.torneopal.fi/",
+   "status": "registration_open"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://syysfestivaalit.torneopal.fi/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "fee",
+     "categories",
+     "registration_url"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "FC Viikingit, Helsingin Vuosaari. 8v8 ja 7v7 1 x 25 min (väh. 4 ottelua), 5v5 ja 4v4 1 x 15 min (väh. 5 ottelua). Peruutus viimeistään 27.06. hyvitys 75 %, viimeistään 27.07. hyvitys 50 %, myöhemmin ei hyvitystä. Kysymykset fcviikingit@fcviikingit.com."
+ },
+ {
+  "series_id": "itameri-cup",
+  "name": "Itämeri Cup",
+  "organizer": {
+   "name": "FC HIK",
+   "website": "https://fchik.fi/"
+  },
+  "city": "Hanko",
+  "region": "Uusimaa",
+  "venues": [
+   "Hangethe Sport Center (Rukki Arena)"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-07-31",
+   "end_date": "2027-08-01",
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "enemmän pelanneet",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "vähemmän pelanneet",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "enemmän pelanneet",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "vähemmän pelanneet",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "enemmän pelanneet",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "vähemmän pelanneet",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": "kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": "haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": "harraste",
+     "format": "8v8"
+    }
+   ],
+   "categories_text": "P8 (2019), P9 (2018), P10 (2017) 5v5 enemmän/vähemmän pelanneet, yksipäiväisiä; P11 (2016), P12 (2015), P13 (2014) 8v8 Kilpa/Haaste/Harraste, kaksipäiväisiä.",
+   "fee_text": "5v5 yksipäiväiset sarjat 120 €; 8v8 kaksipäiväiset sarjat 200 €.",
+   "fee_min_eur": 120,
+   "fee_max_eur": 200,
+   "packages_text": "Koulumajoitus ja turnausruokailut Hangon keskuskoulussa (Halmstadinkatu 2); lisätietoa ilmoittautumissivulla.",
+   "team_count_text": null,
+   "registration_url": "https://itamericup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=fchik_0009",
+   "official_url": "https://itamericup.torneopal.fi/",
+   "status": "registration_open"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://itamericup.torneopal.fi/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "fee",
+     "categories",
+     "registration_url",
+     "packages"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Yli 30-vuotisen perinteen poikaturnaus Hangossa, kaikki kentät samalla alueella. Tiedustelut fchik.milko@gmail.com. Tulospalvelun listassa 31.7.–1.8.2027 (sama)."
+ },
+ {
+  "series_id": "hjk-7v7-kevatturnaus",
+  "name": "HJK 7v7 kevätturnaus",
+  "organizer": {
+   "name": "HJK Juniorit",
+   "website": "https://www.hjk-j.fi/palvelut/turnaukset-ja-sarjat/7v7-turnaukset/"
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [
+   "Pajamäen 7v7-tekonurmikentät"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-04-03",
+   "end_date": "2027-04-04",
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "kilpa",
+     "format": "7v7"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "haaste",
+     "format": "7v7"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "kilpa",
+     "format": "7v7"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "haaste",
+     "format": "7v7"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "harraste",
+     "format": "7v7"
+    }
+   ],
+   "categories_text": "Torneopalissa sarjat P11 / 2015 Kilpa ja Haaste sekä P10 / 2016 Kilpa, Haaste ja Harraste. Yksipäiväinen 7v7-turnaus, 1 x 20 min, ei paitsioita.",
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "team_count_text": null,
+   "registration_url": "https://hjkkevat.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=hjk_0045",
+   "official_url": "https://www.hjk-j.fi/palvelut/turnaukset-ja-sarjat/7v7-turnaukset/",
+   "status": "registration_open"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://hjkkevat.torneopal.fi/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "categories",
+     "registration_url"
+    ]
+   },
+   {
+    "url": "https://www.hjk-j.fi/palvelut/turnaukset-ja-sarjat/7v7-turnaukset/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "status"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "HJK:n mukaan ilmoittautuminen aukeaa joulukuussa 2026. Osallistumismaksua ei vielä julkaistu. Tulospalvelun listassa 3.–4.4.2027 Pajamäki."
+ },
+ {
+  "series_id": "hoogee-panda-cup",
+  "name": "HooGee Panda Cup",
+  "organizer": {
+   "name": "Haukilahden Pallo HooGee",
+   "website": "https://www.hoogee.fi/"
+  },
+  "city": "Espoo",
+  "region": "Uusimaa",
+  "venues": [
+   "Matinkylä"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-04-16",
+   "end_date": "2027-04-25",
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [
+    {
+     "gender": "P",
+     "birth_year": 2021,
+     "level": "haaste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2021,
+     "level": "harraste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2020,
+     "level": "haaste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2020,
+     "level": "harraste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "haaste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "harraste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "haaste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "harraste",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2021,
+     "level": "haaste",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2021,
+     "level": "harraste",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2020,
+     "level": "haaste",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2020,
+     "level": "harraste",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2019,
+     "level": "haaste",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2019,
+     "level": "harraste",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2018,
+     "level": "haaste",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2018,
+     "level": "harraste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2017,
+     "level": "haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "harraste",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2017,
+     "level": "harraste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": "haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": "harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2016,
+     "level": "haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2016,
+     "level": "harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2015,
+     "level": "haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2015,
+     "level": "harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2014,
+     "level": "haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2014,
+     "level": "harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "N",
+     "birth_year": null,
+     "level": "harraste",
+     "format": "7v7"
+    }
+   ],
+   "categories_text": "Tyttöjen ja naisten turnaus 16.–18.4.2027, poikien turnaus 24.–25.4.2027; jokaiselle joukkueelle yksipäiväinen. P/T2018–2021 5v5 Haaste/Harraste; P/T2017 8v8 Haaste ja 5v5 Harraste; P/T2014–2016 8v8 Haaste/Harraste; Naisten harrastesarja 7v7 (16.4.). 4 ottelua / joukkue.",
+   "fee_text": "5v5-sarjat 150 €; 8v8-sarjat 180 €; Naisten harrastesarja 7v7 250 €. Hinnat samat tytöille ja pojille.",
+   "fee_min_eur": 150,
+   "fee_max_eur": 250,
+   "packages_text": "Sivustolla osio 'Majoitus ja ruokailu'.",
+   "team_count_text": null,
+   "registration_url": "https://pandacup.fi/ilmoittautuminen",
+   "official_url": "https://pandacup.fi/",
+   "status": "registration_open"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://pandacup.fi/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "categories",
+     "registration_url"
+    ]
+   },
+   {
+    "url": "https://pandacup.fi/sarjat-ja-hinnat",
+    "accessed": "2026-12-19",
+    "supports": [
+     "fee",
+     "categories"
+    ]
+   },
+   {
+    "url": "https://www.hoogee.fi/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "status"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Vanhempien vapaaehtoisvoimin järjestämä kaveriturnaus; tuotot junioritoimintaan ja vähintään 1 500 € HooGeen sosiaaliseen rahastoon. Tulospalvelussa 17.–18.4. ja 24.–25.4.2027; järjestäjän mukaan tyttöjen/naisten osuus alkaa jo pe 16.4."
+ },
+ {
+  "series_id": "tikkurila-cup",
+  "name": "Tikkurila Cup",
+  "organizer": {
+   "name": "Tikkurilan Palloseura (TiPS)",
+   "website": "https://www.tikkurilacup.fi/"
+  },
+  "city": "Vantaa",
+  "region": "Uusimaa",
+  "venues": [
+   "Tikkurilan urheilupuisto"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-07-30",
+   "end_date": "2027-08-01",
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [
+    {
+     "gender": "S",
+     "birth_year": 2021,
+     "level": "enemmän pelanneet",
+     "format": "5v5"
+    },
+    {
+     "gender": "S",
+     "birth_year": 2021,
+     "level": "vähemmän pelanneet",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": "kilpa",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": "yleis",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": "harraste",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "kilpa",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "yleis",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "harraste",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "kilpa",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "yleis",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "harraste",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "kilpa",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "yleis",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "harraste",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "kilpa",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "yleis",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "harraste",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "kilpa",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "yleis",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "harraste",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2020,
+     "level": "kilpa",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2020,
+     "level": "yleis",
+     "format": null
+    },
+    {
+     "gender": "P",
+     "birth_year": 2020,
+     "level": "harraste",
+     "format": null
+    },
+    {
+     "gender": "T",
+     "birth_year": 2020,
+     "level": "enemmän pelanneet",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2020,
+     "level": "vähemmän pelanneet",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2019,
+     "level": "enemmän pelanneet",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2019,
+     "level": "vähemmän pelanneet",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2018,
+     "level": "kilpa",
+     "format": null
+    },
+    {
+     "gender": "T",
+     "birth_year": 2018,
+     "level": "yleis",
+     "format": null
+    },
+    {
+     "gender": "T",
+     "birth_year": 2018,
+     "level": "harraste",
+     "format": null
+    },
+    {
+     "gender": "T",
+     "birth_year": 2017,
+     "level": "kilpa",
+     "format": null
+    },
+    {
+     "gender": "T",
+     "birth_year": 2017,
+     "level": "yleis",
+     "format": null
+    },
+    {
+     "gender": "T",
+     "birth_year": 2017,
+     "level": "harraste",
+     "format": null
+    }
+   ],
+   "categories_text": "Torneopalissa: Pojat & Tytöt 6v (2021) enemmän/vähemmän pelanneet; Pojat 7v–13v (2020–2014) kilpa/yleis/harraste; Tytöt 7v–8v (2020–2019) enemmän/vähemmän pelanneet; Tytöt 9v–10v (2018–2017) kilpa/yleis/harraste (lista voi jatkua). Pelitavat 5v5 (1 x 18 min) ja 8v8 (1 x 25 min).",
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "team_count_text": null,
+   "registration_url": "https://tikkurilacup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=tips_0015",
+   "official_url": "https://www.tikkurilacup.fi/",
+   "status": "registration_open"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://tikkurilacup.torneopal.fi/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "categories",
+     "registration_url"
+    ]
+   },
+   {
+    "url": "https://tikkurilacup.torneopal.fi/taso/saannot.php",
+    "accessed": "2026-12-19",
+    "supports": [
+     "categories"
+    ]
+   },
+   {
+    "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates"
+    ]
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Päivämäärät Palloliiton tulospalvelun listasta (30.7.–1.8.2027); turnauksen oma sivu tikkurilacup.fi ei auennut tässä ajossa, joten hintoja ei tarkistettu. Säännöt alustavat. Järjestäjä ei vakuuta pelaajia."
+ },
+ {
+  "series_id": "unelma-cuppi",
+  "name": "Unelma Cuppi",
+  "organizer": {
+   "name": "Suomen Palloliitto",
+   "website": "https://www.palloliitto.fi/kilpailut/turnaukset-ja-lopputurnaukset/unelma-cuppi"
+  },
+  "city": "Vantaa",
+  "region": "Uusimaa",
+  "venues": [
+   "Myyrmäen jalkapallostadion"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-09-11",
+   "end_date": "2027-09-11",
+   "registration_opens": null,
+   "registration_deadline": "2027-08-28",
+   "categories": [
+    {
+     "gender": "N",
+     "birth_year": null,
+     "level": "A-Cup",
+     "format": null
+    },
+    {
+     "gender": "N",
+     "birth_year": null,
+     "level": "B-Cup",
+     "format": null
+    },
+    {
+     "gender": "N",
+     "birth_year": null,
+     "level": "C-Cup",
+     "format": null
+    },
+    {
+     "gender": "N",
+     "birth_year": null,
+     "level": "D-Cup",
+     "format": null
+    }
+   ],
+   "categories_text": "Aikuisten naisten tapahtuma (vähintään 18 v). A-Cup: vähäisen pelikokemuksen harrastajat; B-Cup: ylemmän harrastetason naiset; C-Cup: kaikki pelitaustasta riippumatta; D-Cup: elämänkokemusta omaavat naiset.",
+   "fee_text": "Hinta 246 €",
+   "fee_min_eur": 246,
+   "fee_max_eur": 246,
+   "packages_text": null,
+   "team_count_text": null,
+   "registration_url": "https://taso.palloliitto.fi/taso/ilmoitajoukkue.php?turnaus=UC2027",
+   "official_url": "https://www.palloliitto.fi/tapahtumat/unelma-cuppi-2027",
+   "status": "announced"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://www.palloliitto.fi/tapahtumat/unelma-cuppi-2027",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "fee",
+     "categories",
+     "registration_deadline",
+     "registration_url"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Naisten harrasteturnaus, ei junioriturnaus. Ilmoittautuminen käynnistyy keväällä 2027 ja päättyy 28.8.2027 (seurajoukkueet Tasossa, kaverijoukkueet linkistä). Sivun otsikossa vielä 'Unelma Cuppi 2025'."
+ },
+ {
+  "series_id": "simo-syrjavaara-futsal-cup",
+  "name": "Simo Syrjävaara Futsal Cup",
+  "organizer": {
+   "name": "Suomen Palloliitto",
+   "website": "https://www.palloliitto.fi/kilpailut/turnaukset-ja-lopputurnaukset/simo-syrjavaara-futsal-cup"
+  },
+  "city": "Espoo",
+  "region": "Uusimaa",
+  "venues": [
+   "Esport Arena, Koivu-Mankkaan tie 5"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-04-10",
+   "end_date": "2027-04-11",
+   "registration_opens": null,
+   "registration_deadline": "2027-03-11",
+   "categories": [
+    {
+     "gender": "M",
+     "birth_year": null,
+     "level": "kilpa (avoin)",
+     "format": null
+    },
+    {
+     "gender": "M",
+     "birth_year": null,
+     "level": "harraste",
+     "format": null
+    },
+    {
+     "gender": "M",
+     "birth_year": null,
+     "level": "Fair Play",
+     "format": null
+    },
+    {
+     "gender": "N",
+     "birth_year": null,
+     "level": "kilpa (avoin)",
+     "format": null
+    },
+    {
+     "gender": "N",
+     "birth_year": null,
+     "level": "harraste",
+     "format": null
+    },
+    {
+     "gender": "N",
+     "birth_year": null,
+     "level": "Fair Play",
+     "format": null
+    },
+    {
+     "gender": "S",
+     "birth_year": null,
+     "level": "Universal kilpa/harraste",
+     "format": null
+    },
+    {
+     "gender": "S",
+     "birth_year": null,
+     "level": "soveltava A–E",
+     "format": null
+    }
+   ],
+   "categories_text": "Miesten ja naisten kilpasarjat (avoin), harrastesarjat ja Fair Play -sarjat; Universal kilpa- ja harrastesarjat (kentällä 2 miestä ja 2 naista); Soveltava sarja tasoille A–E. Kuluvan vuoden aikana 18 vuotta täyttävät.",
+   "fee_text": "Hinta 258 €",
+   "fee_min_eur": 258,
+   "fee_max_eur": 258,
+   "packages_text": null,
+   "team_count_text": null,
+   "registration_url": "https://taso.palloliitto.fi/taso/ilmoitajoukkue.php?turnaus=SiSy27",
+   "official_url": "https://www.palloliitto.fi/tapahtumat/harrastejoukkueiden-sm-turnaus-simo-syrjavaara-futsal-cup-2027",
+   "status": "registration_open"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://www.palloliitto.fi/tapahtumat/harrastejoukkueiden-sm-turnaus-simo-syrjavaara-futsal-cup-2027",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "fee",
+     "categories",
+     "registration_deadline",
+     "registration_url"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Futsal. Futsalin harrastejoukkueiden SM-turnaus, aikuisille. Ilmoittautuminen käynnistyy marras–joulukuussa ja päättyy 11.3.2027 (seurajoukkueet Tasossa, kaverijoukkueet linkistä)."
+ },
+ {
+  "series_id": "etela-karuselli-kevat",
+  "name": "Lasten Karuselliturnaukset, kevät (Eteläinen alue)",
+  "organizer": {
+   "name": "Palloliitto Eteläinen alue",
+   "website": "https://www.palloliitto.fi/kilpailut/turnaukset-ja-lopputurnaukset/lasten-karuselliturnaukset"
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [
+   "Useita paikkakuntia Eteläisen alueen alueella"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-05-08",
+   "end_date": "2027-05-09",
+   "registration_opens": null,
+   "registration_deadline": "2027-04-18",
+   "categories": [
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "taso 1 (kilpa)",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "taso 2 (haaste)",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "taso 3 (harraste)",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "taso 1 (kilpa)",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "taso 2 (haaste)",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "taso 3 (harraste)",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "taso 1 (kilpa)",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "taso 2 (haaste)",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "taso 3 (harraste)",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2020,
+     "level": "taso 1 (kilpa)",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2020,
+     "level": "taso 2 (haaste)",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2020,
+     "level": "taso 3 (harraste)",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2017,
+     "level": "taso 1 (kilpa)",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2017,
+     "level": "taso 2 (haaste)",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2017,
+     "level": "taso 3 (harraste)",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2018,
+     "level": "taso 1 (kilpa)",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2018,
+     "level": "taso 2 (haaste)",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2018,
+     "level": "taso 3 (harraste)",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2019,
+     "level": "taso 1 (kilpa)",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2019,
+     "level": "taso 2 (haaste)",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2019,
+     "level": "taso 3 (harraste)",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2020,
+     "level": "taso 1 (kilpa)",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2020,
+     "level": "taso 2 (haaste)",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2020,
+     "level": "taso 3 (harraste)",
+     "format": "5v5"
+    }
+   ],
+   "categories_text": "P/T10–7 (2017–2020) 5v5. Joukkueet valitsevat pelitason 1–3 (1 = kilpa, 2 = haaste, 3 = harraste). Yksipäiväinen turnaus la tai su, 3–4 ottelua.",
+   "fee_text": "107 € (P/T10–7, 5v5)",
+   "fee_min_eur": 107,
+   "fee_max_eur": 107,
+   "packages_text": null,
+   "team_count_text": "Vuosittain jopa 14 000 lasta.",
+   "registration_url": "https://taso.palloliitto.fi/taso/login.php",
+   "official_url": "https://www.palloliitto.fi/kilpailut/turnaukset-ja-lopputurnaukset/lasten-karuselliturnaukset",
+   "status": "registration_open"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://www.palloliitto.fi/kilpailut/turnaukset-ja-lopputurnaukset/lasten-karuselliturnaukset",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "fee",
+     "categories",
+     "registration_deadline"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Suomen suurin lasten jalkapallotapahtuma; ilmoittautuminen Tasossa joukkuekohtaisesti, kevään karusellit avataan joulukuussa, päättyy 18.4. Pelipaikkakunnat päivittyvät tulospalveluun (spletela_kark2027). Syksyn karusellit 4.–5.9.2027."
+ },
+ {
+  "series_id": "hjk-loppiaisturnaus-kerava",
+  "name": "HJK Loppiaisturnaus (Kerava)",
+  "organizer": {
+   "name": "Helsingin Jalkapalloklubi (HJK)",
+   "website": "https://www.hjk-j.fi/"
+  },
+  "city": "Kerava",
+  "region": "Uusimaa",
+  "venues": [
+   "Keravan ja Sipoon Energia Areena"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-01-06",
+   "end_date": "2027-01-06",
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [],
+   "categories_text": null,
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": null,
+   "status": "announced"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates"
+    ]
+   }
+  ],
+  "confidence": "low",
+  "notes": "Löytyi vain Palloliiton tulospalvelun turnauslistalta (6.1.2027); järjestäjän sivua ei löytynyt."
+ },
+ {
+  "series_id": "lapin-kumi-cup",
+  "name": "Lapin Kumi Cup",
+  "organizer": {
+   "name": "Nummelan Palloseura (NuPS)",
+   "website": "https://www.nups.fi/"
+  },
+  "city": "Vihti",
+  "region": "Uusimaa",
+  "venues": [
+   "Nummela Halli"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-01-16",
+   "end_date": "2027-01-16",
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [],
+   "categories_text": null,
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": null,
+   "status": "announced"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates"
+    ]
+   }
+  ],
+  "confidence": "low",
+  "notes": "Löytyi vain Palloliiton tulospalvelun turnauslistalta (16.1.2027, Nummela Halli); NuPS:n sivulla ei vielä tietoa."
+ },
+ {
+  "series_id": "flambo-futsal-cup",
+  "name": "Flambo Futsal Cup",
+  "organizer": {
+   "name": "Flamingo United",
+   "website": null
+  },
+  "city": "Lahti",
+  "region": "Päijät-Häme",
+  "venues": [
+   "Paavolan Kampus"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-02-20",
+   "end_date": "2027-02-27",
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [],
+   "categories_text": null,
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": null,
+   "status": "announced"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates"
+    ]
+   }
+  ],
+  "confidence": "low",
+  "notes": "Futsal. Löytyi vain Palloliiton tulospalvelun turnauslistalta (20.–27.2.2027 Paavolan Kampus, Lahti); järjestäjän sivua ei löytynyt."
+ },
+ {
+  "series_id": "hjk-play-like-a-girl",
+  "name": "Play Like A Girl -turnaus",
+  "organizer": {
+   "name": "HJK Juniorit",
+   "website": "https://www.hjk-j.fi/"
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [
+   "Töölön pallokenttä"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-04-09",
+   "end_date": "2027-04-11",
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [],
+   "categories_text": null,
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": "https://www.hjk-j.fi/palvelut/turnaukset-ja-sarjat/play-like-a-girl-turnaus/",
+   "status": "announced"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates"
+    ]
+   }
+  ],
+  "confidence": "low",
+  "notes": "Tyttöjen kansainvälinen kärkiturnaus (2026: T2013–T2016 8v8, mukana mm. Hammarby, Djurgården, Brommapojkarna, FC Flora). Vuoden 2027 päivät Palloliiton tulospalvelun listasta; HJK:n sivulla vielä vuoden 2026 tiedot."
+ },
+ {
+  "series_id": "valtti-spring-cup",
+  "name": "Valtti Spring Cup P2016",
+  "organizer": {
+   "name": "Puotinkylän Valtti",
+   "website": "https://valtti.fi/"
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [
+   "Puotila"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-04-25",
+   "end_date": "2027-04-25",
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [],
+   "categories_text": null,
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": null,
+   "status": "announced"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates"
+    ]
+   }
+  ],
+  "confidence": "low",
+  "notes": "Löytyi vain Palloliiton tulospalvelun turnauslistalta (25.4.2027 Puotila, P2016); järjestäjän sivua ei löytynyt."
+ },
+ {
+  "series_id": "heinola-3vs3-cup",
+  "name": "3vs3 Cup (Heinola)",
+  "organizer": {
+   "name": null,
+   "website": null
+  },
+  "city": "Heinola",
+  "region": "Päijät-Häme",
+  "venues": [
+   "Heinolan urheilupuisto"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-05-06",
+   "end_date": "2027-05-06",
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [],
+   "categories_text": null,
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": null,
+   "status": "announced"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates"
+    ]
+   }
+  ],
+  "confidence": "low",
+  "notes": "Löytyi vain Palloliiton tulospalvelun turnauslistalta (6.5.2027 Heinolan urheilupuisto); järjestäjää ei mainittu."
+ },
+ {
+  "series_id": "orimattilan-pedot-peto-cup",
+  "name": "Petojen 60-vuotisjuhlaturnaus (VI Peto Cup)",
+  "organizer": {
+   "name": "Orimattilan Pedot",
+   "website": "https://www.orimattilanpedot.fi/"
+  },
+  "city": "Orimattila",
+  "region": "Päijät-Häme",
+  "venues": [
+   "Opintien tekonurmikenttä"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-05-22",
+   "end_date": "2027-05-23",
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [],
+   "categories_text": null,
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": null,
+   "status": "announced"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates"
+    ]
+   }
+  ],
+  "confidence": "low",
+  "notes": "Seuran 60-vuotisjuhlaturnaus. Löytyi vain Palloliiton tulospalvelun turnauslistalta (22.–23.5.2027); seuran sivu ei auennut."
+ },
+ {
+  "series_id": "union-plaani-heinola-turnaus-kesa",
+  "name": "Heinola Turnaus (kesäkuu)",
+  "organizer": {
+   "name": "Union Plaani",
+   "website": null
+  },
+  "city": "Heinola",
+  "region": "Päijät-Häme",
+  "venues": [
+   "Heinolan urheilupuisto"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-06-19",
+   "end_date": "2027-06-20",
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [],
+   "categories_text": null,
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": null,
+   "status": "announced"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates"
+    ]
+   }
+  ],
+  "confidence": "low",
+  "notes": "Löytyi vain Palloliiton tulospalvelun turnauslistalta (19.–20.6.2027). Union Plaani järjestää myös elokuun Heinola-turnauksen 21.–22.8.2027."
+ },
+ {
+  "series_id": "union-plaani-heinola-turnaus-elokuu",
+  "name": "Heinola Turnaus (elokuu)",
+  "organizer": {
+   "name": "Union Plaani",
+   "website": null
+  },
+  "city": "Heinola",
+  "region": "Päijät-Häme",
+  "venues": [
+   "Heinolan urheilupuisto"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-08-21",
+   "end_date": "2027-08-22",
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [],
+   "categories_text": null,
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": null,
+   "status": "announced"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates"
+    ]
+   }
+  ],
+  "confidence": "low",
+  "notes": "Löytyi vain Palloliiton tulospalvelun turnauslistalta (21.–22.8.2027)."
+ },
+ {
+  "series_id": "nopsa-cup",
+  "name": "Nopsa Cup",
+  "organizer": {
+   "name": "Nastolan Nopsa",
+   "website": null
+  },
+  "city": "Lahti",
+  "region": "Päijät-Häme",
+  "venues": [
+   "Nastolan urheilukeskus"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-06-19",
+   "end_date": "2027-06-20",
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [],
+   "categories_text": null,
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": null,
+   "status": "announced"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates"
+    ]
+   }
+  ],
+  "confidence": "low",
+  "notes": "Löytyi vain Palloliiton tulospalvelun turnauslistalta (19.–20.6.2027 Nastolan urheilukeskus); järjestäjän sivua ei löytynyt."
+ },
+ {
+  "series_id": "masto-cup",
+  "name": "Masto Cup (kesä)",
+  "organizer": {
+   "name": "FC Lahti ry (juniorit)",
+   "website": "https://www.fclahtijuniorit.fi/"
+  },
+  "city": "Lahti",
+  "region": "Päijät-Häme",
+  "venues": [
+   "Kisapuisto"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-07-03",
+   "end_date": "2027-07-04",
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [],
+   "categories_text": null,
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": null,
+   "status": "announced"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates"
+    ]
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Päivät Palloliiton tulospalvelun listasta (3.–4.7.2027 Kisapuisto). Seuran sivuilla ei vielä vuoden 2027 kesäturnauksen sivua."
+ },
+ {
+  "series_id": "fc-lahti-tytto-soccer",
+  "name": "Tyttö Soccer",
+  "organizer": {
+   "name": "FC Lahti ry (juniorit)",
+   "website": "https://www.fclahtijuniorit.fi/"
+  },
+  "city": "Lahti",
+  "region": "Päijät-Häme",
+  "venues": [
+   "Pajulahden urheiluopisto"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-09-04",
+   "end_date": "2027-09-19",
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [],
+   "categories_text": null,
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": null,
+   "status": "announced"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates"
+    ]
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Päivät Palloliiton tulospalvelun listasta (4.–19.9.2027 Pajulahti); todennäköisesti useampi ikäluokkaturnaus eri viikonloppuina. Seuran sivuilla ei vielä vuoden 2027 tietoja."
+ },
+ {
+  "series_id": "espa-iso-omena-turnaus",
+  "name": "EsPa-turnaus (Iso Omena -turnaus)",
+  "organizer": {
+   "name": "Etelä-Espoon Pallo (EsPa)",
+   "website": "https://www.etelaespoonpallo.fi/"
+  },
+  "city": "Espoo",
+  "region": "Uusimaa",
+  "venues": [],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": null,
+   "end_date": null,
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [],
+   "categories_text": null,
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": "https://www.etelaespoonpallo.fi/espa-turnaus",
+   "status": "announced"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://www.etelaespoonpallo.fi/espa-turnaus",
+    "accessed": "2026-12-19",
+    "supports": [
+     "status"
+    ]
+   }
+  ],
+  "confidence": "low",
+  "notes": "Seuran sivun mukaan EsPa-turnaus järjestettiin elokuussa 2026 ja seuraava on elokuussa 2027; tarkkoja päiviä ei vielä julkaistu."
+ }
+]

@@ -1,0 +1,243 @@
+{
+  "id": "fc-viikingit-syysfestivaalit",
+  "name": "Syysfestivaalit",
+  "organizer": {
+    "name": "FC Viikingit",
+    "website": "https://www.fcviikingit.com/"
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [
+    "Vuosaari (Kartanon tekonurmet)"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-08-28",
+      "end_date": "2027-08-29",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "eliitti",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "kilpa",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": "kilpa",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": "haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": "harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "eliitti",
+          "format": "7v7"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "kilpa",
+          "format": "7v7"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "eliitti",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "kilpa",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": "eliitti",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": "kilpa",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": "harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": "kilpa",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": "harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2019,
+          "level": "kilpa",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2019,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2019,
+          "level": "harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": "kilpa",
+          "format": "4v4"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": "haaste",
+          "format": "4v4"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": "harraste",
+          "format": "4v4"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2020,
+          "level": "EP",
+          "format": "4v4"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2020,
+          "level": "VP",
+          "format": "4v4"
+        },
+        {
+          "gender": "S",
+          "birth_year": 2021,
+          "level": "EP",
+          "format": "4v4"
+        },
+        {
+          "gender": "S",
+          "birth_year": 2021,
+          "level": "VP",
+          "format": "4v4"
+        }
+      ],
+      "categories_text": "8v8: P11 (P2016) Elite, kilpa, haaste ja harraste; T11–10 (T2016–2017) kilpa, haaste ja harraste (su). 7v7: P10 (P2017) Elite ja kilpa (la). 5v5: P10 (P2017) haaste ja harraste; P9 (P2018) ja P8 (P2019) Elite, kilpa, haaste ja harraste; T9 (T2018) ja T8 (T2019) kilpa, haaste ja harraste (la). 4v4: P7 (P2020) kilpa, haaste ja harraste; T7 (T2020) EP ja VP; PT6 (P2021 ja T2021) EP ja VP (su).",
+      "fee_text": "4v4 sarjat 85 €/joukkue; 5v5 sarjat 125 €/joukkue (tytöt 115 €); 8v8 / 7v7 sarjat 150 €/joukkue (tytöt 125 €).",
+      "fee_min_eur": 85,
+      "fee_max_eur": 150,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": "https://syysfestivaalit.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=viikingit_0015",
+      "official_url": "https://syysfestivaalit.torneopal.fi/",
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "FC Viikingit, Helsingin Vuosaari. 8v8 ja 7v7 1 x 25 min (väh. 4 ottelua), 5v5 ja 4v4 1 x 15 min (väh. 5 ottelua). Peruutus viimeistään 27.06. hyvitys 75 %, viimeistään 27.07. hyvitys 50 %, myöhemmin ei hyvitystä. Kysymykset fcviikingit@fcviikingit.com.",
+      "sources": [
+        {
+          "url": "https://syysfestivaalit.torneopal.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "fee",
+            "categories",
+            "registration_url"
+          ]
+        }
+      ]
+    }
+  ]
+}

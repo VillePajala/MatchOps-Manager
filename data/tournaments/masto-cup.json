@@ -67,7 +67,7 @@
       "official_url": "https://www.fclahtijuniorit.fi/",
       "status": "announced",
       "confidence": "medium",
-      "notes": "FC Lahti juniors list Masto Cup 3.–4.7.2027; Palloliitto list shows 2.–3.7.2027 (one day earlier). 2026 edition partly played at Pajulahti.",
+      "notes": "Päivät Palloliiton tulospalvelun listasta (3.–4.7.2027 Kisapuisto). Seuran sivuilla ei vielä vuoden 2027 kesäturnauksen sivua.",
       "sources": [
         {
           "url": "https://www.fclahtijuniorit.fi/seura/307/lahti-soccer-7-882027",
@@ -81,6 +81,13 @@
           "accessed": "2026-12-19",
           "supports": [
             "past_edition"
+          ]
+        },
+        {
+          "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates"
           ]
         }
       ]

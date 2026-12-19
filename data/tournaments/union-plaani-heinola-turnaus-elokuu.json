@@ -1,0 +1,47 @@
+{
+  "id": "union-plaani-heinola-turnaus-elokuu",
+  "name": "Heinola Turnaus (elokuu)",
+  "organizer": {
+    "name": "Union Plaani",
+    "website": null
+  },
+  "city": "Heinola",
+  "region": "Päijät-Häme",
+  "venues": [
+    "Heinolan urheilupuisto"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-08-21",
+      "end_date": "2027-08-22",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "status": "announced",
+      "confidence": "low",
+      "notes": "Löytyi vain Palloliiton tulospalvelun turnauslistalta (21.–22.8.2027).",
+      "sources": [
+        {
+          "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -3,13 +3,13 @@
   "name": "Kevätturnaus (Käpylän Pallo)",
   "organizer": {
     "name": "Käpylän Pallo (KäPa)",
-    "website": "https://kapylanpallo.fi/turnaukset/kevatturnaus"
+    "website": "https://kapylanpallo.fi/"
   },
   "city": "Helsinki",
   "region": "Uusimaa",
   "venues": [
     "Käpylän urheilupuisto",
-    "Vallilanlaakso"
+    "KäPa Campus (Vallilanlaakso)"
   ],
   "surface": "outdoor",
   "recurring": true,
@@ -22,18 +22,199 @@
       "end_date": "2027-05-30",
       "registration_opens": "2026-11-01",
       "registration_deadline": "2027-03-14",
-      "categories": [],
-      "categories_text": "Series for birth years 2014–2022 (4v4/5v5 play groups and 8v8)",
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": "kilpa",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": "haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": "harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "elite",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "kilpa",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "elite",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "kilpa",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "elite",
+          "format": "7v7"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "kilpa",
+          "format": "7v7"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": null,
+          "format": "4v4"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2021,
+          "level": null,
+          "format": "4v4"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2022,
+          "level": null,
+          "format": "4v4"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2014,
+          "level": "kilpa",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2014,
+          "level": "haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2015,
+          "level": "kilpa",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2015,
+          "level": "haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": "kilpa",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": "haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": "kilpa",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": "haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2019,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2020,
+          "level": null,
+          "format": "4v4"
+        }
+      ],
+      "categories_text": "Pojat D13 (2014) Kilpa/Haaste/Harraste 8v8; D12 (2015) ja E11 (2016) Elite/Kilpa/Haaste/Harraste 8v8; E10 (2017) Elite ja Kilpa 7v7 sekä 5v5; F9 (2018) ja F8 (2019) 5v5; F7 (2020) 4v4; H6–5 (2021–2022) 4v4. Tytöt D13–12 (2014–2015) ja E11–10 (2016–2017) Kilpa/Haaste 8v8; F9–8 (2018–2019) 5v5; F7 (2020) 4v4.",
       "fee_text": "kevatturnaus.com: 255 € (one category), 8v8 345 €, single 4v4/5v5 play group 190 €, multi-group 350–600 €; each with a second bracketed price (e.g. 305 €, 395 €, 220 €) whose meaning is unclear",
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
       "team_count_text": null,
-      "registration_url": "https://kevatturnaus.com/",
+      "registration_url": "https://kapakevat.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=kapa_0027",
       "official_url": "https://kapylanpallo.fi/turnaukset/kevatturnaus",
       "status": "registration_open",
       "confidence": "medium",
-      "notes": "Registration closes 14.3.2027 or earlier if series fill. Match schedule published 7.5.2027.",
+      "notes": "17. Kevätturnaus, kaksipäiväinen, koulujen loppumisen aikaan. Päivämäärät Palloliiton tulospalvelun listasta (Torneopal-sivulla ei päivämääriä). Peliaika 8v8 & 7v7 25 min, 5v5 & 4v4 18 min. Hintoja ei voitu tarkistaa (kevatturnaus.com ja kapylanpallo.fi eivät auenneet tässä ajossa). Yhteys info@kapylanpallo.fi.",
       "sources": [
         {
           "url": "https://kapylanpallo.fi/turnaukset/kevatturnaus",
@@ -50,6 +231,22 @@
             "registration_dates",
             "fee",
             "categories"
+          ]
+        },
+        {
+          "url": "https://kapakevat.torneopal.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "categories",
+            "registration_url",
+            "status"
+          ]
+        },
+        {
+          "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates"
           ]
         }
       ]

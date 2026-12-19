@@ -1,0 +1,195 @@
+{
+  "id": "etela-karuselli-kevat",
+  "name": "Lasten Karuselliturnaukset, kevät (Eteläinen alue)",
+  "organizer": {
+    "name": "Palloliitto Eteläinen alue",
+    "website": "https://www.palloliitto.fi/kilpailut/turnaukset-ja-lopputurnaukset/lasten-karuselliturnaukset"
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [
+    "Useita paikkakuntia Eteläisen alueen alueella"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-05-08",
+      "end_date": "2027-05-09",
+      "registration_opens": null,
+      "registration_deadline": "2027-04-18",
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "taso 1 (kilpa)",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "taso 2 (haaste)",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "taso 3 (harraste)",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "taso 1 (kilpa)",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "taso 2 (haaste)",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "taso 3 (harraste)",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": "taso 1 (kilpa)",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": "taso 2 (haaste)",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": "taso 3 (harraste)",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": "taso 1 (kilpa)",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": "taso 2 (haaste)",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": "taso 3 (harraste)",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": "taso 1 (kilpa)",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": "taso 2 (haaste)",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": "taso 3 (harraste)",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": "taso 1 (kilpa)",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": "taso 2 (haaste)",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": "taso 3 (harraste)",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2019,
+          "level": "taso 1 (kilpa)",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2019,
+          "level": "taso 2 (haaste)",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2019,
+          "level": "taso 3 (harraste)",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2020,
+          "level": "taso 1 (kilpa)",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2020,
+          "level": "taso 2 (haaste)",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2020,
+          "level": "taso 3 (harraste)",
+          "format": "5v5"
+        }
+      ],
+      "categories_text": "P/T10–7 (2017–2020) 5v5. Joukkueet valitsevat pelitason 1–3 (1 = kilpa, 2 = haaste, 3 = harraste). Yksipäiväinen turnaus la tai su, 3–4 ottelua.",
+      "fee_text": "107 € (P/T10–7, 5v5)",
+      "fee_min_eur": 107,
+      "fee_max_eur": 107,
+      "packages_text": null,
+      "team_count_text": "Vuosittain jopa 14 000 lasta.",
+      "registration_url": "https://taso.palloliitto.fi/taso/login.php",
+      "official_url": "https://www.palloliitto.fi/kilpailut/turnaukset-ja-lopputurnaukset/lasten-karuselliturnaukset",
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "Suomen suurin lasten jalkapallotapahtuma; ilmoittautuminen Tasossa joukkuekohtaisesti, kevään karusellit avataan joulukuussa, päättyy 18.4. Pelipaikkakunnat päivittyvät tulospalveluun (spletela_kark2027). Syksyn karusellit 4.–5.9.2027.",
+      "sources": [
+        {
+          "url": "https://www.palloliitto.fi/kilpailut/turnaukset-ja-lopputurnaukset/lasten-karuselliturnaukset",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "fee",
+            "categories",
+            "registration_deadline"
+          ]
+        }
+      ]
+    }
+  ]
+}

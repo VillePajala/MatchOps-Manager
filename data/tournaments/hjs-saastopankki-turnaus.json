@@ -8,7 +8,7 @@
   "city": "Hämeenlinna",
   "region": "Kanta-Häme",
   "venues": [
-    "Säästöpankki-areena (jalkapallohalli)"
+    "Säästöpankki-areena (Pulleri)"
   ],
   "surface": "indoor",
   "recurring": true,
@@ -21,18 +21,163 @@
       "end_date": "2027-03-20",
       "registration_opens": null,
       "registration_deadline": "2026-09-02",
-      "categories": [],
-      "categories_text": "One day per age group, harraste and kilpa series each: P2017 21.11.2026; T2017, P/T2016, P/T2015, P/T2014 28.11.2026–13.2.2027 (e.g. P2015 8v8 16.1.2027); P2018–2019 5v5 13.3.2027; T2018–2019 20.3.2027",
-      "fee_text": null,
-      "fee_min_eur": null,
-      "fee_max_eur": null,
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": "kilpa",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": "harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "kilpa",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "kilpa",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "kilpa",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": "kilpa",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": "harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2014,
+          "level": "kilpa",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2014,
+          "level": "harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2015,
+          "level": "kilpa",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2015,
+          "level": "harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": "kilpa",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": "harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": "kilpa",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": "harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2019,
+          "level": "kilpa",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2019,
+          "level": "harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "kilpa",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": "kilpa",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": "harraste",
+          "format": "5v5"
+        }
+      ],
+      "categories_text": "Pelipäivät: 21.11.2026 2017-pojat kilpa (8v8) ja harraste (5v5); 28.11.2026 2017-tytöt (5v5) peruttu, uusi päivä 20.3.2027; 5.12.2026 2016-pojat (8v8); 12.12.2026 2016-tytöt (8v8) peruttu; 16.1.2027 2015-pojat (8v8); 23.1.2027 2015-tytöt (8v8); 6.2.2027 2014-pojat (8v8); 13.2.2027 2014-tytöt (8v8); 13.3.2027 2018- ja 2019-pojat (5v5); 20.3.2027 2017-, 2018- ja 2019-tytöt (5v5). Jokaisessa ikäluokassa harraste- ja kilpasarjat.",
+      "fee_text": "2019–2018 pojat ja tytöt (F8–F9): 195 €/joukkue; 2017 pojat harraste (E10): 195 €; 2017 tytöt (E10): 195 €; 2017 pojat kilpa (E10): 245 €; 2016 pojat ja tytöt (E11): 245 €; 2015–2014 pojat ja tytöt (D12–D13): 295 €/joukkue.",
+      "fee_min_eur": 195,
+      "fee_max_eur": 295,
       "packages_text": null,
       "team_count_text": null,
-      "registration_url": "https://talviturnaus.hjs.fi/",
+      "registration_url": "https://talviturnaus.hjs.fi/taso/ilmoitajoukkue.php?turnaus=hjs_0037",
       "official_url": "https://talviturnaus.hjs.fi/",
-      "status": "registration_closed",
-      "confidence": "medium",
-      "notes": "Winter 2026–27 series of one-day tournaments; 4 guaranteed matches 1x25 min, ~5 hours per series. Registration deadline 2.9.2026 has passed (status inferred from that date).",
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "Yksipäiväisiä ikäluokkaturnauksia talven aikana Säästöpankki-areenan tekonurmella (n. 18 °C). 4 ottelua / joukkue, 1 x 25 min. Ilmoittautuminen auki, myös varapaikoille. Kuluton peruutus viimeistään 2 kk ennen turnausta. Tulospalvelussa erilliset rivit 16.1., 23.1., 6.2., 13.2., 13.3. ja 20.3.2027.",
       "sources": [
         {
           "url": "https://talviturnaus.hjs.fi/",

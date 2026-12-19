@@ -11,28 +11,113 @@
     "Kankurin liikuntapuisto"
   ],
   "surface": "outdoor",
-  "recurring": null,
+  "recurring": true,
   "first_held_year": null,
   "notes": null,
   "editions": [
     {
       "year": 2027,
-      "start_date": null,
-      "end_date": null,
+      "start_date": "2027-08-21",
+      "end_date": "2027-08-22",
       "registration_opens": null,
       "registration_deadline": null,
-      "categories": [],
-      "categories_text": "5v5",
-      "fee_text": null,
-      "fee_min_eur": null,
-      "fee_max_eur": null,
+      "categories": [
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": "taso 1 (EP)",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": "taso 2 (VP)",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "taso 1 (kilpa)",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "taso 2 (EP)",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "taso 3 (VP)",
+          "format": "5v5"
+        },
+        {
+          "gender": "S",
+          "birth_year": 2021,
+          "level": "yleinen",
+          "format": "4v4"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2019,
+          "level": "taso 1 (EP)",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2019,
+          "level": "taso 2 (VP)",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2020,
+          "level": "taso 1 (EP)",
+          "format": "4v4"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2020,
+          "level": "taso 2 (VP)",
+          "format": "4v4"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": "taso 1 (EP)",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": "taso 2 (VP)",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": "taso 1 (EP)",
+          "format": "4v4"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": "taso 2 (VP)",
+          "format": "4v4"
+        }
+      ],
+      "categories_text": "La 21.8.2027: Tytöt 2018 (T9) 5v5 EP/VP; Pojat 2018 (P9) 5v5 Taso 1 (kilpa), Taso 2 (EP), Taso 3 (VP); Pojat & tytöt 2021 (PT6) 4v4 yksi taso. Su 22.8.2027: Tytöt 2019 (T8) 5v5 EP/VP; Tytöt 2020 (T7) 4v4 EP/VP; Pojat 2019 (P8) 5v5 EP/VP; Pojat 2020 (P7) 4v4 EP/VP. Kaikki sarjat yksipäiväisiä.",
+      "fee_text": "U6: 90 €/peliryhmä; U7: 105 €/peliryhmä; U8–U9: 120 €/peliryhmä; PU9 kilpasarja: 140 €/peliryhmä.",
+      "fee_min_eur": 90,
+      "fee_max_eur": 140,
       "packages_text": null,
-      "team_count_text": null,
-      "registration_url": null,
-      "official_url": "https://www.hyps.fi/turnaukset2027/",
-      "status": "unknown",
-      "confidence": "low",
-      "notes": "Palloliitto list shows 20.8.2027 (Friday; list seems to show dates one day early), so date left null pending organiser confirmation.",
+      "team_count_text": "Kolmena ensimmäisenä vuonna yli 100 juniorijoukkuetta.",
+      "registration_url": "https://5v5eloturnaus.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=hyps_0051",
+      "official_url": "https://www.hyps.fi/eloturnaus5vs5/",
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "Tulospalvelun listassa vain 21.8.2027; järjestäjän sivun mukaan 21.–22.8.2027. Sivulla ilmoittautumisen sulkeutuminen 'viimeistään 2.8.2026' (todennäköisesti kirjoitusvirhe, 2027). Kuluton peruutus maksetusta osallistumisesta 18.7.2027 asti (15 € käsittelykulu).",
       "sources": [
         {
           "url": "https://tulospalvelu.palloliitto.fi/tournaments",
@@ -40,6 +125,24 @@
           "supports": [
             "existence",
             "venue"
+          ]
+        },
+        {
+          "url": "https://www.hyps.fi/eloturnaus5vs5/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "fee",
+            "categories",
+            "registration_url"
+          ]
+        },
+        {
+          "url": "https://www.hyps.fi/turnaukset2027/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "status"
           ]
         }
       ]

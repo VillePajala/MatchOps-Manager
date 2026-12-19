@@ -3,14 +3,15 @@
   "name": "PPJ Girls' Cup",
   "organizer": {
     "name": "Pallo-Pojat Juniorit (PPJ)",
-    "website": "https://ppj.fi/toiminta/tapahtumat/ppj-girls-cup/"
+    "website": "https://ppj.fi/"
   },
   "city": "Helsinki",
   "region": "Uusimaa",
   "venues": [
-    "Töölö",
     "Lauttasaari",
-    "Jätkäsaari"
+    "Ruukinlahti",
+    "Jätkäsaari",
+    "Väinämöinen (Töölö)"
   ],
   "surface": "outdoor",
   "recurring": true,
@@ -23,18 +24,133 @@
       "end_date": "2027-08-29",
       "registration_opens": "2026-11-11",
       "registration_deadline": "2027-06-30",
-      "categories": [],
-      "categories_text": "Mainly girls born 2013–2020; also women 40+ recreational. T2020 and women's recreational played as one-day tournaments. 11v11, 8v8, 7v7, 5v5.",
-      "fee_text": "Early bird (by 31.12.2026) / normal: 11v11 200/220 €, 8v8 150/180 €, 7v7 130/150 €, 5v5 120/140 €, 5v5 T20 90/110 €",
+      "categories": [
+        {
+          "gender": "T",
+          "birth_year": 2013,
+          "level": "yleis",
+          "format": "11v11"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2014,
+          "level": "kilpa",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2014,
+          "level": "haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2014,
+          "level": "harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2015,
+          "level": "kilpa",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2015,
+          "level": "haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2015,
+          "level": "harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": "kilpa",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": "haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": "harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": "kilpa",
+          "format": "7v7"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": "harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": "enemmän pelanneet",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": "vähemmän pelanneet",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2019,
+          "level": "enemmän pelanneet",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2019,
+          "level": "vähemmän pelanneet",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2020,
+          "level": "yleis",
+          "format": "5v5"
+        },
+        {
+          "gender": "N",
+          "birth_year": null,
+          "level": "harraste 40+",
+          "format": "7v7"
+        }
+      ],
+      "categories_text": "T2013: Yleis (11v11); T2014–T2016: Kilpa, haaste & harraste (8v8); T2017: Kilpa (7v7), haaste & harraste (5v5); T2018 ja T2019: Enemmän pelanneet & vähemmän pelanneet (5v5); T2020: yksi sarja (5v5) la, yksipäiväinen; Naisten harraste 40+: yksi sarja (7v7) su, yksipäiväinen.",
+      "fee_text": "Early bird (31.12.2026 mennessä) / normaali: 11v11 200 € / 220 €; 8v8 150 € / 180 €; 7v7 130 € / 150 €; 5v5 120 € / 140 €; 5v5 (T20) 90 € / 110 €.",
       "fee_min_eur": 90,
       "fee_max_eur": 220,
-      "packages_text": null,
+      "packages_text": "Kysy turnaushinnat yhteistyökumppanihotelleista (mm. Clarion Hotel Helsinki ja Holiday Inn Ruoholahti) turnausvastaavalta girlscup@ppj.fi.",
       "team_count_text": null,
-      "registration_url": "https://girlscup.torneopal.fi/",
+      "registration_url": "https://girlscup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=ppj_0107",
       "official_url": "https://www.girlscup.fi/en/",
       "status": "registration_open",
       "confidence": "high",
-      "notes": "Free cancellation until 30.5.2027, after that 50 % refund. Contact girlscup@ppj.fi. PPJ's tournament list page has a conflicting venue (Intersport Areena).",
+      "notes": "Kuluton peruutus 30.5.2027 asti, sen jälkeen 50 % palautus; 26.6.2027 jälkeen 100 % maksusta. Laskun eräpäivä 30.3.2027. Peliajat: 11v11 2 x 20 min, 8v8 ja 7v7 1 x 25 min, 5v5 1 x 20 min.",
       "sources": [
         {
           "url": "https://girlscup.torneopal.fi/",
