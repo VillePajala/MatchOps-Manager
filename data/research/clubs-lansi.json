@@ -15,8 +15,11 @@
       "town": "Aura",
       "website": "https://www.auranpalokunnanurheilijat.net/",
       "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
+      "platforms": [
+        "jopox",
+        "torneopal"
+      ],
+      "last_checked": "2026-12-20",
       "tournament_ids": [
         "jymy-cup"
       ]
@@ -39,7 +42,7 @@
       "website": "https://www.fchakajuniorit.fi/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [
         "fc-haka-kesaturnaus",
         "fc-haka-tyttojen-kesaturnaus"
@@ -51,7 +54,7 @@
       "website": "https://fcinter.fi/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [
         "inter-cup"
       ]
@@ -62,7 +65,7 @@
       "website": "https://fcjazz.com/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [
         "pori-cup"
       ]
@@ -72,8 +75,10 @@
       "town": "Pori",
       "website": "https://juniorit.fcjazz.com/",
       "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
+      "platforms": [
+        "jopox"
+      ],
+      "last_checked": "2026-12-20",
       "tournament_ids": [
         "fc-jazz-mini-winter-cup",
         "fc-jazz-veikko-hakamaki-turnaus",
@@ -98,8 +103,10 @@
       "town": "Rauma",
       "website": "https://www.fcrauma.com/",
       "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
+      "platforms": [
+        "jopox"
+      ],
+      "last_checked": "2026-12-20",
       "tournament_ids": [
         "fc-rauma-finn-lamex-turnaus",
         "fc-rauma-syysturnaus"
@@ -120,7 +127,7 @@
       "name": "FC TPS Juniorit",
       "town": "Turku",
       "website": "https://fc.tps.fi/",
-      "tournaments_page": null,
+      "tournaments_page": "https://fc.tps.fi/juniorit/turnaukset-ja-tapahtumat/",
       "platforms": [],
       "last_checked": null,
       "tournament_ids": [
@@ -135,8 +142,11 @@
       "town": "Ulvila",
       "website": "https://www.fculvila.fi/",
       "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
+      "platforms": [
+        "jopox",
+        "torneopal"
+      ],
+      "last_checked": "2026-12-20",
       "tournament_ids": [
         "fc-ulvila-girls-cup",
         "fc-ulvila-ruskacup",
@@ -150,8 +160,10 @@
       "town": "Pietarsaari",
       "website": "https://junior.ffjaro.fi/",
       "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
+      "platforms": [
+        "jopox"
+      ],
+      "last_checked": "2026-12-20",
       "tournament_ids": [
         "ff-jaro-dobra-cup",
         "ff-jaro-girls-cup"
@@ -174,7 +186,7 @@
       "website": "https://fotboll.ifkmariehamn.com/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [
         "alandhotels-cup",
         "alandia-cup",
@@ -188,9 +200,11 @@
       "name": "Ilves (jalkapallo)",
       "town": "Tampere",
       "website": "https://ilvesjalkapallo.fi/",
-      "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
+      "tournaments_page": "https://ilvesjalkapallo.fi/turnaukset/",
+      "platforms": [
+        "torneopal"
+      ],
+      "last_checked": "2026-12-20",
       "tournament_ids": [
         "fun-tampere",
         "ilves-cup",
@@ -206,7 +220,7 @@
       "website": "https://tampereunited.fi/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [
         "tampere-united-futsal"
       ]
@@ -216,8 +230,11 @@
       "town": "Kaarina",
       "website": "https://www.kaapo.fi/",
       "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
+      "platforms": [
+        "jopox",
+        "torneopal"
+      ],
+      "last_checked": "2026-12-20",
       "tournament_ids": [
         "kaapo-mcdonalds-cup",
         "kaarina-turnaus"
@@ -241,7 +258,7 @@
       "website": "https://www.lauttakylanluja.fi/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [
         "lauttakylan-luja-craft-turnaus"
       ]
@@ -252,7 +269,7 @@
       "website": "https://www.littoistentu.net/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [
         "kultanummiturnaus"
       ]
@@ -261,9 +278,11 @@
       "name": "Loimaan Palloseura (LoPS)",
       "town": "Loimaa",
       "website": "https://www.lops.fi/",
-      "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
+      "tournaments_page": "https://www.lops.fi/junioriturnaukset-2026-2027",
+      "platforms": [
+        "torneopal"
+      ],
+      "last_checked": "2026-12-20",
       "tournament_ids": [
         "lops-futsal-cup"
       ]
@@ -272,9 +291,11 @@
       "name": "Musan Salama",
       "town": "Pori",
       "website": "https://musansalama.fi/",
-      "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
+      "tournaments_page": "https://musansalama.fi/turnaukset/",
+      "platforms": [
+        "myclub"
+      ],
+      "last_checked": "2026-12-20",
       "tournament_ids": [
         "porin-paivan-turnaus"
       ]
@@ -283,11 +304,14 @@
       "name": "Musan Salama (MuSa)",
       "town": "Pori",
       "website": "https://musansalama.fi/",
-      "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
+      "tournaments_page": "https://musansalama.fi/turnaukset/",
+      "platforms": [
+        "myclub"
+      ],
+      "last_checked": "2026-12-20",
       "tournament_ids": [
         "musa-loppiaisturnaus",
+        "musa-paasiaisturnaus",
         "musa-tyrannosaurus"
       ]
     },
@@ -296,8 +320,10 @@
       "town": "Rauma",
       "website": "https://www.palloiirot.fi/",
       "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
+      "platforms": [
+        "jopox"
+      ],
+      "last_checked": "2026-12-20",
       "tournament_ids": [
         "pallo-iirot-marrasturnaus",
         "pallo-iirot-otanlahti-turnaus",
@@ -310,7 +336,7 @@
       "website": "https://wilpas.fi/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [
         "salon-wilpas-junnuliiga"
       ]
@@ -321,7 +347,7 @@
       "website": "https://wilpas.fi/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [
         "hymysta-hymyyn"
       ]
@@ -330,9 +356,9 @@
       "name": "SJK-juniorit ry",
       "town": "Seinäjoki",
       "website": "https://sjk-juniorit.fi/",
-      "tournaments_page": null,
+      "tournaments_page": "https://sjk-juniorit.fi/seura/turnaukset/",
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [
         "seinajoki-uudenvuodenturnaus"
       ]
@@ -341,9 +367,9 @@
       "name": "SJK-juniorit ry (yhteistyössä Kuortaneen Urheiluopiston kanssa)",
       "town": "Kuortane",
       "website": "https://sjk-juniorit.fi/",
-      "tournaments_page": null,
+      "tournaments_page": "https://sjk-juniorit.fi/seura/turnaukset/",
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [
         "sjk-cup-p11",
         "sjk-cup-p12",
@@ -362,10 +388,14 @@
       "town": "Tampere",
       "website": "https://www.tpv.fi/",
       "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
+      "platforms": [
+        "jopox",
+        "torneopal"
+      ],
+      "last_checked": "2026-12-20",
       "tournament_ids": [
-        "sarkanniemi-cup"
+        "sarkanniemi-cup",
+        "tpv-valipaivaturnaus"
       ]
     },
     {
@@ -399,8 +429,10 @@
       "town": "Turku",
       "website": "https://www.turunpallokerho.fi/",
       "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
+      "platforms": [
+        "jopox"
+      ],
+      "last_checked": "2026-12-20",
       "tournament_ids": [
         "tpk-soccer-cup"
       ]
@@ -410,8 +442,10 @@
       "town": "Vaasa",
       "website": "https://www.vpscup.fi/",
       "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
+      "platforms": [
+        "torneopal"
+      ],
+      "last_checked": "2026-12-20",
       "tournament_ids": [
         "vps-cup"
       ]
@@ -421,8 +455,10 @@
       "town": "Vaasa",
       "website": "https://wasafootballcup.com/",
       "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
+      "platforms": [
+        "cupmanager"
+      ],
+      "last_checked": "2026-12-20",
       "tournament_ids": [
         "wasa-footballcup"
       ]
