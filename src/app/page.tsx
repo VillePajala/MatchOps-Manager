@@ -1,6 +1,6 @@
 import { Suspense } from "react";
 import { TournamentBrowser } from "@/components/TournamentBrowser";
-import { TournamentCard } from "@/components/TournamentCard";
+import { TournamentList } from "@/components/TournamentList";
 import { toClientRow } from "@/lib/clientRow";
 import { loadChanges, loadTournaments } from "@/lib/data";
 import { WeekSummary } from "@/components/WeekSummary";
@@ -20,9 +20,9 @@ export default async function Home() {
       <WeekSummary changes={changes} today={today} />
       <Suspense
         fallback={
-          <ul className="mt-28 space-y-2.5">
-            {rows.map((r) => <TournamentCard key={r.id} row={r} today={today} />)}
-          </ul>
+          <div className="mt-28">
+            <TournamentList rows={rows} today={today} />
+          </div>
         }
       >
         <TournamentBrowser rows={rows} today={today} regions={regions} />

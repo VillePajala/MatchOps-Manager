@@ -171,17 +171,41 @@ export function shortRange(start: string | null, end: string | null, today: stri
   return `${sd}.${sm}.–${ed}.${em}.${ey === sy ? yr : ey}`;
 }
 
-const MONTH_ABBR = ["TAMMI", "HELMI", "MAALIS", "HUHTI", "TOUKO", "KESÄ", "HEINÄ", "ELO", "SYYS", "LOKA", "MARRAS", "JOULU"];
+export const MONTH_NAMES = ["tammikuu", "helmikuu", "maaliskuu", "huhtikuu", "toukokuu", "kesäkuu", "heinäkuu", "elokuu", "syyskuu", "lokakuu", "marraskuu", "joulukuu"];
 
-/** Ticket stub on a card: month (+ year when not this year), start day, and length or end date. */
-export function ticketStub(start: string | null, end: string | null, today: string): { mon: string; day: string; len: string } {
-  if (!start) return { mon: "", day: "?", len: "ei pvm" };
+/**
+ * Ticket stub: the dates in full ("13.–14.", or "6.2.–7.3." across months) and the start month's name.
+ * The year is in the month header above the cards (groupByMonth). `long` = needs smaller type.
+ */
+export function ticketStub(start: string | null, end: string | null): { day: string; month: string; long: boolean } {
+  if (!start) return { day: "?", month: "ei pvm", long: false };
   const [y, m, d] = start.split("-").map(Number);
-  const mon = MONTH_ABBR[m - 1] + (String(y) === today.slice(0, 4) ? "" : ` ${String(y).slice(2)}`);
-  const days = end ? daysBetween(start, end) + 1 : 1;
-  if (days > 7 && end) {
-    const [, em, ed] = end.split("-").map(Number);
-    return { mon, day: String(d), len: `→ ${ed}.${em}.` };
+  const month = MONTH_NAMES[m - 1];
+  if (!end || end === start) return { day: `${d}.`, month, long: false };
+  const [ey, em, ed] = end.split("-").map(Number);
+  if (ey === y && em === m) return { day: `${d}.–${ed}.`, month, long: false };
+  return { day: `${d}.${m}.–${ed}.${em}.`, month, long: true };
+}
+
+/** Consecutive rows (already date-sorted) grouped by start month; undated ones last. */
+export function groupByMonth<R extends { edition: { start_date: string | null } }>(rows: R[]): { key: string; label: string; rows: R[] }[] {
+  const groups: { key: string; label: string; rows: R[] }[] = [];
+  for (const r of rows) {
+    const sd = r.edition.start_date;
+    const key = sd ? sd.slice(0, 7) : "none";
+    const label = sd ? `${MONTH_NAMES[Number(sd.slice(5, 7)) - 1]} ${sd.slice(0, 4)}`.toUpperCase() : "PÄIVÄMÄÄRÄ EI VIELÄ TIEDOSSA";
+    const last = groups.at(-1);
+    if (last?.key === key) last.rows.push(r);
+    else groups.push({ key, label, rows: [r] });
   }
-  return { mon, day: String(d), len: `${days} pv` };
+  return groups;
+}
+
+const WEEKDAYS = ["su", "ma", "ti", "ke", "to", "pe", "la"];
+/** "La–su" for a tournament of at most a week, "La" for one day, null otherwise. */
+export function weekdays(start: string | null, end: string | null): string | null {
+  if (!start) return null;
+  const wd = (d: string) => WEEKDAYS[new Date(`${d}T12:00:00Z`).getUTCDay()];
+  const text = !end || end === start ? wd(start) : daysBetween(start, end) <= 6 ? `${wd(start)}–${wd(end)}` : null;
+  return text && text[0].toUpperCase() + text.slice(1);
 }

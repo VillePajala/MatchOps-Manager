@@ -1,10 +1,10 @@
 "use client";
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import type { ClientRow } from "@/lib/clientRow";
 import { AREAS, PLACE_NAMES, coordsOf, kmBetween, type AreaId } from "@/lib/geo";
 import { applyFilters, filtersFromParams, filtersToParams, type Filters } from "@/lib/logic";
-import { TournamentCard } from "./TournamentCard";
+import { TournamentList } from "./TournamentList";
 
 type Props = { rows: ClientRow[]; today: string; regions: string[] };
 
@@ -53,6 +53,16 @@ export function TournamentBrowser({ rows, today, regions }: Props) {
   const areaRegions = filters.area ? regions.filter((r) => (AREAS[filters.area!].regions as readonly string[]).includes(r)) : regions;
   const setArea = (area: AreaId | undefined) =>
     set({ area, region: area && filters.region && !(AREAS[area].regions as readonly string[]).includes(filters.region) ? undefined : filters.region });
+  // Month headers stick just below the (variable-height) filter bar.
+  const barRef = useRef<HTMLDivElement>(null);
+  const [barH, setBarH] = useState(0);
+  useEffect(() => {
+    const el = barRef.current;
+    if (!el) return;
+    const ro = new ResizeObserver(() => setBarH(el.offsetHeight));
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, []);
   const onHome = (text: string) => {
     setHomeText(text);
     if (!text) {
@@ -83,7 +93,7 @@ export function TournamentBrowser({ rows, today, regions }: Props) {
 
   return (
     <div>
-      <div className="sticky top-0 z-20 -mx-4 space-y-2 bg-ink/95 px-4 pb-2 pt-3 backdrop-blur">
+      <div ref={barRef} className="sticky top-0 z-20 -mx-4 space-y-2 bg-ink px-4 pb-2 pt-3">
         <div className="flex gap-2">
           <div className="relative min-w-0 flex-1">
           <input
@@ -130,9 +140,7 @@ export function TournamentBrowser({ rows, today, regions }: Props) {
           <span aria-hidden="true">→</span>
         </button>
       )}
-      <ul className="space-y-2.5">
-        {shown.map((r) => <TournamentCard key={r.id} row={r} today={today} km={kmBetween(filters.home, r.city)} />)}
-      </ul>
+      <TournamentList rows={shown} today={today} kmOf={(r) => kmBetween(filters.home, r.city)} stickyTop={barH} />
       {shown.length === 0 && <p className="py-10 text-center text-line">Ei turnauksia näillä ehdoilla.</p>}
 
       {sheet && (

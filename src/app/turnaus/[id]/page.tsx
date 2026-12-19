@@ -1,8 +1,10 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { loadTournaments } from "@/lib/data";
-import { formatDateRange, registrationState, ticketStub, todayHelsinki, toRows } from "@/lib/logic";
-import { RegistrationBadge } from "../../RegistrationBadge";
+import { daysUntil, formatDateRange, registrationState, ticketStub, todayHelsinki, toRows, weekdays } from "@/lib/logic";
+import { RegStamp } from "@/components/Stamp";
+import { RegTimeline } from "@/components/RegTimeline";
+import { ViewTransition } from "react";
 import { ActionBar } from "@/components/ActionBar";
 import { RichText } from "@/components/RichText";
 import { Contacts } from "@/components/Contacts";
@@ -27,7 +29,8 @@ export default async function TournamentPage({ params }: { params: Promise<{ id:
   const row = toRows([tournament], today)[0];
   const past = tournament.editions.filter((e) => e !== row?.edition).sort((a, b) => b.year - a.year);
   const e = row?.edition;
-  const stub = e ? ticketStub(e.start_date, e.end_date, today) : null;
+  const stub = e ? ticketStub(e.start_date, e.end_date) : null;
+  const regState = row ? registrationState(row, today) : "unknown";
 
   return (
     <article className="space-y-6">
@@ -38,17 +41,24 @@ export default async function TournamentPage({ params }: { params: Promise<{ id:
       </header>
 
       {e && row && (
+        <ViewTransition name={`ticket-${row.id}`} share="ticket" default="none">
         <section className="overflow-hidden rounded-xl bg-paper text-ink">
           <div className="flex items-center gap-4 border-b-2 border-dashed border-line px-4 py-3">
-            <div className="text-center">
-              <p className="font-mono text-[11px] text-muted">{stub?.mon}</p>
-              <p className="text-3xl font-bold leading-none">{stub?.day}</p>
-              <p className="font-mono text-[11px] text-muted">{stub?.len}</p>
+            <div className="flex w-[84px] shrink-0 flex-col items-center text-center">
+              <p className={`whitespace-nowrap font-bold leading-tight ${stub?.long ? "text-base" : "text-2xl"}`}>{stub?.day}</p>
+              <p className="mt-0.5 text-[13px] text-muted">{stub?.month}</p>
             </div>
             <div className="min-w-0 flex-1">
-              <h2 className="font-bold">{formatDateRange(e.start_date, e.end_date)}</h2>
-              <div className="mt-1"><RegistrationBadge state={registrationState(row, today)} /></div>
+              <h2 className="font-bold">{[weekdays(e.start_date, e.end_date), formatDateRange(e.start_date, e.end_date)].filter(Boolean).join(" ")}</h2>
+              <div className="mt-1.5">
+                <RegStamp large state={regState} status={e.status} days={daysUntil(today, e.registration_deadline)} opens={e.registration_opens} />
+              </div>
             </div>
+          </div>
+          <div className="px-4">
+            {(regState === "open" || regState === "closing_soon") && e.registration_deadline && e.start_date && (
+              <RegTimeline today={today} deadline={e.registration_deadline} start={e.start_date} />
+            )}
           </div>
           <div className="px-4 pb-4">
           <dl>
@@ -72,6 +82,7 @@ export default async function TournamentPage({ params }: { params: Promise<{ id:
           </div>
           </div>
         </section>
+        </ViewTransition>
       )}
 
       {past.length > 0 && (

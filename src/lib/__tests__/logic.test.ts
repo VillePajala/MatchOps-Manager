@@ -1,4 +1,4 @@
-import { applyFilters, filtersFromParams, filtersToParams, formatDateRange, registrationState, ticketStub, toRows } from "../logic";
+import { applyFilters, filtersFromParams, filtersToParams, formatDateRange, groupByMonth, registrationState, ticketStub, toRows, weekdays } from "../logic";
 import { toClientRow } from "../clientRow";
 import { TournamentSchema, type Tournament } from "../schema";
 
@@ -81,10 +81,19 @@ describe("area and distance filters", () => {
 });
 
 describe("ticketStub", () => {
-  it("shows month, day and length; year only when not this year", () => {
-    expect(ticketStub("2027-02-05", "2027-02-07", today)).toEqual({ mon: "HELMI", day: "5", len: "3 pv" });
-    expect(ticketStub("2026-11-21", "2027-03-20", today)).toEqual({ mon: "MARRAS 26", day: "21", len: "→ 20.3." });
-    expect(ticketStub(null, null, today)).toEqual({ mon: "", day: "?", len: "ei pvm" });
+  it("shows the dates in full and the start month", () => {
+    expect(ticketStub("2027-02-13", "2027-02-14")).toEqual({ day: "13.–14.", month: "helmikuu", long: false });
+    expect(ticketStub("2027-02-07", "2027-02-07")).toEqual({ day: "7.", month: "helmikuu", long: false });
+    expect(ticketStub("2027-02-06", "2027-03-07")).toEqual({ day: "6.2.–7.3.", month: "helmikuu", long: true });
+    expect(ticketStub(null, null)).toEqual({ day: "?", month: "ei pvm", long: false });
+  });
+});
+
+describe("groupByMonth", () => {
+  it("groups by start month with year, undated last", () => {
+    const r = (start_date: string | null) => ({ edition: { start_date } });
+    const g = groupByMonth([r("2027-02-06"), r("2027-02-13"), r("2027-03-06"), r(null)]);
+    expect(g.map((x) => [x.label, x.rows.length])).toEqual([["HELMIKUU 2027", 2], ["MAALISKUU 2027", 1], ["PÄIVÄMÄÄRÄ EI VIELÄ TIEDOSSA", 1]]);
   });
 });
 
@@ -113,5 +122,13 @@ describe("toRows edition choice", () => {
       { year: 2027, start_date: "2027-02-13", end_date: "2027-02-14", status: "registration_open", sources: src },
     ] });
     expect(toRows([t], "2026-12-19")[0].edition.year).toBe(2027);
+  });
+});
+
+describe("weekdays", () => {
+  it("names the weekdays of a short tournament", () => {
+    expect(weekdays("2027-02-13", "2027-02-14")).toBe("La–su");
+    expect(weekdays("2027-02-07", null)).toBe("Su");
+    expect(weekdays("2026-11-21", "2027-03-20")).toBeNull();
   });
 });
