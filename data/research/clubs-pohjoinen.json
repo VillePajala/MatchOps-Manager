@@ -1,0 +1,125 @@
+{
+  "area": "pohjoinen",
+  "regions": [
+    "Pohjois-Pohjanmaa",
+    "Keski-Pohjanmaa",
+    "Lappi"
+  ],
+  "note": "Organisers of junior football tournaments in this area. Kept by the monthly club check (RESEARCH_RUN.md).",
+  "clubs": [
+    {
+      "name": "Ajax-Sarkkiranta ry",
+      "town": "Kempele",
+      "website": "https://www.ajaxsarkkiranta.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "ajax-helmiturnaus",
+        "ajax-tammiturnaus",
+        "saaga-travel-cup"
+      ]
+    },
+    {
+      "name": "FC Raahe",
+      "town": "Raahe",
+      "website": "https://www.fcraahe.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "ssab-raahe-cup"
+      ]
+    },
+    {
+      "name": "Gamlakarleby Bollklubb (GBK)",
+      "town": "Kokkola",
+      "website": "https://www.gbk.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "jussin-cup"
+      ]
+    },
+    {
+      "name": "Gamlakarleby Bollklubb (GBK) / Kokkola Cup",
+      "town": "Kokkola",
+      "website": "https://www.kokkolacup.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "kokkola-cup",
+        "mini-kokkola-cup"
+      ]
+    },
+    {
+      "name": "Hercules Juniorit ry",
+      "town": "Kempele",
+      "website": "https://www.herculesjuniorit.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "hercules-loppiaiscup",
+        "herculescup"
+      ]
+    },
+    {
+      "name": "Kalajoen Pallo",
+      "town": "Kalajoki",
+      "website": null,
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "kalajoen-talviliiga"
+      ]
+    },
+    {
+      "name": "Kemin Palloseura ry (KePS)",
+      "town": "Kemi",
+      "website": "https://www.keps.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "ruska-cup"
+      ]
+    },
+    {
+      "name": "Oulun Naisfutis (ONS) / Palloliitto Pohjoinen alue / Kaleva",
+      "town": "Oulu",
+      "website": "https://www.onssi.fi/turnaukset/kaleva-cup/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "kaleva-cup"
+      ]
+    },
+    {
+      "name": "Oulun Naisfutis ry (ONS)",
+      "town": "Oulu",
+      "website": "https://www.onssi.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "oulu-girls-cup"
+      ]
+    },
+    {
+      "name": "Tornion Pallo -47 ry (TP-47)",
+      "town": "Tornio",
+      "website": "https://tp47.com/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "outokumpu-tornio-cup"
+      ]
+    }
+  ]
+}

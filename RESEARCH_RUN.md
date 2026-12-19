@@ -25,9 +25,8 @@ Each run starts in a fresh session on this repository.
       `<town> cup <year> jalkapallo`.
    c. **Torneopal**: search `torneopal.fi <year> turnaus` and `"ilmoitajoukkue.php" <year>`; every new
       `<name>.torneopal.fi` subdomain is a candidate.
-   d. **Clubs**: open the "turnaukset" / "tapahtumat" page of the area's biggest junior clubs, at least
-      five per run, oldest-checked first. Keep the list in SOURCES.md under "Clubs checked"
-      (club · town · tournaments page · last checked date) and add every club you find.
+   d. **Clubs**: open the tournaments page of at least five clubs from `data/research/clubs-<area>.json`,
+      oldest `last_checked` first, and update their entries. (The monthly club check below covers all of them.)
    e. Other lists in SOURCES.md (fudisturnaus.com API, Palloliitto register).
    For each candidate, check by name, city and month that it isn't already in `data/tournaments/` before
    adding it. A new tournament needs its own page or registration page as a source. A search result
@@ -46,6 +45,33 @@ Each run starts in a fresh session on this repository.
    `.github/workflows/automerge-research.yml` merges it automatically when it only changes `data/`
    and CI passes, which publishes the update. Change only files under `data/`; anything else blocks
    the auto-merge and waits for the owner.
+
+## Monthly club check (one area per run)
+A separate scheduled run per area (prompt names the area: etela, lansi, ita or pohjoinen). Its goal is that
+every club organising junior tournaments in the area is known and its pages are checked every month, so a
+tournament is found even when it is on no list and no search finds it.
+1. Read `data/research/SCHEMA.md`, `data/research/SOURCES.md` and `data/research/clubs-<area>.json`.
+2. **Complete the club list.** Find every club with junior football (or futsal) in the area's regions: Palloliitto's
+   club directory (seurahaku / alue pages), the organisers on Palloliitto's tournament register (render the whole list,
+   all months), clubs named on tournament pages and in league series, and searches like `<town> jalkapallo juniorit`.
+   Add each missing club: `name`, `town`, `website`, `tournaments_page` null, `platforms` [], `last_checked` null,
+   `tournament_ids` []. Leave out clubs with no junior activity.
+3. **Check every club**, oldest `last_checked` first (null first). Open its website and look for its tournaments:
+   a "turnaukset" / "tapahtumat" / "cup" page, news posts, its Torneopal site (`<name>.torneopal.fi`, Taso
+   `ilmoitajoukkue.php?turnaus=<code>`), Jopox, MyClub, fudisturnaus.com, GameResultsOnline. Record
+   `tournaments_page`, `platforms` (e.g. "torneopal:unitedkevatturnaus", "jopox", "myclub"), the ids of
+   its tournaments in our data, and `last_checked` = today. A club with no tournaments still gets `last_checked`.
+4. **Add what is missing.** Every tournament a club page shows for this or the next year that is not in
+   `data/tournaments/` (check name, city and month) goes into the batch in SCHEMA format, from the club's or
+   tournament's own page. Also update known tournaments whose details on the page differ from our data.
+5. **Platforms.** For each platform in SOURCES.md, find out if it can list all its tournaments (an index page, an API,
+   a search) and use it for this area. Write what works, and what doesn't, into SOURCES.md, so later runs don't
+   repeat the work.
+6. If you run out of time, stop checking clubs; the unchecked ones keep their old date and go first next month.
+7. Import with `CHANGE_TAG=clubs-<area>`, validate and test as in the task above, then open a PR from branch
+   `research/<date>-clubs-<area>` titled "Seurakierros <area> <date>". Its body lists: clubs added, clubs checked
+   and still unchecked (counts), new tournaments with the club where each was found, and platform findings.
+   Change only files under `data/` (auto-merge rule).
 
 ## Useful source tips (learned in the first research session)
 - fudisturnaus.com has a public tournament list: `/api/v1/public/tournaments` and

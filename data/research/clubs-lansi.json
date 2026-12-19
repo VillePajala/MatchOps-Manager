@@ -1,0 +1,431 @@
+{
+  "area": "lansi",
+  "regions": [
+    "Varsinais-Suomi",
+    "Satakunta",
+    "Pirkanmaa",
+    "Pohjanmaa",
+    "Etelä-Pohjanmaa",
+    "Ahvenanmaa"
+  ],
+  "note": "Organisers of junior football tournaments in this area. Kept by the monthly club check (RESEARCH_RUN.md).",
+  "clubs": [
+    {
+      "name": "Auran Palokunnan Urheilijat (APU)",
+      "town": "Aura",
+      "website": "https://www.auranpalokunnanurheilijat.net/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "jymy-cup"
+      ]
+    },
+    {
+      "name": "Euran Pallo (EuPa)",
+      "town": "Eura",
+      "website": null,
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "eupa-loppiaisturnaus",
+        "eupa-pkv-cup"
+      ]
+    },
+    {
+      "name": "FC Haka juniorit",
+      "town": "Valkeakoski",
+      "website": "https://www.fchakajuniorit.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "fc-haka-kesaturnaus",
+        "fc-haka-tyttojen-kesaturnaus"
+      ]
+    },
+    {
+      "name": "FC Inter Turku",
+      "town": "Turku",
+      "website": "https://fcinter.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "inter-cup"
+      ]
+    },
+    {
+      "name": "FC Jazz",
+      "town": "Pori",
+      "website": "https://fcjazz.com/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "pori-cup"
+      ]
+    },
+    {
+      "name": "FC Jazz Juniorit",
+      "town": "Pori",
+      "website": "https://juniorit.fcjazz.com/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "fc-jazz-mini-winter-cup",
+        "fc-jazz-veikko-hakamaki-turnaus",
+        "fc-jazz-winter-cup"
+      ]
+    },
+    {
+      "name": "FC Kangasala",
+      "town": "Kangasala",
+      "website": "https://www.fckangasala.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "fc-kangasala-intersport-turnaus",
+        "fc-kangasala-kangasalan-sanomat-turnaus",
+        "fc-kangasala-turnaus"
+      ]
+    },
+    {
+      "name": "FC Rauma",
+      "town": "Rauma",
+      "website": "https://www.fcrauma.com/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "fc-rauma-finn-lamex-turnaus",
+        "fc-rauma-syysturnaus"
+      ]
+    },
+    {
+      "name": "FC Sport Vaasa ry",
+      "town": "Vaasa",
+      "website": "https://fcsport.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "fc-sport-kevatturnaus"
+      ]
+    },
+    {
+      "name": "FC TPS Juniorit",
+      "town": "Turku",
+      "website": "https://fc.tps.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "aura-cup",
+        "lukas-hradeckyn-talviliiga",
+        "mini-aura-cup",
+        "talvi-aura-cup"
+      ]
+    },
+    {
+      "name": "FC Ulvila",
+      "town": "Ulvila",
+      "website": "https://www.fculvila.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "fc-ulvila-girls-cup",
+        "fc-ulvila-ruskacup",
+        "fc-ulvila-terastyoturnaus",
+        "fc-ulvila-toukocup",
+        "fc-ulvila-valtasiirto-cup"
+      ]
+    },
+    {
+      "name": "FF Jaro junior",
+      "town": "Pietarsaari",
+      "website": "https://junior.ffjaro.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "ff-jaro-dobra-cup",
+        "ff-jaro-girls-cup"
+      ]
+    },
+    {
+      "name": "Fotbollsföreningen ÅIFK rf (Åbo IFK)",
+      "town": "Turku",
+      "website": null,
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "spring-cup-turku"
+      ]
+    },
+    {
+      "name": "IFK Mariehamn",
+      "town": "Maarianhamina (Mariehamn)",
+      "website": "https://fotboll.ifkmariehamn.com/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "alandhotels-cup",
+        "alandia-cup",
+        "alandstidningen-cup",
+        "eckero-linjen-cup",
+        "mariehamn-cup",
+        "viking-line-var-cup"
+      ]
+    },
+    {
+      "name": "Ilves (jalkapallo)",
+      "town": "Tampere",
+      "website": "https://ilvesjalkapallo.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "fun-tampere",
+        "ilves-cup",
+        "ilves-paasiaisturnaus",
+        "ilves-syysturnaus",
+        "ilves-tyttojen-talviturnaus",
+        "pirkanmaan-talvisarja"
+      ]
+    },
+    {
+      "name": "Jalkapalloseura Tampere United",
+      "town": "Tampere",
+      "website": "https://tampereunited.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "tampere-united-futsal"
+      ]
+    },
+    {
+      "name": "Kaarinan Pojat (KaaPo)",
+      "town": "Kaarina",
+      "website": "https://www.kaapo.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "kaapo-mcdonalds-cup",
+        "kaarina-turnaus"
+      ]
+    },
+    {
+      "name": "Kauhajoen Karhu",
+      "town": "Kauhajoki",
+      "website": null,
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "kauhajoen-talviturnaukset",
+        "messucup-kauhajoki"
+      ]
+    },
+    {
+      "name": "Lauttakylän Luja",
+      "town": "Huittinen",
+      "website": "https://www.lauttakylanluja.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "lauttakylan-luja-craft-turnaus"
+      ]
+    },
+    {
+      "name": "Littoisten Työväen Urheilijat (LTU)",
+      "town": "Kaarina",
+      "website": "https://www.littoistentu.net/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "kultanummiturnaus"
+      ]
+    },
+    {
+      "name": "Loimaan Palloseura (LoPS)",
+      "town": "Loimaa",
+      "website": "https://www.lops.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "lops-futsal-cup"
+      ]
+    },
+    {
+      "name": "Musan Salama",
+      "town": "Pori",
+      "website": "https://musansalama.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "porin-paivan-turnaus"
+      ]
+    },
+    {
+      "name": "Musan Salama (MuSa)",
+      "town": "Pori",
+      "website": "https://musansalama.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "musa-loppiaisturnaus",
+        "musa-tyrannosaurus"
+      ]
+    },
+    {
+      "name": "Pallo-Iirot",
+      "town": "Rauma",
+      "website": "https://www.palloiirot.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "pallo-iirot-marrasturnaus",
+        "pallo-iirot-otanlahti-turnaus",
+        "rauman-futisfestivaalit"
+      ]
+    },
+    {
+      "name": "Salon Wilpas",
+      "town": "Salo",
+      "website": "https://wilpas.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "salon-wilpas-junnuliiga"
+      ]
+    },
+    {
+      "name": "Salon Wilpas (jalkapallo)",
+      "town": "Salo",
+      "website": "https://wilpas.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "hymysta-hymyyn"
+      ]
+    },
+    {
+      "name": "SJK-juniorit ry",
+      "town": "Seinäjoki",
+      "website": "https://sjk-juniorit.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "seinajoki-uudenvuodenturnaus"
+      ]
+    },
+    {
+      "name": "SJK-juniorit ry (yhteistyössä Kuortaneen Urheiluopiston kanssa)",
+      "town": "Kuortane",
+      "website": "https://sjk-juniorit.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "sjk-cup-p11",
+        "sjk-cup-p12",
+        "sjk-cup-p13",
+        "sjk-cup-p14",
+        "sjk-cup-p15",
+        "sjk-cup-t11",
+        "sjk-cup-t12",
+        "sjk-cup-t13",
+        "sjk-cup-t14",
+        "sjk-cup-t15"
+      ]
+    },
+    {
+      "name": "Tampereen Pallo-Veikot (TPV)",
+      "town": "Tampere",
+      "website": "https://www.tpv.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "sarkanniemi-cup"
+      ]
+    },
+    {
+      "name": "Turun Nappulaliiga",
+      "town": "Turku",
+      "website": "https://www.turunnappulaliiga.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "reijo-pihl-nappula-cup",
+        "tunl-joni-kauko-coaching-cup",
+        "tunl-jukka-paatelo-turnaus",
+        "tunl-kevatturnaus",
+        "tunl-loppiaisturnaus"
+      ]
+    },
+    {
+      "name": "Turun Nappulaliiga (Runosmäen aluejoukkueet)",
+      "town": "Turku",
+      "website": "https://www.turunnappulaliiga.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "tunl-hradecky-cup"
+      ]
+    },
+    {
+      "name": "Turun Pallokerho (TPK)",
+      "town": "Turku",
+      "website": "https://www.turunpallokerho.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "tpk-soccer-cup"
+      ]
+    },
+    {
+      "name": "VPS Juniorit ry",
+      "town": "Vaasa",
+      "website": "https://www.vpscup.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "vps-cup"
+      ]
+    },
+    {
+      "name": "Wasa Youth Footballcup ry",
+      "town": "Vaasa",
+      "website": "https://wasafootballcup.com/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "wasa-footballcup"
+      ]
+    }
+  ]
+}

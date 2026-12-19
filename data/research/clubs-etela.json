@@ -1,0 +1,412 @@
+{
+  "area": "etela",
+  "regions": [
+    "Uusimaa",
+    "Kymenlaakso",
+    "Etelä-Karjala",
+    "Päijät-Häme",
+    "Kanta-Häme"
+  ],
+  "note": "Organisers of junior football tournaments in this area. Kept by the monthly club check (RESEARCH_RUN.md).",
+  "clubs": [
+    {
+      "name": "Eerikkilä Sport & Outdoor Resort",
+      "town": "Tammela",
+      "website": "https://eerikkila.fi/tuote/eerikkila-challenger-jalkapalloturnaus/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "eerikkila-challenger-cup-pojat",
+        "eerikkila-challenger-cup-tytot"
+      ]
+    },
+    {
+      "name": "Espoon Palloseura (EPS)",
+      "town": "Espoo",
+      "website": "https://www.espoonpalloseura.fi/tapahtumat/turnaukset/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "eps-aikuisten-harrasteturnaus",
+        "eps-aikuisten-loppiaisturnaus",
+        "espoonlahti-cup-u10-u13",
+        "espoonlahti-cup-u6-u9",
+        "kivenlahti-cup"
+      ]
+    },
+    {
+      "name": "Etelä-Espoon Pallo (EsPa)",
+      "town": "Espoo",
+      "website": "https://www.etelaespoonpallo.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "espa-iso-omena-turnaus"
+      ]
+    },
+    {
+      "name": "FC Futura Juniorit",
+      "town": "Porvoo",
+      "website": "https://www.fcfj.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "porvoo-cup-tytot",
+        "porvoo-cup"
+      ]
+    },
+    {
+      "name": "FC HIK",
+      "town": "Hanko",
+      "website": "https://fchik.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "itameri-cup"
+      ]
+    },
+    {
+      "name": "FC KTP Juniorit",
+      "town": "Kotka",
+      "website": "https://fcktpjuniorit.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "ktp-cup",
+        "ktp-tyttoturnaus"
+      ]
+    },
+    {
+      "name": "FC Lahti ry (juniorit)",
+      "town": "Lahti",
+      "website": "https://www.fclahtijuniorit.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "fc-lahti-tytto-soccer",
+        "lahti-soccer",
+        "masto-cup-talvi-soveltava",
+        "masto-cup-talvi-t12",
+        "masto-cup-talvi-t13",
+        "masto-cup"
+      ]
+    },
+    {
+      "name": "FC Viikingit",
+      "town": "Helsinki",
+      "website": "https://www.fcviikingit.com/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "fc-viikingit-kevatfestivaalit",
+        "fc-viikingit-syysfestivaalit"
+      ]
+    },
+    {
+      "name": "Flamingo United",
+      "town": "Lahti",
+      "website": null,
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "flambo-futsal-cup"
+      ]
+    },
+    {
+      "name": "Haukilahden Pallo HooGee",
+      "town": "Espoo",
+      "website": "https://www.hoogee.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "hoogee-panda-cup"
+      ]
+    },
+    {
+      "name": "Helsingin Jalkapalloklubi (HJK)",
+      "town": "Kerava",
+      "website": "https://www.hjk-j.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "hjk-loppiaisturnaus-kerava"
+      ]
+    },
+    {
+      "name": "Helsinki Cup",
+      "town": "Helsinki",
+      "website": "https://helsinkicup.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "helsinki-cup"
+      ]
+    },
+    {
+      "name": "HJK Juniorit",
+      "town": "Helsinki",
+      "website": "https://www.hjk-j.fi/palvelut/turnaukset-ja-sarjat/7v7-turnaukset/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "hjk-7v7-kevatturnaus",
+        "hjk-play-like-a-girl",
+        "hjk-talviturnaus"
+      ]
+    },
+    {
+      "name": "Hyvinkään Palloseura (HyPS)",
+      "town": "Hyvinkää",
+      "website": "https://www.hyps.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "hyvinkaan-5v5-eloturnaus",
+        "hyvinkaan-eloturnaus",
+        "intersport-hyvinkaa-kevatturnaus"
+      ]
+    },
+    {
+      "name": "Hämeenlinnan Jalkapalloseura (HJS)",
+      "town": "Hämeenlinna",
+      "website": "https://www.hjs.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "hjs-saastopankki-turnaus",
+        "hjs-stadium-turnaus"
+      ]
+    },
+    {
+      "name": "Kouvolan Jalkapallo (KJP)",
+      "town": "Kouvola",
+      "website": "https://www.kouvolanjalkapallo.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "kjp-kevat-cup"
+      ]
+    },
+    {
+      "name": "Käpylä United ja Helsingin Talviliiga",
+      "town": "Helsinki",
+      "website": "https://kevatturnaus.fi/",
+      "tournaments_page": "https://kevatturnaus.fi/",
+      "platforms": [
+        "torneopal:unitedkevatturnaus"
+      ],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [
+        "helsingin-kevatturnaus"
+      ]
+    },
+    {
+      "name": "Käpylän Pallo (KäPa)",
+      "town": "Helsinki",
+      "website": "https://kapylanpallo.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "kapa-kevatturnaus",
+        "pingviini-cup"
+      ]
+    },
+    {
+      "name": "Nastolan Nopsa",
+      "town": "Lahti",
+      "website": null,
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "nopsa-cup"
+      ]
+    },
+    {
+      "name": "Nummelan Palloseura (NuPS)",
+      "town": "Vihti",
+      "website": "https://www.nups.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "lapin-kumi-cup"
+      ]
+    },
+    {
+      "name": "Nurmijärven Jalkapalloseura (NJS)",
+      "town": "Nurmijärvi",
+      "website": "https://www.njs.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "njs-winter-cup",
+        "nurmijarvi-cup"
+      ]
+    },
+    {
+      "name": "Orimattilan Pedot",
+      "town": "Orimattila",
+      "website": "https://www.orimattilanpedot.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "orimattilan-pedot-peto-cup"
+      ]
+    },
+    {
+      "name": "Pallo-Pojat Juniorit (PPJ)",
+      "town": "Helsinki",
+      "website": "https://ppj.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "ppj-girls-cup"
+      ]
+    },
+    {
+      "name": "Pallokerho Keski-Uusimaa (PKKU)",
+      "town": "Kerava",
+      "website": "https://www.pkku.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "pkku-kotipizza-turnaus"
+      ]
+    },
+    {
+      "name": "Palloliitto Eteläinen alue",
+      "town": "Helsinki",
+      "website": "https://www.palloliitto.fi/kilpailut/turnaukset-ja-lopputurnaukset/lasten-karuselliturnaukset",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "etela-karuselli-kevat"
+      ]
+    },
+    {
+      "name": "Palloliitto Itäinen alue",
+      "town": "Lappeenranta",
+      "website": "https://www.palloliitto.fi/juniorijalkapallon-saimaa-turnaus",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "saimaa-turnaus"
+      ]
+    },
+    {
+      "name": "PK-35 Juniorit",
+      "town": "Helsinki",
+      "website": "https://juniorit.pk-35.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "helsinki-open-pk35"
+      ]
+    },
+    {
+      "name": "Puotinkylän Valtti",
+      "town": "Helsinki",
+      "website": "https://valtti.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "valtti-spring-cup"
+      ]
+    },
+    {
+      "name": "Riihimäen Palloseura (RiPS)",
+      "town": "Riihimäki",
+      "website": "https://www.riihimaenpalloseura.fi/turnaukset-ja-leirit/rips-cup/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "rips-cup"
+      ]
+    },
+    {
+      "name": "Stadi Cup ry",
+      "town": "Helsinki",
+      "website": "https://stadicup.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "stadi-cup"
+      ]
+    },
+    {
+      "name": "Suomen Palloliitto",
+      "town": "Espoo",
+      "website": "https://www.palloliitto.fi/kilpailut/turnaukset-ja-lopputurnaukset/simo-syrjavaara-futsal-cup",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "simo-syrjavaara-futsal-cup",
+        "unelma-cuppi"
+      ]
+    },
+    {
+      "name": "Tikkurilan Palloseura (TiPS)",
+      "town": "Vantaa",
+      "website": "https://www.tikkurilacup.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "tikkurila-cup"
+      ]
+    },
+    {
+      "name": "Union Plaani",
+      "town": "Heinola",
+      "website": null,
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "union-plaani-heinola-turnaus-elokuu",
+        "union-plaani-heinola-turnaus-kesa"
+      ]
+    },
+    {
+      "name": "Vantaan Jalkapalloseura (VJS)",
+      "town": "Vantaa",
+      "website": "https://vjs.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [
+        "talvi-vantaa-cup",
+        "vantaa-cup"
+      ]
+    }
+  ]
+}

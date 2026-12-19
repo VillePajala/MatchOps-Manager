@@ -145,6 +145,6 @@ The rating is usefulness for a weekly automated crawl, from 1 (low) to 5 (high).
 - Ask Palloliitto or Torneopal about official data access or an API key. This could also open a partnership, given the sponsor and monetisation plans.
 - Confirm whether a public Torneopal index of tournaments exists (www.torneopal.fi was unreachable).
 
-## Clubs checked
-Kept by the research runs (RESEARCH_RUN.md step 3d): club · town · tournaments page · last checked.
-- Käpylä United · Helsinki · https://kevatturnaus.fi/ · 2026-12-20
+## Clubs
+The organisers of each area are listed in `data/research/clubs-<area>.json` (website, tournaments page, platforms,
+last checked). The monthly club check in RESEARCH_RUN.md keeps them up to date.
