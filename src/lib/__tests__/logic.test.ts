@@ -1,4 +1,4 @@
-import { applyFilters, filtersFromParams, filtersToParams, formatDateRange, groupByMonth, registrationState, ticketStub, toRows, weekdays } from "../logic";
+import { applyFilters, filtersFromParams, filtersToParams, formatDateRange, groupByMonth, registrationState, ticketStub, toRows, weekdays, ageChips } from "../logic";
 import { toClientRow } from "../clientRow";
 import { TournamentSchema, type Tournament } from "../schema";
 
@@ -130,5 +130,14 @@ describe("weekdays", () => {
     expect(weekdays("2027-02-13", "2027-02-14")).toBe("La–su");
     expect(weekdays("2027-02-07", null)).toBe("Su");
     expect(weekdays("2026-11-21", "2027-03-20")).toBeNull();
+  });
+});
+
+describe("ageChips", () => {
+  it("summarises birth years per gender", () => {
+    const c = (gender: string, birth_year: number) => ({ gender, birth_year });
+    expect(ageChips([c("P", 2015), c("P", 2016), c("P", 2017), c("T", 2014)])).toEqual(["P2015–2017", "T2014"]);
+    expect(ageChips([c("P", 2012), c("P", 2015), c("P", 2017), c("P", 2019)])).toEqual(["P2012, 2015 +2"]);
+    expect(ageChips([{ gender: "S", birth_year: null }])).toEqual([]);
   });
 });

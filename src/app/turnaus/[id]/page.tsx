@@ -43,12 +43,12 @@ export default async function TournamentPage({ params }: { params: Promise<{ id:
       {e && row && (
         <ViewTransition name={`ticket-${row.id}`} share="ticket" default="none">
         <section className="overflow-hidden rounded-xl bg-paper text-ink">
-          <div className="flex items-center gap-4 border-b-2 border-dashed border-line px-4 py-3">
-            <div className="flex w-[84px] shrink-0 flex-col items-center text-center">
+          <div className="flex items-stretch border-b-2 border-dashed border-line">
+            <div className="flex w-[92px] shrink-0 flex-col items-center justify-center border-r-2 border-dashed border-stub-line bg-stub py-3 text-center">
               <p className={`whitespace-nowrap font-bold leading-tight ${stub?.long ? "text-base" : "text-2xl"}`}>{stub?.day}</p>
-              <p className="mt-0.5 text-[13px] text-muted">{stub?.month}</p>
+              <p className="mt-0.5 text-[13px] text-stub-ink">{stub?.month}</p>
             </div>
-            <div className="min-w-0 flex-1">
+            <div className="min-w-0 flex-1 px-4 py-3">
               <h2 className="font-bold">{[weekdays(e.start_date, e.end_date), formatDateRange(e.start_date, e.end_date)].filter(Boolean).join(" ")}</h2>
               <div className="mt-1.5">
                 <RegStamp large state={regState} status={e.status} days={daysUntil(today, e.registration_deadline)} opens={e.registration_opens} />

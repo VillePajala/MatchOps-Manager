@@ -7,6 +7,10 @@
   --color-ink: #2b2d42;
   --color-ink-2: #3a3d56;
   --color-paper: #edf2f4;
+  /* Ticket stub "Persikka" (owner pick 2026-12-20): same on every ticket, no colour coding. */
+  --color-stub: #fbe6d2;
+  --color-stub-ink: #8f4510;
+  --color-stub-line: #e6c3a2;
   --color-line: #b8bdd0;
   --color-muted: #5a5f78;
   --color-accent: #f4a259;

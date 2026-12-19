@@ -209,3 +209,17 @@ export function weekdays(start: string | null, end: string | null): string | nul
   const text = !end || end === start ? wd(start) : daysBetween(start, end) <= 6 ? `${wd(start)}–${wd(end)}` : null;
   return text && text[0].toUpperCase() + text.slice(1);
 }
+
+/** Compact age groups for a card: "P2014–2017" for a full run of years, else "P2012, 2015" (max 2 years shown). */
+export function ageChips(categories: { gender: string; birth_year: number | null }[], max = 3): string[] {
+  const by = new Map<string, number[]>();
+  for (const c of categories) if (c.birth_year && (c.gender === "P" || c.gender === "T")) by.set(c.gender, [...(by.get(c.gender) ?? []), c.birth_year]);
+  const chips: string[] = [];
+  for (const g of ["P", "T"]) {
+    const ys = [...new Set(by.get(g) ?? [])].sort((a, b) => a - b);
+    if (!ys.length) continue;
+    const full = ys.at(-1)! - ys[0] === ys.length - 1;
+    chips.push(ys.length === 1 ? `${g}${ys[0]}` : full ? `${g}${ys[0]}–${ys.at(-1)}` : `${g}${ys.slice(0, 2).join(", ")}${ys.length > 2 ? ` +${ys.length - 2}` : ""}`);
+  }
+  return chips.slice(0, max);
+}
