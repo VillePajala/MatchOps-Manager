@@ -1,0 +1,50 @@
+{
+  "id": "kopse-kevatpotku-cup",
+  "name": "Kevätpotku Cup",
+  "organizer": {
+    "name": "Korson Palloseura",
+    "website": "https://www.kopse.org"
+  },
+  "city": "Vantaa",
+  "region": "Uusimaa",
+  "venues": [],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-05-15",
+      "end_date": "2027-05-15",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.kopseturnaukset.com/",
+      "contacts": [],
+      "status": "announced",
+      "confidence": "low",
+      "notes": "Kopse-turnaukset Koillis-Vantaalla; sivulla vain päivämäärä.",
+      "sources": [
+        {
+          "url": "https://www.kopseturnaukset.com/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates"
+          ]
+        }
+      ]
+    }
+  ]
+}

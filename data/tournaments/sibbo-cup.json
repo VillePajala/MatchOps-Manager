@@ -1,0 +1,64 @@
+{
+  "id": "sibbo-cup",
+  "name": "Sibbo Cup",
+  "organizer": {
+    "name": "IF Sibbo-Vargarna",
+    "website": "https://sibbo-vargarna.fi"
+  },
+  "city": "Sipoo",
+  "region": "Uusimaa",
+  "venues": [],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-06-19",
+      "end_date": "2027-06-20",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "M",
+          "birth_year": null,
+          "level": null,
+          "format": "7v7"
+        },
+        {
+          "gender": "N",
+          "birth_year": null,
+          "level": null,
+          "format": "7v7"
+        }
+      ],
+      "categories_text": "Miehet 19.6.; naiset 20.6.",
+      "fee_text": "150 €/joukkue",
+      "fee_min_eur": 150,
+      "fee_max_eur": 150,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": "Vähintään 3 ottelua; 1+6 pelaajaa pienellä kentällä; 25 min",
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://sibbo-vargarna.fi/fotboll/turneringar-och-evenemang/sibbo-cup/",
+      "contacts": [],
+      "status": "announced",
+      "confidence": "medium",
+      "notes": "Aikuisten turnaus; ilmoittautuminen aukeaa keväällä 2027. Sopii kaveriporukoille ja harrastajille.",
+      "sources": [
+        {
+          "url": "https://sibbo-vargarna.fi/fotboll/turneringar-och-evenemang/sibbo-cup/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "fee"
+          ]
+        }
+      ]
+    }
+  ]
+}

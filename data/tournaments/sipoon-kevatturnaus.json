@@ -1,0 +1,74 @@
+{
+  "id": "sipoon-kevatturnaus",
+  "name": "Sipoon kevätturnaus",
+  "organizer": {
+    "name": "IF Sibbo-Vargarna",
+    "website": "https://sibbo-vargarna.fi"
+  },
+  "city": "Sipoo",
+  "region": "Uusimaa",
+  "venues": [
+    "Lival-halli, Lukkarintie 2 Nikkilä (5v5)",
+    "Söderkullan tekonurmi, Koulutie 3 (8v8)"
+  ],
+  "surface": "mixed",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "S",
+          "birth_year": null,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "S",
+          "birth_year": null,
+          "level": null,
+          "format": "8v8"
+        }
+      ],
+      "categories_text": null,
+      "fee_text": "8v8: 140 €, early bird 120 €; 5v5: 120 €, early bird 100 €",
+      "fee_min_eur": 100,
+      "fee_max_eur": 140,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://sibbo-vargarna.fi/fi/jalkapallo/tapahtumat/sipoon-kevatturnaus/",
+      "contacts": [
+        {
+          "name": null,
+          "role": "Turnauksen sähköposti",
+          "email": "turnaukset@sibbo-vargarna.fi",
+          "phone": null
+        }
+      ],
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "5v5-sarjojen joukkueet palkitaan mitalein (enintään 9/joukkue); 8v8-sarjoissa kolme parasta mitalein ja voittaja pokaalilla. Päivämääriä ei vielä julkaistu.",
+      "sources": [
+        {
+          "url": "https://sibbo-vargarna.fi/fi/jalkapallo/tapahtumat/sipoon-kevatturnaus/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "fee",
+            "venues"
+          ]
+        }
+      ]
+    }
+  ]
+}

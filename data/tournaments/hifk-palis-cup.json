@@ -1,0 +1,100 @@
+{
+  "id": "hifk-palis-cup",
+  "name": "Palis Cup",
+  "organizer": {
+    "name": "HIFK Fotboll",
+    "website": "https://hifkfotboll.fi"
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [
+    "Töölön pallokenttä"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-10-09",
+      "end_date": "2026-10-10",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://hifkfotboll.fi/2026/07/hifk-jarjestaa-palis-cupin-jalleen-lokakuussa/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "past edition",
+            "fee"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "M",
+          "birth_year": null,
+          "level": "harraste / puulaaki / muta",
+          "format": "7v7"
+        },
+        {
+          "gender": "N",
+          "birth_year": null,
+          "level": "puulaaki",
+          "format": "7v7"
+        }
+      ],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://hifkfotboll.fi/2026/07/hifk-jarjestaa-palis-cupin-jalleen-lokakuussa/",
+      "contacts": [],
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "Aikuisten turnaus. 2026: 275 €/joukkue; 7v7, 2 × 12,5 min; sarjat miesten harraste, puulaaki ja muta sekä naisten puulaaki; ilmoittautuminen Torneopalissa.",
+      "sources": [
+        {
+          "url": "https://hifkfotboll.fi/2026/07/hifk-jarjestaa-palis-cupin-jalleen-lokakuussa/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "past edition",
+            "fee"
+          ]
+        }
+      ]
+    }
+  ]
+}

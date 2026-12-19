@@ -1,0 +1,91 @@
+{
+  "id": "kartsi-cup-t1516",
+  "name": "Kartsi Cup T1516",
+  "organizer": {
+    "name": "Pakkalan Palloseura",
+    "website": "https://www.pakkalanpalloseura.fi"
+  },
+  "city": "Vantaa",
+  "region": "Uusimaa",
+  "venues": [
+    "Kartanonkosken urheilupuisto"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-04-24",
+      "end_date": "2027-04-24",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "T",
+          "birth_year": 2015,
+          "level": "kilpa",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2015,
+          "level": "haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": "kilpa",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": "haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2015,
+          "level": "harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": "harraste",
+          "format": "5v5"
+        }
+      ],
+      "categories_text": "T2015 kilpa 8v8; T2015 haaste 8v8; T2016 kilpa 8v8; T2016 haaste 8v8; T2015–2016 harraste 5v5",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": "Peruutus maksutta 31.12.2026 asti; sen jälkeen osallistumismaksua ei palauteta; ilmoittautuminen suljetaan kaksi viikkoa ennen tapahtumaa",
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.pakkalanpalloseura.fi/tapahtumat/kartsi-cup-t1516",
+      "contacts": [],
+      "status": "announced",
+      "confidence": "high",
+      "notes": "Ilmoittaudu viimeistään 17.4.2027.",
+      "sources": [
+        {
+          "url": "https://www.pakkalanpalloseura.fi/tapahtumat/kartsi-cup-t1516",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "categories",
+            "terms"
+          ]
+        }
+      ]
+    }
+  ]
+}

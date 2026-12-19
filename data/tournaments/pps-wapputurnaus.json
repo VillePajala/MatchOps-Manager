@@ -1,0 +1,66 @@
+{
+  "id": "pps-wapputurnaus",
+  "name": "PPS Wapputurnaus",
+  "organizer": {
+    "name": "Pakkalan Palloseura",
+    "website": "https://www.pakkalanpalloseura.fi"
+  },
+  "city": "Vantaa",
+  "region": "Uusimaa",
+  "venues": [
+    "Kartanonkosken tekonurmi"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-05-02",
+      "end_date": "2027-05-02",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "kilpa / haaste / harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": "kilpa / haaste / harraste",
+          "format": "5v5"
+        }
+      ],
+      "categories_text": "Pojat 2017 5v5 kilpa, haaste, harraste; Pojat 2019 5v5 kilpa, haaste, harraste",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": "P2017: 3–4 ottelua, 25 min; P2019: 3 ottelua, 25 min",
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.pakkalanpalloseura.fi/tapahtumat/pps-wapputurnaus-2027",
+      "contacts": [],
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "Ilmoittaudu viimeistään 18.4.2027. P2017: kolme alkusarjapeliä ja mitalipelit lohkojen kahdelle parhaalle; P2019: osallistumismitalit kaikille.",
+      "sources": [
+        {
+          "url": "https://www.pakkalanpalloseura.fi/tapahtumat/pps-wapputurnaus-2027",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "categories"
+          ]
+        }
+      ]
+    }
+  ]
+}
