@@ -27,9 +27,14 @@
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
       "team_count_text": "4 sarjaa (2 kilpa la, 2 haaste su)",
       "registration_url": null,
       "official_url": null,
+      "contacts": [],
       "status": "finished",
       "confidence": "medium",
       "notes": null,
@@ -103,9 +108,27 @@
       "fee_min_eur": 300,
       "fee_max_eur": 300,
       "packages_text": null,
+      "level_text": "Liiga; Ykkönen; Kakkonen; Kolmonen. Enintään 8 joukkuetta/taso",
+      "games_text": "5 ottelua/joukkue; 1 × 25 min",
+      "results_text": "Tulokset julkaistaan Tulospalvelu-sivulla; Sarjajärjestys ratkaistaan ensin keskinäisillä otteluilla",
+      "terms_text": "Ilmoittautuminen sitova; Ilmoittautuminen/peruminen viim. 10.1.2027; Lasku ilmoittautumisen päätyttyä, eräpäivä 17.1.2027; Maksua ei palauteta peruutuksesta määräajan jälkeen",
       "team_count_text": "enintään 32 joukkuetta (4 sarjaa x 8)",
       "registration_url": "https://www.ajaxsarkkiranta.fi/lomakkeet/14355/ilmoittautuminen-jouluturnaus-2911-tai-joulusarkkis-3011-tam",
       "official_url": "https://www.ajaxsarkkiranta.fi/seura/1378/info-saannot-ja-ilmoittautuminen",
+      "contacts": [
+        {
+          "name": "Ville Rautio",
+          "role": "Yhteyshenkilö",
+          "email": "ville.rautio@ajaxsarkkiranta.fi",
+          "phone": "050 4664 257"
+        },
+        {
+          "name": "Raine Pernu",
+          "role": "Yhteyshenkilö",
+          "email": "raine.pernu@ajaxsarkkiranta.fi",
+          "phone": "050 3019 539"
+        }
+      ],
       "status": "registration_open",
       "confidence": "high",
       "notes": "Pelataan Kempele Areenalla (Pelaajapolku 3). Liiga ja Ykkönen la 8–20, Kakkonen ja Kolmonen su 8–18. Seuran sivulla (päivitetty 30.11.2026) Liiga, Ykkönen ja Kakkonen täynnä; Kolmosessa tilaa. Sitova ilmoittautuminen/peruminen viimeistään 10.1.2027. Ilmoittautumislomake on yhteinen seuran muiden turnausten kanssa. HUOM: Palloliiton listaus 23.–24.1.2027 Linnakangas (päivät täsmäävät, paikka eri). Yhteys Ville Rautio / Raine Pernu.",

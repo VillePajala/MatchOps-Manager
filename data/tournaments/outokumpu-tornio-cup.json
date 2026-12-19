@@ -25,9 +25,14 @@
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
       "team_count_text": null,
       "registration_url": null,
       "official_url": null,
+      "contacts": [],
       "status": "finished",
       "confidence": "low",
       "notes": null,
@@ -55,11 +60,23 @@
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
       "team_count_text": null,
       "registration_url": null,
       "official_url": "https://tp47.com/seura/5076/outokumpu-tornio-cup-2026",
+      "contacts": [
+        {
+          "name": "Antti Smeds",
+          "role": "Yhteyshenkilö",
+          "email": "office@tp47.com",
+          "phone": "0400 812 904"
+        }
+      ],
       "status": "unknown",
-      "confidence": "low",
+      "confidence": "high",
       "notes": "Kahden valtakunnan (Tornio–Haaparanta) alueella pelattava junioriturnaus heinäkuun lopulla. 2026: 23.–26.7.2026, ilmoittautuminen Sevenbeach-tulospalvelussa (tulospalvelu.sevenbeach.fi/outokumpu-tornio-cup-2026). 2027 päiviä tai sivua ei vielä löytynyt (19.12.2026). Ei Palloliiton 2027-listauksessa. Yhteys Antti Smeds, office@tp47.com.",
       "sources": [
         {

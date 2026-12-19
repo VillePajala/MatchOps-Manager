@@ -81,10 +81,34 @@
       "fee_text": "T14–15: 390 € (ilm. 8.11.2026 mennessä) / 450 € (9.–30.11.); T10–13: 290 € / 330 €; T7–9: 40 € / 70 €; T7–9 lisäjoukkueet samasta seurasta 40 €/joukkue",
       "fee_min_eur": 40,
       "fee_max_eur": 450,
-      "packages_text": "Koulumajoitus- ja ruokailupaketit (laskutus 16.12.2026; määrät ilmoitettava 15.12. mennessä ogcpostit@onssi.fi). Majoitustarjous Nallikarin lomakylästä (PDF sivulla).",
+      "packages_text": "Koulumajoitus: 109 €/hlö (majoitus, aamiaiset la–su, ruokailupaketti; rajoitettu määrä); Ruokailupaketti: 42 €/hlö (pe päivällinen, la lounas ja päivällinen, su lounas); Perjantain lounas: 12 €/hlö; Nallikarin lomakylä: tarjous PDF:ssä; Hotel Arina: hinta kysyttävä hotellilta",
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": "Peruutus maksutta 30.11.2026 asti; Osallistumismaksut laskutettu 1.12.2026, maksuaika 7 pv; Majoitus- ja ruokailulasku 16.12.2026, maksuaika 7 pv; Majoittujien ja ruokailijoiden määrät ja allergiat ilmoitettava 15.12.2026 mennessä",
       "team_count_text": null,
       "registration_url": null,
       "official_url": "https://www.onssi.fi/turnaukset/oulu-girls-cup/",
+      "contacts": [
+        {
+          "name": "Tanja Manerus",
+          "role": "Toiminnanjohtaja",
+          "email": "toiminnanjohtaja@onssi.fi",
+          "phone": "040 547 73 37"
+        },
+        {
+          "name": "Aaku Laitinen",
+          "role": "Urheilutoimenjohtaja",
+          "email": "aaku.laitinen@onssi.fi",
+          "phone": "050 382 6620"
+        },
+        {
+          "name": null,
+          "role": "Majoitus- ja ruokailukysymykset",
+          "email": "ogcpostit@onssi.fi",
+          "phone": null
+        }
+      ],
       "status": "registration_closed",
       "confidence": "high",
       "notes": "Tyttöjen talviturnaus Heinäpään hallissa, joukkueita koko Suomesta. Ilmoittautumisaika päättyi 30.11.2026 (peruutus maksutta siihen asti); maksut laskutettu 1.12.2026. Tulospalvelu: ogc2027.torneopal.fi. Palloliiton listauksessa kaksi riviä: 8.–16.1. ja 8.–17.1.2027.",

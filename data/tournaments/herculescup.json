@@ -90,9 +90,27 @@
       "fee_min_eur": 90,
       "fee_max_eur": 180,
       "packages_text": null,
+      "level_text": "Pojat: KILPA1; KILPA2; HAASTE",
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
       "team_count_text": null,
       "registration_url": "https://www.herculesjuniorit.fi/lomakkeet/17449/ilmoittautuminen-hercules-cup-2027-turnaukseen",
       "official_url": "https://www.herculesjuniorit.fi/seura/3979/herculescup-2027",
+      "contacts": [
+        {
+          "name": null,
+          "role": "Lisätiedot ja ilmoittautumiset",
+          "email": "pekka.kainu@tervaritjuniorit.fi",
+          "phone": null
+        },
+        {
+          "name": null,
+          "role": "Seuran toimisto",
+          "email": "toimisto@herculesjuniorit.fi",
+          "phone": null
+        }
+      ],
       "status": "registration_open",
       "confidence": "high",
       "notes": "Yksipäiväiset sarjat: pelipäivät su 2.5. sekä la–su 8.–9.5.2027 (start/end kattaa molemmat). Pelipaikat Linnakankaan tekonurmi, Kempele Areena ja Sarkkirannan tekonurmi (Kempele). 8v8-sarjoissa 8 joukkuetta, 4 ottelua. Ilmoittautuminen 15.4.2027 mennessä (herculescup-2027-sivulla mainittu myös 6.4.2027 = maksuton peruutusraja). Majoitus- ja ruokailuinfo seuran sivuilla.",

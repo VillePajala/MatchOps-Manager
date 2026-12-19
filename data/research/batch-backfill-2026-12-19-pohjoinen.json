@@ -1,0 +1,560 @@
+[
+ {
+  "series_id": "ajax-helmiturnaus",
+  "name": "Helmiturnaus P12 2027",
+  "organizer": {
+   "name": "Ajax-Sarkkiranta ry",
+   "website": "https://www.ajaxsarkkiranta.fi/"
+  },
+  "city": "Kempele",
+  "region": "Pohjois-Pohjanmaa",
+  "venues": [
+   "Kempele Areena"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "contacts": [
+    {
+     "name": "Ville Rautio",
+     "role": "Yhteyshenkilö",
+     "email": "ville.rautio@ajaxsarkkiranta.fi",
+     "phone": "050 4664 257"
+    },
+    {
+     "name": "Raine Pernu",
+     "role": "Yhteyshenkilö",
+     "email": "raine.pernu@ajaxsarkkiranta.fi",
+     "phone": "050 3019 539"
+    }
+   ],
+   "level_text": "Liiga; Ykkönen; Kakkonen; Kolmonen. Enintään 8 joukkuetta/taso",
+   "games_text": "5 ottelua/joukkue; 1 × 25 min",
+   "results_text": "Tulokset julkaistaan Otteluohjelma ja tulokset -sivulla; Sarjajärjestys ratkaistaan mm. keskinäisillä otteluilla ja maalierolla",
+   "terms_text": "Ilmoittautuminen sitova; Ilmoittautuminen/peruminen viim. 31.1.2027; Lasku ilmoittautumisen päätyttyä, eräpäivä 7.2.2027; Maksua ei palauteta peruutuksesta määräajan jälkeen",
+   "notes": "Kempele Areena (Pelaajapolku 3); Liiga ja Ykkönen la, Kakkonen ja Kolmonen su; Lomake yhteinen seuran muiden turnausten kanssa. Palloliiton listauksessa paikka Linnakangas."
+  },
+  "sources": [
+   {
+    "url": "https://www.ajaxsarkkiranta.fi/seura/1483/info-saannot-ja-ilmoittautuminen",
+    "accessed": "2026-12-19",
+    "supports": [
+     "contacts",
+     "level",
+     "games",
+     "results",
+     "terms",
+     "fee"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "series_id": "ajax-tammiturnaus",
+  "name": "Tammiturnaus P11 2027",
+  "organizer": {
+   "name": "Ajax-Sarkkiranta ry",
+   "website": "https://www.ajaxsarkkiranta.fi/"
+  },
+  "city": "Kempele",
+  "region": "Pohjois-Pohjanmaa",
+  "venues": [
+   "Kempele Areena"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "contacts": [
+    {
+     "name": "Ville Rautio",
+     "role": "Yhteyshenkilö",
+     "email": "ville.rautio@ajaxsarkkiranta.fi",
+     "phone": "050 4664 257"
+    },
+    {
+     "name": "Raine Pernu",
+     "role": "Yhteyshenkilö",
+     "email": "raine.pernu@ajaxsarkkiranta.fi",
+     "phone": "050 3019 539"
+    }
+   ],
+   "level_text": "Liiga; Ykkönen; Kakkonen; Kolmonen. Enintään 8 joukkuetta/taso",
+   "games_text": "5 ottelua/joukkue; 1 × 25 min",
+   "results_text": "Tulokset julkaistaan Tulospalvelu-sivulla; Sarjajärjestys ratkaistaan ensin keskinäisillä otteluilla",
+   "terms_text": "Ilmoittautuminen sitova; Ilmoittautuminen/peruminen viim. 10.1.2027; Lasku ilmoittautumisen päätyttyä, eräpäivä 17.1.2027; Maksua ei palauteta peruutuksesta määräajan jälkeen",
+   "notes": "Kempele Areena (Pelaajapolku 3); Liiga ja Ykkönen la 8–20, Kakkonen ja Kolmonen su 8–18; Liiga ja Ykkönen täynnä (seuran sivu 19.12.2026). Lomake yhteinen seuran muiden turnausten kanssa. Palloliiton listauksessa paikka Linnakangas."
+  },
+  "sources": [
+   {
+    "url": "https://www.ajaxsarkkiranta.fi/seura/1378/info-saannot-ja-ilmoittautuminen",
+    "accessed": "2026-12-19",
+    "supports": [
+     "contacts",
+     "level",
+     "games",
+     "results",
+     "terms",
+     "fee"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "series_id": "hercules-loppiaiscup",
+  "name": "Loppiaiscup 2027 (5v5, P9 & P10)",
+  "organizer": {
+   "name": "Hercules Juniorit ry",
+   "website": "https://www.herculesjuniorit.fi/"
+  },
+  "city": "Kempele",
+  "region": "Pohjois-Pohjanmaa",
+  "venues": [
+   "Kempele Areena",
+   "Kurikkahaantien halli (varakenttä)"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "contacts": [
+    {
+     "name": "Pekka Kainu",
+     "role": "Lisätiedot ja ilmoittautumiset",
+     "email": "toimisto@herculesjuniorit.fi",
+     "phone": "0504129540"
+    }
+   ],
+   "level_text": "P10 (2017): EP; VP. P9 (2018): EP; VP",
+   "games_text": "P10: pelataan sijoituksista; P9: kaikille vähintään 3 peliä; Kaikki 5v5, 1 × 25 min",
+   "results_text": "Sarjajärjestys: pisteet, keskinäiset ottelut, maaliero, maalit, arpa",
+   "terms_text": "Lasku ilmoittautumisen päätyttyä; Peruminen viim. 15.12.2026, jolloin maksu palautetaan; Maksu palautetaan myös jos sarja ei toteudu",
+   "notes": "Halliturnaus Kempele Areenalla klo 9.00–18.30 (varakenttä Kurikkahaantien halli). Ilmoittautuminen päättyi 15.12.2026."
+  },
+  "sources": [
+   {
+    "url": "https://www.herculesjuniorit.fi/seura/4219/loppiaiscup-2026-2016-2017-5v5-p9p10",
+    "accessed": "2026-12-19",
+    "supports": [
+     "contacts",
+     "level",
+     "games",
+     "results",
+     "terms",
+     "fee"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "series_id": "herculescup",
+  "name": "Herculescup 2027",
+  "organizer": {
+   "name": "Hercules Juniorit ry",
+   "website": "https://www.herculesjuniorit.fi/"
+  },
+  "city": "Kempele",
+  "region": "Pohjois-Pohjanmaa",
+  "venues": [
+   "Linnakankaan tekonurmi",
+   "Kempele Areena",
+   "Sarkkirannan tekonurmi"
+  ],
+  "surface": "mixed",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "contacts": [
+    {
+     "name": null,
+     "role": "Lisätiedot ja ilmoittautumiset",
+     "email": "pekka.kainu@tervaritjuniorit.fi",
+     "phone": null
+    },
+    {
+     "name": null,
+     "role": "Seuran toimisto",
+     "email": "toimisto@herculesjuniorit.fi",
+     "phone": null
+    }
+   ],
+   "level_text": "Pojat: KILPA1; KILPA2; HAASTE"
+  },
+  "sources": [
+   {
+    "url": "https://www.herculesjuniorit.fi/seura/3979/herculescup-2027",
+    "accessed": "2026-12-19",
+    "supports": [
+     "contacts",
+     "level"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "series_id": "kokkola-cup",
+  "name": "Kokkola Cup 2027",
+  "organizer": {
+   "name": "Gamlakarleby Bollklubb (GBK) / Kokkola Cup",
+   "website": "https://www.kokkolacup.fi/"
+  },
+  "city": "Kokkola",
+  "region": "Keski-Pohjanmaa",
+  "venues": [
+   "Santahaka",
+   "Kokkola Areena",
+   "Nynäs Park",
+   "Pellas"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "contacts": [
+    {
+     "name": null,
+     "role": "Kokkola Cup",
+     "email": "info@kokkolacup.fi",
+     "phone": null
+    },
+    {
+     "name": null,
+     "role": "Majoitus",
+     "email": "majoitus@kokkolacup.fi",
+     "phone": null
+    },
+    {
+     "name": "Jonne Sandberg",
+     "role": "Majoituskysymykset",
+     "email": null,
+     "phone": "044-7809093"
+    }
+   ],
+   "level_text": "P/T2017 ja vanhemmat: A-loppusarja; B-loppusarja",
+   "games_text": "11v11 (P2009–2013, T2009–2013): 2 × 25 min; 8v8 P/T2014–2015: 2 × 20 min; 8v8 P/T2016: 2 × 15 min; 5v5 P/T2017–2019: 2 × 15 min; 4v4 P/T2020: 2 × 15 min; Mini 4v4: 2 × 12 min. Alkulohkoissa (4–6 joukkuetta) jokainen pelaa kaikkia vastaan kerran.",
+   "results_text": "P/T2017 ja vanhemmat: alkulohkot, A- ja B-loppusarjat ja sarjataulukot; P/T2018 ja nuoremmat: ei sarjataulukoita",
+   "terms_text": "Ilmoittautumismaksun eräpäivä 30.4.2027; Ilmoittautuminen vahvistuu kun maksu on saapunut; Ilmoittautumismaksua ei palauteta 30.4.2027 jälkeen; Pelioikeusmaksu ja paketit viim. 15.6.2027"
+  },
+  "sources": [
+   {
+    "url": "https://www.kokkolacup.fi/seura/1070/ikaluokat",
+    "accessed": "2026-12-19",
+    "supports": [
+     "games",
+     "results",
+     "level"
+    ]
+   },
+   {
+    "url": "https://www.kokkolacup.fi/seura/1048/maksut",
+    "accessed": "2026-12-19",
+    "supports": [
+     "terms",
+     "fee",
+     "packages"
+    ]
+   },
+   {
+    "url": "https://www.kokkolacup.fi/seura/1049/majoitus",
+    "accessed": "2026-12-19",
+    "supports": [
+     "contacts"
+    ]
+   },
+   {
+    "url": "https://www.kokkolacup.fi/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "contacts"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "series_id": "mini-kokkola-cup",
+  "name": "Mini Kokkola Cup 2027",
+  "organizer": {
+   "name": "Gamlakarleby Bollklubb (GBK) / Kokkola Cup",
+   "website": "https://www.kokkolacup.fi/"
+  },
+  "city": "Kokkola",
+  "region": "Keski-Pohjanmaa",
+  "venues": [
+   "Kokkola Areena"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "contacts": [
+    {
+     "name": null,
+     "role": "Kokkola Cup",
+     "email": "info@kokkolacup.fi",
+     "phone": null
+    }
+   ],
+   "level_text": "Mini-sarja: kaikki 6-vuotiaat ja nuoremmat tytöt ja pojat",
+   "games_text": "4v4; 2 × 12 min",
+   "notes": "Pelataan la 24.7.2027 uudella Kokkolan Areenalla Kokkola Cupin yhteydessä; sivulla ei ole erillistä ilmoittautumislinkkiä. Hyvä ensimmäinen turnauskokemus pienimmille."
+  },
+  "sources": [
+   {
+    "url": "https://www.kokkolacup.fi/seura/2082/mini-kokkola-cup",
+    "accessed": "2026-12-19",
+    "supports": [
+     "contacts",
+     "level",
+     "fee"
+    ]
+   },
+   {
+    "url": "https://www.kokkolacup.fi/seura/1070/ikaluokat",
+    "accessed": "2026-12-19",
+    "supports": [
+     "games"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "series_id": "oulu-girls-cup",
+  "name": "Oulu Girls Cup 2027",
+  "organizer": {
+   "name": "Oulun Naisfutis ry (ONS)",
+   "website": "https://www.onssi.fi/"
+  },
+  "city": "Oulu",
+  "region": "Pohjois-Pohjanmaa",
+  "venues": [
+   "Heinäpää"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "contacts": [
+    {
+     "name": "Tanja Manerus",
+     "role": "Toiminnanjohtaja",
+     "email": "toiminnanjohtaja@onssi.fi",
+     "phone": "040 547 73 37"
+    },
+    {
+     "name": "Aaku Laitinen",
+     "role": "Urheilutoimenjohtaja",
+     "email": "aaku.laitinen@onssi.fi",
+     "phone": "050 382 6620"
+    },
+    {
+     "name": null,
+     "role": "Majoitus- ja ruokailukysymykset",
+     "email": "ogcpostit@onssi.fi",
+     "phone": null
+    }
+   ],
+   "packages_text": "Koulumajoitus: 109 €/hlö (majoitus, aamiaiset la–su, ruokailupaketti; rajoitettu määrä); Ruokailupaketti: 42 €/hlö (pe päivällinen, la lounas ja päivällinen, su lounas); Perjantain lounas: 12 €/hlö; Nallikarin lomakylä: tarjous PDF:ssä; Hotel Arina: hinta kysyttävä hotellilta",
+   "terms_text": "Peruutus maksutta 30.11.2026 asti; Osallistumismaksut laskutettu 1.12.2026, maksuaika 7 pv; Majoitus- ja ruokailulasku 16.12.2026, maksuaika 7 pv; Majoittujien ja ruokailijoiden määrät ja allergiat ilmoitettava 15.12.2026 mennessä"
+  },
+  "sources": [
+   {
+    "url": "https://www.onssi.fi/turnaukset/oulu-girls-cup/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "contacts",
+     "packages",
+     "terms",
+     "fee"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "series_id": "ruska-cup",
+  "name": "Ruska Cup 2027",
+  "organizer": {
+   "name": "Kemin Palloseura ry (KePS)",
+   "website": "https://www.keps.fi/"
+  },
+  "city": "Kemi",
+  "region": "Lappi",
+  "venues": [
+   "Sauvosaaren urheilupuisto"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "notes": "Sauvosaaren urheilupuisto; la 18.9. 4v4 ja 5v5, su 19.9. 8v8. Hinnat nousevat porrastetusti: halvin hinta 31.12.2026 asti; normaalihinta 1.5.–31.8.2027. Päivät täsmäävät Palloliiton listauksen kanssa."
+  },
+  "sources": [
+   {
+    "url": "https://www.keps.fi/ruskacup2027/",
+    "accessed": "2026-12-19",
+    "supports": [
+     "dates",
+     "fee"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "series_id": "ssab-raahe-cup",
+  "name": "SSAB Raahe Cup 2027",
+  "organizer": {
+   "name": "FC Raahe",
+   "website": "https://www.fcraahe.fi/"
+  },
+  "city": "Raahe",
+  "region": "Pohjois-Pohjanmaa",
+  "venues": [
+   "Koivuluodon urheilupuisto"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "contacts": [
+    {
+     "name": "Jani Sillanpää",
+     "role": "Turnauspäällikkö",
+     "email": null,
+     "phone": "044 283 2627"
+    },
+    {
+     "name": null,
+     "role": "Seuran sähköposti",
+     "email": "fcraahe@gmail.com",
+     "phone": null
+    }
+   ],
+   "games_text": "8v8: vähintään 4 ottelua, 2 × 15 min; 5v5: 4 ottelua, 1 × 25 min",
+   "results_text": "Sarjataulukon tasapelit ratkaistaan pisteillä, keskinäisillä otteluilla, maalierolla, maaleilla ja arvalla; 8v8 tasapelin voittaja ratkaistaan rangaistuspotkukilpailulla; 8v8: kolme parasta saa pokaalin; 5v5: kaikki pelaajat saavat mitalin",
+   "terms_text": "Ilmoittautuminen päättyy 12.6.2027; Lasku ilmoittautumisen päätyttyä; Vastalausemaksu 100 € (palautetaan jos vastalause hyväksytään)",
+   "notes": "Raahe Cup III; Koivuluodon urheilupuisto (Ollinkalliontie 9). 5v5-sarjoissa joukkue voi ilmoittaa tasonsa."
+  },
+  "sources": [
+   {
+    "url": "https://www.fcraahe.fi/seura/3716/ssab-raahe-cup-2027",
+    "accessed": "2026-12-19",
+    "supports": [
+     "contacts",
+     "dates"
+    ]
+   },
+   {
+    "url": "https://www.fcraahe.fi/seura/3717/info-ja-saannot",
+    "accessed": "2026-12-19",
+    "supports": [
+     "contacts",
+     "games",
+     "results",
+     "terms",
+     "fee"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "series_id": "outokumpu-tornio-cup",
+  "name": "Outokumpu Tornio Cup",
+  "organizer": {
+   "name": "Tornion Pallo -47 ry (TP-47)",
+   "website": "https://tp47.com/"
+  },
+  "city": "Tornio",
+  "region": "Lappi",
+  "venues": [],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "contacts": [
+    {
+     "name": "Antti Smeds",
+     "role": "Yhteyshenkilö",
+     "email": "office@tp47.com",
+     "phone": "0400 812 904"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://tp47.com/seura/5076/outokumpu-tornio-cup-2026",
+    "accessed": "2026-12-19",
+    "supports": [
+     "contacts"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "series_id": "kaleva-cup",
+  "name": "Kaleva Cup 2027",
+  "organizer": {
+   "name": "Oulun Naisfutis (ONS) / Palloliitto Pohjoinen alue / Kaleva",
+   "website": "https://www.onssi.fi/turnaukset/kaleva-cup/"
+  },
+  "city": "Oulu",
+  "region": "Pohjois-Pohjanmaa",
+  "venues": [
+   "Heinäpää"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "contacts": [
+    {
+     "name": "Mira Kulju",
+     "role": "Kilpailupäällikkö, Pohjoinen",
+     "email": "mira.kulju@palloliitto.fi",
+     "phone": "+358 40 186 9302"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://www.palloliitto.fi/kaleva-cup",
+    "accessed": "2026-12-19",
+    "supports": [
+     "contacts"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": null
+ }
+]

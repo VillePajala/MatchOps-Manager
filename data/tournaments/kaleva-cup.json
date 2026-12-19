@@ -27,9 +27,14 @@
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
       "team_count_text": "T12 8 joukkuetta (29.–30.8.), P12 10 joukkuetta (5.–6.9.)",
       "registration_url": null,
       "official_url": null,
+      "contacts": [],
       "status": "finished",
       "confidence": "medium",
       "notes": null,
@@ -92,11 +97,23 @@
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
       "team_count_text": null,
       "registration_url": null,
       "official_url": "https://www.palloliitto.fi/kaleva-cup",
+      "contacts": [
+        {
+          "name": "Mira Kulju",
+          "role": "Kilpailupäällikkö, Pohjoinen",
+          "email": "mira.kulju@palloliitto.fi",
+          "phone": "+358 40 186 9302"
+        }
+      ],
       "status": "unknown",
-      "confidence": "medium",
+      "confidence": "high",
       "notes": "Pohjois-Suomen P/T12-mestaruusturnaus vuodesta 1970. EI avointa ilmoittautumista: Palloliiton mukaan P12-kilpailuun osallistuvat Pohjoisen alueen P12 Ykkösen yhdeksän parasta (10 joukkuetta). ONS järjestäjänä myös 2027. 2026 pelattiin tytöt 29.–30.8. ja pojat 5.–6.9. 2027 päiviä ei vielä julkaistu. birth_year 2015 = 12-vuotiaat 2027 (päätelty ikäluokasta).",
       "sources": [
         {
