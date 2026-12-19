@@ -149,6 +149,11 @@ The rating is usefulness for a weekly automated crawl, from 1 (low) to 5 (high).
 The organisers of each area are listed in `data/research/clubs-<area>.json` (website, tournaments page, platforms,
 last checked). The monthly club check in RESEARCH_RUN.md keeps them up to date.
 
+## Platform findings (monthly club check, lansi, 2026-12-20)
+- fudisturnaus.com `/api/v1/public/tournaments` works with plain curl (905 tournaments); in December it only lists events up to May 2027, nothing new for lansi.
+- Torneopal tournament sites (e.g. `valipaivaturnaus.torneopal.fi`) are readable with curl and carry dates, fees and deadlines on the front page; there is no index of all sites.
+- Jopox club sites expose tournament pages as `/seura/<id>/<slug>`; the homepage menu lists them.
+- Could not fetch: fcsport.fi (HTTP/2 error), fc.tps.fi turnaukset page (connection reset), fckangasala.fi and turunnappulaliiga.fi (empty 202 reply).
 ## Platform findings, Itä club check 2026-12-20
 - gameresultsonline.com: each club has an index page `/<club>` listing all its tournaments (name, dates, team count, series, "Ilmoittaudu" link) — fetchable with plain curl and complete; best club-level source.
 - tulospalvelu.palloliitto.fi/tournaments: renders in Playwright; the ITÄ filter button did not narrow the list in a headless run, so filter by place/organiser from the full text.

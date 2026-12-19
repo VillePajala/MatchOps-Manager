@@ -1,0 +1,129 @@
+{
+  "id": "tpv-valipaivaturnaus",
+  "name": "Välipäiväturnaus",
+  "organizer": {
+    "name": "Tampereen Pallo-Veikot (TPV)",
+    "website": "https://www.tpv.fi/"
+  },
+  "city": "Tampere",
+  "region": "Pirkanmaa",
+  "venues": [
+    "Tampereen Messu- ja Urheilukeskus"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-12-27",
+      "end_date": "2026-12-30",
+      "registration_opens": null,
+      "registration_deadline": "2026-11-25",
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "Kilpa / haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "Kilpa / haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "Kilpa / haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": "Kilpa / haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2014,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2015,
+          "level": null,
+          "format": "8v8"
+        }
+      ],
+      "categories_text": "27.12. P2017 kilpa ja haaste 5v5; 27.12. T2016 8v8; 27.12. P2019 5v5; 27.12. P2018 enemmän ja vähemmän pelanneet 5v5; 28.12. P2018 enemmän ja vähemmän pelanneet 5v5; 28.12. T2017–2018 5v5; 28.12. P2016 kilpa ja haaste 8v8; 29.12. P2015 kilpa ja haaste 8v8; 30.12. T2014–2015 8v8; 30.12. P2014 kilpa ja haaste 8v8",
+      "fee_text": "P2019 5v5: 100 €/joukkue; P2018 5v5: 120 €/joukkue; P2017 5v5 kilpa/haaste: 250 €/joukkue; T2016 8v8: 200 €/joukkue",
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": "Buffet-ruokailu klo 11–15: 12 €/hlö etukäteen tilattuna, 14 €/hlö paikan päällä",
+      "level_text": null,
+      "games_text": "Vähintään 4 ottelua; 1 × 20–35 min sarjasta riippuen",
+      "results_text": null,
+      "terms_text": "Maksuton peruutus 26.10.2026 asti; Early bird −20 % 7.10.2026 mennessä ilmoittautuneille; Ilmoittautuminen päättyy 25.11.2026",
+      "team_count_text": null,
+      "registration_url": "https://valipaivaturnaus.torneopal.fi/",
+      "official_url": "https://valipaivaturnaus.torneopal.fi/",
+      "contacts": [
+        {
+          "name": null,
+          "role": "Turnauksen sähköposti",
+          "email": "turnaukset@tpv.fi",
+          "phone": null
+        }
+      ],
+      "status": "registration_closed",
+      "confidence": "medium",
+      "notes": "Pelataan Tampereen Messu- ja Urheilukeskuksessa. Yksittäisten sarjojen hinnat ja paikat tarkemmin turnaussivulla.",
+      "sources": [
+        {
+          "url": "https://valipaivaturnaus.torneopal.fi/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "fee",
+            "categories",
+            "terms"
+          ]
+        }
+      ]
+    }
+  ]
+}
