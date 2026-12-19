@@ -1,0 +1,89 @@
+{
+  "id": "masto-cup",
+  "name": "Masto Cup (kesä)",
+  "organizer": {
+    "name": "FC Lahti ry (juniorit)",
+    "website": "https://www.fclahtijuniorit.fi/"
+  },
+  "city": "Lahti",
+  "region": "Päijät-Häme",
+  "venues": [
+    "Kisapuisto"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-06-27",
+      "end_date": "2026-06-28",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "status": "finished",
+      "confidence": "medium",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.fclahtijuniorit.fi/seura/307/lahti-soccer-7-882027",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates"
+          ]
+        },
+        {
+          "url": "https://www.fclahtijuniorit.fi/seura/4231/masto-cup-27-2862026",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_edition"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": "2027-07-03",
+      "end_date": "2027-07-04",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.fclahtijuniorit.fi/",
+      "status": "announced",
+      "confidence": "medium",
+      "notes": "FC Lahti juniors list Masto Cup 3.–4.7.2027; Palloliitto list shows 2.–3.7.2027 (one day earlier). 2026 edition partly played at Pajulahti.",
+      "sources": [
+        {
+          "url": "https://www.fclahtijuniorit.fi/seura/307/lahti-soccer-7-882027",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates"
+          ]
+        },
+        {
+          "url": "https://www.fclahtijuniorit.fi/seura/4231/masto-cup-27-2862026",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_edition"
+          ]
+        }
+      ]
+    }
+  ]
+}

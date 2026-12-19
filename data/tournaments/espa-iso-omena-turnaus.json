@@ -1,0 +1,87 @@
+{
+  "id": "espa-iso-omena-turnaus",
+  "name": "EsPa-turnaus (Iso Omena -turnaus)",
+  "organizer": {
+    "name": "Etelä-Espoon Pallo (EsPa)",
+    "website": "https://www.etelaespoonpallo.fi/espa-turnaus"
+  },
+  "city": "Espoo",
+  "region": "Uusimaa",
+  "venues": [],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.etelaespoonpallo.fi/espa-turnaus",
+          "accessed": "2026-12-19",
+          "supports": [
+            "announced_month"
+          ]
+        },
+        {
+          "url": "https://www.facebook.com/espaturnaus/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "recurring"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.etelaespoonpallo.fi/espa-turnaus",
+      "status": "announced",
+      "confidence": "low",
+      "notes": "Organiser: 'nähdään taas elokuussa 2027' (August 2027, exact dates not announced). Traditionally played over two weekends in August.",
+      "sources": [
+        {
+          "url": "https://www.etelaespoonpallo.fi/espa-turnaus",
+          "accessed": "2026-12-19",
+          "supports": [
+            "announced_month"
+          ]
+        },
+        {
+          "url": "https://www.facebook.com/espaturnaus/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "recurring"
+          ]
+        }
+      ]
+    }
+  ]
+}

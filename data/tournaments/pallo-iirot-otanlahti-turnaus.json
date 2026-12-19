@@ -1,0 +1,79 @@
+{
+  "id": "pallo-iirot-otanlahti-turnaus",
+  "name": "Pallo-Iirojen P9-P11 turnaus (Otanlahti)",
+  "organizer": {
+    "name": "Pallo-Iirot",
+    "website": "https://www.palloiirot.fi/"
+  },
+  "city": "Rauma",
+  "region": "Satakunta",
+  "venues": [
+    "Otanlahden tekonurmet"
+  ],
+  "surface": "outdoor",
+  "recurring": null,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-08-15",
+      "end_date": "2026-08-16",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.palloiirot.fi/seura/5248/turnausinfo",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_dates",
+            "categories",
+            "format"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.palloiirot.fi/seura/5248/turnausinfo",
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "2026: P9, P10 ja P11, 7v7, viisi ottelua/joukkue. Turnauspäällikkö Pasi Lehtonen. Turnauksen virallista nimeä ei löytynyt; 2027 tietoja ei ole.",
+      "sources": [
+        {
+          "url": "https://www.palloiirot.fi/seura/5248/turnausinfo",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_dates",
+            "categories",
+            "format"
+          ]
+        }
+      ]
+    }
+  ]
+}

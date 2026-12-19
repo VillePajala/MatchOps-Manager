@@ -1,0 +1,58 @@
+{
+  "id": "hjk-talviturnaus",
+  "name": "HJK Talviturnaus",
+  "organizer": {
+    "name": "HJK Juniorit",
+    "website": "https://www.hjk-j.fi/palvelut/turnaukset-ja-sarjat/talviturnaus/"
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [
+    "Töölö (kuplahalli)",
+    "Pajamäki (kuplahalli)"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-01-30",
+      "end_date": "2027-01-31",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": "Girls' and boys' series, kilpa/haaste/harraste; birth years 2017–2020 (page also says 2017–2021)",
+      "fee_text": "Early Bird 105 €/joukkue until 15.11.2026, after that 125 €/joukkue",
+      "fee_min_eur": 105,
+      "fee_max_eur": 125,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.hjk-j.fi/palvelut/turnaukset-ja-sarjat/talviturnaus/",
+      "status": "unknown",
+      "confidence": "medium",
+      "notes": "Indoor bubble halls. Free cancellation until 30.11.2026, 50 % refund until 31.12.2026. Page has some outdated text.",
+      "sources": [
+        {
+          "url": "https://www.hjk-j.fi/palvelut/turnaukset-ja-sarjat/talviturnaus/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "fee",
+            "categories",
+            "venues"
+          ]
+        },
+        {
+          "url": "https://www.hjk-j.fi/seura/uutiset/talviturnaus-2026-toolo-pajamaki/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "recurring"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "id": "fc-vaajakoski-3v3-minisoccer",
+  "name": "3v3 Minisoccer",
+  "organizer": {
+    "name": "FC Vaajakoski",
+    "website": "https://www.fcvaajakoski.com/"
+  },
+  "city": "Jyväskylä",
+  "region": "Keski-Suomi",
+  "venues": [
+    "Huhtahalli"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-11-28",
+      "end_date": "2026-11-28",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": "Osallistumismaksu 65 € / joukkue",
+      "registration_url": null,
+      "official_url": null,
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.fcvaajakoski.com/suosittu-3v3-minisoccer-jarjestetaan-la-28-11-2026/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "2026 date",
+            "venue",
+            "fee"
+          ]
+        },
+        {
+          "url": "https://minisoccer.torneopal.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "existence"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://minisoccer.torneopal.fi/",
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "3v3-pienpeliturnaus, 'suosittu'. Ikäluokat eivät selvinneet.",
+      "sources": [
+        {
+          "url": "https://www.fcvaajakoski.com/suosittu-3v3-minisoccer-jarjestetaan-la-28-11-2026/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "2026 date",
+            "venue",
+            "fee"
+          ]
+        },
+        {
+          "url": "https://minisoccer.torneopal.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "existence"
+          ]
+        }
+      ]
+    }
+  ]
+}

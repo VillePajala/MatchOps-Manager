@@ -1,0 +1,89 @@
+{
+  "id": "komeetat-elcoline-cup",
+  "name": "Tyttöjen Elcoline Cup",
+  "organizer": {
+    "name": "Jyväskylän Komeetat ry",
+    "website": "https://www.komeetat.fi/"
+  },
+  "city": "Jyväskylä",
+  "region": "Keski-Suomi",
+  "venues": [],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-05-16",
+      "end_date": "2026-05-17",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": "5. kerta; viisi ikäluokkaa, yksipäiväiset sarjat",
+      "registration_url": null,
+      "official_url": null,
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.komeetat.fi/comets-tytto-cup",
+          "accessed": "2026-12-19",
+          "supports": [
+            "2026 dates",
+            "format"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/jyvaskylan-komeetat-tytot/elcoline-cup-2026",
+          "accessed": "2026-12-19",
+          "supports": [
+            "2026 edition"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.komeetat.fi/comets-tytto-cup",
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "Tyttöturnaus, korvasi aiemman Comets tyttö cupin. Pelipaikkaa ei vahvistettu.",
+      "sources": [
+        {
+          "url": "https://www.komeetat.fi/comets-tytto-cup",
+          "accessed": "2026-12-19",
+          "supports": [
+            "2026 dates",
+            "format"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/jyvaskylan-komeetat-tytot/elcoline-cup-2026",
+          "accessed": "2026-12-19",
+          "supports": [
+            "2026 edition"
+          ]
+        }
+      ]
+    }
+  ]
+}

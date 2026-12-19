@@ -1,0 +1,129 @@
+{
+  "id": "ajax-helmiturnaus",
+  "name": "Helmiturnaus P12 2027",
+  "organizer": {
+    "name": "Ajax-Sarkkiranta ry",
+    "website": "https://www.ajaxsarkkiranta.fi/"
+  },
+  "city": "Kempele",
+  "region": "Pohjois-Pohjanmaa",
+  "venues": [
+    "Kempele Areena",
+    "Linnakangas"
+  ],
+  "surface": "unknown",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": "kilpa 1, kilpa 2 (max 8 joukkuetta), haaste 1, haaste 2 (max 6)",
+      "registration_url": null,
+      "official_url": null,
+      "status": "finished",
+      "confidence": "medium",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://ajaxsarkkiranta.jopox.fi/seura/400/turnausinfo",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "categories"
+          ]
+        },
+        {
+          "url": "https://ajaxsarkkiranta.jopox.fi/lomakkeet",
+          "accessed": "2026-12-19",
+          "supports": [
+            "registration_deadline"
+          ]
+        },
+        {
+          "url": "https://www.ajaxsarkkiranta.fi/uutiset/143968/ajax-ja-ols-hallitsivat-helmiturnauksen-sarjoja",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_edition"
+          ]
+        },
+        {
+          "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "venues"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": "2027-02-13",
+      "end_date": "2027-02-14",
+      "registration_opens": null,
+      "registration_deadline": "2027-01-31",
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": null,
+          "format": null
+        }
+      ],
+      "categories_text": "P12 (2015)",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://ajaxsarkkiranta.jopox.fi/seura/400/turnausinfo",
+      "status": "registration_open",
+      "confidence": "medium",
+      "notes": "HUOM: Palloliiton listaus antaa 12.–13.2.2027 (Linnakangas), seuran sivu ja turnaussivusto 13.–14.2.2027. 2027 maksua ei löytynyt.",
+      "sources": [
+        {
+          "url": "https://ajaxsarkkiranta.jopox.fi/seura/400/turnausinfo",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "categories"
+          ]
+        },
+        {
+          "url": "https://ajaxsarkkiranta.jopox.fi/lomakkeet",
+          "accessed": "2026-12-19",
+          "supports": [
+            "registration_deadline"
+          ]
+        },
+        {
+          "url": "https://www.ajaxsarkkiranta.fi/uutiset/143968/ajax-ja-ols-hallitsivat-helmiturnauksen-sarjoja",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_edition"
+          ]
+        },
+        {
+          "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "venues"
+          ]
+        }
+      ]
+    }
+  ]
+}

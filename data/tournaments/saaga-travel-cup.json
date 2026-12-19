@@ -1,0 +1,77 @@
+{
+  "id": "saaga-travel-cup",
+  "name": "Saaga Travel Cup",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "city": "Kempele",
+  "region": "Pohjois-Pohjanmaa",
+  "venues": [
+    "Sarkkirannan urheilukeskus"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-06-27",
+      "end_date": "2026-06-28",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.fudisturnaus.com/t/saaga-travel-cup-2026",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_edition",
+            "venue"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.fudisturnaus.com/t/saaga-travel-cup-2026",
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "Sarkkirannassa (Ajax-Sarkkirannan kotikenttä) pelattu kesäturnaus 2026; järjestäjä ja sarjat eivät selvinneet. 2027 tietoja ei vielä.",
+      "sources": [
+        {
+          "url": "https://www.fudisturnaus.com/t/saaga-travel-cup-2026",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_edition",
+            "venue"
+          ]
+        }
+      ]
+    }
+  ]
+}

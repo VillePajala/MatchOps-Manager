@@ -1,0 +1,78 @@
+{
+  "id": "heinacup",
+  "name": "HeinäCup",
+  "organizer": {
+    "name": null,
+    "website": "https://www.heinacup.fi/"
+  },
+  "city": "Jyväskylä",
+  "region": "Keski-Suomi",
+  "venues": [
+    "Comets' Park",
+    "Halssila",
+    "Huhtasuo",
+    "Jyskä",
+    "Kuokkala",
+    "Laukaa",
+    "Leppävesi",
+    "Mankola",
+    "Palokka",
+    "Savulahti",
+    "Säynätsalo",
+    "Tikkakoski",
+    "Vehkalampi",
+    "Vihtavuori",
+    "Viitaniemi"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-07-02",
+      "end_date": "2027-07-04",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": "Vuonna 2027 mukana ovat ikäluokat 2011–2020 parhaimmillaan 4 eri tasossa",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": "423 joukkuetta (GameResultsOnline-listaus, ei vahvistettu virallisella sivulla)",
+      "registration_url": null,
+      "official_url": "https://www.heinacup.fi/",
+      "status": "announced",
+      "confidence": "medium",
+      "notes": "Keski-Suomen suuri kesäturnaus; pelit Jyväskylän, Laukaan ja Muuramen teko- ja nurmikentillä. Turnausinfoja 2027 ei vielä julkaistu (12/2026). Järjestäjäseura ei selvinnyt hakutuloksista.",
+      "sources": [
+        {
+          "url": "https://www.heinacup.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "categories",
+            "venues"
+          ]
+        },
+        {
+          "url": "https://www.heinacup.fi/turnausinfot/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "info not yet published"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/upcoming/football",
+          "accessed": "2026-12-19",
+          "supports": [
+            "venues",
+            "team count"
+          ]
+        }
+      ]
+    }
+  ]
+}

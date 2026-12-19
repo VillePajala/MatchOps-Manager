@@ -1,0 +1,159 @@
+{
+  "id": "comets-cup",
+  "name": "Comets Cup",
+  "organizer": {
+    "name": "Jyväskylän Komeetat ry",
+    "website": "https://www.komeetat.fi/"
+  },
+  "city": "Jyväskylä",
+  "region": "Keski-Suomi",
+  "venues": [
+    "Comets' Park",
+    "Huhtasuon liikuntapuisto",
+    "Palokan liikuntapuisto",
+    "Jyskän tekonurmi",
+    "Vehkalammen tekonurmi",
+    "Huhtahalli"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2025,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": "250 joukkuetta",
+      "registration_url": null,
+      "official_url": null,
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.komeetat.fi/turnaukset/comets-cup-2026---15.-16.8.2026",
+          "accessed": "2026-12-19",
+          "supports": [
+            "2026 dates",
+            "fees",
+            "categories",
+            "venues"
+          ]
+        },
+        {
+          "url": "https://cometscup2026.torneopal.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "2026 edition"
+          ]
+        },
+        {
+          "url": "https://fi.wikipedia.org/wiki/Jyv%C3%A4skyl%C3%A4n_Komeetat",
+          "accessed": "2026-12-19",
+          "supports": [
+            "history"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2026,
+      "start_date": "2026-08-15",
+      "end_date": "2026-08-16",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": "Pojat 2008–2019; 15. turnaus; maksut 11v11 310 €, 8v8 260 €, 5v5 150 € / joukkue",
+      "registration_url": null,
+      "official_url": null,
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.komeetat.fi/turnaukset/comets-cup-2026---15.-16.8.2026",
+          "accessed": "2026-12-19",
+          "supports": [
+            "2026 dates",
+            "fees",
+            "categories",
+            "venues"
+          ]
+        },
+        {
+          "url": "https://cometscup2026.torneopal.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "2026 edition"
+          ]
+        },
+        {
+          "url": "https://fi.wikipedia.org/wiki/Jyv%C3%A4skyl%C3%A4n_Komeetat",
+          "accessed": "2026-12-19",
+          "supports": [
+            "history"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.komeetat.fi/turnaukset",
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "Poikien turnaus elokuussa, pääosin kaksipäiväinen; nuorimmat ikäluokat yksipäiväisiä. 2026 ilmoittautuminen avattiin joulukuussa 2025 – 2027 ilmoittautuminen todennäköisesti pian, mutta ei vahvistettu. Yhteys cometscup@komeetat.fi.",
+      "sources": [
+        {
+          "url": "https://www.komeetat.fi/turnaukset/comets-cup-2026---15.-16.8.2026",
+          "accessed": "2026-12-19",
+          "supports": [
+            "2026 dates",
+            "fees",
+            "categories",
+            "venues"
+          ]
+        },
+        {
+          "url": "https://cometscup2026.torneopal.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "2026 edition"
+          ]
+        },
+        {
+          "url": "https://fi.wikipedia.org/wiki/Jyv%C3%A4skyl%C3%A4n_Komeetat",
+          "accessed": "2026-12-19",
+          "supports": [
+            "history"
+          ]
+        }
+      ]
+    }
+  ]
+}

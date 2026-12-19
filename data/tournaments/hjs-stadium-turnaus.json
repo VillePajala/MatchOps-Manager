@@ -1,0 +1,89 @@
+{
+  "id": "hjs-stadium-turnaus",
+  "name": "Stadium-turnaus (HJS)",
+  "organizer": {
+    "name": "Hämeenlinnan Jalkapalloseura (HJS)",
+    "website": "https://www.hjs.fi/"
+  },
+  "city": "Hämeenlinna",
+  "region": "Kanta-Häme",
+  "venues": [],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.hjs.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "existence",
+            "month"
+          ]
+        },
+        {
+          "url": "https://kevatturnaus.hjs.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_edition"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": "https://kevatturnaus.hjs.fi/",
+      "official_url": "https://www.hjs.fi/",
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "HJS front page: 'Tervetuloa Stadium-turnaukseen kesäkuussa!' (June). kevatturnaus.hjs.fi shows the 2026 edition.",
+      "sources": [
+        {
+          "url": "https://www.hjs.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "existence",
+            "month"
+          ]
+        },
+        {
+          "url": "https://kevatturnaus.hjs.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_edition"
+          ]
+        }
+      ]
+    }
+  ]
+}

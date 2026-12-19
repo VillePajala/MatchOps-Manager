@@ -1,0 +1,56 @@
+{
+  "id": "porvoo-cup-tytot",
+  "name": "Porvoo Cup (tytöt)",
+  "organizer": {
+    "name": "FC Futura Juniorit",
+    "website": "https://www.fcfj.fi/"
+  },
+  "city": "Porvoo",
+  "region": "Uusimaa",
+  "venues": [
+    "Uusimaa Areena"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-05-22",
+      "end_date": "2027-05-23",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": "Girls' teams",
+      "fee_text": "Early Bird price until 31.12.2026 (amounts not verified for girls)",
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": "https://porvoocuptytot.torneopal.fi/",
+      "official_url": "https://www.fcfj.fi/%F0%9F%8F%86-porvoo-cup-2027-ilmoittautuminen-on-nyt-avoinna/",
+      "status": "registration_open",
+      "confidence": "medium",
+      "notes": "Palloliitto list shows 21.–22.5.2027 (one day earlier).",
+      "sources": [
+        {
+          "url": "https://www.fcfj.fi/%F0%9F%8F%86-porvoo-cup-2027-ilmoittautuminen-on-nyt-avoinna/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "status",
+            "registration_url"
+          ]
+        },
+        {
+          "url": "https://fcfj.myclub.fi/flow/notifications/260269",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "alandstidningen-cup",
+  "name": "Ålandstidningen Cup",
+  "organizer": {
+    "name": "IFK Mariehamn",
+    "website": "https://fotboll.ifkmariehamn.com/"
+  },
+  "city": "Maarianhamina (Mariehamn)",
+  "region": "Ahvenanmaa",
+  "venues": [],
+  "surface": "unknown",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-10-02",
+      "end_date": "2026-10-04",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": "Max 24 joukkuetta / ikäluokka",
+      "registration_url": null,
+      "official_url": null,
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://olka.se/cuper/fotboll/aland/alandstidningen-cup-p2014-f2014",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_dates",
+            "categories",
+            "team_count"
+          ]
+        },
+        {
+          "url": "https://fotboll.ifkmariehamn.com/turneringar",
+          "accessed": "2026-12-19",
+          "supports": [
+            "organizer"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://fotboll.ifkmariehamn.com/turneringar",
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "2026: P2014 ja F2014 (pojat ja tytöt), ilmoittautuminen 1.9.2026 mennessä. IFK Mariehamn järjestää vuosittain n. 30 turnausta 9-16-vuotiaille; ikäluokka vaihtuu vuosittain.",
+      "sources": [
+        {
+          "url": "https://olka.se/cuper/fotboll/aland/alandstidningen-cup-p2014-f2014",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_dates",
+            "categories",
+            "team_count"
+          ]
+        },
+        {
+          "url": "https://fotboll.ifkmariehamn.com/turneringar",
+          "accessed": "2026-12-19",
+          "supports": [
+            "organizer"
+          ]
+        }
+      ]
+    }
+  ]
+}

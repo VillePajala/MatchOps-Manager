@@ -1,0 +1,68 @@
+{
+  "id": "ppj-girls-cup",
+  "name": "PPJ Girls' Cup",
+  "organizer": {
+    "name": "Pallo-Pojat Juniorit (PPJ)",
+    "website": "https://ppj.fi/toiminta/tapahtumat/ppj-girls-cup/"
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [
+    "Töölö",
+    "Lauttasaari",
+    "Jätkäsaari"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-08-28",
+      "end_date": "2027-08-29",
+      "registration_opens": "2026-11-11",
+      "registration_deadline": "2027-06-30",
+      "categories": [],
+      "categories_text": "Mainly girls born 2013–2020; also women 40+ recreational. T2020 and women's recreational played as one-day tournaments. 11v11, 8v8, 7v7, 5v5.",
+      "fee_text": "Early bird (by 31.12.2026) / normal: 11v11 200/220 €, 8v8 150/180 €, 7v7 130/150 €, 5v5 120/140 €, 5v5 T20 90/110 €",
+      "fee_min_eur": 90,
+      "fee_max_eur": 220,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": "https://girlscup.torneopal.fi/",
+      "official_url": "https://www.girlscup.fi/en/",
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "Free cancellation until 30.5.2027, after that 50 % refund. Contact girlscup@ppj.fi. PPJ's tournament list page has a conflicting venue (Intersport Areena).",
+      "sources": [
+        {
+          "url": "https://girlscup.torneopal.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "fee",
+            "registration_dates",
+            "categories",
+            "venues"
+          ]
+        },
+        {
+          "url": "https://www.girlscup.fi/en/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "venues",
+            "categories"
+          ]
+        },
+        {
+          "url": "https://ppj.fi/toiminta/ppjturnaukset/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "organizer"
+          ]
+        }
+      ]
+    }
+  ]
+}

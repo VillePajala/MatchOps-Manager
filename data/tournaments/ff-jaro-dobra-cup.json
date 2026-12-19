@@ -1,0 +1,82 @@
+{
+  "id": "ff-jaro-dobra-cup",
+  "name": "FF Jaro Dobra Cup",
+  "organizer": {
+    "name": "FF Jaro junior",
+    "website": "https://junior.ffjaro.fi/"
+  },
+  "city": "Pietarsaari",
+  "region": "Pohjanmaa",
+  "venues": [
+    "Project Liv Arena",
+    "Tellushallen"
+  ],
+  "surface": "mixed",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-04-26",
+      "end_date": "2026-04-26",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://junior.ffjaro.fi/seura/1760/ff-jaro-dobra-cup",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_edition",
+            "fee",
+            "categories",
+            "venues"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": "2026: P6–P9, 5v5, 3 ottelua/joukkue, 2 x 15 min",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://junior.ffjaro.fi/seura/1760/ff-jaro-dobra-cup",
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "2026 osallistumismaksu 130 €/joukkue. Ruotsinkielinen/kaksikielinen seura (Jakobstad). 2027 tietoja ei vielä. Yhteys juniorinfo@ffjaro.fi.",
+      "sources": [
+        {
+          "url": "https://junior.ffjaro.fi/seura/1760/ff-jaro-dobra-cup",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_edition",
+            "fee",
+            "categories",
+            "venues"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "helsinki-open-pk35",
+  "name": "Helsinki Open",
+  "organizer": {
+    "name": "PK-35 Juniorit",
+    "website": "https://juniorit.pk-35.fi/toiminta/turnaukset/"
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [
+    "Pihlajamäki"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-04-17",
+      "end_date": "2027-04-25",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": "Boys and girls 2014–2021; 8v8 on 17.–18.4.2027, 5v5 on 24.–25.4.2027",
+      "fee_text": "5v5 99 €, 8v8 169 € (gameresultsonline listing); older PK-35 page says 90 €",
+      "fee_min_eur": 99,
+      "fee_max_eur": 169,
+      "packages_text": null,
+      "team_count_text": "30th edition had 348 teams",
+      "registration_url": "https://www.gameresultsonline.com/pk35/helsinki-open-2027",
+      "official_url": "https://juniorit.pk-35.fi/toiminta/turnaukset/",
+      "status": "registration_open",
+      "confidence": "medium",
+      "notes": "32nd edition, two weekends. Free cancellation until 15.2.2027, then full fee. Contact sami.vehvilainen@pk-35.fi. Venue Pihlajamäki per Palloliitto list.",
+      "sources": [
+        {
+          "url": "https://www.gameresultsonline.com/pk35/helsinki-open-2027",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "fee",
+            "categories",
+            "registration_url"
+          ]
+        },
+        {
+          "url": "https://juniorit.pk-35.fi/toiminta/turnaukset/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "cancellation"
+          ]
+        },
+        {
+          "url": "https://juniorit.pk-35.fi/30-helsinki-open-turnauksessa-oli-mukana-348-joukkuetta/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "team_count"
+          ]
+        }
+      ]
+    }
+  ]
+}

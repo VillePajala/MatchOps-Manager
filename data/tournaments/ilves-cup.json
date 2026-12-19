@@ -1,0 +1,80 @@
+{
+  "id": "ilves-cup",
+  "name": "Ilves Cup",
+  "organizer": {
+    "name": "Ilves (jalkapallo)",
+    "website": "https://ilvesjalkapallo.fi/"
+  },
+  "city": "Tampere",
+  "region": "Pirkanmaa",
+  "venues": [
+    "Kaupin urheilupuiston tekonurmet",
+    "Ilveskenttä (Vuores)"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-06-12",
+      "end_date": "2026-06-14",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://ilvescup.torneopal.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_dates",
+            "venues",
+            "packages"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://ilvescup.torneopal.fi/",
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "Ilveksen kutsuturnaus; majoituspaketit järjestäjän kautta (2026). 2027 tietoja ei löytynyt.",
+      "sources": [
+        {
+          "url": "https://ilvescup.torneopal.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_dates",
+            "venues",
+            "packages"
+          ]
+        }
+      ]
+    }
+  ]
+}

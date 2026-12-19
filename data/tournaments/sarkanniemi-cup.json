@@ -1,0 +1,57 @@
+{
+  "id": "sarkanniemi-cup",
+  "name": "Särkänniemi Cup",
+  "organizer": {
+    "name": "Tampereen Pallo-Veikot (TPV)",
+    "website": "https://www.tpv.fi/"
+  },
+  "city": "Tampere",
+  "region": "Pirkanmaa",
+  "venues": [
+    "Tampereen tekonurmi- ja nurmikentät"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-07-01",
+      "end_date": "2027-07-04",
+      "registration_opens": null,
+      "registration_deadline": "2027-05-26",
+      "categories": [],
+      "categories_text": null,
+      "fee_text": "Early bird -alennus 20 % joukkueen osallistumismaksusta, jos lasku maksetaan 31.12.2026 mennessä; perusmaksua ei löytynyt",
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": "Ruokailupaketti 3 päivää (4 lämmintä ateriaa) 44 €/hlö; hotellitiedot ja hinnat tarkentuvat tammikuussa 2027",
+      "team_count_text": null,
+      "registration_url": "https://sarkanniemicup.fi/",
+      "official_url": "https://sarkanniemicup.fi/",
+      "status": "registration_open",
+      "confidence": "medium",
+      "notes": "Maksuton peruutus 16.5.2027 asti, otteluohjelmat julkaistaan 3.6.2027. Järjestäjä: turnaussivu ohjaa perumiset TPV:n sähköpostiin; Palloliiton listaus näyttää (ehkä virheellisesti) VJS:n ja päivät 30.6.-3.7. Sarjajako ei selvinnyt. Älä sekoita Särkänniemen Salibandy Cupiin.",
+      "sources": [
+        {
+          "url": "https://sarkanniemicup.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "registration_deadline",
+            "packages",
+            "fee"
+          ]
+        },
+        {
+          "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+          "accessed": "2026-12-19",
+          "supports": [
+            "listing"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "rytina-cup",
+  "name": "Rytinä Cup",
+  "organizer": {
+    "name": "KuPS (juniorit)",
+    "website": "https://www.juniorikups.fi/"
+  },
+  "city": "Kuopio",
+  "region": "Pohjois-Savo",
+  "venues": [
+    "Kuopio-halli"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-03-14",
+      "end_date": "2026-03-15",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": "26 joukkuetta; sarjat 12 joukkuetta; 250 € / joukkue; ilmoittautuminen päättyi 14.2.2026",
+      "registration_url": null,
+      "official_url": null,
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://gameresultsonline.com/juniorikups/rytina-cup",
+          "accessed": "2026-12-19",
+          "supports": [
+            "2026 dates",
+            "fee",
+            "venue",
+            "packages"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://gameresultsonline.com/juniorikups/rytina-cup",
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "2026: hotellipaketti Kylpylähotelli Rauhalahti ja ruokailut Kuopio-hallilla. 2027 painosta ei löytynyt.",
+      "sources": [
+        {
+          "url": "https://gameresultsonline.com/juniorikups/rytina-cup",
+          "accessed": "2026-12-19",
+          "supports": [
+            "2026 dates",
+            "fee",
+            "venue",
+            "packages"
+          ]
+        }
+      ]
+    }
+  ]
+}

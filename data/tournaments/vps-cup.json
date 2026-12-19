@@ -1,0 +1,114 @@
+{
+  "id": "vps-cup",
+  "name": "VPS Cup 2027",
+  "organizer": {
+    "name": "Vaasan Palloseura – VPS Juniorit",
+    "website": "https://vpscup.fi/"
+  },
+  "city": "Vaasa",
+  "region": "Pohjanmaa",
+  "venues": [],
+  "surface": "unknown",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-05-02",
+      "end_date": "2026-05-03",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "status": "finished",
+      "confidence": "medium",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://vpscup.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "registration_deadline",
+            "categories"
+          ]
+        },
+        {
+          "url": "https://www.vpsjuniorit.fi/seura/1399/vps-cup-2027",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_edition",
+            "organizer"
+          ]
+        },
+        {
+          "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": "2027-04-17",
+      "end_date": "2027-04-18",
+      "registration_opens": null,
+      "registration_deadline": "2027-03-15",
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": null,
+          "level": null,
+          "format": null
+        }
+      ],
+      "categories_text": "U9–U12 pojat",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://vpscup.fi/",
+      "status": "announced",
+      "confidence": "medium",
+      "notes": "HUOM: Palloliiton listaus antaa 16.–17.4.2027, virallinen sivu 17.–18.4.2027. 2026 sarjat pojat 2014–2017. Yhteys info@vpscup.fi.",
+      "sources": [
+        {
+          "url": "https://vpscup.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "registration_deadline",
+            "categories"
+          ]
+        },
+        {
+          "url": "https://www.vpsjuniorit.fi/seura/1399/vps-cup-2027",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_edition",
+            "organizer"
+          ]
+        },
+        {
+          "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates"
+          ]
+        }
+      ]
+    }
+  ]
+}

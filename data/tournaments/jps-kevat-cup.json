@@ -1,0 +1,46 @@
+{
+  "id": "jps-kevat-cup",
+  "name": "JPS Kevät Cup",
+  "organizer": {
+    "name": "Jyväskylän Seudun Palloseura (JPS)",
+    "website": null
+  },
+  "city": "Jyväskylä",
+  "region": "Keski-Suomi",
+  "venues": [],
+  "surface": "unknown",
+  "recurring": null,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": "JPS Kevät Cup 2027 (2017), kilpasarja (listauksen mukaan)",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": "12 joukkuetta (epävarma)",
+      "registration_url": null,
+      "official_url": null,
+      "status": "announced",
+      "confidence": "low",
+      "notes": "Ristiriitaiset päivät hakutuloksissa (15.5.2027 tai 24.–25.4.2027) – jätetty tyhjäksi. Ainoa lähde aggregaattorilistaus; tarkista JPS:ltä.",
+      "sources": [
+        {
+          "url": "https://www.gameresultsonline.com/football",
+          "accessed": "2026-12-19",
+          "supports": [
+            "existence",
+            "category"
+          ]
+        }
+      ]
+    }
+  ]
+}

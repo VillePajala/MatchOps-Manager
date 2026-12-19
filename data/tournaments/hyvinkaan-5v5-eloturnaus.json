@@ -1,0 +1,48 @@
+{
+  "id": "hyvinkaan-5v5-eloturnaus",
+  "name": "Hyvinkään 5v5 Eloturnaus",
+  "organizer": {
+    "name": "Hyvinkään Palloseura (HyPS)",
+    "website": "https://www.hyps.fi/"
+  },
+  "city": "Hyvinkää",
+  "region": "Uusimaa",
+  "venues": [
+    "Kankurin liikuntapuisto"
+  ],
+  "surface": "outdoor",
+  "recurring": null,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": "5v5",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.hyps.fi/turnaukset2027/",
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "Palloliitto list shows 20.8.2027 (Friday; list seems to show dates one day early), so date left null pending organiser confirmation.",
+      "sources": [
+        {
+          "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+          "accessed": "2026-12-19",
+          "supports": [
+            "existence",
+            "venue"
+          ]
+        }
+      ]
+    }
+  ]
+}

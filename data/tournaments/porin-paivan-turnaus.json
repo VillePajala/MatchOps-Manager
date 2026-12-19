@@ -1,0 +1,95 @@
+{
+  "id": "porin-paivan-turnaus",
+  "name": "Porin Päivän turnaus",
+  "organizer": {
+    "name": "Musan Salama",
+    "website": "https://musansalama.fi/"
+  },
+  "city": "Pori",
+  "region": "Satakunta",
+  "venues": [
+    "Musan Kenttä",
+    "Karhuhalli",
+    "Porin Urheilukeskus (tekonurmi)"
+  ],
+  "surface": "mixed",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-09-26",
+      "end_date": "2026-09-27",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": "Yli 100 joukkuetta vuonna 2025",
+      "registration_url": null,
+      "official_url": null,
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://musansalama.fi/porin-paivan-turnaus/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_dates",
+            "categories",
+            "venues"
+          ]
+        },
+        {
+          "url": "https://www.fudisturnaus.com/t/porin-paivan-turnaus-5bd90efc-1509-41cd-abbc-fc99f2262765",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_dates"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://musansalama.fi/porin-paivan-turnaus/",
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "2026: sarjoina mm. P2016 8v8, T12 8v8, T10 8v8 sekä nuorempien 5v5- ja 8v8-sarjat; 4 x 25 min ottelua/joukkue. Maksuton peruutus 31.7. asti, sen jälkeen 50 %. Pelataan Porin Päivän viikonloppuna (syyskuun loppu). 2027 päiviä ei vielä julkaistu.",
+      "sources": [
+        {
+          "url": "https://musansalama.fi/porin-paivan-turnaus/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_dates",
+            "categories",
+            "venues"
+          ]
+        },
+        {
+          "url": "https://www.fudisturnaus.com/t/porin-paivan-turnaus-5bd90efc-1509-41cd-abbc-fc99f2262765",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_dates"
+          ]
+        }
+      ]
+    }
+  ]
+}

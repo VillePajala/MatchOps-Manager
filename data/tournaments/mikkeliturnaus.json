@@ -1,0 +1,109 @@
+{
+  "id": "mikkeliturnaus",
+  "name": "Mikkeliturnaus",
+  "organizer": {
+    "name": "Mikkelin Pallo-Kissat (MiPK)",
+    "website": "https://mikkelinpallokissat.fi/"
+  },
+  "city": "Mikkeli",
+  "region": "Etelä-Savo",
+  "venues": [
+    "Mikkelin Ravirata"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-07-04",
+      "end_date": "2026-07-05",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": "86 joukkuetta, 8 ikäluokkaa (7–13 v.), 40. turnaus, 120 € / joukkue, harrastetaso",
+      "registration_url": null,
+      "official_url": null,
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://mikkelinpallokissat.fi/tapahtumat/mikkeliturnaus/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "format",
+            "fee"
+          ]
+        },
+        {
+          "url": "https://mikkelinpallokissat.fi/uutiset/mikkeliturnaus-juhli-40-vuotista-taivaltaan-iloisissa-tunnelmissa/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "2026 dates",
+            "team count",
+            "next edition at Ravirata"
+          ]
+        },
+        {
+          "url": "https://futisforum2.org/index.php?topic=282408.0",
+          "accessed": "2026-12-19",
+          "supports": [
+            "2026 dates"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://mikkelinpallokissat.fi/tapahtumat/mikkeliturnaus/",
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "Pitkäperinteinen (40. kerta 2026) harrastetason kesäturnaus, yksipäiväiset sarjat nurmikentillä. Seura: 'nähdään taas ensi vuonna Raviradalla' – 2027 päiviä ei vielä julkaistu.",
+      "sources": [
+        {
+          "url": "https://mikkelinpallokissat.fi/tapahtumat/mikkeliturnaus/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "format",
+            "fee"
+          ]
+        },
+        {
+          "url": "https://mikkelinpallokissat.fi/uutiset/mikkeliturnaus-juhli-40-vuotista-taivaltaan-iloisissa-tunnelmissa/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "2026 dates",
+            "team count",
+            "next edition at Ravirata"
+          ]
+        },
+        {
+          "url": "https://futisforum2.org/index.php?topic=282408.0",
+          "accessed": "2026-12-19",
+          "supports": [
+            "2026 dates"
+          ]
+        }
+      ]
+    }
+  ]
+}

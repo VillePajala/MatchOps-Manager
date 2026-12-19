@@ -1,0 +1,73 @@
+{
+  "id": "hippo-turnaus",
+  "name": "Hippo-turnaus (tyttöjen)",
+  "organizer": {
+    "name": "Jyväskylän Pallokerho (JyPK)",
+    "website": "https://www.jypk.fi/"
+  },
+  "city": "Jyväskylä",
+  "region": "Keski-Suomi",
+  "venues": [
+    "Nurmi- ja tekonurmikentät ympäri Jyväskylää",
+    "Huhtasuo"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-09-11",
+      "end_date": "2027-09-12",
+      "registration_opens": "2026-11-18",
+      "registration_deadline": "2027-05-17",
+      "categories": [],
+      "categories_text": "Tyttöjen junioriturnaus (ikäluokat eivät näkyneet lähteissä)",
+      "fee_text": "Porrastettu: Green Heart Friday -tarjous, joulutarjous 18.12.2026 asti, normaalihinta 19.12.2026 alkaen (summat eivät näkyneet)",
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": "Järjestäjä hoitaa majoitukset ja ruokailut; koulu- ja hotellimajoitusta. Majoitustiedot julkaistaan 31.1.2027, vahvistus 31.5.2027 mennessä.",
+      "team_count_text": "Lähes 150 joukkuetta viime vuosina",
+      "registration_url": "https://hippoturnaus.torneopal.fi/",
+      "official_url": "https://hippoturnaus.sporttisaitti.com/",
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "Perinteinen syksyn tyttöturnaus. Palloliiton listaus näyttää JyPK:n tapahtuman 10.–11.9.2027 Huhtasuolla – virallinen sivu sanoo 11.–12.9.2027. Muut määräajat: erityisruokavaliot 15.8.2027, pelaajaluettelot ja yli-ikäiset 31.8.2027. Yhteys hippoturnausjypk@gmail.com.",
+      "sources": [
+        {
+          "url": "https://hippoturnaus.torneopal.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "registration",
+            "deadlines",
+            "fee tiers"
+          ]
+        },
+        {
+          "url": "https://hippoturnaus.sporttisaitti.com/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "packages"
+          ]
+        },
+        {
+          "url": "https://www.jypk.fi/uutiset/95745/hippo-turnaus",
+          "accessed": "2026-12-19",
+          "supports": [
+            "organizer"
+          ]
+        },
+        {
+          "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates (conflicting 10.–11.9.2027 Huhtasuo)"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "kups-p2016-talviturnaus",
+  "name": "KuPS P2016 Talviturnaus",
+  "organizer": {
+    "name": "KuPS (P2016-joukkue)",
+    "website": "https://www.juniorikups.fi/"
+  },
+  "city": "Kuopio",
+  "region": "Pohjois-Savo",
+  "venues": [
+    "Kuopio-halli"
+  ],
+  "surface": "indoor",
+  "recurring": false,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-02-06",
+      "end_date": "2027-02-07",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "kilpa",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "haaste",
+          "format": null
+        }
+      ],
+      "categories_text": "P2016: kilpasarja 12 joukkuetta ja haastesarja 12 joukkuetta, 7 ottelua / joukkue",
+      "fee_text": "330 € / joukkue, 280 € / joukkue kun seuralta useampi joukkue",
+      "fee_min_eur": 280,
+      "fee_max_eur": 330,
+      "packages_text": null,
+      "team_count_text": "24 joukkuetta (muissa listauksissa 28 tai 32)",
+      "registration_url": "https://gameresultsonline.com/kups-duunarit/kups-p2016-talviturnaus/join",
+      "official_url": "https://gameresultsonline.com/kups-duunarit/kups-p2016-talviturnaus",
+      "status": "announced",
+      "confidence": "medium",
+      "notes": "Lämmitetty Kuopio-halli, uusittu tekonurmi. Alustava aikataulu la 10–19, su 9–16.30.",
+      "sources": [
+        {
+          "url": "https://gameresultsonline.com/kups-duunarit/kups-p2016-talviturnaus",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "fee",
+            "categories",
+            "venue"
+          ]
+        },
+        {
+          "url": "https://gameresultsonline.com/kups-duunarit/kups-p2016-talviturnaus/pages/ilmoittautuminen-ja-joukkueet",
+          "accessed": "2026-12-19",
+          "supports": [
+            "fee",
+            "team count"
+          ]
+        }
+      ]
+    }
+  ]
+}

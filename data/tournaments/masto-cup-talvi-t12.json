@@ -1,0 +1,69 @@
+{
+  "id": "masto-cup-talvi-t12",
+  "name": "Masto Cup T12 (2015) Talviturnaus",
+  "organizer": {
+    "name": "FC Lahti ry (juniorit)",
+    "website": "https://fclahtijuniorit.fi/seura/4182/talvi-masto-cupit"
+  },
+  "city": "Nastola (Lahti)",
+  "region": "Päijät-Häme",
+  "venues": [
+    "Pajulahden urheiluopisto"
+  ],
+  "surface": "unknown",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-02-06",
+      "end_date": "2027-02-07",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "T",
+          "birth_year": 2015,
+          "level": null,
+          "format": null
+        }
+      ],
+      "categories_text": "T12 (2015)",
+      "fee_text": "Club: 125 € early price until September 2026; normal price per tournament page 249 € (T13 page)",
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": "https://mastocup2027talvi-t12.torneopal.fi/",
+      "official_url": "https://fclahtijuniorit.fi/seura/4182/talvi-masto-cupit",
+      "status": "unknown",
+      "confidence": "medium",
+      "notes": "Winter series 2026–27 also had T14 (20.–22.11.2026), T11 (5.–6.12.2026), P12 (12.–13.12.2026). Palloliitto list shows 5.–6.2.2027 at Pajulahti.",
+      "sources": [
+        {
+          "url": "https://fclahtijuniorit.fi/seura/4182/talvi-masto-cupit",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "categories"
+          ]
+        },
+        {
+          "url": "https://mastocup2027talvi-t12.torneopal.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "registration_url"
+          ]
+        },
+        {
+          "url": "https://www.fclahtijuniorit.fi/uutiset/150761/masto-cup-talviturnausten-2026-2027-ilmoittautuminen-on-avat",
+          "accessed": "2026-12-19",
+          "supports": [
+            "fee"
+          ]
+        }
+      ]
+    }
+  ]
+}

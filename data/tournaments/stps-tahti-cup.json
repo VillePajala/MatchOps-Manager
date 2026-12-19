@@ -1,0 +1,124 @@
+{
+  "id": "stps-tahti-cup",
+  "name": "Tähti Cup",
+  "organizer": {
+    "name": "STPS (P2014-joukkue)",
+    "website": null
+  },
+  "city": "Savonlinna",
+  "region": "Etelä-Savo",
+  "venues": [
+    "Tanhuvaaran jalkapallohalli"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2024,
+      "start_date": "2024-12-07",
+      "end_date": "2024-12-07",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.gameresultsonline.com/stps-2014/tahti-cup-2025",
+          "accessed": "2026-12-19",
+          "supports": [
+            "2026 edition"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/stps-2014/tahti-cup-2025/pages/ilmoittautuminen-ja-turnausinfoa",
+          "accessed": "2026-12-19",
+          "supports": [
+            "fee"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2026,
+      "start_date": "2026-01-03",
+      "end_date": "2026-01-03",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": "P2014, 170 € / joukkue",
+      "registration_url": null,
+      "official_url": null,
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.gameresultsonline.com/stps-2014/tahti-cup-2025",
+          "accessed": "2026-12-19",
+          "supports": [
+            "2026 edition"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/stps-2014/tahti-cup-2025/pages/ilmoittautuminen-ja-turnausinfoa",
+          "accessed": "2026-12-19",
+          "supports": [
+            "fee"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.gameresultsonline.com/stps-2014/tahti-cup-2025",
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "Joukkueen järjestämä yksipäiväinen halliturnaus; ikäluokka seuraa järjestäjäjoukkuetta.",
+      "sources": [
+        {
+          "url": "https://www.gameresultsonline.com/stps-2014/tahti-cup-2025",
+          "accessed": "2026-12-19",
+          "supports": [
+            "2026 edition"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/stps-2014/tahti-cup-2025/pages/ilmoittautuminen-ja-turnausinfoa",
+          "accessed": "2026-12-19",
+          "supports": [
+            "fee"
+          ]
+        }
+      ]
+    }
+  ]
+}

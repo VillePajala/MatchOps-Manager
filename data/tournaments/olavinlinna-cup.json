@@ -1,0 +1,121 @@
+{
+  "id": "olavinlinna-cup",
+  "name": "Olavinlinna Cup",
+  "organizer": {
+    "name": "Savonlinnan Työväen Palloseura (STPS), P2014-joukkue",
+    "website": null
+  },
+  "city": "Savonlinna",
+  "region": "Etelä-Savo",
+  "venues": [
+    "Kyrönniemen kenttä"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-08-08",
+      "end_date": "2026-08-08",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": "P2014, yksipäiväinen, Kyrönniemi, 170 € / joukkue, ilmoittautuminen 16.7.2026 asti",
+      "registration_url": null,
+      "official_url": null,
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://gameresultsonline.com/stps-2014/olavinlinna-cup-2026-p2014",
+          "accessed": "2026-12-19",
+          "supports": [
+            "2026 edition",
+            "fee",
+            "venue"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/stps-2014/olavinlinna-cup-2026-p2014/pages/infoa",
+          "accessed": "2026-12-19",
+          "supports": [
+            "2026 info"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/tournaments",
+          "accessed": "2026-12-19",
+          "supports": [
+            "2027 listing"
+          ]
+        },
+        {
+          "url": "https://www.ita-savo.fi/urheilu/8754016",
+          "accessed": "2026-12-19",
+          "supports": [
+            "history"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": "2027-08-07",
+      "end_date": "2027-08-08",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": "Olavinlinna Cup 2027 P2014 (7.8.2027) ja 11v11-versio (8.8.2027) – listauksen mukaan",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "status": "announced",
+      "confidence": "low",
+      "notes": "'Suomen kauneimmalla kentällä' Kyrönniemellä Olavinlinnan vieressä. 2027 päivät vain aggregaattorilistauksesta; toinen hakutulos antoi 'noin 6.–8.8.2027'. Tarkista. Sama heinäkuussa Savonlinnan Oopperajuhlat (majoitus kysytty).",
+      "sources": [
+        {
+          "url": "https://gameresultsonline.com/stps-2014/olavinlinna-cup-2026-p2014",
+          "accessed": "2026-12-19",
+          "supports": [
+            "2026 edition",
+            "fee",
+            "venue"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/stps-2014/olavinlinna-cup-2026-p2014/pages/infoa",
+          "accessed": "2026-12-19",
+          "supports": [
+            "2026 info"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/tournaments",
+          "accessed": "2026-12-19",
+          "supports": [
+            "2027 listing"
+          ]
+        },
+        {
+          "url": "https://www.ita-savo.fi/urheilu/8754016",
+          "accessed": "2026-12-19",
+          "supports": [
+            "history"
+          ]
+        }
+      ]
+    }
+  ]
+}

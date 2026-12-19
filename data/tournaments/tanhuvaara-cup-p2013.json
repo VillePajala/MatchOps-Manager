@@ -1,0 +1,48 @@
+{
+  "id": "tanhuvaara-cup-p2013",
+  "name": "2013 Tanhuvaara Cup",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "city": "Savonlinna",
+  "region": "Etelä-Savo",
+  "venues": [
+    "Tanhuvaaran jalkapallohalli"
+  ],
+  "surface": "indoor",
+  "recurring": null,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-01-23",
+      "end_date": "2027-01-23",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": "2013",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": "6 joukkuetta",
+      "registration_url": null,
+      "official_url": null,
+      "status": "announced",
+      "confidence": "low",
+      "notes": "Vain aggregaattorilistaus.",
+      "sources": [
+        {
+          "url": "https://www.gameresultsonline.com/upcoming",
+          "accessed": "2026-12-19",
+          "supports": [
+            "date",
+            "team count"
+          ]
+        }
+      ]
+    }
+  ]
+}

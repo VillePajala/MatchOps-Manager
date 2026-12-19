@@ -1,0 +1,58 @@
+{
+  "id": "espoonlahti-cup-u10-u13",
+  "name": "Espoonlahti Cup U10–U13",
+  "organizer": {
+    "name": "Espoon Palloseura (EPS)",
+    "website": "https://www.espoonpalloseura.fi/tapahtumat/turnaukset/"
+  },
+  "city": "Espoo",
+  "region": "Uusimaa",
+  "venues": [
+    "Espoonlahden urheilupuisto (tekonurmet), Espoonlahdentie 2"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-05-08",
+      "end_date": "2027-05-09",
+      "registration_opens": null,
+      "registration_deadline": "2027-04-11",
+      "categories": [],
+      "categories_text": "U10–U13 7v7–8v8 series; U10 5v5 series",
+      "fee_text": "U10–U13 7v7–8v8: 230 €/joukkue (early bird 200 € until 13.12.2026); U10 5v5: 180 € (early bird 150 €)",
+      "fee_min_eur": 150,
+      "fee_max_eur": 230,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": "https://espoonlahticupu10_u13.torneopal.fi/",
+      "official_url": "https://espoonlahticupu10_u13.torneopal.fi/",
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "Free cancellation until 28.2.2027, after that 100 % fee. Palloliitto list shows 7.–8.5.2027 (that list appears to show dates one day early).",
+      "sources": [
+        {
+          "url": "https://espoonlahticupu10_u13.torneopal.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "fee",
+            "registration_deadline",
+            "categories"
+          ]
+        },
+        {
+          "url": "https://www.espoonpalloseura.fi/tapahtumat/turnaukset/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "status"
+          ]
+        }
+      ]
+    }
+  ]
+}

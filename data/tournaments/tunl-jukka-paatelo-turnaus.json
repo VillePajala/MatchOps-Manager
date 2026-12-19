@@ -1,0 +1,73 @@
+{
+  "id": "tunl-jukka-paatelo-turnaus",
+  "name": "Jukka Paatelo -turnaus",
+  "organizer": {
+    "name": "Turun Nappulaliiga",
+    "website": "https://www.turunnappulaliiga.fi/"
+  },
+  "city": "Turku",
+  "region": "Varsinais-Suomi",
+  "venues": [],
+  "surface": "unknown",
+  "recurring": null,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.turunnappulaliiga.fi/toiminta/turnaukset/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "existence"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.turunnappulaliiga.fi/toiminta/turnaukset/",
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "Vain 2026 painos (2015-ikäluokka) löytyi; ei päiviä.",
+      "sources": [
+        {
+          "url": "https://www.turunnappulaliiga.fi/toiminta/turnaukset/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "existence"
+          ]
+        }
+      ]
+    }
+  ]
+}

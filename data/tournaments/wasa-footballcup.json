@@ -1,0 +1,75 @@
+{
+  "id": "wasa-footballcup",
+  "name": "Wasa Footballcup 2027",
+  "organizer": {
+    "name": "Wasa Youth Footballcup ry",
+    "website": "https://wasafootballcup.com/"
+  },
+  "city": "Vaasa",
+  "region": "Pohjanmaa",
+  "venues": [],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-07-09",
+      "end_date": "2027-07-11",
+      "registration_opens": "2026-10-15",
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": "Pojat ja tytöt 6–16 v: G6/B6 (2021 tai myöhemmin, 5v5) ... B15-16 (2011 tai myöhemmin, alkulohko + finaalit, 11v11). 2027: Boys 10 ja Girls 10 pelaavat 8v8.",
+      "fee_text": "Ilmoittautumismaksu: 11v11 ja 8v8 280 €, 5v5 180 € (31.12.2026 mennessä ilmoittautuneille -50 %: 140 € / 90 €). Saman sarjan lisäjoukkueet 150 € (2026 hinnasto). Osallistumismaksu 35 €/pelaaja, maksettava 4.6.2027 mennessä. Ilmoittautumismaksua ei palauteta, jos joukkue peruu 21.5.2027 jälkeen.",
+      "fee_min_eur": 90,
+      "fee_max_eur": 280,
+      "packages_text": null,
+      "team_count_text": "411 joukkuetta (ennätys; vuosi ei täysin selvä lähteestä)",
+      "registration_url": null,
+      "official_url": "https://wasafootballcup.com/",
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "39. kerta 2027. Kansainvälinen turnaus, järjestetään yhteistyössä Palloliiton kanssa. Varhaisilmoittautumisalennus -50 % 31.12.2026 asti (kannattaa toimia heti!). Ilmoittautumisjärjestelmä todennäköisesti wasafootballcup.cups.nu (ei vahvistettu). Kaksikielinen (fi/sv/en).",
+      "sources": [
+        {
+          "url": "https://wasafootballcup.com/en/wasa-footballcup-2027--registration-opens-on-octob",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "registration_opens",
+            "fee"
+          ]
+        },
+        {
+          "url": "https://www.wasafootballcup.com/en/fees-and-payment",
+          "accessed": "2026-12-19",
+          "supports": [
+            "fee"
+          ]
+        },
+        {
+          "url": "https://www.wasafootballcup.com/en/agegroups",
+          "accessed": "2026-12-19",
+          "supports": [
+            "categories"
+          ]
+        },
+        {
+          "url": "https://wasafootballcup.com/en/frequently-asked-questions",
+          "accessed": "2026-12-19",
+          "supports": [
+            "fee"
+          ]
+        },
+        {
+          "url": "https://wasafootballcup.com/en/about-the-tournament",
+          "accessed": "2026-12-19",
+          "supports": [
+            "organizer"
+          ]
+        }
+      ]
+    }
+  ]
+}

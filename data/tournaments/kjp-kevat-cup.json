@@ -1,0 +1,115 @@
+{
+  "id": "kjp-kevat-cup",
+  "name": "KJP Kevät Cup",
+  "organizer": {
+    "name": "Kouvolan Jalkapallo (KJP)",
+    "website": "https://www.kouvolanjalkapallo.fi/kevatcup"
+  },
+  "city": "Kouvola",
+  "region": "Kymenlaakso",
+  "venues": [
+    "KSOY Stadion",
+    "Sarkola tekonurmi",
+    "Lehtomäki tekonurmi",
+    "Valkeala tekonurmi"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-04-25",
+      "end_date": "2026-04-26",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "status": "finished",
+      "confidence": "high",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.kouvolanjalkapallo.fi/post/kev%C3%A4t-cup-17-18-4-2027",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "fee",
+            "categories",
+            "registration_deadline",
+            "venues",
+            "packages"
+          ]
+        },
+        {
+          "url": "https://kevatcup.torneopal.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_edition"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": "2027-04-17",
+      "end_date": "2027-04-18",
+      "registration_opens": null,
+      "registration_deadline": "2027-03-14",
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": null,
+          "format": "8v8"
+        }
+      ],
+      "categories_text": "8v8: P/T13 (2014), P12 (2015), P11 (2016)",
+      "fee_text": "230 euroa / joukkue",
+      "fee_min_eur": 230,
+      "fee_max_eur": 230,
+      "packages_text": "Tournament meals and school accommodation available",
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.kouvolanjalkapallo.fi/post/kev%C3%A4t-cup-17-18-4-2027",
+      "status": "unknown",
+      "confidence": "high",
+      "notes": "Early-season 8v8 tournament on spring artificial turfs. Palloliitto list shows 16.–17.4.2027 (one day earlier).",
+      "sources": [
+        {
+          "url": "https://www.kouvolanjalkapallo.fi/post/kev%C3%A4t-cup-17-18-4-2027",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "fee",
+            "categories",
+            "registration_deadline",
+            "venues",
+            "packages"
+          ]
+        },
+        {
+          "url": "https://kevatcup.torneopal.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_edition"
+          ]
+        }
+      ]
+    }
+  ]
+}

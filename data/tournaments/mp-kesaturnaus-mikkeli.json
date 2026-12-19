@@ -1,0 +1,223 @@
+{
+  "id": "mp-kesaturnaus-mikkeli",
+  "name": "Länsi-Savo-turnaus (MP:n kesäturnaus, aiemmin Go On turnaus)",
+  "organizer": {
+    "name": "Mikkelin Palloilijat (MP)",
+    "website": "https://mikkelinpalloilijat.fi/"
+  },
+  "city": "Mikkeli",
+  "region": "Etelä-Savo",
+  "venues": [
+    "Mikkelin Raviradan nurmikentät"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2024,
+      "start_date": "2024-06-15",
+      "end_date": "2024-06-16",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": "Go On turnaus P7–P13",
+      "registration_url": null,
+      "official_url": null,
+      "status": "finished",
+      "confidence": "medium",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://mikkelinpalloilijat.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "2027 dates",
+            "categories",
+            "venue"
+          ]
+        },
+        {
+          "url": "https://www.lansi-savo.fi/paikalliset/9536298",
+          "accessed": "2026-12-19",
+          "supports": [
+            "summer tournament"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/mikkelin-palloilijat/go-on-turnaus-2025",
+          "accessed": "2026-12-19",
+          "supports": [
+            "2025 edition"
+          ]
+        },
+        {
+          "url": "https://mikkelinpalloilijat.fi/juniorit-go-on-turnaus-valtaa-viikonloppuna-raviradan/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "team count 114 (vuosi epäselvä)"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "start_date": "2025-06-14",
+      "end_date": "2025-06-15",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": "Go On turnaus U7–U13",
+      "registration_url": null,
+      "official_url": null,
+      "status": "finished",
+      "confidence": "medium",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://mikkelinpalloilijat.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "2027 dates",
+            "categories",
+            "venue"
+          ]
+        },
+        {
+          "url": "https://www.lansi-savo.fi/paikalliset/9536298",
+          "accessed": "2026-12-19",
+          "supports": [
+            "summer tournament"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/mikkelin-palloilijat/go-on-turnaus-2025",
+          "accessed": "2026-12-19",
+          "supports": [
+            "2025 edition"
+          ]
+        },
+        {
+          "url": "https://mikkelinpalloilijat.fi/juniorit-go-on-turnaus-valtaa-viikonloppuna-raviradan/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "team count 114 (vuosi epäselvä)"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2026,
+      "start_date": "2026-06-13",
+      "end_date": "2026-06-14",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": "MP kesäturnaus, samat ikäluokat",
+      "registration_url": null,
+      "official_url": null,
+      "status": "finished",
+      "confidence": "medium",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://mikkelinpalloilijat.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "2027 dates",
+            "categories",
+            "venue"
+          ]
+        },
+        {
+          "url": "https://www.lansi-savo.fi/paikalliset/9536298",
+          "accessed": "2026-12-19",
+          "supports": [
+            "summer tournament"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/mikkelin-palloilijat/go-on-turnaus-2025",
+          "accessed": "2026-12-19",
+          "supports": [
+            "2025 edition"
+          ]
+        },
+        {
+          "url": "https://mikkelinpalloilijat.fi/juniorit-go-on-turnaus-valtaa-viikonloppuna-raviradan/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "team count 114 (vuosi epäselvä)"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": "2027-06-19",
+      "end_date": "2027-06-20",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": "P7–P13, kaikki sarjat yksipäiväisiä",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://mikkelinpalloilijat.fi/",
+      "status": "announced",
+      "confidence": "medium",
+      "notes": "Sama MP:n kesäturnaus vaihtaa nimeä pääyhteistyökumppanin mukaan (Go On 2024–2025, MP kesäturnaus 2026, Länsi-Savo-turnaus 2027) – yhdistetty sarjaksi päättelyn perusteella. Kuudennella kerralla 114 joukkuetta (vuosi epäselvä). Mikkelissä samalla Raviradalla myös MiPK:n Mikkeliturnaus heinäkuussa.",
+      "sources": [
+        {
+          "url": "https://mikkelinpalloilijat.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "2027 dates",
+            "categories",
+            "venue"
+          ]
+        },
+        {
+          "url": "https://www.lansi-savo.fi/paikalliset/9536298",
+          "accessed": "2026-12-19",
+          "supports": [
+            "summer tournament"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/mikkelin-palloilijat/go-on-turnaus-2025",
+          "accessed": "2026-12-19",
+          "supports": [
+            "2025 edition"
+          ]
+        },
+        {
+          "url": "https://mikkelinpalloilijat.fi/juniorit-go-on-turnaus-valtaa-viikonloppuna-raviradan/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "team count 114 (vuosi epäselvä)"
+          ]
+        }
+      ]
+    }
+  ]
+}

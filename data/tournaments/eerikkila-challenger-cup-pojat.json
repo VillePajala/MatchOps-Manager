@@ -1,0 +1,49 @@
+{
+  "id": "eerikkila-challenger-cup-pojat",
+  "name": "Eerikkilä Challenger Cup (P10/P11)",
+  "organizer": {
+    "name": "Eerikkilä Sport & Outdoor Resort",
+    "website": "https://eerikkila.fi/tuote/eerikkila-challenger-jalkapalloturnaus/"
+  },
+  "city": "Tammela",
+  "region": "Kanta-Häme",
+  "venues": [
+    "Eerikkilä"
+  ],
+  "surface": "unknown",
+  "recurring": null,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-05-08",
+      "end_date": "2027-05-09",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": "P10 and P11",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": "Max 16 teams per tournament",
+      "registration_url": null,
+      "official_url": "https://eerikkila.fi/tuote/eerikkila-challenger-jalkapalloturnaus/",
+      "status": "announced",
+      "confidence": "medium",
+      "notes": "Sports resort tournament; likely package (accommodation/meals) format but not verified.",
+      "sources": [
+        {
+          "url": "https://eerikkila.fi/tuote/eerikkila-challenger-jalkapalloturnaus/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "categories",
+            "team_count"
+          ]
+        }
+      ]
+    }
+  ]
+}

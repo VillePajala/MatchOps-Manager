@@ -1,0 +1,107 @@
+{
+  "id": "pingviini-cup",
+  "name": "Pingviini Cup",
+  "organizer": {
+    "name": "Käpylän Pallo (KäPa)",
+    "website": "https://kapylanpallo.fi/turnaukset/pingviini-cup"
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-08-15",
+      "end_date": "2026-08-16",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "status": "finished",
+      "confidence": "medium",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://pingviinicup.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "fee",
+            "categories",
+            "registration_dates"
+          ]
+        },
+        {
+          "url": "https://kapylanpallo.fi/turnaukset/pingviini-cup",
+          "accessed": "2026-12-19",
+          "supports": [
+            "organizer"
+          ]
+        },
+        {
+          "url": "https://kapa.myclub.fi/flow/notifications/244214",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_edition"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": "2027-08-14",
+      "end_date": "2027-08-15",
+      "registration_opens": "2027-02-01",
+      "registration_deadline": "2027-05-31",
+      "categories": [],
+      "categories_text": "Boys P2013–P2019, girls T2013–T2019, plus a series for 2020–2021 born; levels elite, kilpa, haaste, harraste; 8v8 or 5v5 (site lists players born 2014–2022 in another place).",
+      "fee_text": "Site lists e.g. 8v8 395 €, 7v7/8v8 elite 220 €, 5v5 one play group 390 €, two 555 €, three 700 €, and a 310 € fee (exact mapping unclear from source)",
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://pingviinicup.fi/",
+      "status": "announced",
+      "confidence": "medium",
+      "notes": "Price list was ambiguous in the source; verify fees on pingviinicup.fi. KäPa teams got -50 % in 2026.",
+      "sources": [
+        {
+          "url": "https://pingviinicup.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "fee",
+            "categories",
+            "registration_dates"
+          ]
+        },
+        {
+          "url": "https://kapylanpallo.fi/turnaukset/pingviini-cup",
+          "accessed": "2026-12-19",
+          "supports": [
+            "organizer"
+          ]
+        },
+        {
+          "url": "https://kapa.myclub.fi/flow/notifications/244214",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_edition"
+          ]
+        }
+      ]
+    }
+  ]
+}

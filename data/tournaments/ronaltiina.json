@@ -1,0 +1,102 @@
+{
+  "id": "ronaltiina",
+  "name": "Ronaltiina",
+  "organizer": {
+    "name": "KuPS ry (juniorit)",
+    "website": "https://www.juniorikups.fi/"
+  },
+  "city": "Kuopio",
+  "region": "Pohjois-Savo",
+  "venues": [
+    "Kuopio-halli"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-01-09",
+      "end_date": "2027-01-10",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "T",
+          "birth_year": 2014,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2015,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2019,
+          "level": null,
+          "format": "5v5"
+        }
+      ],
+      "categories_text": "D13 8v8 (2014), D12 8v8 (2015), E11 8v8 (2016), E10 5v5 (2017), F9 5v5 (2018), F8 5v5 (2019)",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": "Original Sokos Hotel Puijonsarvi, varauskoodi BRONALTIINA27; koulumajoitus kaksi yötä (pe–su) ja osa ruokailuista",
+      "team_count_text": null,
+      "registration_url": "https://ronaltiina.torneopal.fi/",
+      "official_url": "https://ronaltiina.torneopal.fi/",
+      "status": "announced",
+      "confidence": "high",
+      "notes": "Perinteinen tyttöturnaus, joka avaa futisvuoden Kuopiossa. Joukkuepaikkoja rajoitetusti, ilmoittaudu ajoissa. Yksi Savon Sanomien juttu mainitsee 'La 23.1.' – ei vastaa muita lähteitä. Turnausmaksu ei löytynyt.",
+      "sources": [
+        {
+          "url": "https://ronaltiina.torneopal.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "venue",
+            "categories",
+            "registration"
+          ]
+        },
+        {
+          "url": "https://www.juniorikups.fi/uutiset/65434/ronaltiina-2026",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "limited spots"
+          ]
+        },
+        {
+          "url": "https://www.jalkapallokuopio.fi/tapahtumat/ronaltiina/majoitus-ja-ruokailu/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "packages"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "id": "reijo-pihl-nappula-cup",
+  "name": "Reijo Pihl Nappula Cup",
+  "organizer": {
+    "name": "Turun Nappulaliiga",
+    "website": "https://www.turunnappulaliiga.fi/"
+  },
+  "city": "Turku",
+  "region": "Varsinais-Suomi",
+  "venues": [],
+  "surface": "unknown",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-10-10",
+      "end_date": "2026-10-11",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "status": "finished",
+      "confidence": "medium",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.turunnappulaliiga.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "categories"
+          ]
+        },
+        {
+          "url": "https://www.turunnappulaliiga.fi/toiminta/turnaukset/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_dates"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": "2027-10-16",
+      "end_date": "2027-10-17",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": "2018-2021 ikäluokille",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.turunnappulaliiga.fi/",
+      "status": "announced",
+      "confidence": "medium",
+      "notes": "Pienten (2018-2021) syysturnaus. 2027 päivät seuran etusivulta; hinnat ja ilmoittautuminen eivät vielä tiedossa.",
+      "sources": [
+        {
+          "url": "https://www.turunnappulaliiga.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "categories"
+          ]
+        },
+        {
+          "url": "https://www.turunnappulaliiga.fi/toiminta/turnaukset/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_dates"
+          ]
+        }
+      ]
+    }
+  ]
+}

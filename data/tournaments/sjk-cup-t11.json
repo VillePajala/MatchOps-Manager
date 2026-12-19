@@ -1,0 +1,61 @@
+{
+  "id": "sjk-cup-t11",
+  "name": "SJK CUP 2027 T11",
+  "organizer": {
+    "name": "SJK-juniorit",
+    "website": "https://sjk-juniorit.fi/"
+  },
+  "city": "Kuortane",
+  "region": "Etelä-Pohjanmaa",
+  "venues": [],
+  "surface": "unknown",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-03-28",
+      "end_date": "2027-03-29",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "T",
+          "birth_year": null,
+          "level": null,
+          "format": null
+        }
+      ],
+      "categories_text": "T11",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": "16 joukkuetta",
+      "registration_url": null,
+      "official_url": "https://www.gameresultsonline.com/sjk",
+      "status": "announced",
+      "confidence": "medium",
+      "notes": "SJK CUP -talviturnaussarja (P11–P18, T11–T18) Kuortaneella kaudella 2026–27; P18/T18 jo joulukuussa 2026. Tiedot vain GameResultsOnline-listauksesta; osassa sarjoja myös erillinen haastesarja. Maksua ja ilmoittautumista ei löytynyt. Kuortane = todennäköisesti Kuortaneen Urheiluopisto (halli), ei vahvistettu.",
+      "sources": [
+        {
+          "url": "https://www.gameresultsonline.com/sjk",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "team_count",
+            "venue"
+          ]
+        },
+        {
+          "url": "https://sjk-juniorit.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "organizer"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "ktp-cup",
+  "name": "KTP Cup",
+  "organizer": {
+    "name": "FC KTP Juniorit",
+    "website": "https://fcktpjuniorit.fi/turnaukset/ktp-cup/"
+  },
+  "city": "Kotka",
+  "region": "Kymenlaakso",
+  "venues": [],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://fcktpjuniorit.fi/turnaukset/ktp-cup/",
+      "status": "announced",
+      "confidence": "low",
+      "notes": "Autumn tournament 'pelataan jälleen vuonna 2027'; date and registration to be announced. Earlier editions were three-day August tournaments (Daikin-supported).",
+      "sources": [
+        {
+          "url": "https://fcktpjuniorit.fi/turnaukset/ktp-cup/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "announced"
+          ]
+        },
+        {
+          "url": "https://www.palloliitto.fi/ajankohtaista/daikin-tukee-kolmatta-vuotta-junioriturnausten-jarjestamista",
+          "accessed": "2026-12-19",
+          "supports": [
+            "history"
+          ]
+        }
+      ]
+    }
+  ]
+}

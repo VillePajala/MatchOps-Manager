@@ -1,0 +1,63 @@
+{
+  "id": "talvi-vantaa-cup",
+  "name": "Talvi Vantaa Cup (Winter Vantaa Cup)",
+  "organizer": {
+    "name": "Vantaan Jalkapalloseura (VJS)",
+    "website": "https://vjs.fi/talvivantaacup/"
+  },
+  "city": "Vantaa",
+  "region": "Uusimaa",
+  "venues": [
+    "Myyrmäen jalkapallostadion"
+  ],
+  "surface": "unknown",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-02-06",
+      "end_date": "2027-03-07",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": "6.–7.2.2027: 4v4 and 5v5 series U7–U10. 5.–7.3.2027: 7v7, 8v8 and 11v11 series; PU14 and PU15 teams in 11v11 invitation tournaments at Myyrmäki Football Stadium.",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": "164 teams listed for the February part (one listing)",
+      "registration_url": null,
+      "official_url": "https://vjs.fi/talvivantaacup/",
+      "status": "registration_open",
+      "confidence": "medium",
+      "notes": "Winter tournament in two parts. English page says registration is open. Palloliitto results page shows 320 €/team but the year is unclear, so not used. Contact vantaacup.turnaukset@vjs.fi.",
+      "sources": [
+        {
+          "url": "https://vjs.fi/talvivantaacup/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "categories"
+          ]
+        },
+        {
+          "url": "https://vjs.fi/talvivantaacup/in-english/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "status"
+          ]
+        },
+        {
+          "url": "https://tulospalvelu.palloliitto.fi/competition/%C2%A735_0008/info",
+          "accessed": "2026-12-19",
+          "supports": [
+            "contact"
+          ]
+        }
+      ]
+    }
+  ]
+}

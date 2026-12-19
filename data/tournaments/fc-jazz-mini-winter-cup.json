@@ -1,0 +1,91 @@
+{
+  "id": "fc-jazz-mini-winter-cup",
+  "name": "Mini Winter Cup",
+  "organizer": {
+    "name": "FC Jazz Juniorit",
+    "website": "https://juniorit.fcjazz.com/"
+  },
+  "city": "Pori",
+  "region": "Satakunta",
+  "venues": [
+    "Karhuhalli"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-01-02",
+      "end_date": "2026-01-03",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://juniorit.fcjazz.com/uutiset/148415/fc-jazz-talvikauden-kilpatason-kutsuturnaukset",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_dates",
+            "categories"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/fc-jazz/mini-winter-cup",
+          "accessed": "2026-12-19",
+          "supports": [
+            "existence"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://juniorit.fcjazz.com/uutiset/148415/fc-jazz-talvikauden-kilpatason-kutsuturnaukset",
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "Kansallisen kilpatason kutsuturnaus pojille; 2026: P2015 ja P2014 (11- ja 12-vuotiaat). Pelataan perinteisesti heti vuodenvaihteen jälkeen. Tammikuun 2027 päiviä ei löytynyt.",
+      "sources": [
+        {
+          "url": "https://juniorit.fcjazz.com/uutiset/148415/fc-jazz-talvikauden-kilpatason-kutsuturnaukset",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_dates",
+            "categories"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/fc-jazz/mini-winter-cup",
+          "accessed": "2026-12-19",
+          "supports": [
+            "existence"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "jussin-cup",
+  "name": "Jussin Cup 2027",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "city": "Kokkola",
+  "region": "Keski-Pohjanmaa",
+  "venues": [
+    "Nynäs Park"
+  ],
+  "surface": "outdoor",
+  "recurring": null,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-06-11",
+      "end_date": "2027-06-11",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "status": "announced",
+      "confidence": "low",
+      "notes": "Löytyi vain Palloliiton turnauslistauksesta; järjestäjä, sarjat ja maksut eivät selvinneet.",
+      "sources": [
+        {
+          "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "venue"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "id": "fc-jazz-veikko-hakamaki-turnaus",
+  "name": "Veikko Hakamäki -turnaus",
+  "organizer": {
+    "name": "FC Jazz Juniorit",
+    "website": "https://juniorit.fcjazz.com/"
+  },
+  "city": "Pori",
+  "region": "Satakunta",
+  "venues": [
+    "Karhuhalli"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2024,
+      "start_date": "2024-12-07",
+      "end_date": "2024-12-08",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://juniorit.fcjazz.com/uutiset/148415/fc-jazz-talvikauden-kilpatason-kutsuturnaukset",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_dates",
+            "categories",
+            "teams"
+          ]
+        },
+        {
+          "url": "https://www.fudisturnaus.com/t/veikko-hakamaki-turnaus-u13-u14",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_dates"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "start_date": "2025-12-13",
+      "end_date": "2025-12-14",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": "8 joukkuetta (FC Jazz, Ilves, TPS, VPS, FC Lahti, KäPa, VIFK, Pallo-Iirot)",
+      "registration_url": null,
+      "official_url": null,
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://juniorit.fcjazz.com/uutiset/148415/fc-jazz-talvikauden-kilpatason-kutsuturnaukset",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_dates",
+            "categories",
+            "teams"
+          ]
+        },
+        {
+          "url": "https://www.fudisturnaus.com/t/veikko-hakamaki-turnaus-u13-u14",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_dates"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://juniorit.fcjazz.com/uutiset/148415/fc-jazz-talvikauden-kilpatason-kutsuturnaukset",
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "Kansallisen kilpatason KUTSUturnaus pojille U13/U14 (2025: P2013 ja P2012). Ei avointa ilmoittautumista. Aiemmin pelattu marraskuun alussa, viime vuosina joulukuussa. 2026-27 talven päiviä ei löytynyt.",
+      "sources": [
+        {
+          "url": "https://juniorit.fcjazz.com/uutiset/148415/fc-jazz-talvikauden-kilpatason-kutsuturnaukset",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_dates",
+            "categories",
+            "teams"
+          ]
+        },
+        {
+          "url": "https://www.fudisturnaus.com/t/veikko-hakamaki-turnaus-u13-u14",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_dates"
+          ]
+        }
+      ]
+    }
+  ]
+}

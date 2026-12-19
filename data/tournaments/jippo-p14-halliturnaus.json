@@ -1,0 +1,75 @@
+{
+  "id": "jippo-p14-halliturnaus",
+  "name": "Jippo P14 halliturnaus",
+  "organizer": {
+    "name": "Jippo (juniorit)",
+    "website": "https://jippo.fi/"
+  },
+  "city": "Joensuu",
+  "region": "Pohjois-Karjala",
+  "venues": [],
+  "surface": "indoor",
+  "recurring": null,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-03-22",
+      "end_date": "2026-03-22",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": "Jippo P2014 jalkapalloturnaus, Hope Areena (sama sarja?)",
+      "registration_url": null,
+      "official_url": null,
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.gameresultsonline.com/upcoming",
+          "accessed": "2026-12-19",
+          "supports": [
+            "date",
+            "team count"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": "2027-02-21",
+      "end_date": "2027-02-21",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": "Jippo P14",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": "8 joukkuetta",
+      "registration_url": null,
+      "official_url": null,
+      "status": "announced",
+      "confidence": "low",
+      "notes": "Vain aggregaattorilistaus; nimi ja ikäluokka epätarkkoja.",
+      "sources": [
+        {
+          "url": "https://www.gameresultsonline.com/upcoming",
+          "accessed": "2026-12-19",
+          "supports": [
+            "date",
+            "team count"
+          ]
+        }
+      ]
+    }
+  ]
+}

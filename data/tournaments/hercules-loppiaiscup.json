@@ -1,0 +1,109 @@
+{
+  "id": "hercules-loppiaiscup",
+  "name": "Loppiaiscup 2027 (5v5, P9 & P10)",
+  "organizer": {
+    "name": "Hercules Juniorit ry",
+    "website": "https://www.herculesjuniorit.fi/"
+  },
+  "city": "Kempele",
+  "region": "Pohjois-Pohjanmaa",
+  "venues": [
+    "Kempele Areena",
+    "Kurikkahaantien halli (varakenttä)"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2025,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "status": "finished",
+      "confidence": "high",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.herculesjuniorit.fi/seura/4219/loppiaiscup-2026-2016-2017-5v5-p9p10",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "fee",
+            "categories",
+            "venues"
+          ]
+        },
+        {
+          "url": "https://www.herculesjuniorit.fi/seura/4219/loppiaiscup-2025-5v5-p9-t8-9",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_edition"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": "2027-01-06",
+      "end_date": "2027-01-06",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": null,
+          "format": "5v5"
+        }
+      ],
+      "categories_text": "P9 (2018) ja P10 (2017), tasot EP ja VP, 5v5",
+      "fee_text": "120 €/joukkue, laskutetaan ilmoittautumisen päätyttyä; peruutus maksutta 15.12.2026 asti",
+      "fee_min_eur": 120,
+      "fee_max_eur": 120,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.herculesjuniorit.fi/seura/4219/loppiaiscup-2026-2016-2017-5v5-p9p10",
+      "status": "unknown",
+      "confidence": "high",
+      "notes": "Halliturnaus, pelit klo 9.00–18.30. Joukkuelistalla jo ilmoittautuneita joukkueita. 2025 maksu oli 80 €/joukkue (P9, T8-9).",
+      "sources": [
+        {
+          "url": "https://www.herculesjuniorit.fi/seura/4219/loppiaiscup-2026-2016-2017-5v5-p9p10",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "fee",
+            "categories",
+            "venues"
+          ]
+        },
+        {
+          "url": "https://www.herculesjuniorit.fi/seura/4219/loppiaiscup-2025-5v5-p9-t8-9",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_edition"
+          ]
+        }
+      ]
+    }
+  ]
+}

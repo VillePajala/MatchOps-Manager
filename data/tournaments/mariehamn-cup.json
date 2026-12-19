@@ -1,0 +1,61 @@
+{
+  "id": "mariehamn-cup",
+  "name": "Mariehamn Cup",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "city": "Maarianhamina (Mariehamn)",
+  "region": "Ahvenanmaa",
+  "venues": [],
+  "surface": "unknown",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://cuponline.se/start.aspx?cupid=10537&lc=sv",
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "Maaliskuun turnaus P11/F11 (Mariehamn Cup F11: 16 joukkuetta). Markkinoidaan pääosin ruotsalaisille joukkueille Gothia Sports Travelin kautta. Päiviä ja järjestäjää ei vahvistettu.",
+      "sources": [
+        {
+          "url": "https://gothiasportstravel.se/mariehamncup-p11-mars-mariehamn-aland/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "existence",
+            "categories"
+          ]
+        },
+        {
+          "url": "https://gothiasportstravel.se/mariehamncup-f11-mars-mariehamn-aland/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "existence",
+            "team_count"
+          ]
+        },
+        {
+          "url": "https://cuponline.se/start.aspx?cupid=10537&lc=sv",
+          "accessed": "2026-12-19",
+          "supports": [
+            "official"
+          ]
+        }
+      ]
+    }
+  ]
+}

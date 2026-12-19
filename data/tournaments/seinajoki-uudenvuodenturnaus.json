@@ -1,0 +1,48 @@
+{
+  "id": "seinajoki-uudenvuodenturnaus",
+  "name": "Uudenvuodenturnaus 2027",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "city": "Seinäjoki",
+  "region": "Etelä-Pohjanmaa",
+  "venues": [
+    "Seinäjoki Areena"
+  ],
+  "surface": "indoor",
+  "recurring": null,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-01-02",
+      "end_date": "2027-01-02",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "status": "announced",
+      "confidence": "low",
+      "notes": "Vain fudisturnaus.com-listauksesta, jonka asettelu oli osin sekava. Kohderyhmä mahdollisesti aikuiset/nuoret. Järjestäjä ei selvinnyt.",
+      "sources": [
+        {
+          "url": "https://www.fudisturnaus.com/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "venue"
+          ]
+        }
+      ]
+    }
+  ]
+}

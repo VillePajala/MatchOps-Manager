@@ -1,0 +1,53 @@
+{
+  "id": "ktp-tyttoturnaus",
+  "name": "KTP Tyttöturnaus",
+  "organizer": {
+    "name": "FC KTP Juniorit",
+    "website": "https://fcktpjuniorit.fi/"
+  },
+  "city": "Kotka",
+  "region": "Kymenlaakso",
+  "venues": [],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-05-15",
+      "end_date": "2027-05-16",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": "Girls 7–15 years, born 2019–2013; each series played as a one-day tournament",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://fcktpjuniorit.fi/turnaukset/tyttoturnaus_kotka/",
+      "status": "announced",
+      "confidence": "medium",
+      "notes": "Fields in the Kotka area, exact venues to be announced. Free for spectators.",
+      "sources": [
+        {
+          "url": "https://fcktpjuniorit.fi/turnaukset/tyttoturnaus_kotka/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "categories"
+          ]
+        },
+        {
+          "url": "https://ktptyttoturnaus.torneopal.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "recurring"
+          ]
+        }
+      ]
+    }
+  ]
+}

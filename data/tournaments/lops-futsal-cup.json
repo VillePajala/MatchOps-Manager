@@ -1,0 +1,48 @@
+{
+  "id": "lops-futsal-cup",
+  "name": "LoPS Futsal Cup (2014-syntyneet)",
+  "organizer": {
+    "name": "Loimaan Palloseura (LoPS)",
+    "website": "https://www.lops.fi/"
+  },
+  "city": "Loimaa",
+  "region": "Varsinais-Suomi",
+  "venues": [],
+  "surface": "indoor",
+  "recurring": null,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-01-16",
+      "end_date": "2027-01-16",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": "2014-syntyneet",
+      "fee_text": "150 € / joukkue",
+      "fee_min_eur": 150,
+      "fee_max_eur": 150,
+      "packages_text": "Oheisohjelmaa ja mahdollisuus joukkueruokailuun",
+      "team_count_text": "Max 8 joukkuetta (8/8 täynnä)",
+      "registration_url": "https://lopsfutsalcup2027.torneopal.fi/",
+      "official_url": "https://www.lops.fi/junioriturnaukset-2026-2027",
+      "status": "full",
+      "confidence": "medium",
+      "notes": "futsal. Täynnä (tilanne päivätty 31.8.). Yhteys lops2014futsal@gmail.com. Sukupuolta ei mainittu. LoPS Open (aikuiset) ei järjestetty 2026.",
+      "sources": [
+        {
+          "url": "https://www.lops.fi/junioriturnaukset-2026-2027",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "fee",
+            "status",
+            "team_count"
+          ]
+        }
+      ]
+    }
+  ]
+}

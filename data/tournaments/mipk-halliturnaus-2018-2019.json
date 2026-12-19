@@ -1,0 +1,49 @@
+{
+  "id": "mipk-halliturnaus-2018-2019",
+  "name": "MiPK Halliturnaus 2018 & 2019 -syntyneet",
+  "organizer": {
+    "name": "Mikkelin Pallo-Kissat (MiPK)",
+    "website": "https://mikkelinpallokissat.fi/"
+  },
+  "city": "Mikkeli",
+  "region": "Etelä-Savo",
+  "venues": [
+    "Mikkelin jalkapallohalli"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-02-21",
+      "end_date": "2027-02-21",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": "2018 ja 2019 ikäluokan joukkueet",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": "https://gameresultsonline.com/mikkelin-pallo-kissat/mipk-halliturnaus-2018-2019-syntyneet/join",
+      "official_url": "https://www.gameresultsonline.com/mikkelin-pallo-kissat/mipk-halliturnaus-2018-2019-syntyneet",
+      "status": "announced",
+      "confidence": "medium",
+      "notes": "Sunnuntai klo 9–17.",
+      "sources": [
+        {
+          "url": "https://www.gameresultsonline.com/mikkelin-pallo-kissat/mipk-halliturnaus-2018-2019-syntyneet",
+          "accessed": "2026-12-19",
+          "supports": [
+            "date",
+            "categories",
+            "venue"
+          ]
+        }
+      ]
+    }
+  ]
+}

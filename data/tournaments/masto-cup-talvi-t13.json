@@ -1,0 +1,114 @@
+{
+  "id": "masto-cup-talvi-t13",
+  "name": "Masto Cup T13 (2014) Talviturnaus",
+  "organizer": {
+    "name": "FC Lahti ry (juniorit)",
+    "website": "https://fclahtijuniorit.fi/seura/4182/talvi-masto-cupit"
+  },
+  "city": "Nastola (Lahti)",
+  "region": "Päijät-Häme",
+  "venues": [
+    "Pajulahden urheiluopisto"
+  ],
+  "surface": "unknown",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-02-13",
+      "end_date": "2026-02-15",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "status": "finished",
+      "confidence": "medium",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://mastocup2027talvi-t13.torneopal.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "fee",
+            "registration_url"
+          ]
+        },
+        {
+          "url": "https://www.fclahtijuniorit.fi/uutiset/150761/masto-cup-talviturnausten-2026-2027-ilmoittautuminen-on-avat",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "fee"
+          ]
+        },
+        {
+          "url": "https://www.fclahtijuniorit.fi/joukkueet/15908/uutiset/149150/talvi-masto-cup-t13-talviturnaus-13-15226",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_edition"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": "2027-02-20",
+      "end_date": "2027-02-21",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "T",
+          "birth_year": 2014,
+          "level": null,
+          "format": null
+        }
+      ],
+      "categories_text": "T13 (2014)",
+      "fee_text": "249 €/joukkue (early price 125 € until 30.9.2026)",
+      "fee_min_eur": 249,
+      "fee_max_eur": 249,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": "https://mastocup2027talvi-t13.torneopal.fi/",
+      "official_url": "https://fclahtijuniorit.fi/seura/4182/talvi-masto-cupit",
+      "status": "unknown",
+      "confidence": "medium",
+      "notes": "Palloliitto list shows 19.–20.2.2027 at Pajulahti (one day earlier).",
+      "sources": [
+        {
+          "url": "https://mastocup2027talvi-t13.torneopal.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "fee",
+            "registration_url"
+          ]
+        },
+        {
+          "url": "https://www.fclahtijuniorit.fi/uutiset/150761/masto-cup-talviturnausten-2026-2027-ilmoittautuminen-on-avat",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "fee"
+          ]
+        },
+        {
+          "url": "https://www.fclahtijuniorit.fi/joukkueet/15908/uutiset/149150/talvi-masto-cup-t13-talviturnaus-13-15226",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_edition"
+          ]
+        }
+      ]
+    }
+  ]
+}

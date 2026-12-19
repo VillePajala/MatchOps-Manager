@@ -1,0 +1,57 @@
+{
+  "id": "hjs-saastopankki-turnaus",
+  "name": "Säästöpankki-turnaus (HJS talviturnaus)",
+  "organizer": {
+    "name": "Hämeenlinnan Jalkapalloseura (HJS)",
+    "website": "https://www.hjs.fi/"
+  },
+  "city": "Hämeenlinna",
+  "region": "Kanta-Häme",
+  "venues": [
+    "Säästöpankki-areena (jalkapallohalli)"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2026-11-21",
+      "end_date": "2027-03-20",
+      "registration_opens": null,
+      "registration_deadline": "2026-09-02",
+      "categories": [],
+      "categories_text": "One day per age group, harraste and kilpa series each: P2017 21.11.2026; T2017, P/T2016, P/T2015, P/T2014 28.11.2026–13.2.2027 (e.g. P2015 8v8 16.1.2027); P2018–2019 5v5 13.3.2027; T2018–2019 20.3.2027",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": "https://talviturnaus.hjs.fi/",
+      "official_url": "https://talviturnaus.hjs.fi/",
+      "status": "registration_closed",
+      "confidence": "medium",
+      "notes": "Winter 2026–27 series of one-day tournaments; 4 guaranteed matches 1x25 min, ~5 hours per series. Registration deadline 2.9.2026 has passed (status inferred from that date).",
+      "sources": [
+        {
+          "url": "https://talviturnaus.hjs.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "categories",
+            "venues"
+          ]
+        },
+        {
+          "url": "https://www.hjs.fi/uutiset/150863/ilmoita-joukkueesi-mukaan-talven-saastopankki-turnauksiin",
+          "accessed": "2026-12-19",
+          "supports": [
+            "registration_deadline",
+            "dates"
+          ]
+        }
+      ]
+    }
+  ]
+}

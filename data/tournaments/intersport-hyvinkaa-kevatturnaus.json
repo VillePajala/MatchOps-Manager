@@ -1,0 +1,65 @@
+{
+  "id": "intersport-hyvinkaa-kevatturnaus",
+  "name": "Intersport Hyvinkää Kevätturnaus",
+  "organizer": {
+    "name": "Hyvinkään Palloseura (HyPS)",
+    "website": "https://www.hyps.fi/kevatturnaus/"
+  },
+  "city": "Hyvinkää",
+  "region": "Uusimaa",
+  "venues": [
+    "Kankurin liikuntapuisto"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-05-22",
+      "end_date": "2027-05-23",
+      "registration_opens": null,
+      "registration_deadline": "2027-05-02",
+      "categories": [],
+      "categories_text": "Girls' and boys' series for players born 2018–2021. Sat 22.5.: 5v5 Taso 1 (EP) and Taso 2 (VP), 1x25 min, 4 matches; 4v4 mixed series 1x15 min. Sun 23.5.: 4v4 Taso 1/Taso 2, 1x25 min, 4 matches.",
+      "fee_text": "U6: 90 € per play group (other prices not verified)",
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": "https://hypskevat.torneopal.fi/",
+      "official_url": "https://www.hyps.fi/kevatturnaus/",
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "Registration closes when series fill, at latest 2.5.2027.",
+      "sources": [
+        {
+          "url": "https://hypskevat.torneopal.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "registration_deadline",
+            "fee",
+            "categories"
+          ]
+        },
+        {
+          "url": "https://www.hyps.fi/kevatturnaus/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "venues",
+            "categories"
+          ]
+        },
+        {
+          "url": "https://www.hyps.fi/turnaukset2027/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "status"
+          ]
+        }
+      ]
+    }
+  ]
+}

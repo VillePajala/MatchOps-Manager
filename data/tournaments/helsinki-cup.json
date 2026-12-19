@@ -1,0 +1,71 @@
+{
+  "id": "helsinki-cup",
+  "name": "Helsinki Cup",
+  "organizer": {
+    "name": "Helsinki Cup",
+    "website": "https://helsinkicup.fi"
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-07-12",
+      "end_date": "2027-07-17",
+      "registration_opens": "2026-09-15",
+      "registration_deadline": "2027-04-30",
+      "categories": [],
+      "categories_text": "Boys B7–B16, girls G7–G18 (2027 brochure). New B9 Trophy (5v5) for 9-year-old boys; youngest age group moves from 5v5 to 4v4; B18 series discontinued.",
+      "fee_text": "2027 brochure: B7 4v4 240 €, B8–B10 5v5 415 €, B10 7v7 450 €, B11–B13 485 €, B14–B16 545 €, G14–G18 500 € per team. Early Bird benefits for registrations by 31.12.2026.",
+      "fee_min_eur": 240,
+      "fee_max_eur": 545,
+      "packages_text": null,
+      "team_count_text": "Nearly 30 000 junior players (press releases about recent editions)",
+      "registration_url": "https://helsinkicup.torneopal.fi/",
+      "official_url": "https://helsinkicup.fi/",
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "52nd edition. Played across Helsinki (also Espoo/Vantaa venues mentioned). Team level chosen at registration, changeable until 30.4.2027. Early Bird deadline 31.12.2026. The site's 'Categories and prices' page shows older (2026) prices that differ from the 2027 brochure. Fee/early-bird details read from search snippets because helsinkicup.fi could not be fetched directly; verify.",
+      "sources": [
+        {
+          "url": "https://helsinkicup.fi/en/helsinki-cup-2027-gets-an-update-changes-to-playing-formats-and-age-groups/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "registration_opens",
+            "categories"
+          ]
+        },
+        {
+          "url": "https://helsinkicup.fi/wp-content/uploads/2026/09/HESACUP-2027-Turnausesite-EN-2_small.pdf",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "fee",
+            "registration_deadline",
+            "categories"
+          ]
+        },
+        {
+          "url": "https://helsinkicup.fi/en/early-bird-benefits-2027/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "early_bird"
+          ]
+        },
+        {
+          "url": "https://helsinkicup.torneopal.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "registration_url"
+          ]
+        }
+      ]
+    }
+  ]
+}

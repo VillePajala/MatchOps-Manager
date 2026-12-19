@@ -1,0 +1,105 @@
+{
+  "id": "keupa-fiilis-tyttoturnaus",
+  "name": "Fiilis Tyttöturnaus",
+  "organizer": {
+    "name": "Keuruun Pallo (KeuPa)",
+    "website": null
+  },
+  "city": "Keuruu",
+  "region": "Keski-Suomi",
+  "venues": [
+    "Tervan tekonurmi"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-04-18",
+      "end_date": "2026-04-19",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": "26 joukkuetta, Tervan tekonurmi (mm. T9-sarja)",
+      "registration_url": null,
+      "official_url": null,
+      "status": "finished",
+      "confidence": "medium",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.gameresultsonline.com/upcoming",
+          "accessed": "2026-12-19",
+          "supports": [
+            "2027 dates",
+            "team count"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/keuruun-pallo/fiilis-tyttoturnaus/pages/majoitus",
+          "accessed": "2026-12-19",
+          "supports": [
+            "accommodation page exists"
+          ]
+        },
+        {
+          "url": "https://www.muuramenyritys.net/ottelut/114941/jalkapallo",
+          "accessed": "2026-12-19",
+          "supports": [
+            "participation"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": "2027-04-17",
+      "end_date": "2027-04-18",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": "24 joukkuetta",
+      "registration_url": null,
+      "official_url": "https://www.gameresultsonline.com/keuruun-pallo/fiilis-tyttoturnaus",
+      "status": "announced",
+      "confidence": "medium",
+      "notes": "Tyttöturnaus Keuruulla, majoitussivu olemassa. 2027 venue ei vahvistettu (2026 Tervan tekonurmi).",
+      "sources": [
+        {
+          "url": "https://www.gameresultsonline.com/upcoming",
+          "accessed": "2026-12-19",
+          "supports": [
+            "2027 dates",
+            "team count"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/keuruun-pallo/fiilis-tyttoturnaus/pages/majoitus",
+          "accessed": "2026-12-19",
+          "supports": [
+            "accommodation page exists"
+          ]
+        },
+        {
+          "url": "https://www.muuramenyritys.net/ottelut/114941/jalkapallo",
+          "accessed": "2026-12-19",
+          "supports": [
+            "participation"
+          ]
+        }
+      ]
+    }
+  ]
+}

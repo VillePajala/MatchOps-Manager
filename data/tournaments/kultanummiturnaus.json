@@ -1,0 +1,117 @@
+{
+  "id": "kultanummiturnaus",
+  "name": "Kultanummiturnaus",
+  "organizer": {
+    "name": "Littoisten Työväen Urheilijat (LTU)",
+    "website": null
+  },
+  "city": "Kaarina",
+  "region": "Varsinais-Suomi",
+  "venues": [
+    "Kaarinan, Liedon, Raision ja Ruskon tekonurmet (vaihtelee vuosittain)"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": 1985,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://tulospalvelu.palloliitto.fi/competition/ltu_0011/info",
+          "accessed": "2026-12-19",
+          "supports": [
+            "organizer"
+          ]
+        },
+        {
+          "url": "https://www.kaarina-lehti.fi/2026/03/kultanummiturnaus-tulee-taas/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "2026_edition"
+          ]
+        },
+        {
+          "url": "https://www.kaarina-lehti.fi/2026/04/poika-on-tullut-kotiin-kultanummiturnauksen-kiertopalkinto-littoisiin-ensi-kertaa-sitten-80-luvun/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "2026_edition"
+          ]
+        },
+        {
+          "url": "https://docplayer.fi/6275121-Xxxi-kultanummiturnaus-10-12-4-2015.html",
+          "accessed": "2026-12-19",
+          "supports": [
+            "history"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://tulospalvelu.palloliitto.fi/competition/ltu_0011/info",
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "Pitkäaikainen huhtikuun alun turnaus (LTU järjestänyt Kaarinassa vuodesta 1985; 2015 oli XXXI turnaus 10.-12.4.2015). 2026 pelattiin huhtikuussa. 2027 päiviä/sarjoja ei löytynyt.",
+      "sources": [
+        {
+          "url": "https://tulospalvelu.palloliitto.fi/competition/ltu_0011/info",
+          "accessed": "2026-12-19",
+          "supports": [
+            "organizer"
+          ]
+        },
+        {
+          "url": "https://www.kaarina-lehti.fi/2026/03/kultanummiturnaus-tulee-taas/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "2026_edition"
+          ]
+        },
+        {
+          "url": "https://www.kaarina-lehti.fi/2026/04/poika-on-tullut-kotiin-kultanummiturnauksen-kiertopalkinto-littoisiin-ensi-kertaa-sitten-80-luvun/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "2026_edition"
+          ]
+        },
+        {
+          "url": "https://docplayer.fi/6275121-Xxxi-kultanummiturnaus-10-12-4-2015.html",
+          "accessed": "2026-12-19",
+          "supports": [
+            "history"
+          ]
+        }
+      ]
+    }
+  ]
+}

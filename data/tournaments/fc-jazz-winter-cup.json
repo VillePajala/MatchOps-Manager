@@ -1,0 +1,77 @@
+{
+  "id": "fc-jazz-winter-cup",
+  "name": "Winter Cup",
+  "organizer": {
+    "name": "FC Jazz Juniorit",
+    "website": "https://juniorit.fcjazz.com/"
+  },
+  "city": "Pori",
+  "region": "Satakunta",
+  "venues": [
+    "Karhuhalli"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-01-04",
+      "end_date": "2026-01-05",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://juniorit.fcjazz.com/uutiset/148415/fc-jazz-talvikauden-kilpatason-kutsuturnaukset",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_dates",
+            "categories"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://juniorit.fcjazz.com/uutiset/148415/fc-jazz-talvikauden-kilpatason-kutsuturnaukset",
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "Kansallisen kilpatason kutsuturnaus; 2026: 15-vuotiaat pojat (P2011). Pelataan heti Mini Winter Cupin jälkeen. Tammikuun 2027 päiviä ei löytynyt.",
+      "sources": [
+        {
+          "url": "https://juniorit.fcjazz.com/uutiset/148415/fc-jazz-talvikauden-kilpatason-kutsuturnaukset",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_dates",
+            "categories"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "rips-cup",
+  "name": "RiPS Cup (jalkapallo)",
+  "organizer": {
+    "name": "Riihimäen Palloseura (RiPS)",
+    "website": "https://www.riihimaenpalloseura.fi/turnaukset-ja-leirit/rips-cup/"
+  },
+  "city": "Riihimäki",
+  "region": "Kanta-Häme",
+  "venues": [],
+  "surface": "outdoor",
+  "recurring": null,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-04-24",
+      "end_date": "2027-04-24",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "N",
+          "birth_year": null,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "M",
+          "birth_year": null,
+          "level": null,
+          "format": "5v5"
+        }
+      ],
+      "categories_text": "Adults: women (less-played and more-played teams), men (less-played teams); 5v5 on artificial turf",
+      "fee_text": "150€/joukkue",
+      "fee_min_eur": 150,
+      "fee_max_eur": 150,
+      "packages_text": null,
+      "team_count_text": "4 teams per series",
+      "registration_url": "https://ripscup.torneopal.fi/",
+      "official_url": "https://www.riihimaenpalloseura.fi/turnaukset-ja-leirit/rips-cup/",
+      "status": "unknown",
+      "confidence": "medium",
+      "notes": "Adult recreational series. RiPS Cup 2027 also includes a futsal event Sun 10.1.2027 (futsal, 5v5 hall) and beach football Sat 7.8.2027 (4v4, 6 teams per series), same 150 € fee. Registration closes a month before each event. Palloliitto list shows dates one day earlier.",
+      "sources": [
+        {
+          "url": "https://www.riihimaenpalloseura.fi/turnaukset-ja-leirit/rips-cup/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "fee",
+            "team_count"
+          ]
+        },
+        {
+          "url": "https://ripscup.torneopal.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "categories",
+            "registration_url"
+          ]
+        }
+      ]
+    }
+  ]
+}

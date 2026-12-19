@@ -1,0 +1,122 @@
+{
+  "id": "saimaa-turnaus",
+  "name": "Juniorijalkapallon Saimaa Turnaus",
+  "organizer": {
+    "name": "Palloliitto Itäinen alue, Lappeenranta & Imatra cities and local clubs",
+    "website": "https://www.palloliitto.fi/juniorijalkapallon-saimaa-turnaus"
+  },
+  "city": "Lappeenranta",
+  "region": "Etelä-Karjala",
+  "venues": [
+    "Lauritsalan urheilukenttä",
+    "Lappeenranta city fields",
+    "Joutseno",
+    "Imatra"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-10-03",
+      "end_date": "2026-10-04",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.palloliitto.fi/ajankohtaista/saimaa-turnaus-jarjestetaan-3-4102026-suojelijana-toimii-eveliina-summanen",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_edition",
+            "venues"
+          ]
+        },
+        {
+          "url": "https://www.palloliitto.fi/juniorijalkapallon-saimaa-turnaus",
+          "accessed": "2026-12-19",
+          "supports": [
+            "organizer"
+          ]
+        },
+        {
+          "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+          "accessed": "2026-12-19",
+          "supports": [
+            "2027_listing"
+          ]
+        },
+        {
+          "url": "https://www.uutisvuoksi.fi/urheilu/7948024",
+          "accessed": "2026-12-19",
+          "supports": [
+            "team_count"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": "Over 1 500 young players (earlier edition)",
+      "registration_url": null,
+      "official_url": "https://www.palloliitto.fi/juniorijalkapallon-saimaa-turnaus",
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "52nd edition in 2027. Palloliitto list shows 8.–9.10.2027 (Fri–Sat; list seems to show dates one day early), so dates left null. Autumn tournament uses the following year's age limits (2026 edition used 2027 limits; P10/T10 5v5).",
+      "sources": [
+        {
+          "url": "https://www.palloliitto.fi/ajankohtaista/saimaa-turnaus-jarjestetaan-3-4102026-suojelijana-toimii-eveliina-summanen",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_edition",
+            "venues"
+          ]
+        },
+        {
+          "url": "https://www.palloliitto.fi/juniorijalkapallon-saimaa-turnaus",
+          "accessed": "2026-12-19",
+          "supports": [
+            "organizer"
+          ]
+        },
+        {
+          "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+          "accessed": "2026-12-19",
+          "supports": [
+            "2027_listing"
+          ]
+        },
+        {
+          "url": "https://www.uutisvuoksi.fi/urheilu/7948024",
+          "accessed": "2026-12-19",
+          "supports": [
+            "team_count"
+          ]
+        }
+      ]
+    }
+  ]
+}

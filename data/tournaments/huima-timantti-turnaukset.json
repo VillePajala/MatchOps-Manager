@@ -1,0 +1,103 @@
+{
+  "id": "huima-timantti-turnaukset",
+  "name": "Huima AS-Timantti turnaus / Timantti-turnaukset (halli)",
+  "organizer": {
+    "name": "Huima Juniorijalkapallo",
+    "website": "https://www.huimajuniorijalkapallo.fi/"
+  },
+  "city": "Kuopio",
+  "region": "Pohjois-Savo",
+  "venues": [],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": "Huima AS-Timantti turnaus 2026 (Torneopal); poikien 2018 Timanttiturnaus hallissa 28.11.(2026)",
+      "registration_url": null,
+      "official_url": null,
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.huimajuniorijalkapallo.fi/seura/1347/timantti-turnaukset-2026-2027-halli",
+          "accessed": "2026-12-19",
+          "supports": [
+            "existence",
+            "winter series"
+          ]
+        },
+        {
+          "url": "https://huimaastimantti.torneopal.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "existence"
+          ]
+        },
+        {
+          "url": "https://huima.jopox.fi/uutiset/147862/huima-as-timantti-turnauksen-ilmoittautuminen-on-avattu",
+          "accessed": "2026-12-19",
+          "supports": [
+            "registration"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": "https://huimaastimantti.torneopal.fi/",
+      "official_url": "https://www.huimajuniorijalkapallo.fi/seura/1347/timantti-turnaukset-2026-2027-halli",
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "Talven 2026–2027 Timantti-halliturnaukset alkavat marraskuun lopussa lauantaisin; aikataulut seuran sivulla. Tarkkoja 2027 päiviä ei saatu.",
+      "sources": [
+        {
+          "url": "https://www.huimajuniorijalkapallo.fi/seura/1347/timantti-turnaukset-2026-2027-halli",
+          "accessed": "2026-12-19",
+          "supports": [
+            "existence",
+            "winter series"
+          ]
+        },
+        {
+          "url": "https://huimaastimantti.torneopal.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "existence"
+          ]
+        },
+        {
+          "url": "https://huima.jopox.fi/uutiset/147862/huima-as-timantti-turnauksen-ilmoittautuminen-on-avattu",
+          "accessed": "2026-12-19",
+          "supports": [
+            "registration"
+          ]
+        }
+      ]
+    }
+  ]
+}

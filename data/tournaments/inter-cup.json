@@ -1,0 +1,154 @@
+{
+  "id": "inter-cup",
+  "name": "Inter Cup",
+  "organizer": {
+    "name": "FC Inter Turku",
+    "website": "https://fcinter.fi/"
+  },
+  "city": "Turku",
+  "region": "Varsinais-Suomi",
+  "venues": [
+    "Turku Energia Areena (Kupittaa)",
+    "Kupittaa 2",
+    "Kupittaa 5",
+    "Veritas Stadion (finaalit)"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": 2020,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2025,
+      "start_date": "2025-10-04",
+      "end_date": "2025-10-05",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://fcinter.fi/juniorit/ajankohtaista/intercup-2026-ilmoittautuminen-auki-nyt",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_dates",
+            "fee",
+            "categories"
+          ]
+        },
+        {
+          "url": "https://content.fcinter.fi/media/sites/3/2024/11/FC-Interin-seurakasikirja-2024-paivitetty-26.11.2024.pdf",
+          "accessed": "2026-12-19",
+          "supports": [
+            "timing"
+          ]
+        },
+        {
+          "url": "https://fcinter.fi/juniorit/ajankohtaista/inter-cup-4-5-10-2025-finaali-veritas-stadionilla-inter-cup-early-bird-hinta-voimassa-30-4-asti",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_dates"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2026,
+      "start_date": "2026-10-03",
+      "end_date": "2026-10-04",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://fcinter.fi/juniorit/ajankohtaista/intercup-2026-ilmoittautuminen-auki-nyt",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_dates",
+            "fee",
+            "categories"
+          ]
+        },
+        {
+          "url": "https://content.fcinter.fi/media/sites/3/2024/11/FC-Interin-seurakasikirja-2024-paivitetty-26.11.2024.pdf",
+          "accessed": "2026-12-19",
+          "supports": [
+            "timing"
+          ]
+        },
+        {
+          "url": "https://fcinter.fi/juniorit/ajankohtaista/inter-cup-4-5-10-2025-finaali-veritas-stadionilla-inter-cup-early-bird-hinta-voimassa-30-4-asti",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_dates"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://fcinter.fi/juniorit/ajankohtaista/intercup-2026-ilmoittautuminen-auki-nyt",
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "Pelataan perinteisesti lokakuun ensimmäisenä viikonloppuna. 2026: 8v8, 2014-2016 syntyneet, 25 min ottelut, max 2 yli-ikäistä; early bird 260 €, normaali 290 € / joukkue; ilmoittautuminen GameResultsOnlinen kautta. Finaalit Veritas Stadionilla ennen edustusjoukkueen kotiottelua. 2027 tietoja ei vielä.",
+      "sources": [
+        {
+          "url": "https://fcinter.fi/juniorit/ajankohtaista/intercup-2026-ilmoittautuminen-auki-nyt",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_dates",
+            "fee",
+            "categories"
+          ]
+        },
+        {
+          "url": "https://content.fcinter.fi/media/sites/3/2024/11/FC-Interin-seurakasikirja-2024-paivitetty-26.11.2024.pdf",
+          "accessed": "2026-12-19",
+          "supports": [
+            "timing"
+          ]
+        },
+        {
+          "url": "https://fcinter.fi/juniorit/ajankohtaista/inter-cup-4-5-10-2025-finaali-veritas-stadionilla-inter-cup-early-bird-hinta-voimassa-30-4-asti",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_dates"
+          ]
+        }
+      ]
+    }
+  ]
+}

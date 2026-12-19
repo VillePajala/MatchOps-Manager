@@ -1,0 +1,93 @@
+{
+  "id": "rauman-futisfestivaalit",
+  "name": "Rauman Futisfestivaalit",
+  "organizer": {
+    "name": "Pallo-Iirot",
+    "website": "https://www.palloiirot.fi/"
+  },
+  "city": "Rauma",
+  "region": "Satakunta",
+  "venues": [],
+  "surface": "outdoor",
+  "recurring": null,
+  "first_held_year": 2025,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2025,
+      "start_date": "2025-09-06",
+      "end_date": "2025-09-07",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://palloiirot.fi/uutiset/144306/raumalle-rantautuu-aivan-uusi-festari-syksylla-2025",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_dates",
+            "categories",
+            "concept"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/pallo-iirot/rauman-futisfestivaalit",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_dates",
+            "registration"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.gameresultsonline.com/pallo-iirot/rauman-futisfestivaalit",
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "Uusi turnaus 2025: 2014-2018 syntyneet. P2017-2018 ja T2016-2017 5v5 yksipäiväinen; P2014-2016 ja T2014-2015 7v7 kaksipäiväinen, sunnuntaina A- ja B-finaalit. Konseptissa live-musiikkia ja ruokaa. 2026 painosta ei löytynyt, joten jatkuvuus epävarma. Yhteys: akseli.jylha@palloiirot.fi.",
+      "sources": [
+        {
+          "url": "https://palloiirot.fi/uutiset/144306/raumalle-rantautuu-aivan-uusi-festari-syksylla-2025",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_dates",
+            "categories",
+            "concept"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/pallo-iirot/rauman-futisfestivaalit",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_dates",
+            "registration"
+          ]
+        }
+      ]
+    }
+  ]
+}

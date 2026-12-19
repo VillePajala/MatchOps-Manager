@@ -1,0 +1,58 @@
+{
+  "id": "fc-sport-kevatturnaus",
+  "name": "FC Sport Kevätturnaus 2027",
+  "organizer": {
+    "name": "FC Sport Vaasa ry",
+    "website": "https://fcsport.fi/"
+  },
+  "city": "Vaasa",
+  "region": "Pohjanmaa",
+  "venues": [
+    "Variskan tekonurmi",
+    "Isolahden tekonurmi"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-04-24",
+      "end_date": "2027-04-25",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": "80 joukkuetta",
+      "registration_url": null,
+      "official_url": "https://www.gameresultsonline.com/",
+      "status": "announced",
+      "confidence": "medium",
+      "notes": "Päivämäärät GameResultsOnline-listauksesta; seuran oma sivu näytti vanhempaa vuotta (25.–26.4., myös Kamratvallen). Sarjat ja maksut eivät selvinneet.",
+      "sources": [
+        {
+          "url": "https://www.gameresultsonline.com/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "team_count",
+            "venues"
+          ]
+        },
+        {
+          "url": "https://fcsport.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "organizer",
+            "venues"
+          ]
+        }
+      ]
+    }
+  ]
+}

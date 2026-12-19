@@ -1,0 +1,93 @@
+{
+  "id": "pk-37-peeassa-kevatturnaukset",
+  "name": "PeeÄssä Kevätturnaukset (PK-37)",
+  "organizer": {
+    "name": "Pallo-Kerho 37 (PK-37)",
+    "website": "https://www.pk-37.fi/"
+  },
+  "city": "Iisalmi",
+  "region": "Pohjois-Savo",
+  "venues": [
+    "Iisalmen jalkapallohalli"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": "Ikäluokittaiset tyttöjen ja poikien sarjat maaliskuun lopusta huhtikuun loppuun; turnausmaksu 170 €; ilmoittautuminen täynnä",
+      "registration_url": null,
+      "official_url": null,
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.pk-37.fi/uutiset/148244/pk-37n-joukkueiden-jarjestamat-peeassa-kevatturnaukset-kutsu",
+          "accessed": "2026-12-19",
+          "supports": [
+            "existence",
+            "2026 timing",
+            "fee"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/pallo-kerho-37-iisalmi/kevatturnaus-p11/pages/ilmoittautuminen",
+          "accessed": "2026-12-19",
+          "supports": [
+            "registration"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.pk-37.fi/uutiset/148244/pk-37n-joukkueiden-jarjestamat-peeassa-kevatturnaukset-kutsu",
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "Sarja yksittäisiä ikäluokkaturnauksia PK-37:n joukkueilta keväällä.",
+      "sources": [
+        {
+          "url": "https://www.pk-37.fi/uutiset/148244/pk-37n-joukkueiden-jarjestamat-peeassa-kevatturnaukset-kutsu",
+          "accessed": "2026-12-19",
+          "supports": [
+            "existence",
+            "2026 timing",
+            "fee"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/pallo-kerho-37-iisalmi/kevatturnaus-p11/pages/ilmoittautuminen",
+          "accessed": "2026-12-19",
+          "supports": [
+            "registration"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "id": "kokkola-cup",
+  "name": "Kokkola Cup 2027",
+  "organizer": {
+    "name": "GBK (Gamlakarleby Bollklubb)",
+    "website": "https://www.kokkolacup.fi/"
+  },
+  "city": "Kokkola",
+  "region": "Keski-Pohjanmaa",
+  "venues": [
+    "Santahaka",
+    "Kokkola Areena",
+    "Nynäs Park",
+    "Pellas"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-07-16",
+      "end_date": "2026-07-19",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "status": "finished",
+      "confidence": "high",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.kokkolacup.fi/uutiset/150986/ilmoittautuminen-avattuanmalan-har-oppnats",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "registration_opens",
+            "status"
+          ]
+        },
+        {
+          "url": "https://www.kokkolacup.fi/seura/1048/maksut",
+          "accessed": "2026-12-19",
+          "supports": [
+            "fee",
+            "registration_deadline",
+            "packages"
+          ]
+        },
+        {
+          "url": "https://www.kokkolacup.fi/seura/1085/mita-tapahtuu",
+          "accessed": "2026-12-19",
+          "supports": [
+            "venues",
+            "schedule"
+          ]
+        },
+        {
+          "url": "https://kokkolacup.torneopal.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates"
+          ]
+        },
+        {
+          "url": "https://tormatch.com/tournament/kokkola-cup-2027-5478",
+          "accessed": "2026-12-19",
+          "supports": [
+            "team_count",
+            "dates"
+          ]
+        },
+        {
+          "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates"
+          ]
+        },
+        {
+          "url": "https://www.junioritapahtumat.fi/event/kokkola-cup-2026/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_edition"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": "2027-07-22",
+      "end_date": "2027-07-25",
+      "registration_opens": "2026-09-17",
+      "registration_deadline": "2027-04-30",
+      "categories": [],
+      "categories_text": "Pojat ja tytöt, juniori-ikäluokat (B7 ... G12 jne.); 11v11, 8v8, 5v5 ja 4v4 -sarjat. Tarkka 2027 ikäluokkajako: kokkolacup.fi/seura/1070/ikaluokat",
+      "fee_text": "Ilmoittautumismaksu: 11v11 490 €/joukkue, 8v8 460 €/joukkue, 5v5 360 €/joukkue, 4v4 280 €/joukkue + 10 €/pelaaja. 50 % alennus ilmoittautumismaksusta, jos joukkue varaa majoitus- ja ruokailupaketin (koulu- tai oppilasasuntolamajoitus).",
+      "fee_min_eur": 280,
+      "fee_max_eur": 490,
+      "packages_text": "Majoitus- ja ruokailupaketit (koulumajoitus, oppilasasuntola); majoituskoulut ilmoitetaan alustavasti 15.6.2027 mennessä; pelaajamaksu ja paketit maksettava viimeistään 15.6.2027.",
+      "team_count_text": "Yli 400 joukkuetta 4–6 maasta (tormatch); yli 10 000 osallistujaa vuosittain (kokkolacup.fi)",
+      "registration_url": null,
+      "official_url": "https://www.kokkolacup.fi/",
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "46. turnaus 2027. Suomen toiseksi suurin junioriturnaus; jokaiselle joukkueelle vähintään 5 ottelua. Joukkueet saapuvat ja ilmoittautuvat Cup-toimistoon ke 21.7. ja to 22.7.; pelaajalistat järjestelmään viimeistään 18.7.2027. Ilmoittautumismaksua ei palauteta 30.4.2027 jälkeen. HUOM: Palloliiton turnauslistaus antaa 21.–24.7.2027, virallinen sivu 22.–25.7.2027. Ilmoittautuminen ilmeisesti Torneopalissa (kokkolacup.torneopal.fi) – ei vahvistettu suoraksi ilmoittautumislinkiksi. Kaksikielinen (suomi/ruotsi). Yhteys info@kokkolacup.fi, majoitus@kokkolacup.fi.",
+      "sources": [
+        {
+          "url": "https://www.kokkolacup.fi/uutiset/150986/ilmoittautuminen-avattuanmalan-har-oppnats",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "registration_opens",
+            "status"
+          ]
+        },
+        {
+          "url": "https://www.kokkolacup.fi/seura/1048/maksut",
+          "accessed": "2026-12-19",
+          "supports": [
+            "fee",
+            "registration_deadline",
+            "packages"
+          ]
+        },
+        {
+          "url": "https://www.kokkolacup.fi/seura/1085/mita-tapahtuu",
+          "accessed": "2026-12-19",
+          "supports": [
+            "venues",
+            "schedule"
+          ]
+        },
+        {
+          "url": "https://kokkolacup.torneopal.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates"
+          ]
+        },
+        {
+          "url": "https://tormatch.com/tournament/kokkola-cup-2027-5478",
+          "accessed": "2026-12-19",
+          "supports": [
+            "team_count",
+            "dates"
+          ]
+        },
+        {
+          "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates"
+          ]
+        },
+        {
+          "url": "https://www.junioritapahtumat.fi/event/kokkola-cup-2026/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_edition"
+          ]
+        }
+      ]
+    }
+  ]
+}

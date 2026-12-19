@@ -1,0 +1,56 @@
+{
+  "id": "tanhuvaara-cup-p2016",
+  "name": "Pojat 2016 Tanhuvaara CUP",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "city": "Savonlinna",
+  "region": "Etelä-Savo",
+  "venues": [
+    "Tanhuvaaran jalkapallohalli"
+  ],
+  "surface": "indoor",
+  "recurring": null,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-03-13",
+      "end_date": "2027-03-14",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": null,
+          "format": null
+        }
+      ],
+      "categories_text": "Pojat 2016",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": "12 joukkuetta",
+      "registration_url": null,
+      "official_url": null,
+      "status": "announced",
+      "confidence": "low",
+      "notes": "Vain aggregaattorilistaus; päivät voivat olla myös 20.–21.3.2027 (ristiriitaiset listaukset).",
+      "sources": [
+        {
+          "url": "https://www.gameresultsonline.com/tournaments?query=4",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "category",
+            "team count"
+          ]
+        }
+      ]
+    }
+  ]
+}

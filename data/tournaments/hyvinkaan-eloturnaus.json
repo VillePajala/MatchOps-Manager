@@ -1,0 +1,73 @@
+{
+  "id": "hyvinkaan-eloturnaus",
+  "name": "Hyvinkään Eloturnaus",
+  "organizer": {
+    "name": "Hyvinkään Palloseura (HyPS)",
+    "website": "https://www.hyps.fi/turnaukset-ja-tapahtumat/eloturnaus/"
+  },
+  "city": "Hyvinkää",
+  "region": "Uusimaa",
+  "venues": [
+    "Hyvinkää",
+    "Rajamäki",
+    "Jokela",
+    "Riihimäki"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-07-30",
+      "end_date": "2027-08-01",
+      "registration_opens": "2026-09-04",
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": "All series two-day 31.7.–1.8.2027; Friday 30.7. matches optional",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": "Previous edition nearly 2 500 young players",
+      "registration_url": "https://eloturnaus.torneopal.fi/",
+      "official_url": "https://www.hyps.fi/turnaukset-ja-tapahtumat/eloturnaus/",
+      "status": "registration_open",
+      "confidence": "medium",
+      "notes": "Registration opened 4.9.2026 first for mailing-list teams, then for everyone. Categories/fees not verified.",
+      "sources": [
+        {
+          "url": "https://www.hyps.fi/turnaukset-ja-tapahtumat/eloturnaus/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "venues",
+            "registration_opens"
+          ]
+        },
+        {
+          "url": "https://eloturnaus.torneopal.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "registration_url"
+          ]
+        },
+        {
+          "url": "https://turniir.ee/tournaments/1076",
+          "accessed": "2026-12-19",
+          "supports": [
+            "optional_friday"
+          ]
+        },
+        {
+          "url": "https://www.hyps.fi/hyvinkaan-eloturnauksessa-lahes-2-500-nuorta-urheilijaa/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "team_count"
+          ]
+        }
+      ]
+    }
+  ]
+}

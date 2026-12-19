@@ -1,0 +1,64 @@
+{
+  "id": "njs-winter-cup",
+  "name": "NJS Winter Cup",
+  "organizer": {
+    "name": "Nurmijärven Jalkapalloseura (NJS)",
+    "website": "https://www.njs.fi/"
+  },
+  "city": "Nurmijärvi",
+  "region": "Uusimaa",
+  "venues": [
+    "Klaukkala"
+  ],
+  "surface": "unknown",
+  "recurring": null,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-02-13",
+      "end_date": "2027-02-14",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": null,
+          "level": null,
+          "format": null
+        }
+      ],
+      "categories_text": "P11 and P13",
+      "fee_text": "220 EUR (two-day tournament)",
+      "fee_min_eur": 220,
+      "fee_max_eur": 220,
+      "packages_text": null,
+      "team_count_text": "12 teams",
+      "registration_url": "https://njs.jopox.fi/seura/5072/njs-winter-cup-2027",
+      "official_url": "https://njs.jopox.fi/seura/5072/njs-winter-cup-2027",
+      "status": "unknown",
+      "confidence": "medium",
+      "notes": "Palloliitto list shows 12.–13.2.2027; club page 13.–14.2.2027 (used).",
+      "sources": [
+        {
+          "url": "https://njs.jopox.fi/seura/5072/njs-winter-cup-2027",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "fee",
+            "categories",
+            "team_count"
+          ]
+        },
+        {
+          "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+          "accessed": "2026-12-19",
+          "supports": [
+            "existence"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "tunl-kevatturnaus",
+  "name": "TuNL Kevätturnaus",
+  "organizer": {
+    "name": "Turun Nappulaliiga",
+    "website": "https://www.turunnappulaliiga.fi/"
+  },
+  "city": "Turku",
+  "region": "Varsinais-Suomi",
+  "venues": [
+    "Impivaaran jalkapallohalli"
+  ],
+  "surface": "indoor",
+  "recurring": null,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-03-06",
+      "end_date": "2027-03-06",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": "Ikäluokat 2018-2019; kaikissa sarjoissa 8 joukkuetta kahdessa lohkossa",
+      "fee_text": "140 € / joukkue",
+      "fee_min_eur": 140,
+      "fee_max_eur": 140,
+      "packages_text": null,
+      "team_count_text": "8 joukkuetta / sarja",
+      "registration_url": null,
+      "official_url": "https://www.fudisturnaus.com/t/tunl-kevatturnaus-2027",
+      "status": "announced",
+      "confidence": "medium",
+      "notes": "TuNL:n 2018-joukkueen järjestämä kevätturnaus. Ilmoittautumislinkkiä ei löytynyt.",
+      "sources": [
+        {
+          "url": "https://www.fudisturnaus.com/t/tunl-kevatturnaus-2027",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "fee",
+            "categories"
+          ]
+        },
+        {
+          "url": "https://www.turunnappulaliiga.fi/toiminta/turnaukset/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "organizer"
+          ]
+        }
+      ]
+    }
+  ]
+}

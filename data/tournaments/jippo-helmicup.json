@@ -1,0 +1,95 @@
+{
+  "id": "jippo-helmicup",
+  "name": "Jippo P17 HelmiCup",
+  "organizer": {
+    "name": "Jippo (juniorit)",
+    "website": "https://jippo.fi/"
+  },
+  "city": "Joensuu",
+  "region": "Pohjois-Karjala",
+  "venues": [
+    "Joensuu Hope Areena (Rantakylän jalkapallohalli)"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-02-08",
+      "end_date": "2026-02-08",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.gameresultsonline.com/upcoming/football",
+          "accessed": "2026-12-19",
+          "supports": [
+            "date",
+            "venue",
+            "team count",
+            "levels"
+          ]
+        },
+        {
+          "url": "https://jippo.fi/blogs/uutiset/rantakylan-liikuntahalli-on-nyt-joensuu-hope-areena",
+          "accessed": "2026-12-19",
+          "supports": [
+            "venue"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": "2027-02-07",
+      "end_date": "2027-02-07",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": "Jippo P17 HelmiCup; kilpa-, haaste- ja harrastesarjat",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": "24 joukkuetta",
+      "registration_url": null,
+      "official_url": null,
+      "status": "announced",
+      "confidence": "low",
+      "notes": "Yksi listaus antaa 6.–7.2.2027. 'P17' tarkoittaa todennäköisesti järjestäjäjoukkuetta (ikäluokka/sukupuoli ei varmistettu). Hope Areena: Pataluodonkatu 11, Joensuu.",
+      "sources": [
+        {
+          "url": "https://www.gameresultsonline.com/upcoming/football",
+          "accessed": "2026-12-19",
+          "supports": [
+            "date",
+            "venue",
+            "team count",
+            "levels"
+          ]
+        },
+        {
+          "url": "https://jippo.fi/blogs/uutiset/rantakylan-liikuntahalli-on-nyt-joensuu-hope-areena",
+          "accessed": "2026-12-19",
+          "supports": [
+            "venue"
+          ]
+        }
+      ]
+    }
+  ]
+}

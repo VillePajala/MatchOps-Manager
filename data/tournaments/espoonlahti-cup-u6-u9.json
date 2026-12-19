@@ -1,0 +1,54 @@
+{
+  "id": "espoonlahti-cup-u6-u9",
+  "name": "Espoonlahti Cup U6–U9",
+  "organizer": {
+    "name": "Espoon Palloseura (EPS)",
+    "website": "https://www.espoonpalloseura.fi/tapahtumat/turnaukset/"
+  },
+  "city": "Espoo",
+  "region": "Uusimaa",
+  "venues": [
+    "Espoonlahti"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": "U6–U9",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.espoonpalloseura.fi/tapahtumat/turnaukset/",
+      "status": "announced",
+      "confidence": "low",
+      "notes": "EPS page reportedly says 2.–3.9.2027, Palloliitto list says 3.–4.9.2027; sources conflict, so dates left null. 2024 prices were U8–U9 125 €, U6–U7 110 € (not 2027).",
+      "sources": [
+        {
+          "url": "https://www.espoonpalloseura.fi/tapahtumat/turnaukset/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates"
+          ]
+        },
+        {
+          "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates"
+          ]
+        }
+      ]
+    }
+  ]
+}

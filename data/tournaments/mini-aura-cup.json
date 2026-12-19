@@ -1,0 +1,57 @@
+{
+  "id": "mini-aura-cup",
+  "name": "Mini Aura Cup",
+  "organizer": {
+    "name": "FC TPS Juniorit",
+    "website": "https://fc.tps.fi/"
+  },
+  "city": "Turku",
+  "region": "Varsinais-Suomi",
+  "venues": [
+    "Turun Urheilupuiston yläkenttä"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-04-17",
+      "end_date": "2027-04-18",
+      "registration_opens": null,
+      "registration_deadline": "2027-03-14",
+      "categories": [],
+      "categories_text": "2018-2020 syntyneet (toisen TPS-sivun mukaan 2018-2021)",
+      "fee_text": "120 € / joukkue, eräpäivä 27.2.2027",
+      "fee_min_eur": 120,
+      "fee_max_eur": 120,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://fc.tps.fi/turnaus-ja-tapahtuma/mini-aura-cup-2027/",
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "Pienten turnaus. Peruutus onnistuu 27.2.2027 asti. Ilmoittautuminen Torneopalissa omalla joukkuekoodilla. Ikäluokissa ristiriita lähteiden välillä (2018-2020 vs 2018-2021).",
+      "sources": [
+        {
+          "url": "https://fc.tps.fi/turnaus-ja-tapahtuma/mini-aura-cup-2027/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "fee",
+            "registration_deadline",
+            "categories"
+          ]
+        },
+        {
+          "url": "https://fc.tps.fi/uutiset/aura-cup-2027-kolmen-turnauksen-ilmoittautumiset-on-auki/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "status"
+          ]
+        }
+      ]
+    }
+  ]
+}

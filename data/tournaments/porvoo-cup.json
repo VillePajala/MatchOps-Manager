@@ -1,0 +1,63 @@
+{
+  "id": "porvoo-cup",
+  "name": "Porvoo Cup (pojat)",
+  "organizer": {
+    "name": "FC Futura Juniorit",
+    "website": "https://www.fcfj.fi/"
+  },
+  "city": "Porvoo",
+  "region": "Uusimaa",
+  "venues": [
+    "Uusimaa Areena"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-06-12",
+      "end_date": "2027-06-13",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": "Boys; 5v5 (2017–2020) mainly Saturday, 8v8 mainly Sunday",
+      "fee_text": "5v5 180 € (Early Bird 120 € until 31.12.2026); 8v8 210 € (Early Bird 180 €)",
+      "fee_min_eur": 120,
+      "fee_max_eur": 210,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": "https://porvoocup.torneopal.fi/",
+      "official_url": "https://www.fcfj.fi/%F0%9F%8F%86-porvoo-cup-2027-ilmoittautuminen-on-nyt-avoinna/",
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "Porvoo's largest junior football event. Palloliitto list shows 11.–12.6.2027 (one day earlier).",
+      "sources": [
+        {
+          "url": "https://www.fcfj.fi/%F0%9F%8F%86-porvoo-cup-2027-ilmoittautuminen-on-nyt-avoinna/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "status"
+          ]
+        },
+        {
+          "url": "https://porvoocup.torneopal.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "fee",
+            "categories"
+          ]
+        },
+        {
+          "url": "https://fcfj.myclub.fi/flow/notifications/260269",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates"
+          ]
+        }
+      ]
+    }
+  ]
+}

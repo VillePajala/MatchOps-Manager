@@ -1,0 +1,79 @@
+{
+  "id": "stadi-cup",
+  "name": "Stadi Cup",
+  "organizer": {
+    "name": "Stadi Cup",
+    "website": "https://stadicup.fi/"
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-06-09",
+      "end_date": "2027-06-13",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "N",
+          "birth_year": null,
+          "level": "harraste",
+          "format": "11v11"
+        },
+        {
+          "gender": "N",
+          "birth_year": null,
+          "level": "kilpa",
+          "format": "11v11"
+        },
+        {
+          "gender": "N",
+          "birth_year": null,
+          "level": "harraste",
+          "format": "7v7"
+        },
+        {
+          "gender": "N",
+          "birth_year": null,
+          "level": "haaste",
+          "format": "7v7"
+        }
+      ],
+      "categories_text": "Girls' and women's tournament. Women: 11v11 Harraste, 11v11 Kilpa, 7v7 Harraste, 7v7 Haaste; girls' junior series (e.g. T10).",
+      "fee_text": "Turnausinfo shows (T10) Harraste/Haaste 239 € early bird (until 31.12.2026), 299 € normal",
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": "https://stadicup.torneopal.fi/",
+      "official_url": "https://stadicup.fi/fi/turnausinfo/",
+      "status": "unknown",
+      "confidence": "medium",
+      "notes": "Large girls'/women's tournament (Wed–Sun). Women's 11v11 series for players at most in Naisten Nelonen. Full fee table not verified.",
+      "sources": [
+        {
+          "url": "https://stadicup.torneopal.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "categories"
+          ]
+        },
+        {
+          "url": "https://stadicup.fi/fi/turnausinfo/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "fee",
+            "categories"
+          ]
+        }
+      ]
+    }
+  ]
+}

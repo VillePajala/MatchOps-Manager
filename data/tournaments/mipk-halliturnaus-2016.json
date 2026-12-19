@@ -1,0 +1,56 @@
+{
+  "id": "mipk-halliturnaus-2016",
+  "name": "MiPK Halliturnaus 2016-syntyneet (8v8)",
+  "organizer": {
+    "name": "Mikkelin Pallo-Kissat (MiPK)",
+    "website": "https://mikkelinpallokissat.fi/"
+  },
+  "city": "Mikkeli",
+  "region": "Etelä-Savo",
+  "venues": [
+    "Mikkelin jalkapallohalli"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-01-17",
+      "end_date": "2027-01-17",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": "2016 syntyneet 8v8, haastetaso",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": "10 joukkuetta",
+      "registration_url": "https://gameresultsonline.com/mikkelin-pallo-kissat/mipk-halliturnaus-2016-synt-8v8/join",
+      "official_url": "https://gameresultsonline.com/mikkelin-pallo-kissat/mipk-halliturnaus-2016-synt-8v8",
+      "status": "full",
+      "confidence": "medium",
+      "notes": "Turnaus täynnä, jonotuslista käytössä. Sukupuoli ei selvinnyt (MiPK on tyttö- ja poikaseura).",
+      "sources": [
+        {
+          "url": "https://gameresultsonline.com/mikkelin-pallo-kissat/mipk-halliturnaus-2016-synt-8v8",
+          "accessed": "2026-12-19",
+          "supports": [
+            "date",
+            "level",
+            "full"
+          ]
+        },
+        {
+          "url": "https://mikkelinpallokissat.fi/tapahtumat/mipk-halliturnaus/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "series"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "id": "kuopion-elo-kevatturnaus",
+  "name": "Kuopion Elon kevätturnaus",
+  "organizer": {
+    "name": "Kuopion Elo",
+    "website": "https://www.kuopionelo.fi/"
+  },
+  "city": "Kuopio",
+  "region": "Pohjois-Savo",
+  "venues": [
+    "Kuopio-halli"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-03-21",
+      "end_date": "2026-03-22",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": "59 joukkuetta; P11–P13 (synt. 2013–2015)",
+      "registration_url": null,
+      "official_url": null,
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.kuopionelo.fi/joukkueet/16927/uutiset/149404/tervetuloa-junnufutisturnaukseen-21-2232026-kuopio-halliin-k",
+          "accessed": "2026-12-19",
+          "supports": [
+            "2026 dates",
+            "venue"
+          ]
+        },
+        {
+          "url": "https://gameresultsonline.com/kuopion-elo/kuopion-elon-kevatturnaus",
+          "accessed": "2026-12-19",
+          "supports": [
+            "existence"
+          ]
+        },
+        {
+          "url": "https://www.savonsanomat.fi/urheilu/10032856",
+          "accessed": "2026-12-19",
+          "supports": [
+            "team count",
+            "age groups"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://gameresultsonline.com/kuopion-elo/kuopion-elon-kevatturnaus",
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "Joukkueita Savosta ja Pohjois-Karjalasta. Elo järjestää myös syysturnauksen (U10–U12, 1.–2.11.2025) ja joulukuun halliturnauksen (12.–13.12.2026) Kuopio-hallissa.",
+      "sources": [
+        {
+          "url": "https://www.kuopionelo.fi/joukkueet/16927/uutiset/149404/tervetuloa-junnufutisturnaukseen-21-2232026-kuopio-halliin-k",
+          "accessed": "2026-12-19",
+          "supports": [
+            "2026 dates",
+            "venue"
+          ]
+        },
+        {
+          "url": "https://gameresultsonline.com/kuopion-elo/kuopion-elon-kevatturnaus",
+          "accessed": "2026-12-19",
+          "supports": [
+            "existence"
+          ]
+        },
+        {
+          "url": "https://www.savonsanomat.fi/urheilu/10032856",
+          "accessed": "2026-12-19",
+          "supports": [
+            "team count",
+            "age groups"
+          ]
+        }
+      ]
+    }
+  ]
+}

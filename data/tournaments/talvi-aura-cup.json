@@ -1,0 +1,79 @@
+{
+  "id": "talvi-aura-cup",
+  "name": "Talvi Aura Cup",
+  "organizer": {
+    "name": "FC TPS Juniorit",
+    "website": "https://fc.tps.fi/"
+  },
+  "city": "Turku",
+  "region": "Varsinais-Suomi",
+  "venues": [
+    "Impivaaran liikuntakeskus",
+    "Impivaaran jalkapallohalli"
+  ],
+  "surface": "mixed",
+  "recurring": true,
+  "first_held_year": 2025,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-01-09",
+      "end_date": "2027-01-17",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": null,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": null,
+          "level": null,
+          "format": null
+        }
+      ],
+      "categories_text": "P15 ja P18: 9.-10.1.2027; T15 ja T18: 16.-17.1.2027 (U15/U18 kutsuturnauksena Impivaaran liikuntakeskuksen kupeessa). Lisäksi 5v5-sarjat 2017-2018 syntyneille Impivaaran jalkapallohallissa (P2018 ja T2018 la 9.1., P2017 ja T2017 su 10.1.).",
+      "fee_text": "Kaikkien sarjojen ilmoittautumismaksu 150 € / joukkue sisältäen kuusi 20 min ottelua",
+      "fee_min_eur": 150,
+      "fee_max_eur": 150,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": "https://talviauracup.torneopal.fi/",
+      "official_url": "https://fc.tps.fi/turnaus-ja-tapahtuma/talvi-aura-cup-2026-2/",
+      "status": "registration_open",
+      "confidence": "medium",
+      "notes": "Ensimmäinen Talvi Aura Cup pelattiin tammikuussa 2025. U15/U18 sarjat kutsuturnauksia. Turnaussivulla osin ristiriitaista päiväjakoa; vahvista ilmoittautumissivulta. categories_text on luotettavampi kuin categories-taulukko.",
+      "sources": [
+        {
+          "url": "https://fc.tps.fi/turnaus-ja-tapahtuma/talvi-aura-cup-2026-2/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "categories",
+            "fee",
+            "venues"
+          ]
+        },
+        {
+          "url": "https://fc.tps.fi/uutiset/aura-cup-2027-kolmen-turnauksen-ilmoittautumiset-on-auki/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "status"
+          ]
+        },
+        {
+          "url": "https://fc.tps.fi/uutiset/historian-ensimmainen-talvi-aura-cup-pelataan-turussa-tammikuussa-2025-ilmoittautuminen-avattu/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "first_held_year"
+          ]
+        }
+      ]
+    }
+  ]
+}

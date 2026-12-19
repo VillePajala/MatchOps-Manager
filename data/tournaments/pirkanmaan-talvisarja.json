@@ -1,0 +1,57 @@
+{
+  "id": "pirkanmaan-talvisarja",
+  "name": "Pirkanmaan Talvisarja",
+  "organizer": {
+    "name": "Ilves (jalkapallo)",
+    "website": "https://ilvesjalkapallo.fi/"
+  },
+  "city": "Tampere",
+  "region": "Pirkanmaa",
+  "venues": [
+    "Tammelan Stadion (lämmitetty tekonurmi)"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2026-11-15",
+      "end_date": "2027-03-21",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": null,
+          "level": null,
+          "format": null
+        }
+      ],
+      "categories_text": "P8, P9 ja P10; pelipäivät 15.11., 22.11., 29.11., 6.12.2026 sekä 14.3. ja 21.3.2027",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": "https://pirkanmaantalvisarja26-27.torneopal.fi/",
+      "official_url": "https://ilvesjalkapallo.fi/pirkanmaan-talvisarja-tarjoaa-laadukkaita-peleja-juniorijoukkueille-2/",
+      "status": "unknown",
+      "confidence": "medium",
+      "notes": "Talvikauden turnaussarja (useita turnauspäiviä), ei yksittäinen turnaus. Avoin myös Pirkanmaan ulkopuolisille joukkueille. Hintaa ei löytynyt. edition.year=2027 kattaa kauden 2026-27.",
+      "sources": [
+        {
+          "url": "https://ilvesjalkapallo.fi/pirkanmaan-talvisarja-tarjoaa-laadukkaita-peleja-juniorijoukkueille-2/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "categories",
+            "venue",
+            "registration"
+          ]
+        }
+      ]
+    }
+  ]
+}

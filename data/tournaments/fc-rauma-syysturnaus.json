@@ -1,0 +1,73 @@
+{
+  "id": "fc-rauma-syysturnaus",
+  "name": "FC Rauma Syysturnaus",
+  "organizer": {
+    "name": "FC Rauma",
+    "website": "https://www.fcrauma.com/"
+  },
+  "city": "Rauma",
+  "region": "Satakunta",
+  "venues": [],
+  "surface": "unknown",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-10-10",
+      "end_date": "2026-10-11",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.fcrauma.com/seura/3021/syysturnaus-10-11102026",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_dates"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.fcrauma.com/seura/3021/syysturnaus-10-11102026",
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "Vain 2026 sivun otsikko löytyi; ikäluokat ja hinnat tuntemattomia.",
+      "sources": [
+        {
+          "url": "https://www.fcrauma.com/seura/3021/syysturnaus-10-11102026",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_dates"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "spring-cup-turku",
+  "name": "Spring Cup",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "city": "Turku",
+  "region": "Varsinais-Suomi",
+  "venues": [
+    "Kupittaa"
+  ],
+  "surface": "unknown",
+  "recurring": null,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-04-23",
+      "end_date": "2027-04-24",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://tulospalvelu.palloliitto.fi/tournaments",
+      "status": "announced",
+      "confidence": "low",
+      "notes": "Vain Palloliiton turnauslistaus. Järjestäjä, sarjat ja hinta tuntemattomia. Huom: sama listaus näyttää muiden turnausten päivät päivää liian aikaisin (esim. Mini Aura Cup 16.-17.4. vs. seuran 17.-18.4.), joten päivät voivat olla todellisuudessa 24.-25.4.2027.",
+      "sources": [
+        {
+          "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "venue"
+          ]
+        }
+      ]
+    }
+  ]
+}

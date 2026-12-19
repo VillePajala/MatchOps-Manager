@@ -1,0 +1,260 @@
+{
+  "id": "kuopio-cup",
+  "name": "Kuopio Cup",
+  "organizer": {
+    "name": "KuPS ry (Kuopion Palloseura, juniorit)",
+    "website": "https://www.juniorikups.fi/"
+  },
+  "city": "Kuopio",
+  "region": "Pohjois-Savo",
+  "venues": [
+    "Kuopion keskuskenttä",
+    "noin 10 kenttää ympäri Kuopiota"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": 2024,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2024,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": "172 joukkuetta (ensimmäinen turnaus)",
+      "registration_url": null,
+      "official_url": null,
+      "status": "finished",
+      "confidence": "medium",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.jalkapallokuopio.fi/tapahtumat/kuopio-cup/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "registration_opens_text",
+            "categories"
+          ]
+        },
+        {
+          "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+          "accessed": "2026-12-19",
+          "supports": [
+            "venue",
+            "dates (conflicting)"
+          ]
+        },
+        {
+          "url": "https://www.juniorikups.fi/uutiset/65471/kuopio-cup-tulee-taas",
+          "accessed": "2026-12-19",
+          "supports": [
+            "2026 dates",
+            "2025 team count"
+          ]
+        },
+        {
+          "url": "https://www.savonsanomat.fi/urheilu/9665027",
+          "accessed": "2026-12-19",
+          "supports": [
+            "team counts"
+          ]
+        },
+        {
+          "url": "https://www.jalkapallokuopio.fi/tapahtumat/kuopio-cup/ilmoittautuminen-ja-maksut/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past fees"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": "195 juniorijoukkuetta",
+      "registration_url": null,
+      "official_url": null,
+      "status": "finished",
+      "confidence": "medium",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.jalkapallokuopio.fi/tapahtumat/kuopio-cup/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "registration_opens_text",
+            "categories"
+          ]
+        },
+        {
+          "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+          "accessed": "2026-12-19",
+          "supports": [
+            "venue",
+            "dates (conflicting)"
+          ]
+        },
+        {
+          "url": "https://www.juniorikups.fi/uutiset/65471/kuopio-cup-tulee-taas",
+          "accessed": "2026-12-19",
+          "supports": [
+            "2026 dates",
+            "2025 team count"
+          ]
+        },
+        {
+          "url": "https://www.savonsanomat.fi/urheilu/9665027",
+          "accessed": "2026-12-19",
+          "supports": [
+            "team counts"
+          ]
+        },
+        {
+          "url": "https://www.jalkapallokuopio.fi/tapahtumat/kuopio-cup/ilmoittautuminen-ja-maksut/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past fees"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2026,
+      "start_date": "2026-07-31",
+      "end_date": "2026-08-02",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": "noin 209 joukkuetta (Savon Sanomat, vuosi ei täysin varma)",
+      "registration_url": null,
+      "official_url": null,
+      "status": "finished",
+      "confidence": "medium",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.jalkapallokuopio.fi/tapahtumat/kuopio-cup/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "registration_opens_text",
+            "categories"
+          ]
+        },
+        {
+          "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+          "accessed": "2026-12-19",
+          "supports": [
+            "venue",
+            "dates (conflicting)"
+          ]
+        },
+        {
+          "url": "https://www.juniorikups.fi/uutiset/65471/kuopio-cup-tulee-taas",
+          "accessed": "2026-12-19",
+          "supports": [
+            "2026 dates",
+            "2025 team count"
+          ]
+        },
+        {
+          "url": "https://www.savonsanomat.fi/urheilu/9665027",
+          "accessed": "2026-12-19",
+          "supports": [
+            "team counts"
+          ]
+        },
+        {
+          "url": "https://www.jalkapallokuopio.fi/tapahtumat/kuopio-cup/ilmoittautuminen-ja-maksut/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past fees"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": "2027-08-06",
+      "end_date": "2027-08-08",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": "Sarjoja on tarjolla kattavasti niin tytöille kuin pojille (tarkkoja 2027 sarjoja ei löytynyt)",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.jalkapallokuopio.fi/tapahtumat/kuopio-cup/",
+      "status": "announced",
+      "confidence": "medium",
+      "notes": "Järjestäjän sivu: 2027 pelataan 6.8.–8.8.; Palloliiton turnauslistaus näyttää 5.–7.8.2027 Kuopion keskuskenttä – päivämäärät tarkistettava. Sivulla 'Ilmoittautuminen aukeaa 24.9.' ilman vuotta (todennäköisesti 2026). Ilmoittautuminen aiemmin Torneopalissa (kuopiocup.torneopal.fi). Aiemmat hinnat (lähde mahdollisesti vanhentunut): F8 209 €, F9 299 €, E10–E11 319 €, D12–D13 339 € / joukkue, sis. turnauspassit; Early Bird -hinnat. Tiedot haettu hakukoneen otteista, sivuja ei voitu avata suoraan.",
+      "sources": [
+        {
+          "url": "https://www.jalkapallokuopio.fi/tapahtumat/kuopio-cup/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "registration_opens_text",
+            "categories"
+          ]
+        },
+        {
+          "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+          "accessed": "2026-12-19",
+          "supports": [
+            "venue",
+            "dates (conflicting)"
+          ]
+        },
+        {
+          "url": "https://www.juniorikups.fi/uutiset/65471/kuopio-cup-tulee-taas",
+          "accessed": "2026-12-19",
+          "supports": [
+            "2026 dates",
+            "2025 team count"
+          ]
+        },
+        {
+          "url": "https://www.savonsanomat.fi/urheilu/9665027",
+          "accessed": "2026-12-19",
+          "supports": [
+            "team counts"
+          ]
+        },
+        {
+          "url": "https://www.jalkapallokuopio.fi/tapahtumat/kuopio-cup/ilmoittautuminen-ja-maksut/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past fees"
+          ]
+        }
+      ]
+    }
+  ]
+}

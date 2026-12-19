@@ -1,0 +1,48 @@
+{
+  "id": "ff-jaro-girls-cup",
+  "name": "FF Jaro Girls Cup",
+  "organizer": {
+    "name": "FF Jaro junior",
+    "website": "https://junior.ffjaro.fi/"
+  },
+  "city": "Pietarsaari",
+  "region": "Pohjanmaa",
+  "venues": [
+    "Tellushallen"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": "F6–7 ... F11 (tytöt)",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://junior.ffjaro.fi/seura/5177/ff-jaro-girls-cup",
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "Tyttöjen turnaus; ensimmäinen kerta pelattiin 16.–17.5. (vuosi ei selvinnyt lähteestä, todennäköisesti 2026). 2027 tietoja ei vielä.",
+      "sources": [
+        {
+          "url": "https://junior.ffjaro.fi/seura/5177/ff-jaro-girls-cup",
+          "accessed": "2026-12-19",
+          "supports": [
+            "categories",
+            "venue"
+          ]
+        }
+      ]
+    }
+  ]
+}

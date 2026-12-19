@@ -1,0 +1,57 @@
+{
+  "id": "mini-kokkola-cup",
+  "name": "Mini Kokkola Cup 2027",
+  "organizer": {
+    "name": "GBK (Gamlakarleby Bollklubb) / Kokkola Cup",
+    "website": "https://www.kokkolacup.fi/"
+  },
+  "city": "Kokkola",
+  "region": "Keski-Pohjanmaa",
+  "venues": [
+    "Kokkola Areena"
+  ],
+  "surface": "unknown",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-07-24",
+      "end_date": "2027-07-24",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "S",
+          "birth_year": null,
+          "level": "harraste",
+          "format": null
+        }
+      ],
+      "categories_text": "Kaikki 6-vuotiaat ja nuoremmat tytöt ja pojat",
+      "fee_text": "40 €/joukkue",
+      "fee_min_eur": 40,
+      "fee_max_eur": 40,
+      "packages_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.kokkolacup.fi/seura/2082/mini-kokkola-cup",
+      "status": "unknown",
+      "confidence": "medium",
+      "notes": "Kokkola Cupin yhteydessä pelattava miniturnaus (alle 7-vuotiaat). Hyvä ensimmäinen turnauskokemus pienimmille.",
+      "sources": [
+        {
+          "url": "https://www.kokkolacup.fi/seura/2082/mini-kokkola-cup",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "fee",
+            "categories",
+            "venue"
+          ]
+        }
+      ]
+    }
+  ]
+}
