@@ -148,3 +148,10 @@ The rating is usefulness for a weekly automated crawl, from 1 (low) to 5 (high).
 ## Clubs
 The organisers of each area are listed in `data/research/clubs-<area>.json` (website, tournaments page, platforms,
 last checked). The monthly club check in RESEARCH_RUN.md keeps them up to date.
+
+## Platform notes from the pohjoinen club check (2026-12-20)
+- Jopox club sites (fcraahe.fi, herculesjuniorit.fi, ajaxsarkkiranta.fi, kokkolacup.fi, tp47.com) have no tournament index; tournaments are menu pages under `/seura/<id>/...`, so check the site's menu. Plain curl works.
+- KePS (Ruska Cup) registers through `tulospalvelu.sevenbeach.fi/<slug>`.
+- ONS uses MyClub; its tournaments are under `/turnaukset/`. Its 5v5 Cup is an adult hobby event.
+- Kempele Talviliiga is run on a Google Sites page (sites.google.com/tervaritjuniorit.fi/talviliiga/).
+- Palloliitto register (tulospalvelu-2026-12-19.txt) lists only Kalajoen Talviliiga and Jussin Cup for this area; most northern cups are not on it.
