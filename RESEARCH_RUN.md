@@ -1,0 +1,28 @@
+# Recurring research run
+
+This is the prompt for the scheduled Claude run (weekly; twice a week Jan–Apr and Aug–Oct).
+Each run starts in a fresh session on this repository.
+
+## Task
+1. Read `data/research/SCHEMA.md` (output format and rules) and `data/research/SOURCES.md` (where to look).
+2. **Re-check known tournaments.** For every file in `data/tournaments/`, take the upcoming edition
+   (end_date in the future, or no dates). Prioritize ones whose newest source `accessed` date is oldest,
+   whose dates are still null, or whose registration deadline is within 30 days. Visit the official
+   page / registration page and look for changes: dates, deadlines, status (full, cancelled), fees,
+   categories, registration link. Also check whether the next year's edition has been announced for
+   tournaments whose current edition has finished.
+3. **Discover new tournaments** from the seed sources in SOURCES.md and searches (Finnish and Swedish),
+   e.g. "turnaus <next year> jalkapallo", "halliturnaus", "tyttöturnaus", "cup P<birth year>".
+4. Write everything found or changed into `data/research/batch-run-<YYYY-MM-DD>.json` in the SCHEMA format.
+   Reuse the existing id (file name) as `series_id` for known tournaments.
+5. Run `npx tsx scripts/import-research.ts data/research/batch-run-<date>.json`, then `npm run data:validate`
+   and `npm test`. Fix any problems in your batch file and re-import.
+6. Create a branch `research/<date>`, commit, push and open a pull request titled
+   "Turnausdata <date>" whose body lists: new tournaments, changed fields (old → new, with source),
+   tournaments that could not be verified, and anything suspicious that needs a human look.
+
+## Rules
+- Never guess. Unknown is null. Every changed value needs a source URL accessed today.
+- Don't delete tournaments. If one seems discontinued, say so in the PR body.
+- Respect robots.txt and terms of use; at most a few requests per site per run; no logins.
+- Only Finnish football tournaments (futsal noted as such). League series (sarjat) are out of scope for now.

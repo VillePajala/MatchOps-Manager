@@ -1,0 +1,43 @@
+import { applyFilters, formatDateRange, registrationState, toRows } from "../logic";
+import { TournamentSchema, type Tournament } from "../schema";
+
+const src = [{ url: "https://example.com", accessed: "2026-12-19", supports: [] }];
+const t = (over: Partial<Tournament> & { id: string }, edition: Record<string, unknown>): Tournament =>
+  TournamentSchema.parse({ name: over.id, organizer: {}, region: "Uusimaa", ...over, editions: [{ year: 2027, sources: src, ...edition }] });
+
+const today = "2027-01-10";
+
+describe("registrationState", () => {
+  it("flags deadlines within 14 days as closing soon", () => {
+    const [r] = toRows([t({ id: "a" }, { registration_deadline: "2027-01-20", start_date: "2027-06-01" })], today);
+    expect(registrationState(r, today)).toBe("closing_soon");
+  });
+  it("treats past deadlines and cancelled as closed", () => {
+    const [r] = toRows([t({ id: "a" }, { registration_deadline: "2027-01-01", start_date: "2027-06-01" })], today);
+    expect(registrationState(r, today)).toBe("closed");
+  });
+});
+
+describe("filters", () => {
+  const rows = toRows(
+    [
+      t({ id: "boys", surface: "outdoor" }, { start_date: "2027-06-10", categories: [{ gender: "P", birth_year: 2015 }] }),
+      t({ id: "girls", surface: "indoor" }, { start_date: "2027-02-10", categories: [{ gender: "T", birth_year: 2014 }] }),
+      t({ id: "unknown-cats" }, { start_date: "2027-03-01" }),
+    ],
+    today,
+  );
+  it("sorts by start date", () => expect(rows.map((r) => r.id)).toEqual(["girls", "unknown-cats", "boys"]));
+  it("filters by birth year and gender but keeps unparsed tournaments", () => {
+    expect(applyFilters(rows, { birthYear: 2015, gender: "P" }, today).map((r) => r.id)).toEqual(["unknown-cats", "boys"]);
+  });
+  it("filters by month", () => expect(applyFilters(rows, { month: "2027-02" }, today).map((r) => r.id)).toEqual(["girls"]));
+  it("hides finished editions", () => {
+    expect(toRows([t({ id: "old" }, { start_date: "2026-06-01", end_date: "2026-06-02" })], today)).toEqual([]);
+  });
+});
+
+it("formats Finnish date ranges", () => {
+  expect(formatDateRange("2027-06-10", "2027-06-13")).toBe("10.–13.6.2027");
+  expect(formatDateRange(null, null)).toBe("Päivämäärä ei vielä tiedossa");
+});
