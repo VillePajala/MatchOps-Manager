@@ -25,12 +25,15 @@
       "name": "Espoon Palloseura (EPS)",
       "town": "Espoo",
       "website": "https://www.espoonpalloseura.fi/tapahtumat/turnaukset/",
-      "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
+      "tournaments_page": "https://www.espoonpalloseura.fi/tapahtumat/turnaukset/",
+      "platforms": [
+        "torneopal"
+      ],
+      "last_checked": "2026-12-20",
       "tournament_ids": [
         "eps-aikuisten-harrasteturnaus",
         "eps-aikuisten-loppiaisturnaus",
+        "espoon-talvisarja",
         "espoonlahti-cup-u10-u13",
         "espoonlahti-cup-u6-u9",
         "kivenlahti-cup"
@@ -86,16 +89,18 @@
       "name": "FC Lahti ry (juniorit)",
       "town": "Lahti",
       "website": "https://www.fclahtijuniorit.fi/",
-      "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
+      "tournaments_page": "https://www.fclahtijuniorit.fi/",
+      "platforms": [
+        "jopox"
+      ],
+      "last_checked": "2026-12-20",
       "tournament_ids": [
         "fc-lahti-tytto-soccer",
         "lahti-soccer",
+        "masto-cup",
         "masto-cup-talvi-soveltava",
         "masto-cup-talvi-t12",
-        "masto-cup-talvi-t13",
-        "masto-cup"
+        "masto-cup-talvi-t13"
       ]
     },
     {
@@ -171,9 +176,9 @@
       "name": "Hyvinkään Palloseura (HyPS)",
       "town": "Hyvinkää",
       "website": "https://www.hyps.fi/",
-      "tournaments_page": null,
+      "tournaments_page": "https://www.hyps.fi/turnaukset-ja-tapahtumat/",
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [
         "hyvinkaan-5v5-eloturnaus",
         "hyvinkaan-eloturnaus",
@@ -184,9 +189,9 @@
       "name": "Hämeenlinnan Jalkapalloseura (HJS)",
       "town": "Hämeenlinna",
       "website": "https://www.hjs.fi/",
-      "tournaments_page": null,
+      "tournaments_page": "https://www.hjs.fi/",
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [
         "hjs-saastopankki-turnaus",
         "hjs-stadium-turnaus"
@@ -254,9 +259,11 @@
       "name": "Nurmijärven Jalkapalloseura (NJS)",
       "town": "Nurmijärvi",
       "website": "https://www.njs.fi/",
-      "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
+      "tournaments_page": "https://www.njs.fi/",
+      "platforms": [
+        "jopox"
+      ],
+      "last_checked": "2026-12-20",
       "tournament_ids": [
         "njs-winter-cup",
         "nurmijarvi-cup"
@@ -400,9 +407,9 @@
       "name": "Vantaan Jalkapalloseura (VJS)",
       "town": "Vantaa",
       "website": "https://vjs.fi/",
-      "tournaments_page": null,
+      "tournaments_page": "https://vjs.fi/",
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [
         "talvi-vantaa-cup",
         "vantaa-cup"
