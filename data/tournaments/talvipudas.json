@@ -1,0 +1,112 @@
+{
+  "id": "talvipudas",
+  "name": "Talvipudas (futsal)",
+  "organizer": {
+    "name": "Haukiputaan Pallo ry",
+    "website": "https://www.haupa.fi/"
+  },
+  "city": "Oulu",
+  "region": "Pohjois-Pohjanmaa",
+  "venues": [
+    "Jatulin liikuntakeskus",
+    "Länsituulen koulu",
+    "Virpiniemen liikuntahalli"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.haupa.fi/talvipudas",
+          "accessed": "2026-12-20",
+          "supports": [
+            "registration",
+            "contacts"
+          ]
+        },
+        {
+          "url": "https://www.haupa.fi/talvipudas/säännöt-talvipudas",
+          "accessed": "2026-12-20",
+          "supports": [
+            "rules",
+            "deadline"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": "Pojat ja tytöt 2020–2011 syntyneet; futsal 5v5",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": "5v5; 1 × 25 min tai 2 × 12 min; vähintään 3 ottelua",
+      "results_text": null,
+      "terms_text": "Ilmoittautuminen ja maksu 2026 painokseen 20.9.2026 mennessä; protestimaksu 100 €",
+      "team_count_text": null,
+      "registration_url": "https://www.haupa.fi/talvipudas",
+      "official_url": "https://www.haupa.fi/talvipudas",
+      "contacts": [
+        {
+          "name": "Kari Puranen",
+          "role": "Turnauspäällikkö",
+          "email": "kari.puranen@haupa.fi",
+          "phone": "044 0500981"
+        }
+      ],
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "Futsalturnaus. 2026-painoksen ilmoittautuminen päättyi 20.9.2026; seuraavan painoksen tietoja ei ole julkaistu.",
+      "sources": [
+        {
+          "url": "https://www.haupa.fi/talvipudas",
+          "accessed": "2026-12-20",
+          "supports": [
+            "registration",
+            "contacts"
+          ]
+        },
+        {
+          "url": "https://www.haupa.fi/talvipudas/säännöt-talvipudas",
+          "accessed": "2026-12-20",
+          "supports": [
+            "rules",
+            "deadline"
+          ]
+        }
+      ]
+    }
+  ]
+}

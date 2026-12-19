@@ -1,0 +1,440 @@
+[
+  {
+    "series_id": "kesapudas",
+    "name": "KesäPudas 2027",
+    "organizer": {
+      "name": "Haukiputaan Pallo ry",
+      "website": "https://www.haupa.fi/"
+    },
+    "city": "Oulu",
+    "region": "Pohjois-Pohjanmaa",
+    "venues": [
+      "Haukiputaan keskuskenttä",
+      "Länsituulen tekonurmi",
+      "Talvikkipuiston tekonurmi",
+      "Virpiniemen tekonurmi",
+      "Ritaharjun tekonurmi",
+      "HauPa-halli"
+    ],
+    "surface": "outdoor",
+    "recurring": true,
+    "first_held_year": null,
+    "edition": {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": "2027-05-15",
+      "categories": [],
+      "categories_text": "Pojat ja tytöt 5–13-vuotiaat: P/T13–10 sarjataulukoilla ja finaaleilla; P9–7 ja T9–8 ilman sarjataulukoita; P6–5 ja T7–5 5v5",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": "P9–7 ja T9–8: kaksi tasolohkoa",
+      "games_text": "P6–5 ja T7–5: 5v5, 1 × 25 min, vähintään 3 ottelua; P9–7 ja T9–8: 3 ottelua/päivä",
+      "results_text": "P/T13–10: sarjataulukot ja finaalit; P9–7 ja T9–8: tulokseton",
+      "terms_text": "Maksu viimeistään 30.5.2027; peruutus 15.5.2027 jälkeen: maksua ei palauteta; protestimaksu 100 €",
+      "team_count_text": null,
+      "registration_url": "https://www.haupa.fi/kesäpudas",
+      "official_url": "https://www.haupa.fi/kesäpudas",
+      "contacts": [
+        {
+          "name": "Kari Puranen",
+          "role": "Turnauspäällikkö",
+          "email": "kari.puranen@haupa.fi",
+          "phone": "044 0500981"
+        }
+      ],
+      "status": "registration_open"
+    },
+    "past_editions_seen": [],
+    "sources": [
+      {
+        "url": "https://www.haupa.fi/kesäpudas",
+        "accessed": "2026-12-20",
+        "supports": [
+          "registration",
+          "contacts"
+        ]
+      },
+      {
+        "url": "https://www.haupa.fi/kesäpudas/säännöt",
+        "accessed": "2026-12-20",
+        "supports": [
+          "deadline",
+          "terms",
+          "categories"
+        ]
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Turnauksen päivämäärää ei ole julkaistu."
+  },
+  {
+    "series_id": "talvipudas",
+    "name": "Talvipudas (futsal)",
+    "organizer": {
+      "name": "Haukiputaan Pallo ry",
+      "website": "https://www.haupa.fi/"
+    },
+    "city": "Oulu",
+    "region": "Pohjois-Pohjanmaa",
+    "venues": [
+      "Jatulin liikuntakeskus",
+      "Länsituulen koulu",
+      "Virpiniemen liikuntahalli"
+    ],
+    "surface": "indoor",
+    "recurring": true,
+    "first_held_year": null,
+    "edition": {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": "Pojat ja tytöt 2020–2011 syntyneet; futsal 5v5",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": "5v5; 1 × 25 min tai 2 × 12 min; vähintään 3 ottelua",
+      "results_text": null,
+      "terms_text": "Ilmoittautuminen ja maksu 2026 painokseen 20.9.2026 mennessä; protestimaksu 100 €",
+      "team_count_text": null,
+      "registration_url": "https://www.haupa.fi/talvipudas",
+      "official_url": "https://www.haupa.fi/talvipudas",
+      "contacts": [
+        {
+          "name": "Kari Puranen",
+          "role": "Turnauspäällikkö",
+          "email": "kari.puranen@haupa.fi",
+          "phone": "044 0500981"
+        }
+      ],
+      "status": "unknown"
+    },
+    "past_editions_seen": [
+      {
+        "year": 2026,
+        "start_date": null,
+        "end_date": null,
+        "team_count_text": null
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.haupa.fi/talvipudas",
+        "accessed": "2026-12-20",
+        "supports": [
+          "registration",
+          "contacts"
+        ]
+      },
+      {
+        "url": "https://www.haupa.fi/talvipudas/säännöt-talvipudas",
+        "accessed": "2026-12-20",
+        "supports": [
+          "rules",
+          "deadline"
+        ]
+      }
+    ],
+    "confidence": "low",
+    "notes": "Futsalturnaus. 2026-painoksen ilmoittautuminen päättyi 20.9.2026; seuraavan painoksen tietoja ei ole julkaistu."
+  },
+  {
+    "series_id": "terwaturnaus",
+    "name": "Terwaturnaus 2027",
+    "organizer": {
+      "name": "Tervarit Juniorit ry",
+      "website": "https://www.tervaritjuniorit.fi/"
+    },
+    "city": "Oulu",
+    "region": "Pohjois-Pohjanmaa",
+    "venues": [],
+    "surface": "outdoor",
+    "recurring": true,
+    "first_held_year": null,
+    "edition": {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.tervaritjuniorit.fi/seura/1954/terwaturnaus-2027",
+      "contacts": [
+        {
+          "name": null,
+          "role": "Seuran sähköposti",
+          "email": "toimisto@tervaritjuniorit.fi",
+          "phone": null
+        }
+      ],
+      "status": "announced"
+    },
+    "past_editions_seen": [],
+    "sources": [
+      {
+        "url": "https://www.tervaritjuniorit.fi/seura/1954/terwaturnaus-2027",
+        "accessed": "2026-12-20",
+        "supports": [
+          "existence",
+          "registration"
+        ]
+      }
+    ],
+    "confidence": "low",
+    "notes": "Pelattu vuosittain kesästä 2011 alkaen; ilmoittautuminen avataan pian."
+  },
+  {
+    "series_id": "marrascup",
+    "name": "Marrascup",
+    "organizer": {
+      "name": "Tervarit Juniorit ry",
+      "website": "https://www.tervaritjuniorit.fi/"
+    },
+    "city": "Oulu",
+    "region": "Pohjois-Pohjanmaa",
+    "venues": [
+      "Heinäpään halli"
+    ],
+    "surface": "indoor",
+    "recurring": true,
+    "first_held_year": null,
+    "edition": {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": "P15 (2012) Kilpa/Haaste 11v11; P13 (2014) Kilpa/Haaste 8v8",
+      "fee_text": "11v11 350 €/joukkue; 8v8 250 €/joukkue",
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": "8v8: kolme 1 × 25 min ottelua ja sijoitusottelut 1–4; 11v11: noin 2 × 18 min",
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.tervaritjuniorit.fi/seura/4117/marrascup-21-22112026",
+      "contacts": [],
+      "status": "unknown"
+    },
+    "past_editions_seen": [],
+    "sources": [
+      {
+        "url": "https://www.tervaritjuniorit.fi/seura/4117/marrascup-21-22112026",
+        "accessed": "2026-12-20",
+        "supports": [
+          "categories",
+          "fee"
+        ]
+      }
+    ],
+    "confidence": "low",
+    "notes": "Sivun otsikko ja sisältö mainitsevat eri vuosia (21.–22.11.2026 / 2025), joten päivämääriä ei ole kirjattu."
+  },
+  {
+    "series_id": "kajaanin-talvicup",
+    "name": "Kajaanin Talvicup (P7–P11)",
+    "organizer": {
+      "name": "Kajaanin Haka ry",
+      "website": "https://www.kajaaninhaka.fi/"
+    },
+    "city": "Kajaani",
+    "region": "Kainuu",
+    "venues": [
+      "Kajaanin pallohalli",
+      "Lehtikankaan koulun kenttä"
+    ],
+    "surface": "mixed",
+    "recurring": true,
+    "first_held_year": null,
+    "edition": {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": "P7/P8 5v5; P8/P9 5v5; P9/P10 5v5; P10/P11 8v8. Tytöt ilmoittautuvat vuotta nuorempien poikien sarjaan",
+      "fee_text": "5v5 50 €/joukkue/turnaus; 8v8 100 €/joukkue/turnaus (sisältää tuomarin)",
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": "3–4 ottelua/joukkue; tuomareina joukkueiden valmentajat",
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.kajaaninhaka.fi/seura/4893/kajaanin-talvicup-2026-p7-p11",
+      "contacts": [
+        {
+          "name": "Toni Soini",
+          "role": "Turnausvastaava",
+          "email": "tonisoini1@gmail.com",
+          "phone": "040 553 47 50"
+        }
+      ],
+      "status": "unknown"
+    },
+    "past_editions_seen": [
+      {
+        "year": 2026,
+        "start_date": "2026-01-24",
+        "end_date": "2026-04-18",
+        "team_count_text": null
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.kajaaninhaka.fi/seura/4893/kajaanin-talvicup-2026-p7-p11",
+        "accessed": "2026-12-20",
+        "supports": [
+          "dates",
+          "fee",
+          "categories",
+          "contacts"
+        ]
+      }
+    ],
+    "confidence": "low",
+    "notes": "Neljän turnauspäivän sarja 2026: 24.1., 21.2., 28.3. ja 18.4. Seuraavan kauden tietoja ei ole julkaistu; Kajaanin pallohalli on ollut käyttökiellossa maaliskuusta 2026."
+  },
+  {
+    "series_id": "tp-47-syysturnaus",
+    "name": "TP-47 Syysturnaus",
+    "organizer": {
+      "name": "Tornion Pallo -47 ry",
+      "website": "https://www.tp47.com/"
+    },
+    "city": "Tornio",
+    "region": "Lappi",
+    "venues": [
+      "Lappiahalli"
+    ],
+    "surface": "indoor",
+    "recurring": true,
+    "first_held_year": null,
+    "edition": {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": "U9 ja nuoremmat",
+      "fee_text": "85 €/joukkue 5v5-sarjat; 30 €/joukkue 3v3-sarjat",
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": "Vähintään 3 ottelua/joukkue",
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.tp47.com/seura/4132/tp-47-syysturnaus-2026",
+      "contacts": [],
+      "status": "unknown"
+    },
+    "past_editions_seen": [
+      {
+        "year": 2026,
+        "start_date": "2026-10-31",
+        "end_date": "2026-10-31",
+        "team_count_text": null
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.tp47.com/seura/4132/tp-47-syysturnaus-2026",
+        "accessed": "2026-12-20",
+        "supports": [
+          "dates",
+          "fee"
+        ]
+      }
+    ],
+    "confidence": "low",
+    "notes": "Turnaus pelattiin 2026 Lappiahallissa Torniossa; seuraavan painoksen tietoja ei ole julkaistu."
+  },
+  {
+    "series_id": "tp-47-jouluturnaus",
+    "name": "TP-47 Jouluturnaus",
+    "organizer": {
+      "name": "Tornion Pallo -47 ry",
+      "website": "https://www.tp47.com/"
+    },
+    "city": "Tornio",
+    "region": "Lappi",
+    "venues": [
+      "Lappiahalli"
+    ],
+    "surface": "indoor",
+    "recurring": true,
+    "first_held_year": null,
+    "edition": {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": "U9 ja nuoremmat",
+      "fee_text": "85 €/joukkue 5v5-sarjat; 30 €/joukkue 3v3-sarjat",
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": "Vähintään 3 ottelua/joukkue",
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.tp47.com/uutiset/151544/jouluturnaus-tulee",
+      "contacts": [],
+      "status": "unknown"
+    },
+    "past_editions_seen": [
+      {
+        "year": 2026,
+        "start_date": "2026-12-12",
+        "end_date": "2026-12-12",
+        "team_count_text": null
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.tp47.com/uutiset/151544/jouluturnaus-tulee",
+        "accessed": "2026-12-20",
+        "supports": [
+          "dates",
+          "fee"
+        ]
+      }
+    ],
+    "confidence": "low",
+    "notes": "Turnaus pelattiin 2026 Lappiahallissa Torniossa; seuraavan painoksen tietoja ei ole julkaistu."
+  }
+]

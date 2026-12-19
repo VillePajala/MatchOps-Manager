@@ -1,0 +1,99 @@
+{
+  "id": "kajaanin-talvicup",
+  "name": "Kajaanin Talvicup (P7–P11)",
+  "organizer": {
+    "name": "Kajaanin Haka ry",
+    "website": "https://www.kajaaninhaka.fi/"
+  },
+  "city": "Kajaani",
+  "region": "Kainuu",
+  "venues": [
+    "Kajaanin pallohalli",
+    "Lehtikankaan koulun kenttä"
+  ],
+  "surface": "mixed",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-01-24",
+      "end_date": "2026-04-18",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.kajaaninhaka.fi/seura/4893/kajaanin-talvicup-2026-p7-p11",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "fee",
+            "categories",
+            "contacts"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": "P7/P8 5v5; P8/P9 5v5; P9/P10 5v5; P10/P11 8v8. Tytöt ilmoittautuvat vuotta nuorempien poikien sarjaan",
+      "fee_text": "5v5 50 €/joukkue/turnaus; 8v8 100 €/joukkue/turnaus (sisältää tuomarin)",
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": "3–4 ottelua/joukkue; tuomareina joukkueiden valmentajat",
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.kajaaninhaka.fi/seura/4893/kajaanin-talvicup-2026-p7-p11",
+      "contacts": [
+        {
+          "name": "Toni Soini",
+          "role": "Turnausvastaava",
+          "email": "tonisoini1@gmail.com",
+          "phone": "040 553 47 50"
+        }
+      ],
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "Neljän turnauspäivän sarja 2026: 24.1., 21.2., 28.3. ja 18.4. Seuraavan kauden tietoja ei ole julkaistu; Kajaanin pallohalli on ollut käyttökiellossa maaliskuusta 2026.",
+      "sources": [
+        {
+          "url": "https://www.kajaaninhaka.fi/seura/4893/kajaanin-talvicup-2026-p7-p11",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "fee",
+            "categories",
+            "contacts"
+          ]
+        }
+      ]
+    }
+  ]
+}

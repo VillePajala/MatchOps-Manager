@@ -164,3 +164,7 @@ last checked). The monthly club check in RESEARCH_RUN.md keeps them up to date.
 - ONS uses MyClub; its tournaments are under `/turnaukset/`. Its 5v5 Cup is an adult hobby event.
 - Kempele Talviliiga is run on a Google Sites page (sites.google.com/tervaritjuniorit.fi/talviliiga/).
 - Palloliitto register (tulospalvelu-2026-12-19.txt) lists only Kalajoen Talviliiga and Jussin Cup for this area; most northern cups are not on it.
+
+## Club check findings (pohjoinen, 2026-12-20)
+- Jopox club sites (`/seura/<id>/<slug>` pages, e.g. haupa.fi is Google Sites, tp47.com, tervaritjuniorit.fi, kajaaninhaka.fi) list their tournaments in the "Turnaukset/Tapahtumat" menu; homepage HTML fetch with curl works and the menu links lead to the tournament pages.
+- `keminmaanpallo.fi` (listed domain) is now a spam site; kokkolanpalloseura.fi, oulunharrastefutis.fi, merilappiunited.fi returned no content; onssi.fi/seura blocks automated access (403).
