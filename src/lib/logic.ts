@@ -1,8 +1,9 @@
 import type { Tournament, TournamentRow } from "./schema";
+import type { ClientRow } from "./clientRow";
 
 export type RegistrationState = "open" | "closing_soon" | "closed" | "not_open_yet" | "unknown";
 
-export function registrationState(row: TournamentRow, today: string): RegistrationState {
+export function registrationState(row: Pick<ClientRow, "edition">, today: string): RegistrationState {
   const e = row.edition;
   if (e.status === "cancelled" || e.status === "full" || e.status === "registration_closed" || e.status === "finished") {
     return "closed";
@@ -54,12 +55,12 @@ export type Filters = {
   openOnly?: boolean;
 };
 
-export function applyFilters(rows: TournamentRow[], f: Filters, today: string): TournamentRow[] {
+export function applyFilters(rows: ClientRow[], f: Filters, today: string): ClientRow[] {
   const q = f.q?.trim().toLowerCase();
   return rows.filter((r) => {
     const e = r.edition;
     if (q) {
-      const hay = [r.name, r.city, r.organizer.name, r.region].filter(Boolean).join(" ").toLowerCase();
+      const hay = [r.name, r.city, r.organizer, r.region].filter(Boolean).join(" ").toLowerCase();
       if (!hay.includes(q)) return false;
     }
     if (f.region && r.region !== f.region) return false;
@@ -104,4 +105,19 @@ export function formatDateRange(start: string | null, end: string | null): strin
 
 export function todayHelsinki(): string {
   return new Intl.DateTimeFormat("sv-SE", { timeZone: "Europe/Helsinki" }).format(new Date());
+}
+
+export function daysUntil(today: string, iso: string | null): number | null {
+  return iso ? daysBetween(today, iso) : null;
+}
+
+/** Short Finnish date, e.g. "12.7." or "12.–17.7." (year only when not the current one). */
+export function shortRange(start: string | null, end: string | null, today: string): string {
+  if (!start) return "Ajankohta auki";
+  const [sy, sm, sd] = start.split("-").map(Number);
+  const yr = String(sy) === today.slice(0, 4) ? "" : String(sy);
+  if (!end || end === start) return `${sd}.${sm}.${yr}`;
+  const [ey, em, ed] = end.split("-").map(Number);
+  if (sy === ey && sm === em) return `${sd}.–${ed}.${em}.${yr}`;
+  return `${sd}.${sm}.–${ed}.${em}.${ey === sy ? yr : ey}`;
 }

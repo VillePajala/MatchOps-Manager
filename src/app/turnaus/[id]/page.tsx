@@ -3,14 +3,16 @@ import { notFound } from "next/navigation";
 import { loadTournaments } from "@/lib/data";
 import { formatDateRange, registrationState, todayHelsinki, toRows } from "@/lib/logic";
 import { RegistrationBadge } from "../../RegistrationBadge";
+import { FollowBar } from "@/components/FollowBar";
+import { toClientRow } from "@/lib/clientRow";
 
 export const revalidate = 3600;
 
 function Field({ label, value }: { label: string; value: React.ReactNode }) {
   return value ? (
-      <div className="grid grid-cols-3 gap-2 border-b border-slate-100 py-2 text-sm">
+      <div className="grid gap-0.5 border-b border-slate-100 py-2 text-sm sm:grid-cols-3 sm:gap-2">
         <dt className="text-slate-500">{label}</dt>
-        <dd className="col-span-2">{value}</dd>
+        <dd className="sm:col-span-2">{value}</dd>
       </div>
     ) : null;
 }
@@ -28,7 +30,7 @@ export default async function TournamentPage({ params }: { params: Promise<{ id:
     <article className="space-y-6">
       <Link href="/" className="text-sm text-emerald-700">← Kaikki turnaukset</Link>
       <header>
-        <h1 className="text-2xl font-bold">{tournament.name}</h1>
+        <h1 className="text-xl font-bold md:text-2xl">{tournament.name}</h1>
         <p className="text-slate-600">{[tournament.city, tournament.region].filter(Boolean).join(", ")}</p>
       </header>
 
@@ -50,17 +52,8 @@ export default async function TournamentPage({ params }: { params: Promise<{ id:
             <Field label="Pelipaikat" value={tournament.venues.join(", ")} />
             <Field label="Lisätietoja" value={e.notes} />
           </dl>
-          <div className="mt-4 flex flex-wrap gap-3">
-            {e.registration_url && (
-              <a href={e.registration_url} target="_blank" rel="noopener noreferrer" className="rounded-md bg-emerald-700 px-4 py-2 text-sm font-medium text-white">
-                Ilmoittaudu
-              </a>
-            )}
-            {e.official_url && (
-              <a href={e.official_url} target="_blank" rel="noopener noreferrer" className="rounded-md border border-slate-300 px-4 py-2 text-sm">
-                Turnauksen sivut
-              </a>
-            )}
+          <div className="mt-4">
+            <FollowBar row={toClientRow(row)} />
           </div>
         </section>
       )}
@@ -82,7 +75,7 @@ export default async function TournamentPage({ params }: { params: Promise<{ id:
           <ul>
             {e.sources.map((s) => (
               <li key={s.url}>
-                <a href={s.url} target="_blank" rel="noopener noreferrer" className="underline">{s.url}</a> (tarkistettu {formatDateRange(s.accessed, null)})
+                <a href={s.url} target="_blank" rel="noopener noreferrer" className="break-all underline">{s.url}</a> (tarkistettu {formatDateRange(s.accessed, null)})
               </li>
             ))}
           </ul>

@@ -1,4 +1,5 @@
 import { applyFilters, formatDateRange, registrationState, toRows } from "../logic";
+import { toClientRow } from "../clientRow";
 import { TournamentSchema, type Tournament } from "../schema";
 
 const src = [{ url: "https://example.com", accessed: "2026-12-19", supports: [] }];
@@ -26,7 +27,7 @@ describe("filters", () => {
       t({ id: "unknown-cats" }, { start_date: "2027-03-01" }),
     ],
     today,
-  );
+  ).map(toClientRow);
   it("sorts by start date", () => expect(rows.map((r) => r.id)).toEqual(["girls", "unknown-cats", "boys"]));
   it("filters by birth year and gender but keeps unparsed tournaments", () => {
     expect(applyFilters(rows, { birthYear: 2015, gender: "P" }, today).map((r) => r.id)).toEqual(["unknown-cats", "boys"]);
