@@ -1,0 +1,188 @@
+[
+  {
+    "series_id": "helsingin-kevatturnaus",
+    "name": "Helsingin Kevätturnaus",
+    "organizer": {
+      "name": "Käpylä United ja Helsingin Talviliiga",
+      "website": "https://kevatturnaus.fi/"
+    },
+    "city": "Helsinki",
+    "region": "Uusimaa",
+    "venues": [
+      "Käpylän urheilupuisto",
+      "Oulunkylän urheilupuisto",
+      "Talin liikuntapuisto",
+      "Lassilan liikuntapuisto",
+      "Myllypuron liikuntapuisto",
+      "Tapulikaupungin liikuntapuisto"
+    ],
+    "surface": "outdoor",
+    "recurring": true,
+    "first_held_year": null,
+    "edition": {
+      "year": 2027,
+      "start_date": "2027-05-15",
+      "end_date": "2027-05-16",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": null,
+          "format": "4v4"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2021,
+          "level": null,
+          "format": "4v4"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2014,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2015,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2019,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2020,
+          "level": null,
+          "format": "4v4"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2021,
+          "level": null,
+          "format": "4v4"
+        }
+      ],
+      "categories_text": "Lauantai 15.5.: P2014–P2019 Eliitti/Kilpa ja Haaste, P2020, T2014–15 Kilpa ja Harraste, T2016–17 Haaste, T2020–21; Sunnuntai 16.5.: P2014–P2019 Kilpa ja Harraste, P2021, T2014–15 Haaste, T2016–17 Kilpa ja Harraste, T2018–19; Joukkue pelaa vain toisena päivänä",
+      "fee_text": "8v8 ja 7v7 Eliittisarjat: 189 €/joukkue; 8v8 Kilpa-, Haaste- ja Harrastesarjat: 159 € (tytöt 149 €); 4v4 ja 5v5 sarjat: 109 € (tytöt 99 €); Hinnat ovat sivulla vuoden 2026 hintoina.",
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": "Eliitti; Kilpa; Haaste; Harraste; P2021 ja T2020–21: tasot 1–3",
+      "games_text": "4–5 ottelua yhden päivän aikana; P2014–P2016 ja tytöt 2014–17 8v8; P2017 Eliitti ja Kilpa 7v7; P2018–2019 ja T2018–19 5v5; P2020–21 ja T2020–21 4v4",
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": "https://unitedkevatturnaus.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=kapylautd_0006",
+      "official_url": "https://kevatturnaus.fi/",
+      "contacts": [
+        {
+          "name": "Timo",
+          "role": "Tiedustelut",
+          "email": "timo@kapylaunited.fi",
+          "phone": "040 731 9490"
+        },
+        {
+          "name": "Jenna Hupli",
+          "role": "Otteluohjelmat",
+          "email": "jenna@kapylaunited.fi",
+          "phone": "040 357 9202"
+        }
+      ],
+      "status": "registration_open"
+    },
+    "past_editions_seen": [],
+    "sources": [
+      {
+        "url": "https://kevatturnaus.fi/",
+        "accessed": "2026-12-20",
+        "supports": [
+          "dates",
+          "venues",
+          "organizer",
+          "contacts"
+        ]
+      },
+      {
+        "url": "https://kevatturnaus.fi/?page_id=92",
+        "accessed": "2026-12-20",
+        "supports": [
+          "categories",
+          "fee",
+          "games"
+        ]
+      },
+      {
+        "url": "https://unitedkevatturnaus.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=kapylautd_0006",
+        "accessed": "2026-12-20",
+        "supports": [
+          "registration",
+          "categories",
+          "contacts"
+        ]
+      }
+    ],
+    "confidence": "high",
+    "notes": "Ottelut tekonurmikentillä ympäri Helsinkiä; Otteluohjelma julkaistaan unitedkevatturnaus.torneopal.fi-sivulla toukokuun 2027 alkuun mennessä; Osa sarjoista on täynnä, niihin voi ilmoittautua jonotuslistalle."
+  }
+]
