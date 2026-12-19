@@ -46,31 +46,32 @@ Each run starts in a fresh session on this repository.
    and CI passes, which publishes the update. Change only files under `data/`; anything else blocks
    the auto-merge and waits for the owner.
 
-## Monthly club check (one area per run)
-A separate scheduled run per area (prompt names the area: etela, lansi, ita or pohjoinen). Its goal is that
-every club organising junior tournaments in the area is known and its pages are checked every month, so a
-tournament is found even when it is on no list and no search finds it.
-1. Read `data/research/SCHEMA.md`, `data/research/SOURCES.md` and `data/research/clubs-<area>.json`.
-2. **Complete the club list.** Find every club with junior football (or futsal) in the area's regions: Palloliitto's
-   club directory (seurahaku / alue pages), the organisers on Palloliitto's tournament register (render the whole list,
-   all months), clubs named on tournament pages and in league series, and searches like `<town> jalkapallo juniorit`.
-   Add each missing club: `name`, `town`, `website`, `tournaments_page` null, `platforms` [], `last_checked` null,
-   `tournament_ids` []. Leave out clubs with no junior activity.
-3. **Check every club**, oldest `last_checked` first (null first). Open its website and look for its tournaments:
-   a "turnaukset" / "tapahtumat" / "cup" page, news posts, its Torneopal site (`<name>.torneopal.fi`, Taso
-   `ilmoitajoukkue.php?turnaus=<code>`), Jopox, MyClub, fudisturnaus.com, GameResultsOnline. Record
-   `tournaments_page`, `platforms` (e.g. "torneopal:unitedkevatturnaus", "jopox", "myclub"), the ids of
-   its tournaments in our data, and `last_checked` = today. A club with no tournaments still gets `last_checked`.
-4. **Add what is missing.** Every tournament a club page shows for this or the next year that is not in
-   `data/tournaments/` (check name, city and month) goes into the batch in SCHEMA format, from the club's or
-   tournament's own page. Also update known tournaments whose details on the page differ from our data.
-5. **Platforms.** For each platform in SOURCES.md, find out if it can list all its tournaments (an index page, an API,
-   a search) and use it for this area. Write what works, and what doesn't, into SOURCES.md, so later runs don't
-   repeat the work.
-6. If you run out of time, stop checking clubs; the unchecked ones keep their old date and go first next month.
-7. Import with `CHANGE_TAG=clubs-<area>`, validate and test as in the task above, then open a PR from branch
-   `research/<date>-clubs-<area>` titled "Seurakierros <area> <date>". Its body lists: clubs added, clubs checked
-   and still unchecked (counts), new tournaments with the club where each was found, and platform findings.
+## Club check (one area per run, weekly)
+A separate scheduled run per area (the prompt names the area: etela, lansi, ita or pohjoinen). Goal: every club with
+junior teams in the area has its pages checked about once a month, so a tournament is found even when it is on no
+list and no search finds it.
+
+**Time:** you have no time limit measured in minutes; a run may take hours. Check **at least 40 clubs** (all of them,
+if fewer are unchecked). Stopping earlier "to save time" is a failed run. Save progress as you go (update the clubs
+file and the batch after every ~10 clubs) so nothing is lost if the session ends.
+
+1. Read `data/research/SCHEMA.md`, `data/research/SOURCES.md` and `data/research/clubs-<area>.json`. The list comes from
+   Palloliitto's club directory (clubs with boys' or girls' teams) plus every organiser in our data, so it is close to
+   complete; add a club only when you meet one that is missing (name, town, website).
+2. **Check clubs** in order: `last_checked` null first, then oldest. For each, open its website and find its tournaments:
+   a "turnaukset" / "tapahtumat" / "cup" page, recent news, its Torneopal site (`<name>.torneopal.fi`, Taso
+   `ilmoitajoukkue.php?turnaus=<code>`), Jopox, MyClub, fudisturnaus.com, GameResultsOnline. Record `tournaments_page`,
+   `platforms` (e.g. "torneopal:unitedkevatturnaus", "jopox", "myclub"), the ids of its tournaments in our data, and
+   `last_checked` = today. A club with no tournaments, no website or a site that won't open still gets `last_checked`
+   (write the reason in `note`), so the rotation moves on.
+3. **Add what is missing.** Every tournament a club shows for this or the next year that is not in `data/tournaments/`
+   (check name, city and month) goes into the batch in SCHEMA format, from the club's or tournament's own page. Also
+   update known tournaments whose details on the page differ from our data.
+4. **Platforms.** When a platform turns out to list many tournaments (an index page, an API, a search), use it for this
+   area and write what works, and what doesn't, into SOURCES.md.
+5. Import with `CHANGE_TAG=clubs-<area>`, validate and test as in the task above, then open a PR from branch
+   `research/<date>-clubs-<area>` titled "Seurakierros <area> <date>". Its body lists: clubs checked this run, clubs
+   never checked (counts), new tournaments with the club where each was found, and platform findings.
    Change only files under `data/` (auto-merge rule).
 
 ## Useful source tips (learned in the first research session)

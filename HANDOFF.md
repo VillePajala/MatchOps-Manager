@@ -55,11 +55,14 @@ League-style winter series from the register (talvisarjat, Winterliiga) were lef
 ## Finding every tournament (2026-12-20)
 Helsingin Kevätturnaus was missing: not in Palloliitto's register (which fills up as permits are granted) and
 found by no search. Owner chose to build the base club by club:
-- `data/research/clubs-<area>.json`: every organiser per area (seeded with the 107 in our data; runs add the rest).
-- Monthly club check per area (RESEARCH_RUN.md "Monthly club check"), cloud scheduled tasks at 03:00 Helsinki:
-  Etelä 1st (trig_01HEZdt4FX1hs8Kk2gc9JMaD), Länsi 8th (trig_0171ppw5PZ8uKzrgZFWpAFYB),
-  Itä 15th (trig_016jLN5VVwF4ZmkgTD3GW7J6), Pohjoinen 22nd (trig_01FHhKj8EcDjrKddKPieyTkz). These have
-  WebSearch + WebFetch. All four were also run once on 2026-12-20 to build the base.
+- `data/research/clubs-<area>.json`: every club with boys'/girls' teams from Palloliitto's club directory
+  (tulospalvelu.palloliitto.fi/clubs → spl.torneopal.net getClubs, captured with Playwright 2026-12-20) plus every
+  organiser in our data: 491 clubs (Etelä 154, Länsi 189, Itä 98, Pohjoinen 50).
+- Weekly club check per area, at least 40 clubs per run, oldest first (RESEARCH_RUN.md "Club check"), at 03:00
+  Helsinki: Etelä Tue (trig_01HEZdt4FX1hs8Kk2gc9JMaD), Länsi Wed (trig_0171ppw5PZ8uKzrgZFWpAFYB),
+  Itä Fri (trig_016jLN5VVwF4ZmkgTD3GW7J6), Pohjoinen Sat (trig_01FHhKj8EcDjrKddKPieyTkz). WebSearch + WebFetch.
+  First runs (2026-12-20) stopped after 2-6 min "to save time" (6-26 clubs each); fixed by an explicit
+  no-minutes-limit rule and the 40-club minimum.
 - Platforms: each run records in SOURCES.md which platforms can list their tournaments.
 - The weekly run does a required search sweep (season names, towns, Torneopal, 5 clubs).
 - Not built yet (owner may want later): a "Puuttuuko turnaus?" link for users, and recording how each tournament

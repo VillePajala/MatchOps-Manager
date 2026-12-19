@@ -7,7 +7,7 @@
     "Pohjois-Karjala",
     "Kainuu"
   ],
-  "note": "Organisers of junior football tournaments in this area. Kept by the monthly club check (RESEARCH_RUN.md).",
+  "note": "Clubs with junior teams in this area: Palloliitto's club directory (getClubs, clubs with Pojat/Tytöt teams, 2026-12-20) plus every organiser in our data. Kept by the monthly club check (RESEARCH_RUN.md).",
   "clubs": [
     {
       "name": "FC Vaajakoski",
@@ -18,7 +18,8 @@
       "last_checked": null,
       "tournament_ids": [
         "fc-vaajakoski-3v3-minisoccer"
-      ]
+      ],
+      "palloliitto_id": "3019"
     },
     {
       "name": "Jippo (P14 musta -joukkue)",
@@ -173,7 +174,8 @@
       "last_checked": "2026-12-20",
       "tournament_ids": [
         "kuopion-elo-syysturnaus"
-      ]
+      ],
+      "palloliitto_id": "3734"
     },
     {
       "name": "Kuopion Elo (Palloliiton rekisterissä Männistön Elo)",
@@ -315,7 +317,8 @@
       "last_checked": "2026-12-20",
       "tournament_ids": [
         "heinacup"
-      ]
+      ],
+      "palloliitto_id": "3039"
     },
     {
       "name": "PU-62",
@@ -329,7 +332,8 @@
       "tournament_ids": [
         "pu-62-helmiturnaus",
         "pu-62-t12-elvera-cup"
-      ]
+      ],
+      "palloliitto_id": "2909"
     },
     {
       "name": "Warkauden Jalkapalloklubi (WJK), pojat 2011 -joukkue",
@@ -374,7 +378,745 @@
       "tournaments_page": null,
       "platforms": [],
       "last_checked": null,
-      "tournament_ids": []
+      "tournament_ids": [],
+      "palloliitto_id": "3018"
+    },
+    {
+      "name": "AC BARCA",
+      "short": "AC Barca",
+      "town": "Kuopio",
+      "website": "https://acbarca.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [],
+      "palloliitto_id": "499"
+    },
+    {
+      "name": "CD River Vuoksi",
+      "short": "River Vuoksi",
+      "town": "Imatra",
+      "website": "https://rivervuoksi.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [],
+      "palloliitto_id": "5138"
+    },
+    {
+      "name": "FC Nurmes",
+      "short": "FC Nurmes",
+      "town": "Nurmes",
+      "website": "https://www.facebook.com/people/Fc-Nurmes/100041939186287/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [],
+      "palloliitto_id": "787"
+    },
+    {
+      "name": "FC POGOSTA",
+      "short": "FC Pogosta",
+      "town": "Ilomantsi",
+      "website": "https://fi-fi.facebook.com/FcPogostaSalibandy/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [],
+      "palloliitto_id": "847"
+    },
+    {
+      "name": "FC Siili",
+      "short": "FC Siili",
+      "town": "Siilinjärvi",
+      "website": "https://fcsiili.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [],
+      "palloliitto_id": "2951"
+    },
+    {
+      "name": "Football Club Blackbird Jyväskylä",
+      "short": "FC Blackbird",
+      "town": "Jyväskylä",
+      "website": "https://fcblackbird.com",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [],
+      "palloliitto_id": "3020"
+    },
+    {
+      "name": "Futsalseura Feeniks",
+      "short": "Feeniks",
+      "town": "Jyväskylä",
+      "website": "https://www.fsfeeniks.com",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [],
+      "palloliitto_id": "297"
+    },
+    {
+      "name": "Haapamäen Pallo-Pojat",
+      "short": "HPP",
+      "town": "Keuruu",
+      "website": "https://hpp-suoja.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [],
+      "palloliitto_id": "3021"
+    },
+    {
+      "name": "Heinäveden Palloseura",
+      "short": "HeiPa",
+      "town": "Heinävesi",
+      "website": null,
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [],
+      "palloliitto_id": "2952"
+    },
+    {
+      "name": "Holstin Dynamo",
+      "short": "HoDy",
+      "town": "Jyväskylä",
+      "website": "https://holstindynamo.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [],
+      "palloliitto_id": "5348"
+    },
+    {
+      "name": "IPS",
+      "short": "IPS",
+      "town": "Imatra",
+      "website": "https://imatranpalloseura.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [],
+      "palloliitto_id": "3986"
+    },
+    {
+      "name": "Itä Futsal",
+      "short": "Itä Futsal",
+      "town": "Joensuu",
+      "website": "https://www.itafutsal.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [],
+      "palloliitto_id": "5547"
+    },
+    {
+      "name": "JJK Jyväskylä",
+      "short": "JJK",
+      "town": "Jyväskylä",
+      "website": "https://www.jjk.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [],
+      "palloliitto_id": "3024"
+    },
+    {
+      "name": "JPS-Juniorit",
+      "short": "FC JPS",
+      "town": "Jyväskylä",
+      "website": "https://www.jps.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [],
+      "palloliitto_id": "3692"
+    },
+    {
+      "name": "Jalkapalloseura FC Hertta",
+      "short": "FC Hertta",
+      "town": "Joensuu",
+      "website": "https://fchertta.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [],
+      "palloliitto_id": "2953"
+    },
+    {
+      "name": "Jippo-juniorit",
+      "short": "Jippo-j",
+      "town": "Joensuu",
+      "website": "https://www.jippojuniorit.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [],
+      "palloliitto_id": "2954"
+    },
+    {
+      "name": "Joutsan Seudun Pallo",
+      "short": "JoSePa",
+      "town": "Joutsa",
+      "website": "https://josepa1975.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [],
+      "palloliitto_id": "3025"
+    },
+    {
+      "name": "Juankosken Pyrkivä",
+      "short": "JuPy",
+      "town": "Kuopio",
+      "website": "https://fi-fi.facebook.com/pages/category/Interest/Juankosken-Pyrkivä-Ry-443718079073432",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [],
+      "palloliitto_id": "2956"
+    },
+    {
+      "name": "Juniori STPS",
+      "short": "Juniori STPS",
+      "town": "Savonlinna",
+      "website": "https://www.juniori-stps.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [],
+      "palloliitto_id": "3438"
+    },
+    {
+      "name": "Juniori-Hurtat",
+      "short": "Hurtat",
+      "town": "Lieksa",
+      "website": "https://juniorihurtat.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [],
+      "palloliitto_id": "2957"
+    },
+    {
+      "name": "Juvan Kisa",
+      "short": "JiiKoo",
+      "town": "Juva",
+      "website": "https://www.juvankisa.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [],
+      "palloliitto_id": "2897"
+    },
+    {
+      "name": "JyPK-JJK juniorit",
+      "short": "JyPK-JJK",
+      "town": "Jyväskylä",
+      "website": "https://juniorit.jjk.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [],
+      "palloliitto_id": "3023"
+    },
+    {
+      "name": "Jyväskylän Komeetat",
+      "short": "Komeetat",
+      "town": "Jyväskylä",
+      "website": "https://www.komeetat.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [],
+      "palloliitto_id": "3026"
+    },
+    {
+      "name": "Jyväskylän Nousu",
+      "short": "Nousu",
+      "town": "Jyväskylä",
+      "website": "https://www.jyvaskylannousu.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [],
+      "palloliitto_id": "3027"
+    },
+    {
+      "name": "Jyväskylän Pallokerho",
+      "short": "JyPK",
+      "town": "Jyväskylä",
+      "website": "https://www.jypk.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [],
+      "palloliitto_id": "3028"
+    },
+    {
+      "name": "Jyväskylän Seudun Palloseura",
+      "short": "JPS",
+      "town": "Jyväskylä",
+      "website": "https://www.jps.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [],
+      "palloliitto_id": "3029"
+    },
+    {
+      "name": "Jämsänkosken Ilves",
+      "short": "JIlves",
+      "town": "Jämsä",
+      "website": "https://www.jamsankoskenilves.fi/jalkapallo",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [],
+      "palloliitto_id": "3022"
+    },
+    {
+      "name": "Kangasniemen Palloilijat",
+      "short": "KaPa-51",
+      "town": "Kangasniemi",
+      "website": "https://kapa51.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [],
+      "palloliitto_id": "3030"
+    },
+    {
+      "name": "Keuruun Pallo",
+      "short": "KeuPa",
+      "town": "Keuruu",
+      "website": "https://www.keuruunpallo.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [],
+      "palloliitto_id": "3032"
+    },
+    {
+      "name": "Kiuruveden Palloilijat",
+      "short": "KiuPa",
+      "town": "Kiuruvesi",
+      "website": "https://kiupa.sporttisaitti.com",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [],
+      "palloliitto_id": "2961"
+    },
+    {
+      "name": "Korpilahden Martti",
+      "short": "Martti",
+      "town": "Jyväskylä",
+      "website": "https://korpilahdenmartti.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [],
+      "palloliitto_id": "3033"
+    },
+    {
+      "name": "Kotajärven Pallo",
+      "short": "KoPa",
+      "town": "Lemi",
+      "website": "https://fi-fi.facebook.com/kotajarvenpallo/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [],
+      "palloliitto_id": "3204"
+    },
+    {
+      "name": "Kulennoisten Pallo",
+      "short": "KuP",
+      "town": "Savonlinna",
+      "website": "https://www.kulennoistenpallo.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [],
+      "palloliitto_id": "2985"
+    },
+    {
+      "name": "Kuopion Palloseura",
+      "short": "KuPS",
+      "town": "Kuopio",
+      "website": null,
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [],
+      "palloliitto_id": "2963"
+    },
+    {
+      "name": "Kurkimäen Kisa",
+      "short": "KuKi",
+      "town": "Kuopio",
+      "website": "https://www.kurkimaenkisa.com",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [],
+      "palloliitto_id": "2964"
+    },
+    {
+      "name": "Lapinlahden Pallo-95",
+      "short": "LaPa-95",
+      "town": "Lapinlahti",
+      "website": "https://lapa-95.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [],
+      "palloliitto_id": "2965"
+    },
+    {
+      "name": "Lehmon Pallo-77",
+      "short": "LehPa",
+      "town": "Kontiolahti",
+      "website": "https://lehpa.com/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [],
+      "palloliitto_id": "2966"
+    },
+    {
+      "name": "Leppäveden Leppä",
+      "short": "Leppä",
+      "town": "Laukaa",
+      "website": "https://leppavedenleppa.sporttisaitti.com/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [],
+      "palloliitto_id": "3035"
+    },
+    {
+      "name": "Lievestuoreen Kisa",
+      "short": "KISA",
+      "town": "Laukaa",
+      "website": "https://www.lievestuoreenkisa.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [],
+      "palloliitto_id": "3036"
+    },
+    {
+      "name": "Mikkelin Pallo-Kissat",
+      "short": "MiPK",
+      "town": "Mikkeli",
+      "website": "https://www.mikkelinpallokissat.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [],
+      "palloliitto_id": "2904"
+    },
+    {
+      "name": "Mikkelin Palloilijat",
+      "short": "MP",
+      "town": "Mikkeli",
+      "website": "https://www.mikkelinpalloilijat.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [],
+      "palloliitto_id": "2905"
+    },
+    {
+      "name": "Muuramen Yritys",
+      "short": "MuurY",
+      "town": "Muurame",
+      "website": "https://www.muuramenyritys.net",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [],
+      "palloliitto_id": "3038"
+    },
+    {
+      "name": "Mäntyharjun Jäntevä",
+      "short": "MäJä",
+      "town": "Mäntyharju",
+      "website": "https://www.janteva.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [],
+      "palloliitto_id": "2986"
+    },
+    {
+      "name": "Nilsiän Pallo-Haukat",
+      "short": "NP-H",
+      "town": "Kuopio",
+      "website": "https://www.np-h.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [],
+      "palloliitto_id": "2968"
+    },
+    {
+      "name": "Outokummun Pallo -84",
+      "short": "OuPa",
+      "town": "Outokumpu",
+      "website": "https://www.oupa84.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [],
+      "palloliitto_id": "2969"
+    },
+    {
+      "name": "Pallo-Kerho 37",
+      "short": "PK-37",
+      "town": "Iisalmi",
+      "website": "https://www.pk-37.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [],
+      "palloliitto_id": "2970"
+    },
+    {
+      "name": "Parikkalan Urheilijat",
+      "short": "PaU",
+      "town": "Parikkala",
+      "website": "https://www.parikkalanurheilijat.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [],
+      "palloliitto_id": "4192"
+    },
+    {
+      "name": "Peto United",
+      "short": "Peto United",
+      "town": "Jyväskylä",
+      "website": "https://www.petounited.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [],
+      "palloliitto_id": "6878"
+    },
+    {
+      "name": "Petäjäveden Petäjäiset",
+      "short": "PetPet",
+      "town": "Petäjävesi",
+      "website": "https://petpet.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [],
+      "palloliitto_id": "3040"
+    },
+    {
+      "name": "Polvijärven Palloseura-78",
+      "short": "PoPS-78",
+      "town": "Polvijärvi",
+      "website": "https://pops78.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [],
+      "palloliitto_id": "3227"
+    },
+    {
+      "name": "Rautalammin Urheilijat",
+      "short": "RautU",
+      "town": "Rautalampi",
+      "website": "https://rautalamminurheilijat.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [],
+      "palloliitto_id": "2972"
+    },
+    {
+      "name": "Savitaipaleen Urheilijat",
+      "short": "StU",
+      "town": "Savitaipale",
+      "website": "https://www.savitaipaleenurheilijat.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [],
+      "palloliitto_id": "2912"
+    },
+    {
+      "name": "Savon Pallo",
+      "short": "SaPa",
+      "town": "Pieksämäki",
+      "website": "https://www.savonpallo.com",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [],
+      "palloliitto_id": "2974"
+    },
+    {
+      "name": "Siilinjärven Palloseura",
+      "short": "SiPS",
+      "town": "Siilinjärvi",
+      "website": "https://www.sips.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [],
+      "palloliitto_id": "2975"
+    },
+    {
+      "name": "Simpeleen Urheilijat",
+      "short": "SiU",
+      "town": "Rautjärvi",
+      "website": "https://www.simpeleenurheilijat.fi/jalkapallo/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [],
+      "palloliitto_id": "2914"
+    },
+    {
+      "name": "Sorsakosken Urheilijat",
+      "short": "SoU",
+      "town": "Leppävirta",
+      "website": "https://leppavirta.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [],
+      "palloliitto_id": "2977"
+    },
+    {
+      "name": "Suonenjoen Pallo 52",
+      "short": "SuPa",
+      "town": "Suonenjoki",
+      "website": "https://www.supa-52.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [],
+      "palloliitto_id": "2978"
+    },
+    {
+      "name": "Säynätsalon Riento",
+      "short": "SäyRi",
+      "town": "Jyväskylä",
+      "website": "https://saynatsalonriento.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [],
+      "palloliitto_id": "3041"
+    },
+    {
+      "name": "Taipalsaaren Kisa",
+      "short": "TaiKi",
+      "town": "Taipalsaari",
+      "website": "https://www.taipalsaarenkisa.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [],
+      "palloliitto_id": "2988"
+    },
+    {
+      "name": "Team LKP",
+      "short": "Team LKP",
+      "town": "Laukaa",
+      "website": "https://www.teamlkp.net",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [],
+      "palloliitto_id": "351"
+    },
+    {
+      "name": "Tikkakosken Tikka",
+      "short": "Tikka",
+      "town": "Jyväskylä",
+      "website": "https://www.tikkakoskentikka.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [],
+      "palloliitto_id": "3043"
+    },
+    {
+      "name": "Toivalan Urheilijat",
+      "short": "ToU",
+      "town": "Siilinjärvi",
+      "website": null,
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [],
+      "palloliitto_id": "2979"
+    },
+    {
+      "name": "Uuraisten Raiku",
+      "short": "Raiku",
+      "town": "Uurainen",
+      "website": "https://www.uuraistenraiku.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [],
+      "palloliitto_id": "3044"
+    },
+    {
+      "name": "Vihtavuoren Pamaus",
+      "short": "ViPa",
+      "town": "Laukaa",
+      "website": "https://vihtavuorenpamaus.net",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [],
+      "palloliitto_id": "3045"
+    },
+    {
+      "name": "WJK Varkaus",
+      "short": "WJK",
+      "town": "Varkaus",
+      "website": "https://www.wjk.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [],
+      "palloliitto_id": "2980"
+    },
+    {
+      "name": "Ylämyllyn Yllätys",
+      "short": "Yllätys",
+      "town": "Liperi",
+      "website": "https://www.yly.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [],
+      "palloliitto_id": "2981"
+    },
+    {
+      "name": "Äänekosken Huima",
+      "short": "Huima",
+      "town": "Äänekoski",
+      "website": "https://www.huimajuniorijalkapallo.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": [],
+      "palloliitto_id": "3017"
     }
   ]
 }
