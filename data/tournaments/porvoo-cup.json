@@ -141,17 +141,29 @@
           "format": "5v5"
         }
       ],
-      "categories_text": "Sarjat P2014–P2019 Kilpa / Haaste / Harraste, P2020 Yleis. 5v5 ikäluokat 2017–2020 (pääosin lauantaina), 8v8 ikäluokat 2014–2016 (pääosin sunnuntaina).",
-      "fee_text": "5v5 180 €, Early Bird 120 € 31.12.2026 asti; 8v8 210 €, Early Bird 180 € 31.12.2026 asti.",
+      "categories_text": "P2014–P2019 kilpa, haaste ja harraste; P2020 yleis; 5v5: P2017–P2020, pääosin 12.6.; 8v8: P2014–P2016, pääosin 13.6. Osa sarjoista voidaan pelata eri päivänä.",
+      "fee_text": "5v5 (P2017–P2020): 180 €, Early Bird 120 € 31.12.2026 asti; 8v8 (P2014–P2016): 210 €, Early Bird 180 € 31.12.2026 asti",
       "fee_min_eur": 120,
       "fee_max_eur": 210,
       "packages_text": null,
+      "level_text": "P2014–P2019: kilpa, haaste ja harraste; P2020: yleis",
+      "games_text": "5v5: 4 alkusarjan ottelua, ei jatkopelejä; 8v8: 3 alkusarjan ottelua; Peliaika 1 × 20 min",
+      "results_text": "5v5: ei jatkopelejä; 8v8: sarjan 1. ja 2. pelaavat finaalin, 3. ja 4. pronssiottelun; Tasapisteissä ratkaisevat keskinäisten otteluiden pisteet, maaliero ja tehdyt maalit, sitten kaikkien otteluiden maaliero ja tehdyt maalit, lopuksi arpa",
+      "terms_text": "Peruutus sähköpostilla porvoocup@fcfj.fi; Peruutus ilman kuluja viimeistään 10 viikkoa ennen tapahtumaa, sen jälkeen veloitus täysimääräisenä; Jos turnaus perutaan poikkeusoloihin vedoten, maksut palautetaan täysimääräisinä",
       "team_count_text": null,
       "registration_url": "https://porvoocup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=%C2%A7110_0010",
       "official_url": "https://porvoocup.torneopal.fi/",
+      "contacts": [
+        {
+          "name": null,
+          "role": "Turnauksen yhteystiedot",
+          "email": "porvoocup@fcfj.fi",
+          "phone": "040 149 0330"
+        }
+      ],
       "status": "registration_open",
       "confidence": "high",
-      "notes": "Porvoon suurin juniorijalkapallotapahtuma. Varaa koko viikonloppu, osa sarjoista voidaan pelata eri päivänä. Tulospalvelun listassa 12.–13.6.2027 (sama). Yhteys porvoocup@fcfj.fi.",
+      "notes": "Porvoon suurin juniorijalkapallotapahtuma; pelit la 12.6. ja su 13.6. klo 8–20. Muutokset pelipäiviin ovat mahdollisia, joten varaa koko viikonloppu.",
       "sources": [
         {
           "url": "https://www.fcfj.fi/%F0%9F%8F%86-porvoo-cup-2027-ilmoittautuminen-on-nyt-avoinna/",
@@ -174,6 +186,23 @@
           "accessed": "2026-12-19",
           "supports": [
             "dates"
+          ]
+        },
+        {
+          "url": "https://porvoocup.torneopal.fi/taso/saannot.php",
+          "accessed": "2026-12-19",
+          "supports": [
+            "level",
+            "games",
+            "results",
+            "terms"
+          ]
+        },
+        {
+          "url": "https://porvoocup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=%C2%A7110_0010",
+          "accessed": "2026-12-19",
+          "supports": [
+            "registration_url"
           ]
         }
       ]

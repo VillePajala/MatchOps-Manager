@@ -47,17 +47,29 @@
           "format": "5v5"
         }
       ],
-      "categories_text": "Kaikki sarjat yli 18-vuotiaille. Naiset Taso 1 (7v7) ja Taso 2 (5v5); Miehet Taso 1 (7v7) ja Taso 2 (5v5). Alimpien sarjatasojen harrastejoukkueet, kuntofutisryhmät, kaveri- ja firmaporukat.",
-      "fee_text": "7v7 sarjat Early Bird 195 € (norm. 225 €/joukkue); 5v5 sarjat Early Bird 170 € (norm. 195 €/joukkue). Early Bird 28.2.2027 asti.",
+      "categories_text": "Yli 18-vuotiaat; Naiset Taso 1: 7v7; Naiset Taso 2: 5v5; Miehet Taso 1: 7v7; Miehet Taso 2: 5v5. Alimpien sarjatasojen harrastejoukkueille, kuntofutisryhmille sekä kaveri- ja firmaporukoille.",
+      "fee_text": "Early Bird 28.2.2027 asti: 7v7 sarjat 195 €/joukkue (norm. 225 €/joukkue); 5v5 sarjat 170 €/joukkue (norm. 195 €/joukkue)",
       "fee_min_eur": 170,
       "fee_max_eur": 225,
       "packages_text": null,
+      "level_text": "Naiset Taso 1 (7v7): Etelä Harraste Nelonen–Kutonen ja Kotikenttäsarjan tasot 3–5; Naiset Taso 2 (5v5): Kotikenttäsarjan taso 5 ja Etelän Harraste taso 6; Miehet Taso 1 (7v7): Etelä Harraste Nelonen–Kutonen ja Kotikenttäsarja; Miehet Taso 2 (5v5): Etelä Harraste Kutonen ja Harraste Kotikenttäsarja. Ei 11v11-sarjojen ylempiä divareita (naiset: nelosdivari tai ylemmät, miehet: vitosdivari tai ylemmät).",
+      "games_text": "Kaikissa sarjoissa 1 × 20 min; 4 ottelua/joukkue; Ottelut klo 9–18",
+      "results_text": "Kaikkien sarjojen kolme parasta joukkuetta palkitaan",
+      "terms_text": "Kuluton peruutus 31.5.2027 asti; Sen jälkeen turnausmaksusta palautetaan 50 %; 20.6.2027 jälkeen tehdyistä peruutuksista peritään 100 %; Ilmoittautuminen päättyy 1.8. tai kun sarja on täynnä.",
       "team_count_text": null,
       "registration_url": "https://epsharrasteturnaus.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=eps_0050",
       "official_url": "https://epsharrasteturnaus.torneopal.fi/",
+      "contacts": [
+        {
+          "name": null,
+          "role": "Yhteydenotot",
+          "email": "tapahtumat@espoonpalloseura.fi",
+          "phone": null
+        }
+      ],
       "status": "registration_open",
       "confidence": "high",
-      "notes": "Aikuisten harrasteturnaus, ei Palloliiton tulospalvelun turnauslistalla. Ottelut klo 9–18, 1 x 20 min, 4 ottelua / joukkue. Kuluton peruutus 31.5.2027 asti, 50 % palautus; 20.6.2027 jälkeen 100 %. Ilmoittautuminen päättyy 1.8. tai kun sarja täynnä.",
+      "notes": "Aikuisten harrasteturnaus; Pelaajat ja toimihenkilöt eivät ole järjestäjän vakuuttamia; Kentät Espoonlahden urheilupuiston tekonurmilla (Espoonlahdentie 2).",
       "sources": [
         {
           "url": "https://epsharrasteturnaus.torneopal.fi/",

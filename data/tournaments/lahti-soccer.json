@@ -8,6 +8,11 @@
   "city": "Lahti",
   "region": "Päijät-Häme",
   "venues": [
+    "Nastolan Urheilukeskus",
+    "Kivimaa",
+    "Mukkula",
+    "Jalkaranta",
+    "Pajulahti",
     "Kisapuisto"
   ],
   "surface": "outdoor",
@@ -20,19 +25,176 @@
       "start_date": "2027-08-07",
       "end_date": "2027-08-08",
       "registration_opens": null,
-      "registration_deadline": null,
-      "categories": [],
-      "categories_text": null,
-      "fee_text": null,
-      "fee_min_eur": null,
-      "fee_max_eur": null,
-      "packages_text": null,
+      "registration_deadline": "2027-06-20",
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": "taso 1",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": "taso 2",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": "taso 1",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": "taso 2",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": "taso 3",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "taso 1",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "taso 2",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "taso 3",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "taso 1",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "taso 2",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "taso 3",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "kilpa",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "kilpa",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": "kilpa",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": "haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": "harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2013,
+          "level": "haaste",
+          "format": "11v11"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2013,
+          "level": "harraste",
+          "format": "11v11"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2012,
+          "level": "haaste",
+          "format": "11v11"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2012,
+          "level": "harraste",
+          "format": "11v11"
+        }
+      ],
+      "categories_text": "P7 (2020) taso 1–2; P8 (2019), P9 (2018), P10 (2017) taso 1–3; P11 (2016), P12 (2015), P13 (2014) kilpa / haaste / harraste; P14 (2013), P15 (2012) haaste / harraste. Kaikki sarjat la–su",
+      "fee_text": "P7–P10 (5v5): 149 €/joukkue; P11–P13 (8v8): 249 €/joukkue; P14–P15 (11v11): 299 €/joukkue. Turnausmaksut -25 % 31.12. asti alennuskoodilla",
+      "fee_min_eur": 149,
+      "fee_max_eur": 299,
+      "packages_text": "6.–8.8. koulumajoitus Lahden Lyseolla (Lahdenkatu 6), kaikki ruokailut: 120 €/hlö; 7.–8.8. koulumajoitus Lahden Lyseolla, kaikki ruokailut: 90 €/hlö; 6.–8.8. Pajulahti, opistotasoinen majoitus 2–6 hh ja kaikki ruokailut: 179 €/hlö (lapset 6–16-v), 189 €/hlö (aikuiset); 7.–8.8. Pajulahti, majoitus ja kaikki ruokailut: 111 €/hlö (lapset 6–16-v), 124 €/hlö (aikuiset); Ruokailu Lahdessa: la lounas 12 €, la päivällinen 12 €, su lounas 12 €",
+      "level_text": "P7: taso 1–2; P8–P10: taso 1–3; P11–P13: kilpa / haaste / harraste; P14–P15: haaste / harraste",
+      "games_text": "P7–P10 5v5: 1 × 25 min, 4 ottelua; P11–P13 8v8: 2 × 20 min, 5–6 ottelua; P14–P15 11v11: 2 × 25 min, 5–6 ottelua",
+      "results_text": "Pisteet lasketaan (voitosta 3 pistettä, tasapelistä 1 piste); sijoituksista pelattavissa sarjoissa kolme parasta palkitaan mitalein ja voittaja pokaalilla; P7–P10: osallistujamitalit kaikille",
+      "terms_text": "Kuluton peruutus 30.4.2027 asti; Osallistumismaksu laskutetaan ilmoittautumisen yhteydessä; Majoitus- ja ruokailumaksut laskutetaan turnauksen jälkeisellä viikolla, eräpäivä 7 vrk",
       "team_count_text": null,
-      "registration_url": null,
-      "official_url": "https://www.fclahtijuniorit.fi/seura/307/lahti-soccer-7-882027",
-      "status": "announced",
+      "registration_url": "https://lahtisoccer2027.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=fclahti_0036",
+      "official_url": "https://lahtisoccer2027.torneopal.fi/",
+      "contacts": [
+        {
+          "name": "Teemu Saares",
+          "role": null,
+          "email": "teemu.saares@fclahtijuniorit.fi",
+          "phone": null
+        }
+      ],
+      "status": "registration_open",
       "confidence": "high",
-      "notes": "Seuran sivu ohjaa ilmoittautumaan turnaussivustolle lahtisoccer2027.torneopal.fi, mutta sivustolla ei vielä ollut sisältöä 19.12.2026. Tulospalvelun listassa 7.–8.8.2027 Kisapuisto (sama).",
+      "notes": "Pelipaikat alustavia, lopulliset vahvistuvat kevään 2027 aikana: P8–P10 Nastola, P11 Kivimaa ja Mukkula, P12 Jalkaranta, P13–P14 Pajulahti, P15 Kisapuisto. Tietokuvassa P13 on vain haaste / harraste, mutta ilmoittautumislomakkeella myös kilpa; Torneopalin sarjalistassa P7 taso 2 on kahdesti. Hintojen tähti (*) on selittämättä turnaustietokuvassa. Hotellimajoituksen tiedot päivitetään syksyn aikana.",
       "sources": [
         {
           "url": "https://www.fclahtijuniorit.fi/seura/307/lahti-soccer-7-882027",
@@ -46,6 +208,36 @@
           "accessed": "2026-12-19",
           "supports": [
             "venue"
+          ]
+        },
+        {
+          "url": "https://lahtisoccer2027.torneopal.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "categories",
+            "packages",
+            "terms",
+            "registration_deadline",
+            "contacts",
+            "venues",
+            "fee"
+          ]
+        },
+        {
+          "url": "https://lahtisoccer2027.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=fclahti_0036",
+          "accessed": "2026-12-19",
+          "supports": [
+            "registration_url",
+            "packages",
+            "status"
+          ]
+        },
+        {
+          "url": "https://lahtisoccer2027.torneopal.fi/taso/saannot.php",
+          "accessed": "2026-12-19",
+          "supports": [
+            "results"
           ]
         }
       ]

@@ -137,17 +137,29 @@
           "format": "4v4"
         }
       ],
-      "categories_text": "La 4.9.2027: Pojat U9 (2018) 5v5 Eliitti/Kilpa/Haaste/Harraste; Pojat U7 (2020) 4v4 Kilpa/Haaste/Harraste; Tytöt U7 (2020) 4v4 Enemmän/Vähemmän pelanneet. Su 5.9.2027: Pojat U8 (2019) 5v5 Eliitti/Kilpa/Haaste/Harraste; Tytöt U9 (2018) ja U8 (2019) 5v5 Kilpa/Haaste; Pojat ja tytöt U6 (2021) 4v4 Enemmän/Vähemmän pelanneet.",
-      "fee_text": "U9–U8 sarjat: Early Bird 110 €/joukkue (norm. 130 €/joukkue); U7 ja U6 sarjat: Early Bird 95 € (norm. 110 €/joukkue). Early Bird 15.2.2027 asti.",
+      "categories_text": "4.9. Pojat U9 (2018) 5v5: Eliitti, Kilpa, Haaste, Harraste; 4.9. Pojat U7 (2020) 4v4: Kilpa, Haaste, Harraste; 4.9. Tytöt U7 (2020) 4v4: Enemmän pelanneet, Vähemmän pelanneet; 5.9. Pojat U8 (2019) 5v5: Eliitti, Kilpa, Haaste, Harraste; 5.9. Tytöt U9 (2018) 5v5: Kilpa, Haaste; 5.9. Tytöt U8 (2019) 5v5: Kilpa, Haaste; 5.9. Pojat ja tytöt U6 (2021) 4v4: Enemmän pelanneet, Vähemmän pelanneet",
+      "fee_text": "Early Bird 15.2.2027 asti: U9–U8 sarjat 110 €/joukkue (norm. 130 €/joukkue); U7 ja U6 sarjat 95 €/joukkue (norm. 110 €/joukkue)",
       "fee_min_eur": 95,
       "fee_max_eur": 130,
       "packages_text": null,
-      "team_count_text": "Viime vuonna mukana yli 200 joukkuetta.",
+      "level_text": "Pojat U9 ja U8: Eliitti, Kilpa, Haaste, Harraste; Pojat U7: Kilpa, Haaste, Harraste; Tytöt U9 ja U8: Kilpa, Haaste; Tytöt U7 ja U6 sekä pojat U6: Enemmän pelanneet, Vähemmän pelanneet",
+      "games_text": "U9–U8 5v5: 1 × 20 min, 4 ottelua/joukkue; U7–U6 4v4: 1 × 20 min, 3 ottelua/joukkue; Jokainen ikäluokka pelaa yksipäiväisen turnauksen",
+      "results_text": null,
+      "terms_text": "Kuluton peruutus 13.6.2027 asti; Sen jälkeen turnausmaksusta palautetaan 50 %; 25.7.2027 jälkeen tehdyistä peruutuksista peritään 100 %; Ilmoittautuminen sulkeutuu 8.8.2027 tai kun sarja on täynnä",
+      "team_count_text": "Viime vuonna mukana yli 200 joukkuetta",
       "registration_url": "https://espoonlahticupu6_u9.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=eps_0051",
       "official_url": "https://espoonlahticupu6_u9.torneopal.fi/",
+      "contacts": [
+        {
+          "name": null,
+          "role": "Yhteydenotot",
+          "email": "tapahtumat@espoonpalloseura.fi",
+          "phone": null
+        }
+      ],
       "status": "registration_open",
       "confidence": "high",
-      "notes": "Jokainen ikäluokka pelaa yksipäiväisen turnauksen. U8–U9 1 x 20 min, 4 ottelua; U6–U7 1 x 20 min, 3 ottelua. Ilmoittautuminen sulkeutuu 8.8.2027 tai kun sarja on täynnä. Kuluton peruutus 13.6.2027 asti, sen jälkeen 50 % palautus; 25.7.2027 jälkeen 100 % maksusta.",
+      "notes": "Jokainen pelaaja palkitaan turnausmitalilla (enintään 10 kpl/joukkue) ja joukkueet saavat itse jaettavaksi yhden tsempparipalkinnon; Kentät Espoonlahden metroaseman ja Lippulaivan vieressä (Espoonlahdentie 2).",
       "sources": [
         {
           "url": "https://www.espoonpalloseura.fi/tapahtumat/turnaukset/",

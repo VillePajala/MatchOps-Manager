@@ -28,9 +28,14 @@
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
       "team_count_text": null,
       "registration_url": null,
       "official_url": null,
+      "contacts": [],
       "status": "finished",
       "confidence": "medium",
       "notes": null,
@@ -78,12 +83,30 @@
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
-      "team_count_text": "Over 1 500 young players (earlier edition)",
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": "Noin 120–140 joukkuetta vuosittain",
       "registration_url": null,
       "official_url": "https://www.palloliitto.fi/juniorijalkapallon-saimaa-turnaus",
+      "contacts": [
+        {
+          "name": "Mika Järvinen",
+          "role": "Kilpailuasiantuntija, Itäinen",
+          "email": "mika.jarvinen@palloliitto.fi",
+          "phone": "+358407640103"
+        },
+        {
+          "name": "Timo Valkeapää",
+          "role": "Alueellinen kilpailupäällikkö, Itäinen",
+          "email": "timo.valkeapaa@palloliitto.fi",
+          "phone": "+358400846280"
+        }
+      ],
       "status": "announced",
       "confidence": "medium",
-      "notes": "52. Saimaa Turnaus 9.–10.10.2027 Palloliiton tulospalvelun turnauslistan mukaan; turnaussivulla vielä vuoden 2026 tiedot. 2026: P16–P10 ja T18 kaksipäiväisinä, P8–P9 ja T9–T15 yksipäiväisinä; osallistumismaksut 2026: kaksipäiväiset 280 €/joukkue, yksipäiväiset 120 €/joukkue; ilmoittautuminen Tasossa 31.8. mennessä. Turnaus pelataan aina seuraavan vuoden ikärajoilla.",
+      "notes": "52. Saimaa Turnaus 9.–10.10.2027 Palloliiton tulospalvelun turnauslistan mukaan; turnaussivulla on vielä vuoden 2026 (51.) tiedot, joten 2027 sarjoja, maksuja, ottelumääriä ja ilmoittautumisaikaa ei voitu vahvistaa. 2026: P16–P10 ja T18 kaksipäiväisinä, P8–P9 ja T9–T15 yksipäiväisinä; osallistumismaksut 2026: kaksipäiväiset 280 €/joukkue, yksipäiväiset 120 €/joukkue; ilmoittautuminen Tasossa 31.8. mennessä; ainoastaan hotellimajoitus. Turnaus pelataan aina seuraavan vuoden ikärajoilla. Yhteystiedot turnaussivulta (Lisätietoja Saimaa turnauksesta).",
       "sources": [
         {
           "url": "https://www.palloliitto.fi/ajankohtaista/saimaa-turnaus-jarjestetaan-3-4102026-suojelijana-toimii-eveliina-summanen",

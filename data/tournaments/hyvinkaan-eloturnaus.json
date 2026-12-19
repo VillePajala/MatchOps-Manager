@@ -149,17 +149,29 @@
           "format": "5v5"
         }
       ],
-      "categories_text": "2014–2017-syntyneet tytöt ja pojat. Pojat 2014–2016: Taso 1 (Etelän tasot 1–2), Taso 2 (3–4), Taso 3 (5–6), 8v8. Pojat 2017: Taso 1 7v7, Tasot 2–3 5v5. Tytöt 2014–2016: Taso 1 (Etelän tasot 2–3) ja Taso 2 (4–5), 8v8. Tytöt 2017: Taso 1 7v7, Taso 2 5v5. 3 ottelua / päivä.",
-      "fee_text": "Early Bird (4 ensimmäistä paikkaa, ei HyPS, kussakin sarjassa tai 31.12.2026 saakka): 1-taso U13 & U12 279 €, muut 8v8 259 €, U10 1-taso 7v7 229 €, U10 2- & 3-taso 5v5 209 €. Normaalihinnat: 329 € / 299 € / 269 € / 239 €. Kahden yön koulumajoituksen varanneille 100 % ja yhden yön 50 % alennus osallistumismaksusta (31.12.2026 mennessä).",
+      "categories_text": "Pojat: P2014–P2016 Taso 1 (Etelän tasot 1–2), Taso 2 (3–4), Taso 3 (5–6) 8v8; P2017 Taso 1 7v7, Taso 2–3 5v5; Tytöt: T2014–T2016 Taso 1 (Etelän tasot 2–3), Taso 2 (4–5) 8v8; T2017 Taso 1 7v7, Taso 2 5v5. Kaikki sarjat kaksipäiväisiä 31.7.–1.8.; joukkue voi halutessaan aloittaa yhdellä ottelulla pe 30.7.",
+      "fee_text": "Early Bird (31.12.2026 asti tai kunnes sarjassa on neljä joukkuetta, HyPS-joukkueita ei lasketa): U12–U13 Taso 1 8v8 279 €/joukkue; muut 8v8 259 €/joukkue; U10 Taso 1 7v7 229 €/joukkue; U10 Taso 2–3 5v5 209 €/joukkue; Normaalihinta: U12–U13 Taso 1 8v8 329 €/joukkue; muut 8v8 299 €/joukkue; U10 Taso 1 7v7 269 €/joukkue; U10 Taso 2–3 5v5 239 €/joukkue",
       "fee_min_eur": 209,
       "fee_max_eur": 329,
-      "packages_text": "Koulumajoituspaketit (sis. lämpimät ateriat saapumispäivän päivällisestä lähtöpäivän lounaaseen), kuljetuspaketit ja joukkueruokailupaketit (myyntiin viimeistään keväällä 2027) Torneopalin kautta. Passit vahvistettava 31.5.2027 mennessä.",
-      "team_count_text": "2026: 218 joukkuetta, joista 21 ulkomaalaista.",
+      "packages_text": "Koulumajoitus 2 yötä 30.7.–1.8. 120 €/hlö (majoitus ja ateriat); Koulumajoitus 1 yö 31.7.–1.8. 80 €/hlö (majoitus ja ateriat); Kuljetuspaketti 25 €/hlö; Quality Hotel Sveitsi 1 hh 124 €/vrk, 2 hh 139 €/vrk, 3 hh 164 €/vrk (aamiainen sisältyy); Joukkueruokailujen hinnat julkaistaan keväällä 2027. Koulumajoituksen 31.12.2026 mennessä varanneille alennus osallistumismaksusta: 2 yötä 100 %, 1 yö 50 %.",
+      "level_text": "Pojat: Taso 1 (Etelän tasot 1–2), Taso 2 (3–4), Taso 3 (5–6); Tytöt: Taso 1 (Etelän tasot 2–3), Taso 2 (4–5)",
+      "games_text": "3 ottelua/päivä; Peliaika 2 × 25 min (P/T2014–2015 Taso 1); Peliaika 2 × 18 min (muut sarjat); Perjantain 30.7. ottelu alkaa aikaisintaan klo 14",
+      "results_text": "Jokaisessa sarjassa voittaja pokaalilla ja kolme parasta mitalein; Jokaiselle joukkueelle tsemppari-palkinto; Finaalit su pääosin Kankurin liikuntapuistossa",
+      "terms_text": "Kuluton peruutus 31.3.2027 asti, jos laskua ei ole maksettu; Maksetun peruutuksesta 15 € käsittelymaksu; 1.–30.4.2027 peruutus: 50 % osallistumismaksusta palautetaan; 1.5.2027 alkaen koko osallistumismaksu; Alle 14 vrk ennen turnausta peruutusmaksu 150 € lisäksi; Passien kuluton peruutus 31.5.2027 asti",
+      "team_count_text": "2026: 218 joukkuetta, joista 21 ulkomaalaista",
       "registration_url": "https://eloturnaus.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=hyps_0080",
       "official_url": "https://www.hyps.fi/turnaukset-ja-tapahtumat/eloturnaus/",
+      "contacts": [
+        {
+          "name": "Janne Bruun",
+          "role": "Toiminnanjohtaja",
+          "email": "janne.bruun@hyps.fi",
+          "phone": "044 901 1233"
+        }
+      ],
       "status": "registration_open",
       "confidence": "high",
-      "notes": "Sarjat kaksipäiväisiä 31.7.–1.8.2027; halutessaan joukkue voi aloittaa yhdellä ottelulla jo pe 30.7. Ilmoittautuminen sulkeutuu sarjojen täyttyessä, sarjakoot vahvistetaan huhtikuussa 2027; täydessä sarjassa kannattaa ilmoittautua jonoon. Kuluton peruutus 31.3.2027 asti (jos laskua ei maksettu).",
+      "notes": "Ilmoittautuminen sulkeutuu sarjojen täyttyessä; sarjakoot vahvistetaan huhtikuussa 2027. Täydessä sarjassa voi ilmoittautua jonoon. Torneopalin ilmoittautumissivulla koulumajoituspaketit on merkitty Early Bird -hintaisiksi. Ruokailuaikojen ja erityisruokavalioiden ilmoitus 8.6. mennessä.",
       "sources": [
         {
           "url": "https://www.hyps.fi/turnaukset-ja-tapahtumat/eloturnaus/",
@@ -189,6 +201,15 @@
           "accessed": "2026-12-19",
           "supports": [
             "team_count"
+          ]
+        },
+        {
+          "url": "https://eloturnaus.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=hyps_0080",
+          "accessed": "2026-12-19",
+          "supports": [
+            "registration_url",
+            "packages",
+            "terms"
           ]
         }
       ]

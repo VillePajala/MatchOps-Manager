@@ -20,7 +20,7 @@
       "start_date": "2027-02-13",
       "end_date": "2027-02-14",
       "registration_opens": "2026-10-16",
-      "registration_deadline": null,
+      "registration_deadline": "2027-01-17",
       "categories": [
         {
           "gender": "P",
@@ -35,17 +35,29 @@
           "format": null
         }
       ],
-      "categories_text": "P11 (2016) Harraste 12 joukkuetta, 2-päiväinen (la alkusarja, su loppusarja), 8v8, 1 x 25 min, 3 peliä/päivä. Lisäksi P13 (2014) miniturnaus la 13.2.",
-      "fee_text": "Kaksipäiväisen turnauksen hinta on 220 EUR.",
+      "categories_text": "13.–14.2. P11 (2016) harraste 8v8; 13.2. P13 (2014) harraste miniturnaus",
+      "fee_text": "220 € (kaksipäiväinen turnaus)",
       "fee_min_eur": 220,
       "fee_max_eur": 220,
       "packages_text": null,
-      "team_count_text": "P11: 12 joukkuetta.",
+      "level_text": "Harraste",
+      "games_text": "P11 (2016): 6 ottelua, 3 päivässä; Pelimuoto 8v8, peliaika 1 × 25 min ilman puoliaikaa",
+      "results_text": "Alkulohkojen kaksi parasta ja kaksi parasta kolmosta pelaavat sijoista 1–8 cup-muotoisena; Muut pelaavat sijoista 9–12 sarjana; Sarjojen voittajat palkitaan pokaalilla; Jokaiselle joukkueelle tsemppipalkinto",
+      "terms_text": "Ilmoittautuminen päättyy 17.1.2027; Peruutus veloituksetta viimeiseen ilmoittautumispäivään asti, sen jälkeen maksua ei palauteta; Jos turnaus perutaan, maksu palautetaan; Osallistumislasku lähetetään ilmoittautumisen yhteydessä annettuun sähköpostiosoitteeseen",
+      "team_count_text": "P11 (2016): 12 joukkuetta",
       "registration_url": "https://njswintercup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=njs_0044",
       "official_url": "https://njswintercup.torneopal.fi/",
+      "contacts": [
+        {
+          "name": null,
+          "role": "Lisätiedot",
+          "email": "turnaukset@njs.fi",
+          "phone": null
+        }
+      ],
       "status": "registration_open",
       "confidence": "high",
-      "notes": "Harrastetason halliturnaus Klaukkalassa (Kisatie 9). Seuran Jopox-sivulla sarjoina P10 (2017) ja P11 (2016); Torneopal-sivulla P11 (2016) ja P13 (2014) miniturnaus – tarkista ajantasainen tieto Torneopalista. Lisätietoja turnaukset@njs.fi.",
+      "notes": "Harrastetason halliturnaus Klaukkalassa (Kisatie 9). Ilmoittautumissivu mainitsee harrastesarjat 2017- ja 2016-syntyneille pojille ja että tyttöjoukkueet ovat tervetulleita, turnaussivulla sarjoina P11 (2016) ja P13 (2014); varmista järjestäjältä. Otteluohjelma julkaistaan noin 2 viikkoa ennen turnausta.",
       "sources": [
         {
           "url": "https://njs.jopox.fi/seura/5072/njs-winter-cup-2027",
@@ -73,6 +85,23 @@
             "categories",
             "registration_opens",
             "registration_url"
+          ]
+        },
+        {
+          "url": "https://njswintercup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=njs_0044",
+          "accessed": "2026-12-19",
+          "supports": [
+            "registration_deadline",
+            "terms",
+            "registration_url"
+          ]
+        },
+        {
+          "url": "https://njswintercup.torneopal.fi/taso/saannot.php",
+          "accessed": "2026-12-19",
+          "supports": [
+            "games",
+            "results"
           ]
         }
       ]

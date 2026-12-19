@@ -35,17 +35,29 @@
           "format": "7v7"
         }
       ],
-      "categories_text": "P10 ja P11; kilpailullisille haastejoukkueille ja oman alueen ylimmillä tai keskimmäisillä tasoilla pelaaville (esim. Etelän tasot 1–3). 7 vs. 7, 2 x 20 min, 5–6 ottelua / joukkue.",
-      "fee_text": "Joukkueen turnausmaksu 195 € / joukkue (laskutetaan marras–joulukuussa 2026) + osallistujamaksu 129 € / henkilö (laskutetaan tapahtuman jälkeen).",
+      "categories_text": "P10 ja P11: 7v7. Kilpailullisille haastejoukkueille sekä oman alueen ylimmillä tai keskimmäisillä sarjatasoilla (esim. Etelän tasot 1–3) pelaaville joukkueille.",
+      "fee_text": "Joukkueen turnausmaksu 195 €/joukkue (laskutetaan marras–joulukuussa 2026); Osallistujamaksu 129 €/hlö (laskutetaan tapahtuman jälkeen)",
       "fee_min_eur": 195,
       "fee_max_eur": 195,
-      "packages_text": "Osallistuminen edellyttää majoitusta ja täysihoitoa Eerikkilässä: osallistujamaksu 129 € / henkilö (1 yön majoitus, täysihoito, lisälounas, lisäpäivällinen). Majoitus Players' House (3–5 hh) tai Frenckell Economy (2–4 hh). Saunavuoro 60 € alv 0 % / tunti.",
-      "team_count_text": "Mukaan mahtuu vain 16 joukkuetta per turnaus.",
+      "packages_text": "Osallistujamaksu 129 €/hlö: 1 yön majoitus, täysihoito, lisälounas ja lisäpäivällinen; Majoitus: Players' House 3–5 hengen huoneet tai Frenckell Economy 2–4 hengen huoneet; Saunavuoro 60 €/tunti (alv 0 %). Osallistuminen edellyttää majoitusta ja ruokailua Eerikkilässä.",
+      "level_text": "Kilpailulliset haastejoukkueet; Oman alueen ylimmät tai keskimmäiset sarjatasot (esim. Etelän tasot 1–3)",
+      "games_text": "7v7; 2 × 20 min, tauko 3 min; 5–6 ottelua/joukkue",
+      "results_text": "Palkinnot kolmelle parhaalle joukkueelle; Tsempparipalkinto jokaiselle joukkueelle",
+      "terms_text": "Joukkueen turnausmaksu laskutetaan marras–joulukuussa 2026; Osallistujamaksut laskutetaan tapahtuman jälkeen; Koko varauksen peruutus 61–180 vrk ennen 10 %, 31–60 vrk ennen 20 %, 15–30 vrk ennen 50 %, alle 15 vrk ennen 100 %; Laskun maksuaika 10 vrk. Ehdot: Eerikkilän VST-peruutus- ja varausehdot.",
+      "team_count_text": "Enintään 16 joukkuetta per turnaus",
       "registration_url": "https://eerikkilachallengercup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=eerikkila_0001",
       "official_url": "https://eerikkila.fi/tuote/eerikkila-challenger-jalkapalloturnaus/",
+      "contacts": [
+        {
+          "name": "Markus Sissala",
+          "role": "Yhteyspäällikkö",
+          "email": "markus.sissala@eerikkila.fi",
+          "phone": "040 589 4217"
+        }
+      ],
       "status": "registration_open",
       "confidence": "high",
-      "notes": "Ilmoittautuminen Torneopalin kautta, päättyy 28.2.2027. Osallistujat ilmoitetaan myöhemmin Lyytin kautta. Turnaus on VST-toimintaa, joten osallistuminen ilman majoitusta ei ole mahdollista. Ikäluokan syntymävuosi (2017/2016) päätelty ikäluokista P/T10–11.",
+      "notes": "Ilmoittautuminen Torneopalin kautta, päättyy 28.2.2027; Osallistujat ilmoitetaan myöhemmin Lyytin kautta (linkki joukkueen yhteyshenkilölle noin 2 kk ennen tapahtumaa); Turnaus on VST-toimintaa, joten osallistuminen ilman majoitusta ei ole mahdollista; Otteluohjelma julkaistaan noin 1–2 kk ennen tapahtumaa; Ottelut Eerikkilän ulkotekonurmikentillä, tarvittaessa halli.",
       "sources": [
         {
           "url": "https://eerikkila.fi/tuote/eerikkila-challenger-jalkapalloturnaus/",
@@ -54,6 +66,20 @@
             "dates",
             "categories",
             "team_count"
+          ]
+        },
+        {
+          "url": "https://eerikkila.fi/urheilu/https-eerikkila-fi-urheilu-peruutus-ja-varausehdot-_vst_0925/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "terms"
+          ]
+        },
+        {
+          "url": "https://eerikkilachallengercup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=eerikkila_0001",
+          "accessed": "2026-12-19",
+          "supports": [
+            "registration_url"
           ]
         }
       ]

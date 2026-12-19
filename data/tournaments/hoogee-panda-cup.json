@@ -221,17 +221,29 @@
           "format": "7v7"
         }
       ],
-      "categories_text": "Tyttöjen ja naisten turnaus 16.–18.4.2027, poikien turnaus 24.–25.4.2027; jokaiselle joukkueelle yksipäiväinen. P/T2018–2021 5v5 Haaste/Harraste; P/T2017 8v8 Haaste ja 5v5 Harraste; P/T2014–2016 8v8 Haaste/Harraste; Naisten harrastesarja 7v7 (16.4.). 4 ottelua / joukkue.",
-      "fee_text": "5v5-sarjat 150 €; 8v8-sarjat 180 €; Naisten harrastesarja 7v7 250 €. Hinnat samat tytöille ja pojille.",
+      "categories_text": "Yksipäiväiset sarjat: 16.4. Naiset 7v7 harraste; 17.4. T2014 8v8, T2015 8v8, T2018 5v5, T2019 5v5; 18.4. T2016 8v8, T2017 8v8 haaste, T2017 5v5 harraste, T2020 5v5, T2021 5v5; 24.4. P2014 8v8, P2016 8v8, P2018 5v5, P2019 5v5; 25.4. P2015 8v8, P2017 8v8 haaste, P2017 5v5 harraste, P2020 5v5, P2021 5v5",
+      "fee_text": "5v5-sarjat 150 €; 8v8-sarjat 180 €; Naisten harrastesarja 7v7 250 €. Hinnat ovat samat tytöille ja pojille.",
       "fee_min_eur": 150,
       "fee_max_eur": 250,
-      "packages_text": "Sivustolla osio 'Majoitus ja ruokailu'.",
+      "packages_text": null,
+      "level_text": "Haaste ja harraste (P/T2017: 8v8 haaste ja 5v5 harraste); Naisten harrastesarja",
+      "games_text": "Jokaisessa sarjassa 4 ottelua/joukkue; Peliaika 1 × 25 min",
+      "results_text": "8v8-sarjat: vähintään yksi jatkopeli alkulohkon sijoituksen mukaan; 5v5- ja 4v4-sarjat: osallistujamitali kaikille",
+      "terms_text": "Peruutus viimeistään 8 viikkoa ennen: 100 % hinnasta takaisin; Peruutus viimeistään 5 viikkoa ennen: 50 % takaisin; Peruutus 3 viikkoa ennen tai myöhemmin: ei palautusta",
       "team_count_text": null,
       "registration_url": "https://pandacup.fi/ilmoittautuminen",
       "official_url": "https://pandacup.fi/",
+      "contacts": [
+        {
+          "name": null,
+          "role": "Panda Cup Pääkonttori",
+          "email": "info@pandacup.fi",
+          "phone": null
+        }
+      ],
       "status": "registration_open",
       "confidence": "high",
-      "notes": "Vanhempien vapaaehtoisvoimin järjestämä kaveriturnaus; tuotot junioritoimintaan ja vähintään 1 500 € HooGeen sosiaaliseen rahastoon. Tulospalvelussa 17.–18.4. ja 24.–25.4.2027; järjestäjän mukaan tyttöjen/naisten osuus alkaa jo pe 16.4.",
+      "notes": "Vanhempien vapaaehtoisvoimin järjestämä kaveriturnaus; tuotot junioritoimintaan ja vähintään 1 500 € HooGeen Sosiaaliseen Rahastoon. Pelipaikat Etelä-Espoossa ja Kauniaisissa. Sivusto listaa majoitus- ja ruokailuvaihtoehtoja, mutta ei turnauksen omia pakettihintoja.",
       "sources": [
         {
           "url": "https://pandacup.fi/",
@@ -255,6 +267,36 @@
           "accessed": "2026-12-19",
           "supports": [
             "status"
+          ]
+        },
+        {
+          "url": "https://pandacup.fi/ilmoittautuminen",
+          "accessed": "2026-12-19",
+          "supports": [
+            "terms",
+            "registration_url"
+          ]
+        },
+        {
+          "url": "https://pandacup.fi/saannot",
+          "accessed": "2026-12-19",
+          "supports": [
+            "games",
+            "results"
+          ]
+        },
+        {
+          "url": "https://pandacup.fi/ota-yhteytta",
+          "accessed": "2026-12-19",
+          "supports": [
+            "contacts"
+          ]
+        },
+        {
+          "url": "https://pandacup.fi/majoitus-ja-ruokailu",
+          "accessed": "2026-12-19",
+          "supports": [
+            "packages"
           ]
         }
       ]

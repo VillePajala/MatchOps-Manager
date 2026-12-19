@@ -12,7 +12,7 @@
   ],
   "surface": "outdoor",
   "recurring": true,
-  "first_held_year": null,
+  "first_held_year": 2024,
   "notes": null,
   "editions": [
     {
@@ -107,17 +107,29 @@
           "format": "4v4"
         }
       ],
-      "categories_text": "La 21.8.2027: Tytöt 2018 (T9) 5v5 EP/VP; Pojat 2018 (P9) 5v5 Taso 1 (kilpa), Taso 2 (EP), Taso 3 (VP); Pojat & tytöt 2021 (PT6) 4v4 yksi taso. Su 22.8.2027: Tytöt 2019 (T8) 5v5 EP/VP; Tytöt 2020 (T7) 4v4 EP/VP; Pojat 2019 (P8) 5v5 EP/VP; Pojat 2020 (P7) 4v4 EP/VP. Kaikki sarjat yksipäiväisiä.",
-      "fee_text": "U6: 90 €/peliryhmä; U7: 105 €/peliryhmä; U8–U9: 120 €/peliryhmä; PU9 kilpasarja: 140 €/peliryhmä.",
+      "categories_text": "Yksipäiväiset sarjat: 21.8. T2018 5v5; 21.8. P2018 5v5; 21.8. T/P2021 (PT6) 4v4 yhdessä sarjassa; 22.8. T2019 5v5; 22.8. T2020 4v4; 22.8. P2019 5v5; 22.8. P2020 4v4",
+      "fee_text": "U6: 90 €/peliryhmä; U7: 105 €/peliryhmä; U8–U9: 120 €/peliryhmä; PU9 kilpasarja: 140 €/peliryhmä",
       "fee_min_eur": 90,
       "fee_max_eur": 140,
       "packages_text": null,
-      "team_count_text": "Kolmena ensimmäisenä vuonna yli 100 juniorijoukkuetta.",
+      "level_text": "P2018: Taso 1 (kilpa, ratkotaan sijoitukset), Taso 2 (EP), Taso 3 (VP); Muut sarjat: Taso 1 (EP), Taso 2 (VP); PT6 (2021): yksi taso (yleinen)",
+      "games_text": "4 ottelua/joukkue; P2018: 4–5 ottelua/joukkue; Peliaika 1 × 25 min; PT6: peliaika 1 × 15 min",
+      "results_text": "P2018 Taso 1: ratkotaan kaikki sijoitukset, kolme parasta mitalein ja voittaja pokaalilla; Muut sarjat: osallistumismitali kaikille pelaajille; Jokaiselle joukkueelle tsempparipelaaja-palkinto",
+      "terms_text": "Osallistuminen vahvistuu vasta maksun jälkeen; Kuluton peruutus, jos laskun eräpäivä ei ole mennyt eikä laskua ole maksettu; Maksetun osallistumisen voi peruuttaa 18.7.2027 mennessä, 15 € käsittelykulu; 18.7.2027 jälkeen ei palautusta; Peruutukset kirjallisesti",
+      "team_count_text": "Yli 100 juniorijoukkuetta kolmena ensimmäisenä vuonna",
       "registration_url": "https://5v5eloturnaus.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=hyps_0051",
       "official_url": "https://www.hyps.fi/eloturnaus5vs5/",
+      "contacts": [
+        {
+          "name": "Janne Bruun",
+          "role": "Toiminnanjohtaja",
+          "email": "janne.bruun@hyps.fi",
+          "phone": "044 901 1233"
+        }
+      ],
       "status": "registration_open",
       "confidence": "high",
-      "notes": "Tulospalvelun listassa vain 21.8.2027; järjestäjän sivun mukaan 21.–22.8.2027. Sivulla ilmoittautumisen sulkeutuminen 'viimeistään 2.8.2026' (todennäköisesti kirjoitusvirhe, 2027). Kuluton peruutus maksetusta osallistumisesta 18.7.2027 asti (15 € käsittelykulu).",
+      "notes": "Ilmoittautuminen sulkeutuu sarjojen täyttyessä; sivulla mainittu viimeinen päivä 2.8.2026 on jo mennyt. Maksun eräpäivä on kutsusivulla 31.8.2027 ja Torneopalin ilmoittautumissivulla 31.7.2027 (18.7.2027 mennessä tehdyille ilmoittautumisille).",
       "sources": [
         {
           "url": "https://tulospalvelu.palloliitto.fi/tournaments",
@@ -143,6 +155,14 @@
           "supports": [
             "dates",
             "status"
+          ]
+        },
+        {
+          "url": "https://5v5eloturnaus.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=hyps_0051",
+          "accessed": "2026-12-19",
+          "supports": [
+            "registration_url",
+            "terms"
           ]
         }
       ]

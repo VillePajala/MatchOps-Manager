@@ -27,9 +27,14 @@
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
       "team_count_text": "U10–U11 boys and girls, two weekends late Sept / early Oct, 260 €/joukkue",
       "registration_url": null,
       "official_url": null,
+      "contacts": [],
       "status": "finished",
       "confidence": "low",
       "notes": null,
@@ -89,17 +94,29 @@
           "format": "8v8"
         }
       ],
-      "categories_text": "Kutsuturnaus U10–U11. U10 (2017) la–su 2.–3.10.2027: Tytöt Elite 8 joukkuetta, Pojat Elite 12 ja Kilpa 12 joukkuetta. U11 (2016) la–su 9.–10.10.2027: Tytöt Elite 8, Pojat Elite 12 ja Kilpa 12 joukkuetta. 8v8, 1 x 25 min, 6 ottelua.",
-      "fee_text": "Kaikkien sarjojen hinta 275 €/joukkue.",
+      "categories_text": "Kutsuturnaus U10–U11: 2.–3.10. T2017 Elite 8 joukkuetta; 2.–3.10. P2017 Elite 12 joukkuetta; 2.–3.10. P2017 Kilpa 12 joukkuetta; 9.–10.10. T2016 Elite 8 joukkuetta; 9.–10.10. P2016 Elite 12 joukkuetta; 9.–10.10. P2016 Kilpa 12 joukkuetta",
+      "fee_text": "275 €/joukkue (kaikki sarjat)",
       "fee_min_eur": 275,
       "fee_max_eur": 275,
       "packages_text": null,
-      "team_count_text": "Tytöt 8 ja pojat 12 joukkuetta per sarja.",
+      "level_text": "Tytöt: Elite; Pojat: Elite ja Kilpa. Turnaus on suunnattu ikäluokan kärkijoukkueille",
+      "games_text": "8v8; 1 × 25 min; 6 ottelua/joukkue",
+      "results_text": "Lauantaina alkulohkot ja sunnuntaina jatkosarjat; kunkin sarjan kolme parasta joukkuetta palkitaan mitalein ja voittaja pokaalilla",
+      "terms_text": "Kuluton peruutus 2.5.2027 asti; sen jälkeen peruutuksesta peritään 100 % osallistumismaksusta",
+      "team_count_text": "Tytöt 8 ja pojat 12 joukkuetta/sarja",
       "registration_url": null,
       "official_url": "https://kivenlahticup.torneopal.fi/",
+      "contacts": [
+        {
+          "name": null,
+          "role": "Yhteydenotot",
+          "email": "tapahtumat@espoonpalloseura.fi",
+          "phone": null
+        }
+      ],
       "status": "announced",
       "confidence": "high",
-      "notes": "Kutsuturnaus ikäluokan kärkijoukkueille, pelataan kahtena viikonloppuna (U10 2.–3.10., U11 9.–10.10.2027). EPS:n turnaussivulla tila 'TULOSSA'; ilmoittautumislinkkiä ei vielä ole. Kuluton peruutus 2.5.2027 asti.",
+      "notes": "Kutsuturnaus, pelataan kahtena viikonloppuna (U10 2.–3.10., U11 9.–10.10.2027) Kivenlahden tekonurmella, Kivenlahdenkatu 20, Espoo. EPS:n turnaussivulla tila TULOSSA; ilmoittautumislinkkiä ei vielä ole.",
       "sources": [
         {
           "url": "https://kivenlahticup.torneopal.fi/",

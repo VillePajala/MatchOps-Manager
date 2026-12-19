@@ -95,17 +95,29 @@
           "format": "5v5"
         }
       ],
-      "categories_text": "P7 (2020) 4v4 kilpa, haaste ja harraste la; P8 (2019) 5v5 la; P9 (2018) 5v5 su; P10 (2017) 5v5 kaksipäiväinen la–su. Peliaika 1 x 25 min; P7–P9 kolme ottelua, P10 viisi ottelua.",
-      "fee_text": "P7 sarjat 85 €/joukkue; P8 ja P9 sarjat 110 €/joukkue; P10 sarjat 180 €/joukkue.",
+      "categories_text": "Kilpa-, haaste- ja harrastesarjat: 17.4. P7 (2020) 4v4; 17.4. P8 (2019) 5v5; 18.4. P9 (2018) 5v5; 17.–18.4. P10 (2017) 5v5",
+      "fee_text": "P7: 85 €/joukkue; P8 ja P9: 110 €/joukkue; P10: 180 €/joukkue",
       "fee_min_eur": 85,
       "fee_max_eur": 180,
       "packages_text": null,
+      "level_text": "Kilpa; Haaste; Harraste (kaikissa ikäluokissa P7–P10)",
+      "games_text": "P7 (2020) 4v4: 3 ottelua; P8 (2019) 5v5: 3 ottelua; P9 (2018) 5v5: 3 ottelua; P10 (2017) 5v5: 5 ottelua. Peliaika kaikilla 1 × 25 min.",
+      "results_text": "P10-sarjoissa kolme parasta joukkuetta palkitaan mitalein; Muissa sarjoissa kaikille osallistumismitalit (enintään 9 kpl/joukkue); Jokaisesta joukkueesta palkitaan tsempparipelaaja",
+      "terms_text": "Ilmoittautuminen 15.3.2027 mennessä; Paikat täytetään ilmoittautumisjärjestyksessä; Ilmoittautumisen voi perua kuluitta 15.3.2027 mennessä",
       "team_count_text": null,
       "registration_url": "https://kotipizzaturnaus.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=pkku_0002",
       "official_url": "https://kotipizzaturnaus.torneopal.fi/",
+      "contacts": [
+        {
+          "name": "Tanja",
+          "role": "Lisätiedot",
+          "email": "turnaus@pkku.fi",
+          "phone": "0413199502"
+        }
+      ],
       "status": "registration_open",
       "confidence": "high",
-      "notes": "Ilmoittautuminen 15.3.2027 mennessä, paikat täytetään ilmoittautumisjärjestyksessä; kuluton peruutus 15.3.2027 asti. Lisätiedot turnaus@pkku.fi.",
+      "notes": "Pelit Keravan tekonurmikentillä. Ilmoittautumissivulla peruutusrajan vuosiluku on kirjoitettu 2026, turnaussivulla 15.3.2027. Sähköposti suositeltavampi kuin puhelu.",
       "sources": [
         {
           "url": "https://kotipizzaturnaus.torneopal.fi/",
@@ -116,6 +128,15 @@
             "categories",
             "registration_deadline",
             "registration_url"
+          ]
+        },
+        {
+          "url": "https://kotipizzaturnaus.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=pkku_0002",
+          "accessed": "2026-12-19",
+          "supports": [
+            "registration_url",
+            "fee",
+            "terms"
           ]
         }
       ]

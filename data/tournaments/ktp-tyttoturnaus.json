@@ -27,9 +27,14 @@
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
       "team_count_text": null,
       "registration_url": null,
       "official_url": null,
+      "contacts": [],
       "status": "finished",
       "confidence": "high",
       "notes": null,
@@ -152,12 +157,30 @@
       "fee_min_eur": 75,
       "fee_max_eur": 99,
       "packages_text": null,
+      "level_text": "T11–T14: Kilpa / Haaste; T9–T10: enemmän pelanneet / vähemmän pelanneet",
+      "games_text": "T7–T10 5v5: 1 × 20 min, vähintään 4 ottelua/joukkue; T11–T14 8v8: 1 × 30 min, vähintään 4 ottelua/joukkue",
+      "results_text": "T7–T10: pelkät lohkopelit, osallistumismitalit; T11–T14: lohkot ja sijoituspelit (sijat kaikille), kolme parasta palkitaan mitalein ja pokaalein",
+      "terms_text": "Kuluton peruutus 18.4.2027 klo 23.59 asti; Ilmoittautuminen vahvistuu, kun turnausmaksu on maksettu; Lasku lähetetään myöhemmin, maksu tilisiirtolla",
       "team_count_text": "12 joukkuetta / sarja.",
       "registration_url": "https://turnauspolku.fi/ktp-tyttoturnaus-2027",
       "official_url": "https://fcktpjuniorit.fi/turnaukset/tyttoturnaus_kotka/",
+      "contacts": [
+        {
+          "name": "Åke Söderström",
+          "role": "Otteluohjelmat ja pelilliset asiat",
+          "email": "ake.soderstrom@fcktp.fi",
+          "phone": "040 072 7657"
+        },
+        {
+          "name": "Sara Rosendahl",
+          "role": "Yleiset tiedot",
+          "email": "sara.rosendahl@fcktp.fi",
+          "phone": "050 462 7817"
+        }
+      ],
       "status": "registration_open",
       "confidence": "high",
-      "notes": "Yksi alueen suurimmista tyttöjalkapallotapahtumista, osa FC KTP:n 100-vuotisjuhlavuotta. Ilmoittautuminen Turnauspolku-palvelussa, viimeinen ilmoittautumispäivä 18.4.2027. Vuonna 2026 käytettiin Torneopalia (ktptyttoturnaus.torneopal.fi).",
+      "notes": "Turnauksen 4. kerta, osa FC KTP:n 100-vuotisjuhlavuotta. Ilmoittautuminen Turnauspolku-palvelussa, viimeinen ilmoittautumispäivä 18.4.2027. Sarjat yksipäiväisiä. Vuonna 2026 käytettiin Torneopalia (ktptyttoturnaus.torneopal.fi).",
       "sources": [
         {
           "url": "https://fcktpjuniorit.fi/turnaukset/tyttoturnaus_kotka/",
@@ -182,6 +205,17 @@
             "fee",
             "categories",
             "status"
+          ]
+        },
+        {
+          "url": "https://turnauspolku.fi/ktp-tyttoturnaus-2027?tab=info",
+          "accessed": "2026-12-19",
+          "supports": [
+            "terms",
+            "games",
+            "results",
+            "level",
+            "fee"
           ]
         }
       ]

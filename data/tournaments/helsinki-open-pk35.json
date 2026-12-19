@@ -322,12 +322,30 @@
       "fee_min_eur": 99,
       "fee_max_eur": 169,
       "packages_text": null,
-      "team_count_text": "30th edition had 348 teams",
+      "level_text": "Kilpa, Haaste ja Harraste",
+      "games_text": "5v5: 3 ottelua/joukkue; 8v8: 5 ottelua/joukkue; Peliaika 1 × 25 min kaikissa sarjoissa",
+      "results_text": "5v5: osallistujadiplomi kaikille pelaajille; 8v8: lohkojen sijoitusottelut, kolme parasta joukkuetta saa mitalit (12 kpl) ja voittajat pokaalin",
+      "terms_text": "Kuluton peruutus 15.2.2027 asti; Maksetun osallistumisen peruutuksesta perutaan 25 €:n käsittelymaksu; 16.2.2027 alkaen peritään täysi osallistumismaksu",
+      "team_count_text": "30. Helsinki Open: 348 joukkuetta",
       "registration_url": "https://www.gameresultsonline.com/pk35/helsinki-open-2027/join",
       "official_url": "https://juniorit.pk-35.fi/toiminta/turnaukset/",
+      "contacts": [
+        {
+          "name": null,
+          "role": "Tiedustelut",
+          "email": "juuso.kevari@pk-35.fi",
+          "phone": null
+        },
+        {
+          "name": null,
+          "role": "Tapahtumat (lisätietoa)",
+          "email": "tapahtumat@pk-35.fi",
+          "phone": null
+        }
+      ],
       "status": "registration_open",
       "confidence": "high",
-      "notes": "32. Helsinki Open. 5v5-sarjat yksipäiväisiä (3 peliä), 8v8-sarjat kaksipäiväisiä (5 peliä), peliaika 1 x 25 min. Kuluton peruutus 15.2.2027 mennessä (maksetusta 25 € käsittelymaksu), 16.2.2027 alkaen täysi maksu. Ilmoittautuminen GameResultsOnline-palvelussa. Tulospalvelun listassa 17.–25.4.2027.",
+      "notes": "32. Helsinki Open. 5v5-sarjat yksipäiväisiä, 8v8-sarjat kaksipäiväisiä. Osallistumismaksut GameResultsOnlinessa: 1 päivä 99 € ja 2 päivää 169 € (sivulla ALV 0 %). Ilmoittautuminen GameResultsOnline-palvelussa.",
       "sources": [
         {
           "url": "https://www.gameresultsonline.com/pk35/helsinki-open-2027",
@@ -351,6 +369,14 @@
           "accessed": "2026-12-19",
           "supports": [
             "team_count"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/pk35/helsinki-open-2027/join",
+          "accessed": "2026-12-19",
+          "supports": [
+            "registration_url",
+            "fee"
           ]
         }
       ]

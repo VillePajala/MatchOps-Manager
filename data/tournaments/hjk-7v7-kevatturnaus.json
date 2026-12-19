@@ -58,12 +58,17 @@
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
+      "level_text": "P2015: Kilpa ja Haaste; P2016: Kilpa, Haaste ja Harraste",
+      "games_text": "Peliaika 1 × 20 min; Sivurajapotkut ja -kuljetukset, ei paitsiota",
+      "results_text": null,
+      "terms_text": null,
       "team_count_text": null,
       "registration_url": "https://hjkkevat.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=hjk_0045",
       "official_url": "https://www.hjk-j.fi/palvelut/turnaukset-ja-sarjat/7v7-turnaukset/",
-      "status": "registration_open",
+      "contacts": [],
+      "status": "announced",
       "confidence": "high",
-      "notes": "HJK:n mukaan ilmoittautuminen aukeaa joulukuussa 2026. Osallistumismaksua ei vielä julkaistu. Tulospalvelun listassa 3.–4.4.2027 Pajamäki.",
+      "notes": "HJK:n mukaan ilmoittautuminen aukeaa joulukuun 2026 aikana; ilmoittautumissivu kertoo 19.12.2026, ettei turnaukseen voi vielä ilmoittautua. Osallistumismaksua ei ole vielä julkaistu. Pajamäessä pelataan kolmella kentällä. Yhteystietoja ei sivuilla.",
       "sources": [
         {
           "url": "https://hjkkevat.torneopal.fi/",
@@ -79,6 +84,21 @@
           "accessed": "2026-12-19",
           "supports": [
             "status"
+          ]
+        },
+        {
+          "url": "https://hjkkevat.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=hjk_0045",
+          "accessed": "2026-12-19",
+          "supports": [
+            "status",
+            "registration_url"
+          ]
+        },
+        {
+          "url": "https://hjkkevat.torneopal.fi/taso/saannot.php?turnaus=hjk_0045",
+          "accessed": "2026-12-19",
+          "supports": [
+            "games"
           ]
         }
       ]

@@ -27,11 +27,16 @@
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
       "team_count_text": "Two weekends: 29.–30.8. and 5.–6.9.2026",
       "registration_url": null,
       "official_url": null,
+      "contacts": [],
       "status": "finished",
-      "confidence": "low",
+      "confidence": "high",
       "notes": null,
       "sources": [
         {
@@ -39,6 +44,40 @@
           "accessed": "2026-12-19",
           "supports": [
             "past_edition"
+          ]
+        },
+        {
+          "url": "https://tyttosoccer2027.torneopal.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "categories",
+            "level",
+            "terms",
+            "packages",
+            "contacts",
+            "registration_deadline"
+          ]
+        },
+        {
+          "url": "https://tyttosoccer2027.torneopal.fi/taso/saannot.php",
+          "accessed": "2026-12-19",
+          "supports": [
+            "results"
+          ]
+        },
+        {
+          "url": "https://tyttosoccer2027.torneopal.fi/taso/ilmoitajoukkue.php",
+          "accessed": "2026-12-19",
+          "supports": [
+            "registration_url"
+          ]
+        },
+        {
+          "url": "https://www.fclahtijuniorit.fi/seura/309/tytto-soccer-4-59-ja-18-1992027",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates"
           ]
         }
       ]
@@ -48,19 +87,152 @@
       "start_date": "2027-09-04",
       "end_date": "2027-09-19",
       "registration_opens": null,
-      "registration_deadline": null,
-      "categories": [],
-      "categories_text": "Girls",
+      "registration_deadline": "2027-08-01",
+      "categories": [
+        {
+          "gender": "T",
+          "birth_year": 2019,
+          "level": "taso 1",
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2019,
+          "level": "taso 2",
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2019,
+          "level": "taso 3",
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": "taso 1",
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": "taso 2",
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": "taso 3",
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": "taso 1",
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": "taso 2",
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": "taso 3",
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": "Haaste",
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": "Harraste",
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2015,
+          "level": "Haaste",
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2015,
+          "level": "Harraste",
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2014,
+          "level": "Haaste",
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2014,
+          "level": "Harraste",
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2013,
+          "level": "Haaste",
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2013,
+          "level": "Harraste",
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2012,
+          "level": "Haaste",
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2012,
+          "level": "Harraste",
+          "format": null
+        }
+      ],
+      "categories_text": "4.–5.9. T13–T11 (2014–2016); 18.–19.9. T15–T14 (2012–2013) ja T10–T8 (2017–2019). T8–T10: taso 1, 2 ja 3; T11–T15: Haaste ja Harraste",
       "fee_text": null,
       "fee_min_eur": null,
       "fee_max_eur": null,
-      "packages_text": null,
+      "packages_text": "Paketti A (pe–su 3.–5.9. tai 17.–19.9.): Pajulahden opistotasoinen majoitus 2–6 hengen huoneissa, kaikki ruokailut iltapaloineen tulopäivän päivällisestä lähtöpäivän lounaaseen, lapset (6–16 v.) 173 €, aikuiset 185 €; Paketti B (la–su 4.–5.9. tai 18.–19.9.): majoitus, kaikki ruokailut ja iltapala tulopäivän lounaasta lähtöpäivän lounaaseen, lapset (6–16 v.) 108 €, aikuiset 121 €; Ei-majoittuvat joukkueet voivat varata ruokailuja osoitteesta sales.pajulahti@kolmekampusta.fi",
+      "level_text": "T8–T10: taso 1, 2 ja 3; T11–T15: Haaste ja Harraste",
+      "games_text": null,
+      "results_text": "Sarjataulukot (voitto 3 p, tasapeli 1 p); sijoituksista pelattavissa sarjoissa kolme parasta saa mitalit ja voittaja joukkuepokaalin; 8–10-vuotiaiden sarjoissa kaikki osallistujat saavat osallistujamitalin",
+      "terms_text": "Ilmoittautumisen voi perua kuluitta 31.5.2027 asti; Osallistumismaksu laskutetaan ilmoittautumisen yhteydessä; Majoitus- ja ruokailumaksut laskutetaan turnauksen jälkeisellä viikolla, maksuaika 7 vrk; Turnausmaksut -25 % 31.12. asti koodilla tervetuloa",
       "team_count_text": null,
-      "registration_url": null,
-      "official_url": "https://www.fclahtijuniorit.fi/",
-      "status": "announced",
-      "confidence": "medium",
-      "notes": "Päivät Palloliiton tulospalvelun listasta (4.–19.9.2027 Pajulahti); todennäköisesti useampi ikäluokkaturnaus eri viikonloppuina. Seuran sivuilla ei vielä vuoden 2027 tietoja.",
+      "registration_url": "https://tyttosoccer2027.torneopal.fi/taso/ilmoitajoukkue.php",
+      "official_url": "https://tyttosoccer2027.torneopal.fi/",
+      "contacts": [
+        {
+          "name": "Teemu Saares",
+          "role": "Lisätiedot (FC Lahti juniorit ry)",
+          "email": "teemu.saares@fclahtijuniorit.fi",
+          "phone": null
+        },
+        {
+          "name": null,
+          "role": "Ruokailuvaraukset (ei-majoittuvat joukkueet)",
+          "email": "sales.pajulahti@kolmekampusta.fi",
+          "phone": null
+        }
+      ],
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "Kaksi viikonloppua Pajulahdessa; otteluita pelataan tarvittaessa myös Nastolan Urheilukeskuksen tekonurmella (noin 4 km Pajulahdesta). Sarjakohtaiset hinnat ovat sivun kuvassa, jota ei voitu lukea tekstinä, joten osallistumismaksu puuttuu. Peliajat ilmoitetaan ottelutiedoissa. Ilmoittautuminen päättyy 1.8.2027.",
       "sources": [
         {
           "url": "https://www.fclahtijuniorit.fi/seura/307/lahti-soccer-7-882027",
@@ -71,6 +243,40 @@
         },
         {
           "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates"
+          ]
+        },
+        {
+          "url": "https://tyttosoccer2027.torneopal.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "categories",
+            "level",
+            "terms",
+            "packages",
+            "contacts",
+            "registration_deadline"
+          ]
+        },
+        {
+          "url": "https://tyttosoccer2027.torneopal.fi/taso/saannot.php",
+          "accessed": "2026-12-19",
+          "supports": [
+            "results"
+          ]
+        },
+        {
+          "url": "https://tyttosoccer2027.torneopal.fi/taso/ilmoitajoukkue.php",
+          "accessed": "2026-12-19",
+          "supports": [
+            "registration_url"
+          ]
+        },
+        {
+          "url": "https://www.fclahtijuniorit.fi/seura/309/tytto-soccer-4-59-ja-18-1992027",
           "accessed": "2026-12-19",
           "supports": [
             "dates"
