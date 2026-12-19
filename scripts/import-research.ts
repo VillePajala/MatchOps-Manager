@@ -7,11 +7,15 @@
  *   but a null from research never erases a known value.
  * - The string "__null__" clears a field (used when verification finds a value wrong).
  * - past_editions_seen become historical editions if we don't have that year.
+ * - Every real change (new tournament, new edition, changed field) is appended to
+ *   data/changes/<today>.json, which the site's "Muutokset" page shows.
  * Usage: npx tsx scripts/import-research.ts [files...]
  */
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { TournamentSchema, type Edition, type Tournament } from "../src/lib/schema";
+import { ChangeSchema, diffTournament, type Change } from "../src/lib/changes";
+import { todayHelsinki } from "../src/lib/logic";
 import { TOURNAMENT_DIR } from "./load";
 
 type Raw = Record<string, any>; // eslint-disable-line @typescript-eslint/no-explicit-any
@@ -49,6 +53,8 @@ function mergeSources(a: Edition["sources"], b: Edition["sources"]): Edition["so
 }
 
 let created = 0, updated = 0, skipped = 0;
+const today = process.env.CHANGE_DATE ?? todayHelsinki();
+const changes: Change[] = [];
 const problems: string[] = [];
 
 for (const file of files) {
@@ -94,9 +100,19 @@ for (const file of files) {
       skipped++;
       continue;
     }
+    changes.push(...diffTournament(existing, parsed.data, today));
     writeFileSync(fp, JSON.stringify(parsed.data, null, 2) + "\n");
     if (existing) updated++; else created++;
   }
 }
 console.log(`created ${created}, updated ${updated}, skipped ${skipped}`);
+
+if (changes.length) {
+  const dir = path.join(process.cwd(), "data", "changes");
+  mkdirSync(dir, { recursive: true });
+  const cf = path.join(dir, `${today}.json`);
+  const before: Change[] = existsSync(cf) ? JSON.parse(readFileSync(cf, "utf8")).map((c: unknown) => ChangeSchema.parse(c)) : [];
+  writeFileSync(cf, JSON.stringify([...before, ...changes], null, 2) + "\n");
+  console.log(`${changes.length} change(s) → data/changes/${today}.json`);
+}
 if (problems.length) console.log("Problems:\n" + problems.map((p) => "  - " + p).join("\n"));

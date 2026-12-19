@@ -7,7 +7,8 @@ which is why deployment was left for a session on the owner's computer.
 ## TL;DR for the next session
 The app works locally (`npm install && npm run dev`) with 197 real tournaments from JSON files.
 Live at https://matchops-manager.vercel.app (Vercel, auto-deploys on push to main); weekly research
-runs are scheduled. Your job: review the research PRs (Supabase deferred, see decisions),
+runs are scheduled and merge themselves (data only, CI green). Your job: watch failed/blocked research
+PRs and `/muutokset` (Supabase deferred, see decisions),
 then improve data quality. Steps below.
 
 ## What exists
@@ -70,8 +71,10 @@ League-style winter series from the register (talvisarjat, Winterliiga) were lef
 2. ~~**Scheduled research run**~~ DONE 2026-12-19: two cloud scheduled tasks in environment
    **jojo-turnaukset**, Sonnet 5.5, no connectors, 06:00 Europe/Helsinki: Mondays all year
    (trig_0134Msqds56us4NZmE4g3ZdQ) and Thursdays Jan–Apr + Aug–Oct (trig_01TFNM33xMMgFmnW8gUUdnfX).
-   Prompt points to RESEARCH_RUN.md. Each run opens a PR "Turnausdata <date>"; the owner reviews and merges
-   (never auto-merge). Manage at https://claude.ai/code/routines.
+   Prompt points to RESEARCH_RUN.md. Each run opens a PR "Turnausdata <date>"
+   that auto-merges (see below). Manage at https://claude.ai/code/routines.
+   Owner chose **automatic updates**: `automerge-research.yml` merges research PRs (data/ only + CI
+   green), and the site shows what changed on `/muutokset` with a weekly summary on the front page.
 3. **Data quality**: some round-1 text fields are English (should be Finnish as on the source);
    check low-confidence records; refresh the Tulospalvelu snapshot in each run.
 

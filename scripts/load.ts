@@ -1,7 +1,8 @@
-import { readdirSync, readFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
 import { TournamentSchema, type Tournament } from "../src/lib/schema";
 import { areaOf, coordsOf } from "../src/lib/geo";
+import { ChangeSchema } from "../src/lib/changes";
 
 export const TOURNAMENT_DIR = path.join(process.cwd(), "data", "tournaments");
 
@@ -36,6 +37,17 @@ export function loadAll(): { tournaments: Tournament[]; errors: string[] } {
       tournaments.push(parsed.data);
     } catch (err) {
       errors.push(`${f}: ${(err as Error).message}`);
+    }
+  }
+  const changeDir = path.join(process.cwd(), "data", "changes");
+  for (const f of existsSync(changeDir) ? readdirSync(changeDir).filter((x) => x.endsWith(".json")) : []) {
+    try {
+      for (const c of JSON.parse(readFileSync(path.join(changeDir, f), "utf8"))) {
+        const r = ChangeSchema.safeParse(c);
+        if (!r.success) errors.push(`changes/${f}: ${r.error.issues.map((i) => `${i.path.join(".")} ${i.message}`).join("; ")}`);
+      }
+    } catch (err) {
+      errors.push(`changes/${f}: ${(err as Error).message}`);
     }
   }
   return { tournaments, errors };

@@ -18,9 +18,14 @@ Each run starts in a fresh session on this repository.
    Reuse the existing id (file name) as `series_id` for known tournaments.
 5. Run `npx tsx scripts/import-research.ts data/research/batch-run-<date>.json`, then `npm run data:validate`
    and `npm test`. Fix any problems in your batch file and re-import.
-6. Create a branch `research/<date>`, commit, push and open a pull request titled
+6. The import also appends every real change to `data/changes/<date>.json` (shown on the site's
+   "Muutokset" page and the front-page weekly summary); commit it with the data.
+7. Create a branch `research/<date>`, commit, push and open a pull request titled
    "Turnausdata <date>" whose body lists: new tournaments, changed fields (old → new, with source),
-   tournaments that could not be verified, and anything suspicious that needs a human look.
+   tournaments that could not be verified, and anything suspicious. **Do not merge it yourself:**
+   `.github/workflows/automerge-research.yml` merges it automatically when it only changes `data/`
+   and CI passes, which publishes the update. Change only files under `data/`; anything else blocks
+   the auto-merge and waits for the owner.
 
 ## Useful source tips (learned in the first research session)
 - fudisturnaus.com has a public tournament list: `/api/v1/public/tournaments` and

@@ -1,0 +1,31 @@
+name: Auto-merge research data
+# Research runs (RESEARCH_RUN.md) open PRs from research/<date>. The owner decided 2026-12-19 that
+# data updates go live automatically: merge when the PR only touches data/ and the full CI passes.
+# Anything else (code changes, a fork, another branch) waits for a human.
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+    branches: [main]
+permissions:
+  contents: write
+  pull-requests: write
+jobs:
+  automerge:
+    if: startsWith(github.head_ref, 'research/') && github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - name: Only data/ may change
+        run: |
+          changed=$(git diff --name-only origin/main...HEAD)
+          echo "$changed"
+          if echo "$changed" | grep -qv '^data/'; then echo "::error::Research PR changes files outside data/ - needs a human review"; exit 1; fi
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npm run ci
+      - name: Merge
+        run: gh pr merge ${{ github.event.pull_request.number }} --merge --delete-branch
+        env:
+          GH_TOKEN: ${{ github.token }}

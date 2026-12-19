@@ -25,8 +25,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="fi" className={`${sans.variable} ${mono.variable}`}>
       <body>
         <header className="pt-[env(safe-area-inset-top)]">
-          <div className="mx-auto max-w-5xl px-4 pt-4">
-            <Link href="/" className="font-mono text-xs tracking-[0.14em] text-accent">TURNAUSKALENTERI</Link>
+          <div className="mx-auto flex max-w-5xl items-center justify-between px-4 pt-2">
+            <Link href="/" className="flex h-11 items-center font-mono text-xs tracking-[0.14em] text-accent">TURNAUSKALENTERI</Link>
+            <Link href="/muutokset" className="flex h-11 items-center text-sm text-line underline-offset-4 hover:underline">Muutokset</Link>
           </div>
         </header>
         <main className="mx-auto max-w-5xl px-4 pb-28 pt-3 md:pb-10">{children}</main>
