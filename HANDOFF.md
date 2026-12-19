@@ -6,8 +6,8 @@ which is why deployment was left for a session on the owner's computer.
 
 ## TL;DR for the next session
 The app works locally (`npm install && npm run dev`) with 197 real tournaments from JSON files.
-Live at https://matchops-manager.vercel.app (Vercel, auto-deploys on push to main). Your job:
-**scheduled research run** (Supabase deferred, see decisions),
+Live at https://matchops-manager.vercel.app (Vercel, auto-deploys on push to main); weekly research
+runs are scheduled. Your job: review the research PRs (Supabase deferred, see decisions),
 then improve data quality. Steps below.
 
 ## What exists
@@ -67,9 +67,11 @@ League-style winter series from the register (talvisarjat, Winterliiga) were lef
 ## Next steps (in order)
 1. ~~**Vercel**~~ DONE 2026-12-19: project `matchops-manager` (team ville-pajalas-projects), git-connected,
    no env vars (the site reads the JSON files).
-2. **Scheduled research run**: a Claude Code scheduled task on this repo, cloud environment
-   **jojo-turnaukset**, weekly (twice a week Jan–Apr and Aug–Oct), prompt = "Follow RESEARCH_RUN.md".
-   Each run opens a PR "Turnausdata <date>" for the owner to review and merge.
+2. ~~**Scheduled research run**~~ DONE 2026-12-19: two cloud scheduled tasks in environment
+   **jojo-turnaukset**, Sonnet 5.5, no connectors, 06:00 Europe/Helsinki: Mondays all year
+   (trig_0134Msqds56us4NZmE4g3ZdQ) and Thursdays Jan–Apr + Aug–Oct (trig_01TFNM33xMMgFmnW8gUUdnfX).
+   Prompt points to RESEARCH_RUN.md. Each run opens a PR "Turnausdata <date>"; the owner reviews and merges
+   (never auto-merge). Manage at https://claude.ai/code/routines.
 3. **Data quality**: some round-1 text fields are English (should be Finnish as on the source);
    check low-confidence records; refresh the Tulospalvelu snapshot in each run.
 
