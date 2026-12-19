@@ -170,17 +170,35 @@
           "format": "5v5"
         }
       ],
-      "categories_text": "Pojat: P2015 Kutsu, Kilpa, Haaste, Harraste (8v8); P2016 Kutsu, Kilpa, Haaste, Harraste (8v8); P2017 Kutsu (7v7), Kilpa (7v7), Haaste (5v5); P2018 Taso 1, Taso 2 (5v5); P2019 Taso 1, Taso 2 (5v5); P2020 Taso 1, Taso 2, Taso 3 (5v5). Tytöt: T2017 Kilpa (7v7), Haaste (5v5); T2018 Taso 1, Taso 2 (5v5); T2019 Taso 1, Taso 2 (5v5). P2015-P2017 kolmipäiväisenä 2.-4.7., P2018 ja T2017 3.-4.7., P2019 ja T2019 su 4.7., T2018 ja P2020 la 3.7.",
-      "fee_text": "P2015, P2016 ja P2017 380 €/joukkue, P2018 ja T2017 280 €/joukkue, P2019, T2018, T2019 ja P2020 180 €/joukkue. Ilmoittautumismaksu erääntyy 2.4.2027. Early Bird -30 € oli voimassa lokakuun loppuun.",
+      "categories_text": "Pojat: P2015 Kutsu, Kilpa, Haaste, Harraste 8v8; P2016 Kutsu, Kilpa, Haaste, Harraste 8v8; P2017 Kutsu, Kilpa 7v7, Haaste 5v5; P2018 Taso 1, Taso 2 5v5; P2019 Taso 1, Taso 2 5v5; P2020 Taso 1, Taso 2, Taso 3 5v5; Tytöt: T2017 Kilpa 7v7, Haaste 5v5; T2018 Taso 1, Taso 2 5v5; T2019 Taso 1, Taso 2 5v5",
+      "fee_text": "P2015–P2017: 380 €/joukkue; P2018 ja T2017: 280 €/joukkue; P2019, P2020, T2018 ja T2019: 180 €/joukkue",
       "fee_min_eur": 180,
       "fee_max_eur": 380,
-      "packages_text": "Majoituspaketit Sokos Hotel Kupittaa, Scandic Julia ja Holiday Club Caribia (tilataan ilmoittautumisen yhteydessä). Lounasruokailu Ravintola Mauno Biocity/Electrocity, tilattava etukäteen.",
+      "packages_text": "Scandic Julia, to–su 3–4 hh 225 €/hlö, 2 hh 255 €/hlö; Scandic Julia, pe–su 3–4 hh 185 €/hlö, 2 hh 205 €/hlö; Scandic Julia, la–su 3–4 hh 110 €/hlö, 2 hh 120 €/hlö; Holiday Club Caribia, to–su 3 hh 315 €/hlö, 2 hh 390 €/hlö; Holiday Club Caribia, pe–su 3 hh 240 €/hlö, 2 hh 295 €/hlö; Holiday Club Caribia, la–su 3 hh 140 €/hlö, 2 hh 165 €/hlö; Lounas Ravintola Maunossa 11 €/hlö. Majoituspaketit sisältävät ateriat. Sokos Hotel Kupittaa on myös majoituspaikka.",
+      "level_text": "Kutsu: P2015–P2017; Kilpa; Haaste; Harraste: P2015–P2016; Taso 1–3: P2018–P2020, T2018–T2019",
+      "games_text": "2.–4.7. P2015–P2017; 3.–4.7. P2018 ja T2017; 3.7. T2018 ja P2020; 4.7. P2019 ja T2019; Peliaika 2 × 20 min: P2015–P2017, T2017; Peliaika 1 × 20 min: P2018–P2020, T2018, T2019",
+      "results_text": "Alkulohkot ja sijoituspelit; Välierät ja jatko-ottelut; Tasatilanteessa rangaistuspotkukilpailu",
+      "terms_text": "Ilmoittautumismaksun eräpäivä 2.4.2027; Osallistumisen voi perua kuluitta 31.3.2027 asti; Majoituspakettien muutokset Torneopalissa kuluitta; Majoituslaskun eräpäivä 6.6.2027; Ruokailu- ja majoituspaketteista ei hyvitetä 6.6.2027 jälkeen tehtyjä peruutuksia",
       "team_count_text": "Järjestyksessään 24. Aura Cup",
       "registration_url": "https://auracup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=tpsj_0021",
       "official_url": "https://fc.tps.fi/turnaus-ja-tapahtuma/aura-cup-2027/",
+      "contacts": [
+        {
+          "name": "Tuuli Laurikainen",
+          "role": "Turnauspäällikkö",
+          "email": "tuuli.laurikainen@fctps.fi",
+          "phone": "040 358 0099"
+        },
+        {
+          "name": "Enni Markula",
+          "role": "Turnauskoordinaattori",
+          "email": "enni.markula@fctps.fi",
+          "phone": "044 344 1110"
+        }
+      ],
       "status": "registration_open",
       "confidence": "high",
-      "notes": "Ilmoittautuminen päättyy 16.5.2027, peruutus kuluitta 31.3.2027 asti. Täynnä 19.12.2026: Pojat 12v Haaste (2015), Pojat 10v Kilpa ja Haaste (2017), Pojat 9v Taso 1 (2018), Pojat 8v Taso 2 (2019) (jonotuslista). Turnauspäällikkö Tuuli Laurikainen, 040 358 0099. Tulospalvelu: 2.-4.7.2027 (sama).",
+      "notes": "Ilmoittautuminen päättyy 16.5.2027. Täynnä (jonotuslista): P2015 Haaste, P2017 Kilpa ja Haaste, P2018 Taso 1, P2019 Taso 2. Pelipaikat Kupittaan kentät ja Veritas Stadion.",
       "sources": [
         {
           "url": "https://fc.tps.fi/turnaus-ja-tapahtuma/aura-cup-2027/",
@@ -221,6 +239,15 @@
             "registration_deadline",
             "fee",
             "full_categories"
+          ]
+        },
+        {
+          "url": "https://auracup.torneopal.fi/taso/saannot.php?turnaus=tpsj_0021",
+          "accessed": "2026-12-19",
+          "supports": [
+            "games",
+            "results",
+            "level"
           ]
         }
       ]

@@ -1,0 +1,1221 @@
+[
+  {
+    "date": "2026-12-19",
+    "id": "alandhotels-cup",
+    "name": "Ålandhotels Cup",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "start_date",
+        "old": null,
+        "new": "2027-09-25"
+      },
+      {
+        "field": "end_date",
+        "old": null,
+        "new": "2027-09-26"
+      },
+      {
+        "field": "status",
+        "old": "unknown",
+        "new": "announced"
+      },
+      {
+        "field": "fee_text",
+        "old": null,
+        "new": "250 €"
+      },
+      {
+        "field": "categories_text",
+        "old": null,
+        "new": "T2017 ja P2017 7v7"
+      },
+      {
+        "field": "packages_text",
+        "old": null,
+        "new": "Matka-, majoitus- ja ruokapaketit yhteistyökumppaneilta (Viking Line, Ålandhotels, Eckerö Linjen); hinnat tarjouspyynnöllä"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "id": "alandia-cup",
+    "name": "Alandia Cup",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "registration_url",
+        "old": "https://www.alandiacup.com/fi",
+        "new": "https://www.procup.se/cup/cupstartgeneric900_skin01.php?ev=40639&lang=FIN"
+      },
+      {
+        "field": "fee_text",
+        "old": "350 € (matkatoimisto Gothian mukaan; maksettava 10 päivän kuluessa, ei palauteta)",
+        "new": "350 €/joukkue/peliryhmä"
+      },
+      {
+        "field": "categories_text",
+        "old": "11-vuotiaat, vuonna 2016 syntyneet (pojat ja tytöt)",
+        "new": "P2016 ja T2016 (11-vuotiaat) 8v8"
+      },
+      {
+        "field": "packages_text",
+        "old": "Matka-, majoitus- ja ruokapaketit yhteistyökumppaneilta (Viking Line, Ålandhotels, Eckerö Linjen); Gothian paketit alkaen 260 €/hlö.",
+        "new": "A-paketti 235 €/hlö: kolme ateriaa päivässä, koulumajoitus pe–ke; B-paketti 165 €/hlö: kaksi ateriaa päivässä, majoitus erikseen; C-paketti 85 €/hlö: ruokaliput kansliasta, majoitus erikseen; Kuljetus 25 €/hlö (vain A-paketin varanneille). Paketit pakollisia kaikille pelaajille, valmentajille ja jojoille."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "id": "alandstidningen-cup",
+    "name": "Ålandstidningen Cup",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "fee_text",
+        "old": "400 euroa",
+        "new": "400 €"
+      },
+      {
+        "field": "categories_text",
+        "old": "Girls U12/Boys U12 (born 2012), 11-a-side (lähteen merkintä)",
+        "new": "T2012 ja P2012 11v11"
+      },
+      {
+        "field": "packages_text",
+        "old": null,
+        "new": "Matka-, majoitus- ja ruokapaketit yhteistyökumppaneilta (Viking Line, Ålandhotels, Eckerö Linjen); hinnat tarjouspyynnöllä"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "id": "aura-cup",
+    "name": "Aura Cup",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "fee_text",
+        "old": "P2015, P2016 ja P2017 380 €/joukkue, P2018 ja T2017 280 €/joukkue, P2019, T2018, T2019 ja P2020 180 €/joukkue. Ilmoittautumismaksu erääntyy 2.4.2027. Early Bird -30 € oli voimassa lokakuun loppuun.",
+        "new": "P2015–P2017: 380 €/joukkue; P2018 ja T2017: 280 €/joukkue; P2019, P2020, T2018 ja T2019: 180 €/joukkue"
+      },
+      {
+        "field": "categories_text",
+        "old": "Pojat: P2015 Kutsu, Kilpa, Haaste, Harraste (8v8); P2016 Kutsu, Kilpa, Haaste, Harraste (8v8); P2017 Kutsu (7v7), Kilpa (7v7), Haaste (5v5); P2018 Taso 1, Taso 2 (5v5); P2019 Taso 1, Taso 2 (5v5); P2020 Taso 1, Taso 2, Taso 3 (5v5). Tytöt: T2017 Kilpa (7v7), Haaste (5v5); T2018 Taso 1, Taso 2 (5v5); T2019 Taso 1, Taso 2 (5v5). P2015-P2017 kolmipäiväisenä 2.-4.7., P2018 ja T2017 3.-4.7., P2019 ja T2019 su 4.7., T2018 ja P2020 la 3.7.",
+        "new": "Pojat: P2015 Kutsu, Kilpa, Haaste, Harraste 8v8; P2016 Kutsu, Kilpa, Haaste, Harraste 8v8; P2017 Kutsu, Kilpa 7v7, Haaste 5v5; P2018 Taso 1, Taso 2 5v5; P2019 Taso 1, Taso 2 5v5; P2020 Taso 1, Taso 2, Taso 3 5v5; Tytöt: T2017 Kilpa 7v7, Haaste 5v5; T2018 Taso 1, Taso 2 5v5; T2019 Taso 1, Taso 2 5v5"
+      },
+      {
+        "field": "packages_text",
+        "old": "Majoituspaketit Sokos Hotel Kupittaa, Scandic Julia ja Holiday Club Caribia (tilataan ilmoittautumisen yhteydessä). Lounasruokailu Ravintola Mauno Biocity/Electrocity, tilattava etukäteen.",
+        "new": "Scandic Julia, to–su 3–4 hh 225 €/hlö, 2 hh 255 €/hlö; Scandic Julia, pe–su 3–4 hh 185 €/hlö, 2 hh 205 €/hlö; Scandic Julia, la–su 3–4 hh 110 €/hlö, 2 hh 120 €/hlö; Holiday Club Caribia, to–su 3 hh 315 €/hlö, 2 hh 390 €/hlö; Holiday Club Caribia, pe–su 3 hh 240 €/hlö, 2 hh 295 €/hlö; Holiday Club Caribia, la–su 3 hh 140 €/hlö, 2 hh 165 €/hlö; Lounas Ravintola Maunossa 11 €/hlö. Majoituspaketit sisältävät ateriat. Sokos Hotel Kupittaa on myös majoituspaikka."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "id": "eckero-linjen-cup",
+    "name": "Eckerö Linjen Cup",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "fee_text",
+        "old": "250 euroa",
+        "new": "250 €"
+      },
+      {
+        "field": "categories_text",
+        "old": "Girls U17/Boys U17 (born 2017), 7-a-side (lähteen merkintä)",
+        "new": "T2017 ja P2017 7v7"
+      },
+      {
+        "field": "packages_text",
+        "old": null,
+        "new": "Matka-, majoitus- ja ruokapaketit yhteistyökumppaneilta (Viking Line, Ålandhotels, Eckerö Linjen); hinnat tarjouspyynnöllä"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "id": "eupa-loppiaisturnaus",
+    "name": "EuPan Loppiaisturnaus",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "categories_text",
+        "old": "Tytöt 2018/19; Pojat 2018 Haaste ja Harraste; Pojat 2019 Haaste ja Harraste. Peliaika 1x20 min.",
+        "new": "Tytöt: T2018–2019; Pojat: P2018 Haaste, Harraste; P2019 Haaste, Harraste"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "id": "eupa-pkv-cup",
+    "name": "PKV Cup",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "categories_text",
+        "old": "Sarjat turnaussivulla: P10 (2017) Haaste ja Kilpa, P11 (2016) Harraste, P12 (2015) Haaste ja Harraste, P13 (2014) Haaste ja Harraste, T10 (2017), T11 (2016) ja T13 (2014/15) Yleissarja",
+        "new": "Pojat: P2017 Kilpa, Haaste; P2016 Harraste; P2015 Haaste, Harraste; P2014 Haaste, Harraste; Tytöt: T2017 yleissarja; T2016 yleissarja; T2014–2015 yleissarja"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "id": "fc-haka-kesaturnaus",
+    "name": "FC Haka Kesäturnaus",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "fee_text",
+        "old": "Majoittuvat joukkueet 150 €, ei-majoittuvat 300 €; yhden päivän sarjat 125 €",
+        "new": "Majoittuvat joukkueet 150 €; Ei-majoittuvat 300 €; Yhden päivän sarjat 125 €"
+      },
+      {
+        "field": "categories_text",
+        "old": "P2014-P2019, kilpa-, haaste- ja harrastesarjat (kilpasarjat kutsuturnauksena). P2018 yksipäiväinen (lauantai), P2019 yksipäiväinen (sunnuntai). Peliaika 2x20 min (P2014-P2017), 1x25 min (P2018-P2019).",
+        "new": "Pojat: P2014 Haaste, Harraste; P2015–P2019 Kilpa, Haaste, Harraste. P2018 pelataan lauantaina ja P2019 sunnuntaina."
+      },
+      {
+        "field": "packages_text",
+        "old": "Turnauspaketti: koulumajoitus Sorrilan koululla + la lounas, päivällinen, iltapala, su aamiainen ja lounas 90 €/henkilö. Ruokailut ilman pakettia 10 €/kpl.",
+        "new": "Turnauspaketti 90 €/hlö: koulumajoitus ja la lounas, päivällinen ja iltapala sekä su aamiainen ja lounas; Ruokailut ilman pakettia 10 €/kpl"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "id": "fc-haka-tyttojen-kesaturnaus",
+    "name": "FC Haka Tyttöjen kesäturnaus",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "registration_url",
+        "old": null,
+        "new": "https://kesatytot.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=fchakaj_0011"
+      },
+      {
+        "field": "status",
+        "old": "announced",
+        "new": "registration_open"
+      },
+      {
+        "field": "fee_text",
+        "old": null,
+        "new": "Majoittuvat joukkueet 150 €; Ei-majoittuvat 300 €; Yhden päivän sarjat 125 €"
+      },
+      {
+        "field": "categories_text",
+        "old": null,
+        "new": "Tytöt: T2014–T2019 Haaste, Harraste. T2017–T2019 pelataan yhtenä päivänä (lauantaina)."
+      },
+      {
+        "field": "packages_text",
+        "old": null,
+        "new": "Turnauspaketti 90 €/hlö: koulumajoitus ja la lounas, päivällinen ja iltapala sekä su aamiainen ja lounas; Ruokailut ilman pakettia 10 €/kpl"
+      },
+      {
+        "field": "official_url",
+        "old": null,
+        "new": "https://kesatytot.torneopal.fi/"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "id": "fc-kangasala-intersport-turnaus",
+    "name": "Intersport-turnaus (Kangasala)",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "fee_text",
+        "old": "5v5 110 €/joukkue, 8v8 170 €/joukkue, 11v11 250 €/joukkue",
+        "new": "5v5: 110 €/joukkue; 8v8: 170 €/joukkue; 11v11: 250 €/joukkue"
+      },
+      {
+        "field": "categories_text",
+        "old": "P7 Haaste 5v5; T8 Haaste 5v5; P11 Kilpa, Haaste, Harraste 8v8 (1x25 min); T12 Haaste 8v8; T14 Haaste 11v11; P18 Haaste 11v11 (2009-2010)",
+        "new": "P2020 Haaste 5v5; T2019 Haaste 5v5; P2016 Kilpa, Haaste, Harraste 8v8; T2015 Haaste 8v8; T2013 Haaste 11v11; P2009–2010 Haaste 11v11"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "id": "fc-kangasala-kangasalan-sanomat-turnaus",
+    "name": "Kangasalan Sanomat -turnaus",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "fee_text",
+        "old": "5v5 110 €/joukkue, 8v8 170 €/joukkue, 11v11 250 €/joukkue",
+        "new": "5v5: 110 €/joukkue; 8v8: 170 €/joukkue; 11v11: 250 €/joukkue"
+      },
+      {
+        "field": "categories_text",
+        "old": "P8 Haaste, Harraste 5v5; P12 Haaste, Harraste 8v8 (1x30 min); P14 Haaste, Harraste 11v11; P16 Haaste 11v11",
+        "new": "P8: Haaste, Harraste 5v5; P12: Haaste, Harraste 8v8; P14: Haaste, Harraste 11v11; P16: Haaste 11v11"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "id": "fc-kangasala-turnaus",
+    "name": "FC Kangasala -turnaus",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "fee_text",
+        "old": "5v5 110 €/joukkue, 8v8 170 €/joukkue, 11v11 250 €/joukkue",
+        "new": "5v5: 110 €/joukkue; 8v8: 170 €/joukkue; 11v11: 250 €/joukkue"
+      },
+      {
+        "field": "categories_text",
+        "old": "P9 Haaste, Harraste 5v5 (1x20 min); P13 Kilpa, Haaste, Harraste 8v8 (1x30 min); P15 Haaste, Harraste 11v11 (2x20 min)",
+        "new": "P9: Haaste, Harraste 5v5; P13: Kilpa, Haaste, Harraste 8v8; P15: Haaste, Harraste 11v11"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "id": "fc-rauma-finn-lamex-turnaus",
+    "name": "Finn Lamex -turnaus",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "registration_deadline",
+        "old": null,
+        "new": "2026-12-31"
+      },
+      {
+        "field": "fee_text",
+        "old": "P7-P10: 130 €, P11-P13: 180 € / joukkue. Early bird -30 € 31.8.2026 mennessä (päättynyt).",
+        "new": "30.1. sarjat: 130 €/joukkue; 31.1. sarjat: 180 €/joukkue"
+      },
+      {
+        "field": "categories_text",
+        "old": "La 30.1.2027 (4v4 + 5v5): P7 (2020) 4v4, T8 (2019), P8 (2019), P9 (2018), T10 (2017), P10 (2017) 5v5. Su 31.1.2027 (8v8): P11 (2016), P12 (2015), P13 (2014). Toivotaan 2. tai 3. tason joukkueita; peliaika 1x25 min, 4 peliä/joukkue.",
+        "new": "30.1. P7 (2020) 4v4; 30.1. T8 (2019), P8 (2019), P9 (2018), T10 (2017), P10 (2017) 5v5; 31.1. P11 (2016), P12 (2015), P13 (2014) 8v8"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "id": "fc-sport-kevatturnaus",
+    "name": "FC Sportin Kevätturnaus",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "categories_text",
+        "old": "Tyttöturnaus. 2026: 2018 ja nuoremmat, 2017 enemmän/vähemmän pelanneet, 2016–2013 haaste ja harraste",
+        "new": null
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "id": "fc-ulvila-girls-cup",
+    "name": "Girls Cup (Ulvila)",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "categories_text",
+        "old": "T13 (2014) haaste, 8v8, 2x15 min, vähintään neljä ottelua",
+        "new": "T13 (2014) Haaste 8v8"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "id": "fc-ulvila-terastyoturnaus",
+    "name": "Terästyöturnaus",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "categories_text",
+        "old": "P11 (2016) haaste- ja harrastesarjat, max 8 joukkuetta/sarja",
+        "new": "P11 (2016): Haaste, Harraste"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "id": "fc-ulvila-toukocup",
+    "name": "ToukoCup",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "fee_text",
+        "old": "170 €/joukkue; 15.1.2027 mennessä ilmoittautuneille earlybird 150 €/joukkue",
+        "new": "170 €/joukkue; 15.1.2027 mennessä ilmoittautuneille early bird 150 €/joukkue"
+      },
+      {
+        "field": "categories_text",
+        "old": "2015-ikäluokka, Haaste ja Harraste, 8v8, 1x25 min, 8 joukkuetta/sarja",
+        "new": "2015-ikäluokka: Haaste, Harraste 8v8"
+      },
+      {
+        "field": "packages_text",
+        "old": "Turnausruokailu 10 €/hlö ennakkoon",
+        "new": "Turnausruokailu 10 €/hlö (ennakkotilaus)"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "id": "fc-ulvila-valtasiirto-cup",
+    "name": "Valtasiirto Cup",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "categories_text",
+        "old": "2014-ikäluokka, kilpa-, haaste- ja harrastesarjat, 8 joukkuetta/sarja, 2x20 min",
+        "new": "2014-ikäluokka: Kilpa, Haaste, Harraste"
+      },
+      {
+        "field": "packages_text",
+        "old": "Koulumajoitus ja ruokailut 85 €/hlö (la lounas, päivällinen, iltapala; su aamupala, lounas), varaus hannas.72@gmail.com maaliskuun loppuun mennessä. Ruokaliput 10 €/hlö.",
+        "new": "Koulumajoitus ja ruokailut 85 €/hlö (la lounas, päivällinen, iltapala; su aamupala, lounas), varaus hannas.72@gmail.com maaliskuun loppuun mennessä; Ruokalipuke 10 €/hlö (ennakkotilaus)"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "id": "ff-jaro-dobra-cup",
+    "name": "FF Jaro Dobra Cup",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "categories_text",
+        "old": "2026: P6, P7, P8 Taso 1, P8 Taso 2, P9 Taso 1, P9 Taso 2 – 5v5, 2 x 15 min, 3 ottelua/joukkue",
+        "new": null
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "id": "ff-jaro-girls-cup",
+    "name": "FF Jaro Girls Cup",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "categories_text",
+        "old": "2026: F6-7 / T6-7 (la 16.5. ap), F8 / T8 (su 17.5. ip), F9 / T9 (la 16.5. ip), F10 / T10 (la–su), F11 / T11 (la–su)",
+        "new": null
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "id": "hymysta-hymyyn",
+    "name": "Hymystä Hymyyn",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "fee_text",
+        "old": "4v4 99 €, 5v5 99 €, 8v8 109 €, 11v11 119 €, aikuiset 8v8 119 €",
+        "new": "4v4: 99 €/joukkue; 5v5: 99 €/joukkue; 8v8: 109 €/joukkue; 11v11: 119 €/joukkue; Aikuiset 8v8: 119 €/joukkue"
+      },
+      {
+        "field": "categories_text",
+        "old": "Haaste- ja harrastetasoinen. Tytöt (uutena): T7 (2020) 4v4 la, T9 (2018-19) 5v5 la, T13 (2014-15) 8v8 su. Pojat: P7 (2020) 4v4, P8-P10 (2019-2017) 5v5 la; P11-P13 (2016-2014) 8v8 su; P14/15 (2012-13) 11v11 su. Miehet: Äijät 8v8.",
+        "new": "Tytöt: T7 (2020) 4v4 30.10.; T9 (2018–19) 5v5 30.10.; T13 (2014–15) 8v8 31.10. Pojat: P7 (2020) 4v4 30.10.; P8–P10 (2019–2017) 5v5 30.10.; P11–P13 (2016–2014) 8v8 31.10.; P14/15 (2012–13) 11v11 31.10. Miehet: Äijät 8v8 31.10."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "id": "jymy-cup",
+    "name": "Jymy Cup",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "registration_deadline",
+        "old": null,
+        "new": "2027-06-30"
+      },
+      {
+        "field": "fee_text",
+        "old": "Ilmoittautumislomakkeella 19.12.2026: 5v5-sarjat 159 €, 8v8-sarjat 179 €, P6 ja T7 harraste 50 € (early bird -hinnat; aiemman tiedon mukaan normaalihinnat 179 € / 199 € / 69 €).",
+        "new": "5v5: 179 €/joukkue (Early Bird 31.1.2027 asti 159 €); 8v8: 199 €/joukkue (Early Bird 31.1.2027 asti 179 €); P6 ja T7 Harraste: 69 €/joukkue (Early Bird 50 €)"
+      },
+      {
+        "field": "categories_text",
+        "old": "5v5 24.-25.7.2027: T7 Harraste (2020), P6 Harraste (2021), P7 Harraste ja Haaste (2020), P8 Haaste ja Kilpa (2019), P9 Haaste ja Kilpa (2018), T9-10 Haaste (2017-2018); P6 ja T7 yksipäiväisiä la 24.7. 8v8 30.7.-1.8.2027: P10 Haaste ja Kilpa (2017) pe-la, P11 Kilpa ja Haaste (2016) pe-la, T11-12 Haaste (2015-2016) la-su, P12 Kilpa ja Haaste (2015) la-su, P13 Haaste (2014) la-su. Peliaika 1x25 min.",
+        "new": "5v5 24.–25.7.: T7 Harraste (2020); P6 Harraste (2021); P7 Harraste ja Haaste (2020); P8 Kilpa ja Haaste (2019); P9 Kilpa ja Haaste (2018); T9–10 Haaste (2017–2018). 8v8 30.7.–1.8.: P10 Kilpa ja Haaste (2017); P11 Kilpa ja Haaste (2016); P12 Kilpa ja Haaste (2015); P13 Haaste (2014); T11–12 Haaste (2015–2016). P6 ja T7 yksipäiväisiä la 24.7."
+      },
+      {
+        "field": "packages_text",
+        "old": null,
+        "new": "Majoitusta ja ruokailuja ei ole tarjolla; kentän laidalla buffet"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "id": "kaapo-mcdonalds-cup",
+    "name": "McDonald's Cup (pojat)",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "fee_text",
+        "old": "P2018-P2020 (5v5) 110 €/joukkue (Early Bird 90 €), P2014-P2017 (8v8) 160 €/joukkue (Early Bird 130 €); Early Bird 31.12.2026 asti, laskutus 15.1.2027. Useamman joukkueen alennus pyydettäessä.",
+        "new": "P2018–P2020 (5v5): 110 €/joukkue (Early Bird 90 € 31.12.2026 asti); P2014–P2017 (8v8): 160 €/joukkue (Early Bird 130 € 31.12.2026 asti). Early Bird -laskutus 15.1.2027. Useamman joukkueen alennus pyydettäessä."
+      },
+      {
+        "field": "categories_text",
+        "old": "La 31.7.2027: P2019 enemmän/vähemmän pelanneet, P2017 ja P2015 Kilpa/Haaste/Harraste. Su 1.8.2027: P2020 ja P2018 enemmän/vähemmän pelanneet, P2016 ja P2014 Kilpa/Haaste/Harraste. P2017 pelaa 8v8 ja P2020 5v5 (kauden 2028 pelimuodot).",
+        "new": "La 31.7.: P2019 enemmän ja vähemmän pelanneet; P2017, P2015 Kilpa, Haaste ja Harraste. Su 1.8.: P2020, P2018 enemmän ja vähemmän pelanneet; P2016, P2014 Kilpa, Haaste ja Harraste. P2017 pelaa 8v8 ja P2020 5v5 (kauden 2028 pelimuodot)"
+      },
+      {
+        "field": "packages_text",
+        "old": "Lounas 10,50 €/henkilö kenttien vieressä, varaukset 20.7.2027 mennessä.",
+        "new": "Lounas 10,50 €/hlö kenttien läheisyydessä, varaukset 20.7.2027 mennessä"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "id": "kaarina-turnaus",
+    "name": "Kaarina-turnaus (tytöt)",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "fee_text",
+        "old": "T7, T8 ja T9 170 €/joukkue (Early Bird 130 €), T10 220 € (Early Bird 160 €), T11-T13 270 € (Early Bird 200 €); Early Bird 31.12.2026 asti. Useamman joukkueen tarjous puheenjohtaja@kaapo.fi.",
+        "new": "T7–T9: 170 €/joukkue (Early Bird 130 €); T10: 220 €/joukkue (Early Bird 160 €); T11–T13: 270 €/joukkue (Early Bird 200 €). Early Bird 31.12.2026 asti. Useamman joukkueen tarjous pyydettäessä."
+      },
+      {
+        "field": "categories_text",
+        "old": "Tyttöjen sarjat T2014 Kilpa/Haaste, T2015 Kilpa/Haaste, T2016-T2019 EP/VP, T2020. T7-T9 yksipäiväisiä (T7 ja T8 la 29.5., T9 su 30.5.), T10-T13 kaksipäiväisiä 29.-30.5.2027.",
+        "new": "T2014 ja T2015 Kilpa ja Haaste; T2016–T2019 EP ja VP; T2020. T7 ja T8 la 29.5., T9 su 30.5. (yksipäiväiset); T10–T13 29.–30.5. (kaksipäiväiset)"
+      },
+      {
+        "field": "packages_text",
+        "old": "Turnaushotelli Scandic Julia, Turku (varauskoodi Kaarina Turnaus): 1-2 hh 120 €/yö/huone, 3 hh 130 €, 4 hh 150 €, sis. aamiaisen; bussikuljetus hotellilta kentälle. Ruokailut turnausruokalassa 10,50 €/ateria.",
+        "new": "Scandic Julia, Turku (varauskoodi Kaarina Turnaus): 1 hh 120 €/yö; 2 hh 120 €/yö; 3 hh 130 €/yö; 4 hh 150 €/yö, hinnat sisältävät aamiaisen; bussikuljetus hotellilta kentälle; turnausruokalassa lounas la, päivällinen la ja lounas su, kukin 10,50 €/hlö"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "id": "kultanummiturnaus",
+    "name": "Kultanummiturnaus",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "fee_text",
+        "old": "260,00 €/joukkue (P14, P15, P16), 230,00 €/joukkue (P10-P13), 150,00 €/joukkue (P7-P9)",
+        "new": "P14, P15 ja P16: 260 €/joukkue; P10–P13: 230 €/joukkue; P7–P9: 150 €/joukkue"
+      },
+      {
+        "field": "categories_text",
+        "old": "P7: 5v5, 1x25 min. P8-P9: Kilpa ja Haaste, 5v5, 1x25 min. P10: Kilpa ja Haaste, 5v5, 2x15 min. P11-P12: Kilpa ja Haaste, 8v8, 2x15 min. P13: Kilpa ja Haaste, 8v8, 2x20 min. P14: Kilpa ja Haaste, 11v11, 2x20 min. P15-P16: 11v11, 2x20 min. P8 pelataan lauantaina ja P7 sunnuntaina.",
+        "new": "P7 (2020): 5v5; P8–P9 (2019–2018) Kilpa ja Haaste: 5v5; P10 (2017) Kilpa ja Haaste: 5v5; P11–P12 (2016–2015) Kilpa ja Haaste: 8v8; P13 (2014) Kilpa ja Haaste: 8v8; P14 (2013) Kilpa ja Haaste: 11v11; P15–P16 (2012–2011): 11v11. P8 la, P7 su; P9 kaksipäiväinen"
+      },
+      {
+        "field": "packages_text",
+        "old": "Majoituskiintiö Sokos Hotel Kupittaassa. Turnausruokailu: lisätään myöhemmin.",
+        "new": "Majoituskiintiö Sokos Hotel Kupittaassa, Turku"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "id": "lops-futsal-cup",
+    "name": "LoPS Futsal Cup (P2014)",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "categories_text",
+        "old": "P2014 joukkueet, max 8 joukkuetta",
+        "new": "P2014; enintään 8 joukkuetta"
+      },
+      {
+        "field": "packages_text",
+        "old": "Oheisohjelmaa ja mahdollisuus joukkueruokailuun",
+        "new": "Joukkueruokailu ennakkovarauksella, lisätiedot lähempänä turnausta"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "id": "lukas-hradeckyn-talviliiga",
+    "name": "Lukas Hradeckyn Talviliiga",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "fee_text",
+        "old": "525 €/joukkue (eräpäivä 1.9.2026)",
+        "new": "525 €/joukkue"
+      },
+      {
+        "field": "categories_text",
+        "old": "Sarjat (8v8): P2014 Haaste, P2014 Harraste, T2014-2015 Yleissarja, P2015 Haaste, P2016 Haaste, T2016 Yleissarja. Poikien sarjat sarjatason 2 tai alemmille joukkueille. Lauantaisin, 2-3 ottelua per tapahtuma.",
+        "new": "Sarjat 8v8: P2014 Haaste; P2014 Harraste; T2014–2015 Yleissarja; P2015 Haaste; P2016 Haaste; T2016 Yleissarja. Pelataan lauantaisin."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "id": "mariehamn-cup",
+    "name": "Mariehamn Cup",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "fee_text",
+        "old": "400 euroa",
+        "new": "400 €/joukkue"
+      },
+      {
+        "field": "categories_text",
+        "old": "Girls U13/Boys U13 (born 2013), 11-a-side (lähteen merkintä)",
+        "new": "T2013 ja P2013, 11v11"
+      },
+      {
+        "field": "packages_text",
+        "old": null,
+        "new": "Matkanjärjestäjät (Viking Line, Ålandhotels, Eckerö Linjen) tarjoavat majoitus- ja ruokailupaketteja; hinnat tarjouspyynnöstä"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "id": "mini-aura-cup",
+    "name": "Mini Aura Cup",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "fee_text",
+        "old": "120 €/joukkue, erääntyy 27.2.2027",
+        "new": "120 €/joukkue"
+      },
+      {
+        "field": "categories_text",
+        "old": "Tytöt: T2018 Enemmän ja Vähemmän pelanneet, T2019 Yleinen, T2020 Yleinen. Pojat: P2018, P2019 ja P2020-2021 Enemmän ja Vähemmän pelanneet. P2018 ja T2018 la 17.4., muut su 18.4.2027. Yksipäiväinen, 5 ottelua.",
+        "new": "Tytöt: T2018 Enemmän ja Vähemmän pelanneet; T2019 Yleinen; T2020 Yleinen. Pojat: P2018, P2019 ja P2020–2021 Enemmän ja Vähemmän pelanneet. P2018 ja T2018 la 17.4.; muut su 18.4."
+      },
+      {
+        "field": "packages_text",
+        "old": "Lounasruokailu 11 €/ruokailija, tilataan ilmoittautumisen yhteydessä (muokattavissa 14.3.2027 asti).",
+        "new": "Lounas 11 €/ruokailija; tilataan ilmoittautumisen yhteydessä"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "id": "musa-loppiaisturnaus",
+    "name": "MuSa Loppiaisturnaus",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "registration_deadline",
+        "old": null,
+        "new": "2026-12-21"
+      },
+      {
+        "field": "registration_url",
+        "old": null,
+        "new": "https://forms.cloud.microsoft/r/2DQUEwGiGM"
+      },
+      {
+        "field": "status",
+        "old": "announced",
+        "new": "registration_open"
+      },
+      {
+        "field": "fee_text",
+        "old": null,
+        "new": "155 €/joukkue"
+      },
+      {
+        "field": "categories_text",
+        "old": "P2014, P2015",
+        "new": "P2015 8v8 harraste, pelit noin klo 9–15; P2014 8v8 harraste, pelit noin klo 14.30–19.30"
+      },
+      {
+        "field": "official_url",
+        "old": "https://www.fudisturnaus.com/t/loppiaisturnaus-ff15df69-c7c0-4b24-91bb-efe24b6f5596",
+        "new": "https://musansalama.fi/loppiasturnaus/"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "id": "musa-tyrannosaurus",
+    "name": "Tyrannosaurus-turnaus",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "categories_text",
+        "old": "Haaste- ja Kilpa-sarjat, 8v8, 1x25 min, puolikenttäpaitsio, kortit käytössä (ikäluokkaa ei mainita)",
+        "new": "Sarjat: Kilpa; Haaste. Ikäluokkaa ei mainita."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "id": "pallo-iirot-marrasturnaus",
+    "name": "Pallo-Iirojen Marrasturnaus",
+    "kind": "updated",
+    "year": 2024,
+    "fields": [
+      {
+        "field": "start_date",
+        "old": "2024-11-23",
+        "new": "2024-11-16"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "id": "pirkanmaan-talvisarja",
+    "name": "Pirkanmaan talvisarja",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "categories_text",
+        "old": "P8 (2019) ja P9 (2018) 4v4, P10 (2017) 5v5. Pelipäivät 22.11.2026, 6.12.2026 ja 21.3.2027.",
+        "new": "P8 (2019) 4v4; P9 (2018) 4v4; P10 (2017) 5v5. Pelipäivät 22.11.2026, 6.12.2026 ja 21.3.2027."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "id": "pori-cup",
+    "name": "Pori Cup",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "fee_text",
+        "old": "Kolmipäiväinen 460 €/joukkue (majoituspaketin ottaneille 275 €), kaksipäiväinen 350 €/joukkue (220 €), yksipäiväinen 185 €/joukkue.",
+        "new": "3 pv 460 €/joukkue (majoituspaketin ottaneille 275 €); 2 pv 350 €/joukkue (220 €); 1 pv 185 €/joukkue"
+      },
+      {
+        "field": "categories_text",
+        "old": "Pojat: P2014 ja P2015 to-la 22.-24.7.; P2016 ja P2017 pe-su 23.-25.7.; P2018 ja P2019 la-su 24.-25.7.; P2020 su 25.7. Tytöt: T2014-15 to-pe 22.-23.7.; T2016-17 pe-la 23.-24.7.; T2018-19 su 25.7. Kaikissa Kilpa ja Avoin.",
+        "new": "Pojat: P2014 ja P2015 22.–24.7.; P2016 ja P2017 23.–25.7.; P2018 ja P2019 24.–25.7.; P2020 25.7. Tytöt: T2014–15 22.–23.7.; T2016–17 23.–24.7.; T2018–19 25.7. Kaikissa Kilpa ja Avoin."
+      },
+      {
+        "field": "packages_text",
+        "old": "Koulumajoitus 3 yötä 170 €/hlö, 2 yötä 140 €/hlö (sis. ruokailut).",
+        "new": "Koulumajoitus 3 yötä 170 €/hlö; Koulumajoitus 2 yötä 140 €/hlö; Koulumajoitus 1 yö 105 €/hlö (sis. ruokailut); Koulumajoituksen pantti 50 €/joukkue; Hotelli 2 yötä 1hh 290 €/hlö, 2hh 200 €/hlö; Hotelli 1 yö 1hh 200 €/hlö, 2hh 160 €/hlö"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "id": "reijo-pihl-nappula-cup",
+    "name": "Reijo Pihl Nappula Cup",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "categories_text",
+        "old": "2018-2021 ikäluokille",
+        "new": "Ikäluokat 2018–2021"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "id": "salon-wilpas-junnuliiga",
+    "name": "Junnuliiga (Salo)",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "official_url",
+        "old": null,
+        "new": "https://salonvilpas.fi/lajit/jalkapallo/toiminta/junnuliiga/"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "id": "sarkanniemi-cup",
+    "name": "Särkänniemi Cup",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "fee_text",
+        "old": "3 pv turnaus ilman koulumajoituspakettia 420 €/joukkue, koulumajoituspaketilla 300 €/joukkue; 2 pv turnaus 310 €/joukkue, koulumajoituspaketilla 220 €/joukkue. Early bird -20 % 31.12.2026 asti (lomakkeella P7 120 €, 5v5 248 €, 8v8 336 €).",
+        "new": "3 pv turnaus 420 €/joukkue, koulumajoituspaketilla 300 €/joukkue; 2 pv turnaus 310 €/joukkue, koulumajoituspaketilla 220 €/joukkue; Early bird -20 % 31.12.2026 asti"
+      },
+      {
+        "field": "categories_text",
+        "old": "To-la 1.-3.7.2027: P10 kilpa 8v8, haaste ja harraste 5v5; P11 kilpa, haaste ja harraste 8v8; T11 kilpa, haaste ja harraste 8v8. Pe-su 2.-4.7.2027: P12, P13 ja T12-13 kilpa, haaste ja harraste 8v8. Pe-la 2.-3.7.2027: P8 ja P9 enemmän ja vähemmän pelanneet 5v5, T9-10 kilpa, haaste ja harraste 5v5. La 3.7.2027: P7.",
+        "new": "1.–3.7. P10 kilpa 8v8, haaste ja harraste 5v5; 1.–3.7. P11 ja T11 kilpa, haaste ja harraste 8v8; 2.–4.7. P12, P13 ja T12–13 kilpa, haaste ja harraste 8v8; 2.–3.7. P8, P9 enemmän ja vähemmän pelanneet 5v5; 2.–3.7. T9–10 kilpa, haaste ja harraste 5v5; 3.7. P7"
+      },
+      {
+        "field": "packages_text",
+        "old": "Koulumajoituspaketti 3 pv 160 €/hlö, 2 pv 115 €/hlö (sis. ruokailut ja Tampereen joukkoliikenteen A-B). Lisäyö 40 €/hlö. Ruokailupaketti 3 pv 44 €/hlö; ennakkoon 12 €/ateria. Kuljetuspaketit 15-35 €/hlö. Hotellitiedot tarkentuvat tammikuussa 2027.",
+        "new": "Koulumajoituspaketti 3 pv 160 €/hlö; Koulumajoituspaketti 2 pv 115 €/hlö; Lisäyö 40 €/hlö; Ruokailupaketti 3 pv (4 lämmintä ateriaa) 44 €/hlö; Ruoka ennakkoon tilattuna ennen 10.6. 12 €/hlö/ateria; Ruoka paikan päällä 14 €/hlö/ateria; Kuljetus majapaikasta kentille 3 pv 35 €/hlö; Kuljetus majapaikasta kentille 2 pv 25 €/hlö; Kuljetus asemalta majoitukseen ja takaisin 15 €/hlö; Joukkoliikenne A–B 3 pv 14 €/hlö; Joukkoliikenne A–B 2 pv 9 €/hlö. Hotellitiedot tarkentuvat tammikuussa 2027."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "id": "seinajoki-uudenvuodenturnaus",
+    "name": "Uudenvuodenturnaus 2027 (P2017)",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "categories_text",
+        "old": "P2017 Taso1 ja P2017 Taso2",
+        "new": "P2017 Taso 1; P2017 Taso 2"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "id": "sjk-cup-p11",
+    "name": "SJK CUP 2027 P11",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "fee_text",
+        "old": "Ilmoittautumismaksu 200 €/joukkue, laskutetaan etukäteen ilmoittautumisen päätyttyä; peruutus maksutta viimeiseen ilmoittautumispäivään asti",
+        "new": "200 €/joukkue; laskutetaan etukäteen ilmoittautumisen päätyttyä"
+      },
+      {
+        "field": "categories_text",
+        "old": "P11 (2016 synt.): kilpa/haaste (yhdistetty); 6 joukkuetta, 5 ottelua/joukkue",
+        "new": "P2016: yhdistetty kilpa/haaste-sarja"
+      },
+      {
+        "field": "packages_text",
+        "old": "Turnauspaketti 40 €/hlö (lounas ja päivällinen opiston buffet-ravintolassa)",
+        "new": "Turnauspaketti 40 €/hlö: lounas ja päivällinen opiston buffet-ravintolassa; Bussi Seinäjoen rautatieasemalta: arkisin ja la 280 €/suunta; pyhinä 390 €/suunta; meno-paluu arkisin 560 €; meno-paluu arki–su 670 €; hinnat bussikohtaisia (50 hlö)"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "id": "sjk-cup-p12",
+    "name": "SJK CUP 2027 P12",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "fee_text",
+        "old": "Ilmoittautumismaksu 200 €/joukkue, laskutetaan etukäteen ilmoittautumisen päätyttyä; peruutus maksutta viimeiseen ilmoittautumispäivään asti",
+        "new": "200 €/joukkue; laskutetaan etukäteen ilmoittautumisen päätyttyä"
+      },
+      {
+        "field": "categories_text",
+        "old": "P12 (2015 synt.): kilpa, haaste; Kilpa- ja Haastesarja, kumpaankin 8 joukkuetta, 5 ottelua/joukkue",
+        "new": "P2015: kilpa; P2015: haaste"
+      },
+      {
+        "field": "packages_text",
+        "old": "Turnauspaketti 119 €/hlö (ilman majoitusta 90 €/hlö), 169 €/hlö jos majoittuminen jo edellisenä päivänä; sis. majoitus Kuortaneen Urheiluopistolla, ruokailut buffet-ravintolassa ja luentotilat; laskutetaan turnauksen jälkeen",
+        "new": "Turnauspaketti 119 €/hlö (ilman majoitusta 90 €/hlö); Turnauspaketti 169 €/hlö jos majoittuminen jo perjantaina; Sisältää majoituksen, ruokailut (la lounas, päivällinen, iltapala; su aamupala, lounas) ja luentotilat; Bussi Seinäjoen rautatieasemalta: arkisin ja la 280 €/suunta; pyhinä 390 €/suunta; meno-paluu arkisin 560 €; meno-paluu arki–su 670 €; hinnat bussikohtaisia (50 hlö)"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "id": "sjk-cup-p13",
+    "name": "SJK CUP 2027 P13",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "fee_text",
+        "old": "Ilmoittautumismaksu 200 €/joukkue, laskutetaan etukäteen ilmoittautumisen päätyttyä; peruutus maksutta viimeiseen ilmoittautumispäivään asti",
+        "new": "200 €/joukkue; laskutetaan etukäteen ilmoittautumisen päätyttyä"
+      },
+      {
+        "field": "categories_text",
+        "old": "P13 (2014 synt.): kilpa, haaste; Kilpa- ja Haastesarja, kumpaankin 8 joukkuetta, 5 ottelua/joukkue",
+        "new": "P2014: kilpa; P2014: haaste"
+      },
+      {
+        "field": "packages_text",
+        "old": "Turnauspaketti 119 €/hlö (ilman majoitusta 90 €/hlö), 169 €/hlö jos majoittuminen jo edellisenä päivänä; sis. majoitus Kuortaneen Urheiluopistolla, ruokailut buffet-ravintolassa ja luentotilat; laskutetaan turnauksen jälkeen",
+        "new": "Turnauspaketti 119 €/hlö (ilman majoitusta 90 €/hlö); Turnauspaketti 169 €/hlö jos majoittuminen jo perjantaina; Sisältää majoituksen, ruokailut (la lounas, päivällinen, iltapala; su aamupala, lounas) ja luentotilat; Bussi Seinäjoen rautatieasemalta: arkisin ja la 280 €/suunta; pyhinä 390 €/suunta; meno-paluu arkisin 560 €; meno-paluu arki–su 670 €; hinnat bussikohtaisia (50 hlö)"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "id": "sjk-cup-p14",
+    "name": "SJK CUP 2027 P14",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "fee_text",
+        "old": "Ilmoittautumismaksu 300 €/joukkue, laskutetaan etukäteen ilmoittautumisen päätyttyä; peruutus maksutta viimeiseen ilmoittautumispäivään asti",
+        "new": "300 €/joukkue; laskutetaan etukäteen ilmoittautumisen päätyttyä"
+      },
+      {
+        "field": "categories_text",
+        "old": "P14 (2013 synt.): kilpa; 8 joukkuetta, 4 ottelua (pe 1, la 2, su 1)",
+        "new": "P2013: kilpa"
+      },
+      {
+        "field": "packages_text",
+        "old": "Turnauspaketti 169 €/hlö (ilman majoitusta 120 €/hlö); sis. majoitus Kuortaneen Urheiluopistolla, kaikki ruokailut pe–su ja luentotilat; laskutetaan turnauksen jälkeen",
+        "new": "Turnauspaketti 169 €/hlö (ilman majoitusta 120 €/hlö); Sisältää majoituksen, kaikki ruokailut (pe päivällinen, iltapala; la aamupala, lounas, päivällinen, iltapala; su aamupala, lounas) ja luentotilat; Bussi Seinäjoen rautatieasemalta: arkisin ja la 280 €/suunta; pyhinä 390 €/suunta; meno-paluu arkisin 560 €; meno-paluu arki–su 670 €; hinnat bussikohtaisia (50 hlö)"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "id": "sjk-cup-p15",
+    "name": "SJK CUP 2027 P15",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "fee_text",
+        "old": "Ilmoittautumismaksu 300 €/joukkue, laskutetaan etukäteen ilmoittautumisen päätyttyä; peruutus maksutta viimeiseen ilmoittautumispäivään asti",
+        "new": "300 €/joukkue; laskutetaan etukäteen ilmoittautumisen päätyttyä"
+      },
+      {
+        "field": "categories_text",
+        "old": "P15 (2012 synt.): kilpa; 8 joukkuetta, 4 ottelua (pe 1, la 2, su 1)",
+        "new": "P2012: kilpa"
+      },
+      {
+        "field": "packages_text",
+        "old": "Turnauspaketti 169 €/hlö (ilman majoitusta 120 €/hlö); sis. majoitus Kuortaneen Urheiluopistolla, kaikki ruokailut pe–su ja luentotilat; laskutetaan turnauksen jälkeen",
+        "new": "Turnauspaketti 169 €/hlö (ilman majoitusta 120 €/hlö); Sisältää majoituksen, kaikki ruokailut (pe päivällinen, iltapala; la aamupala, lounas, päivällinen, iltapala; su aamupala, lounas) ja luentotilat; Bussi Seinäjoen rautatieasemalta: arkisin ja la 280 €/suunta; pyhinä 390 €/suunta; meno-paluu arkisin 560 €; meno-paluu arki–su 670 €; hinnat bussikohtaisia (50 hlö)"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "id": "sjk-cup-t11",
+    "name": "SJK CUP 2027 T11",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "fee_text",
+        "old": "Ilmoittautumismaksu 200 €/joukkue, laskutetaan etukäteen ilmoittautumisen päätyttyä; peruutus maksutta viimeiseen ilmoittautumispäivään asti",
+        "new": "200 €/joukkue; laskutetaan etukäteen ilmoittautumisen päätyttyä"
+      },
+      {
+        "field": "categories_text",
+        "old": "T11 (2016 synt.): kilpa, haaste; Kilpa- ja Haastesarja, kumpaankin 8 joukkuetta, 5 ottelua/joukkue",
+        "new": "T2016: kilpa; T2016: haaste"
+      },
+      {
+        "field": "packages_text",
+        "old": "Turnauspaketti 119 €/hlö (ilman majoitusta 90 €/hlö), 169 €/hlö jos majoittuminen jo lauantaina; sis. majoitus Kuortaneen Urheiluopistolla, ruokailut buffet-ravintolassa (su–ma) ja luentotilat; laskutetaan turnauksen jälkeen",
+        "new": "Turnauspaketti 119 €/hlö (ilman majoitusta 90 €/hlö); Turnauspaketti 169 €/hlö jos majoittuminen jo lauantaina; Sisältää majoituksen, ruokailut (su lounas, päivällinen, iltapala; ma aamupala, lounas) ja luentotilat; Bussi Seinäjoen rautatieasemalta: arkisin ja la 280 €/suunta; pyhinä 390 €/suunta; meno-paluu arkisin 560 €; meno-paluu arki–su 670 €; hinnat bussikohtaisia (50 hlö)"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "id": "sjk-cup-t12",
+    "name": "SJK CUP 2027 T12",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "fee_text",
+        "old": "Ilmoittautumismaksu 200 €/joukkue, laskutetaan etukäteen ilmoittautumisen päätyttyä; peruutus maksutta viimeiseen ilmoittautumispäivään asti",
+        "new": "200 €/joukkue; laskutetaan etukäteen ilmoittautumisen päätyttyä"
+      },
+      {
+        "field": "categories_text",
+        "old": "T12 (2015 synt.): kilpa, haaste; Kilpa- ja Haastesarja, kumpaankin 8 joukkuetta, 5 ottelua/joukkue",
+        "new": "T2015: kilpa; T2015: haaste"
+      },
+      {
+        "field": "packages_text",
+        "old": "Turnauspaketti 119 €/hlö (ilman majoitusta 90 €/hlö), 169 €/hlö jos majoittuminen jo torstaina; sis. majoitus Kuortaneen Urheiluopistolla, ruokailut buffet-ravintolassa ja luentotilat; laskutetaan turnauksen jälkeen",
+        "new": "Turnauspaketti 119 €/hlö (ilman majoitusta 90 €/hlö); Turnauspaketti 169 €/hlö jos majoittuminen jo torstaina; Sisältää majoituksen, ruokailut (pe lounas, päivällinen, iltapala; la aamupala, lounas) ja luentotilat; Bussi Seinäjoen rautatieasemalta: arkisin ja la 280 €/suunta; pyhinä 390 €/suunta; meno-paluu arkisin 560 €; meno-paluu arki–su 670 €; hinnat bussikohtaisia (50 hlö)"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "id": "sjk-cup-t13",
+    "name": "SJK CUP 2027 T13",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "fee_text",
+        "old": "Ilmoittautumismaksu 200 €/joukkue, laskutetaan etukäteen ilmoittautumisen päätyttyä; peruutus maksutta viimeiseen ilmoittautumispäivään asti",
+        "new": "200 €/joukkue; laskutetaan etukäteen ilmoittautumisen päätyttyä"
+      },
+      {
+        "field": "categories_text",
+        "old": "T13 (2014 synt.): kilpa, haaste; Kilpa- ja Haastesarja, kumpaankin 8 joukkuetta, 5 ottelua/joukkue",
+        "new": "T2014: kilpa; T2014: haaste"
+      },
+      {
+        "field": "packages_text",
+        "old": "Turnauspaketti 119 €/hlö (ilman majoitusta 90 €/hlö), 169 €/hlö jos majoittuminen jo edellisenä päivänä; sis. majoitus Kuortaneen Urheiluopistolla, ruokailut buffet-ravintolassa ja luentotilat; laskutetaan turnauksen jälkeen",
+        "new": "Turnauspaketti 119 €/hlö (ilman majoitusta 90 €/hlö); Turnauspaketti 169 €/hlö jos majoittuminen jo perjantaina; Sisältää majoituksen, ruokailut (la lounas, päivällinen, iltapala; su aamupala, lounas) ja luentotilat; Bussi Seinäjoen rautatieasemalta: arkisin ja la 280 €/suunta; pyhinä 390 €/suunta; meno-paluu arkisin 560 €; meno-paluu arki–su 670 €; hinnat bussikohtaisia (50 hlö)"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "id": "sjk-cup-t14",
+    "name": "SJK CUP 2027 T14",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "fee_text",
+        "old": "Ilmoittautumismaksu 300 €/joukkue, laskutetaan etukäteen ilmoittautumisen päätyttyä; peruutus maksutta viimeiseen ilmoittautumispäivään asti",
+        "new": "300 €/joukkue; laskutetaan etukäteen ilmoittautumisen päätyttyä"
+      },
+      {
+        "field": "categories_text",
+        "old": "T14 (2013 synt.): kilpa; 8 joukkuetta, 4 ottelua (pe 1, la 2, su 1)",
+        "new": "T2013: kilpa"
+      },
+      {
+        "field": "packages_text",
+        "old": "Turnauspaketti 169 €/hlö (ilman majoitusta 120 €/hlö); sis. majoitus Kuortaneen Urheiluopistolla, kaikki ruokailut pe–su ja luentotilat; laskutetaan turnauksen jälkeen",
+        "new": "Turnauspaketti 169 €/hlö (ilman majoitusta 120 €/hlö); Sisältää majoituksen, kaikki ruokailut (pe päivällinen, iltapala; la aamupala, lounas, päivällinen, iltapala; su aamupala, lounas) ja luentotilat; Bussi Seinäjoen rautatieasemalta: arkisin ja la 280 €/suunta; pyhinä 390 €/suunta; meno-paluu arkisin 560 €; meno-paluu arki–su 670 €; hinnat bussikohtaisia (50 hlö)"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "id": "sjk-cup-t15",
+    "name": "SJK CUP 2027 T15",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "fee_text",
+        "old": "Ilmoittautumismaksu 300 €/joukkue, laskutetaan etukäteen ilmoittautumisen päätyttyä; peruutus maksutta viimeiseen ilmoittautumispäivään asti",
+        "new": "300 €/joukkue"
+      },
+      {
+        "field": "categories_text",
+        "old": "T15 (2012 synt.): kilpa; 8 joukkuetta, 4 ottelua (pe 1, la 2, su 1)",
+        "new": "T15 (2012 syntyneet) 11v11 Kilpa"
+      },
+      {
+        "field": "packages_text",
+        "old": "Turnauspaketti 169 €/hlö (ilman majoitusta 120 €/hlö); sis. majoitus Kuortaneen Urheiluopistolla, kaikki ruokailut pe–su ja luentotilat; laskutetaan turnauksen jälkeen",
+        "new": "Turnauspaketti 169 €/hlö (ilman majoitusta 120 €/hlö): majoitus Kuortaneen urheiluopistolla; kaikki ruokailut opiston buffet-ravintolassa; luentotilojen käyttö. Bussikuljetus Seinäjoen rautatieasemalta 280 €/suunta (arki ja la) tai 390 €/suunta (pyhät); bussiin mahtuu 50 henkeä"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "id": "spring-cup-turku",
+    "name": "Spring Cup",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "fee_text",
+        "old": "P12: 270,00 €/joukkue (Early bird 25.1.2027 mennessä 250 €). P10, P11, T11-12: 250,00 €/joukkue (Early bird 230 €).",
+        "new": "P12: 270 €/joukkue (early bird 250 €); P10, P11, T11/12: 250 €/joukkue (early bird 230 €). Early bird -hinta 25.1.2027 mennessä ilmoittautuville"
+      },
+      {
+        "field": "categories_text",
+        "old": "Haastetaso: P12 8v8 (2x20 min), P11 8v8 (2x15 min), T11/12 8v8 (2x15 min), P10 5v5 (2x15 min). Kolme alkusarjan ottelua lauantaina ja kaksi sijoitusottelua sunnuntaina.",
+        "new": "Haastetaso: P12 8v8 (2 × 20 min); P11 8v8 (2 × 15 min); T11/12 8v8 (2 × 15 min); P10 5v5 (2 × 15 min)"
+      },
+      {
+        "field": "packages_text",
+        "old": "Turnauskiintiö Sokos Hotel Kupittaa nimellä Spring Cup 2027. Lounas molempina päivinä, buffetti.",
+        "new": "Turnauskiintiö Sokos Hotel Kupittaalla nimellä Spring Cup 2027; turnausalueella buffetti ja lounas molempina päivinä"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "id": "talvi-aura-cup",
+    "name": "Talvi Aura Cup",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "fee_text",
+        "old": "Kaikissa sarjoissa 150 €/joukkue. 11v11-sarjoissa lisäksi osallistujakohtainen pakollinen majoituspaketti.",
+        "new": "150 €/joukkue kaikissa sarjoissa; 11v11-sarjoissa lisäksi pakollinen osallistujakohtainen majoituspaketti"
+      },
+      {
+        "field": "categories_text",
+        "old": "11v11 kutsuturnaus: P15 ja P18 9.-10.1.2027, T15 ja T18 16.-17.1.2027 (Impivaara Areena). Lomakkeella Tytöt U18 (2009-2011), Tytöt U15 (2012). 5v5: P2018 ja T2018 la 9.1.2027, P2017 ja T2017 su 10.1.2027 (Impivaaran jalkapallohalli); Kilpa ja Haaste.",
+        "new": "11v11 kutsuturnaus (Impivaara Areena): 9.–10.1. P15 ja P18; 16.–17.1. T15 ja T18. 5v5 (Impivaaran jalkapallohalli): 9.1. P2018 ja T2018; 10.1. P2017 ja T2017"
+      },
+      {
+        "field": "packages_text",
+        "old": "Sokos Hotel Kupittaa. Pe-su paketit per hlö: 3hh 225 €, 2hh 245 €, 1hh 330 €. La-su: 3hh 185 €, 2hh 195 €, 1hh 235 €. Sisältävät ruokailut. Jokainen 11v11-joukkue yöpyy järjestäjän kautta.",
+        "new": "Sokos Hotel Kupittaa, sisältää ruokailut; pe–su: 3hh 225 €/hlö, 2hh 245 €/hlö, 1hh 330 €/hlö; la–su: 3hh 185 €/hlö, 2hh 195 €/hlö, 1hh 235 €/hlö. Jokainen 11v11-joukkue yöpyy järjestäjän kautta"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "id": "tpk-soccer-cup",
+    "name": "TPK Soccer Cup",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "registration_deadline",
+        "old": null,
+        "new": "2027-03-31"
+      },
+      {
+        "field": "fee_text",
+        "old": "P18-P13: 280 €/joukkue, P12-P11: 250 €/joukkue, P10-P7: 100 €/joukkue",
+        "new": "P18–P13: 280 €/joukkue; P12–P11: 250 €/joukkue; P10–P7: 100 €/joukkue"
+      },
+      {
+        "field": "categories_text",
+        "old": "Poikien sarjat P7-P18: P18 (2009) 11v11, P16 (2011) 11v11, P15 (2012) 11v11, P14 Kilpa/Haaste ja Harraste (2013) 11v11, P13 Kilpa/Haaste ja Harraste (2014) 8v8, P12 Kilpa/Haaste ja Harraste (2015) 8v8, P11 Haaste/Harraste (2016) 8v8, P10 Haaste/Harraste (2017) 5v5 la, P9 Haaste/Harraste (2018) 5v5 su, P8 (2019) 5v5 la, P7 (2020) 5v5 su.",
+        "new": "Pojat: P18 (2009) 11v11; P16 (2011) 11v11; P15 (2012) 11v11; P14 (2013) 11v11 Kilpa/Haaste ja Harraste; P13 (2014) 8v8 Kilpa/Haaste ja Harraste; P12 (2015) 8v8 Kilpa/Haaste ja Harraste; P11 (2016) 8v8 Haaste/Harraste; P10 (2017) 5v5 la; P9 (2018) 5v5 su; P8 (2019) 5v5 la; P7 (2020) 5v5 su"
+      },
+      {
+        "field": "packages_text",
+        "old": "Majoitus Sokos Hotel Kupittaa, ruokailut Ravintola Mauno TriviumCity (ks. Majoitus ja Ruokailut -sivu).",
+        "new": "Original Sokos Hotel Kupittaa 18.–20.6.2027, aamiainen sisältyy: 1hh 99 €/yö; 2hh 109 €/yö; 2hh + lisävuode 129 €/yö; 2hh + kaksi lisävuodetta 149 €/yö. Ruokailut Ravintola Mauno TriviumCity, hinnat päivitetään myöhemmin"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "id": "tunl-joni-kauko-coaching-cup",
+    "name": "TuNL 2017 x Joni Kauko Coaching Cup",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "categories_text",
+        "old": "2017-ikäluokka, 7v7: kilpa (kutsu) ja haaste; alkulohko + sijoituspelit, min. 5 ottelua, 1x20 min",
+        "new": "P2017 7v7: Kilpa (kutsu) ja Haaste"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "id": "tunl-kevatturnaus",
+    "name": "TuNL Kevätturnaus",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "categories_text",
+        "old": "2018-ikäluokka: kilpa- ja haastesarjat; 2019-ikäluokka: yksi yhteinen sarja. 5v5, 1x25 min; 8 joukkuetta/sarja kahdessa lohkossa.",
+        "new": "5v5: 2018-ikäluokka Kilpa ja Haaste; 2019-ikäluokka yksi yhteinen sarja"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "id": "viking-line-var-cup",
+    "name": "Viking Line Vår Cup",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "fee_text",
+        "old": "250 euroa",
+        "new": "250 €/joukkue"
+      },
+      {
+        "field": "categories_text",
+        "old": "Girls U14 and Boys U14 (born 2014), Girls U15 and Boys U15 (born 2015); 8 v 8, 2 x 20 min (lähteen merkintä)",
+        "new": "8v8: T14 ja P14 (2014); T15 ja P15 (2015)"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "id": "vps-cup",
+    "name": "VPS Cup 2027",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "fee_text",
+        "old": "U11–U12: 300 €/joukkue, U9–U10 (5v5): 180 €/joukkue; ei palautusta 15.3.2027 jälkeen",
+        "new": "U11–U12: 300 €/joukkue; U9–U10 (5v5): 180 €/joukkue"
+      },
+      {
+        "field": "categories_text",
+        "old": "Pojat U12 (2015) 8v8, U11 (2016) 8v8, U10 (2017) 5v5, U9 (2018) 5v5; jokaisessa kolme tasoa (Taso 1–3); 5–6 peliä/joukkue, 2 x 15 min; max 14 pelaajaa",
+        "new": "Pojat: U12 (2015) 8v8; U11 (2016) 8v8; U10 (2017) 5v5; U9 (2018) 5v5"
+      },
+      {
+        "field": "packages_text",
+        "old": "Koulumajoitus 2 yötä 110 €/hlö (sis. lounaat la&su, päivällinen la, ilta- ja aamupalat), 1 yö 90 €/hlö; ruokailu 10 €/hlö (vain ennakkoon)",
+        "new": "Koulumajoitus 2 yötä 110 €/hlö (sis. lounaat la ja su, päivällinen la, ilta- ja aamupalat); 1 yö 90 €/hlö; ruokailu 10 €/hlö, vain ennakkoon"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "id": "wasa-footballcup",
+    "name": "Wasa Footballcup 2027",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "registration_deadline",
+        "old": null,
+        "new": "2027-05-21"
+      },
+      {
+        "field": "fee_text",
+        "old": "Ilmoittautumismaksu: 11v11 ja 8v8 280 €, 5v5 180 € (31.12.2026 mennessä ilmoittautuneille -50 %: 140 € / 90 €). Saman sarjan lisäjoukkueet 150 € (2026 hinnasto). Osallistumismaksu 35 €/pelaaja, maksettava 4.6.2027 mennessä. Ilmoittautumismaksua ei palauteta, jos joukkue peruu 21.5.2027 jälkeen.",
+        "new": "Ilmoittautumismaksu: 11v11 ja 8v8 280 €/joukkue, 5v5 180 €/joukkue; ilmoittautumisalennus -50 % (140 € / 90 €) 31.12.2026 mennessä ilmoittautuneille, myös lisäjoukkueille; Osallistumismaksu 35 €/pelaaja (ei G6/B6)"
+      },
+      {
+        "field": "categories_text",
+        "old": "Girls/Boys 6 (2021 tai myöhemmin, 5v5, kaksipäiväinen la–su), 7 (2020), 8 (2019), 9 (2018) 5v5 ilman pisteitä; 10 (2017) 8v8 turnausmuoto TAI 5v5 lohkomuoto; 11 (2016), 12 (2015), 13 (2014) 8v8; 14 (2013) ja 15-16 (2011 tai myöhemmin) 11v11. Vähintään 5 ottelua/joukkue.",
+        "new": "Tytöt (G) ja pojat (B): 6 (2021 tai myöhemmin) 5v5 la–su; 7 (2020) 5v5; 8 (2019) 5v5; 9 (2018) 5v5; 10 (2017) 8v8 tai 5v5; 11 (2016) 8v8; 12 (2015) 8v8; 13 (2014) 8v8; 14 (2013) 11v11; 15–16 (2011 tai myöhemmin) 11v11"
+      },
+      {
+        "field": "packages_text",
+        "old": null,
+        "new": "Koulumajoitus ja ruokailupaketit sisältyvät osallistumismaksuun, jos ne varataan; yhteistyöhotellit ryhmille (esim. GreenStar Hotel Vaasa 1hh 95 €/yö, 2hh 107 €/yö, 2hh + lisävuode 119 €/yö aamiaisella, varaukset 9.6.2027 mennessä)"
+      }
+    ]
+  }
+]

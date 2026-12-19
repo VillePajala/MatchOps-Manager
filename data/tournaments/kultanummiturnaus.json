@@ -27,9 +27,14 @@
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
       "team_count_text": null,
       "registration_url": null,
       "official_url": null,
+      "contacts": [],
       "status": "finished",
       "confidence": "low",
       "notes": null,
@@ -174,17 +179,35 @@
           "format": "11v11"
         }
       ],
-      "categories_text": "P7: 5v5, 1x25 min. P8-P9: Kilpa ja Haaste, 5v5, 1x25 min. P10: Kilpa ja Haaste, 5v5, 2x15 min. P11-P12: Kilpa ja Haaste, 8v8, 2x15 min. P13: Kilpa ja Haaste, 8v8, 2x20 min. P14: Kilpa ja Haaste, 11v11, 2x20 min. P15-P16: 11v11, 2x20 min. P8 pelataan lauantaina ja P7 sunnuntaina.",
-      "fee_text": "260,00 €/joukkue (P14, P15, P16), 230,00 €/joukkue (P10-P13), 150,00 €/joukkue (P7-P9)",
+      "categories_text": "P7 (2020): 5v5; P8–P9 (2019–2018) Kilpa ja Haaste: 5v5; P10 (2017) Kilpa ja Haaste: 5v5; P11–P12 (2016–2015) Kilpa ja Haaste: 8v8; P13 (2014) Kilpa ja Haaste: 8v8; P14 (2013) Kilpa ja Haaste: 11v11; P15–P16 (2012–2011): 11v11. P8 la, P7 su; P9 kaksipäiväinen",
+      "fee_text": "P14, P15 ja P16: 260 €/joukkue; P10–P13: 230 €/joukkue; P7–P9: 150 €/joukkue",
       "fee_min_eur": 150,
       "fee_max_eur": 260,
-      "packages_text": "Majoituskiintiö Sokos Hotel Kupittaassa. Turnausruokailu: lisätään myöhemmin.",
+      "packages_text": "Majoituskiintiö Sokos Hotel Kupittaassa, Turku",
+      "level_text": "Kilpa ja Haaste: P8–P14; P7 ja P15–P16 ilman tasoja",
+      "games_text": "P7–P9: 1 × 25 min, 5v5; P10: 2 × 15 min, 5v5; P11–P12: 2 × 15 min, 8v8; P13: 2 × 20 min, 8v8; P14–P16: 2 × 20 min, 11v11",
+      "results_text": null,
+      "terms_text": "Ilmoittautuminen sitova vasta maksun jälkeen; maksua ei palauteta, jos peruutus tehdään 28.2.2027 jälkeen",
       "team_count_text": "42. Kultanummiturnaus",
       "registration_url": "https://kultanummiturnaus.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=ltu_0016",
       "official_url": "https://kultanummiturnaus.torneopal.fi/",
+      "contacts": [
+        {
+          "name": null,
+          "role": "Turnauksen sähköposti",
+          "email": "kultanummiturnaus@ltujalkapallo.fi",
+          "phone": null
+        },
+        {
+          "name": "Jukka Pirttiperä",
+          "role": "Turnausvastaava",
+          "email": "jukka.pirttipera@ltujalkapallo.fi",
+          "phone": "041 516 6886"
+        }
+      ],
       "status": "registration_open",
       "confidence": "high",
-      "notes": "Poikien turnaus Kaarinassa ja lähialueilla. Viimeinen ilmoittautumispäivä ja maksun eräpäivä 28.2.2027; maksua ei palauteta tämän jälkeen. Turnauksen kotisivu https://www.littoistentu.net/jalkapallo/jaosto/7581/kultanummiturnaus-2027. Yhteys kultanummiturnaus@ltujalkapallo.fi, Jukka Pirttiperä 041 516 6886.",
+      "notes": "Poikien turnaus Kaarinassa ja lähialueilla; tyttöjoukkueet voivat osallistua vuotta nuorempien sarjaan. Turnausruokailun tiedot lisätään myöhemmin.",
       "sources": [
         {
           "url": "https://tulospalvelu.palloliitto.fi/competition/ltu_0011/info",

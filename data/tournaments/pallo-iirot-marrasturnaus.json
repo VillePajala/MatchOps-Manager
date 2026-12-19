@@ -17,7 +17,7 @@
   "editions": [
     {
       "year": 2024,
-      "start_date": "2024-11-23",
+      "start_date": "2024-11-16",
       "end_date": "2024-11-23",
       "registration_opens": null,
       "registration_deadline": null,
@@ -27,9 +27,14 @@
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
-      "team_count_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": "81 joukkuetta",
       "registration_url": null,
       "official_url": null,
+      "contacts": [],
       "status": "finished",
       "confidence": "low",
       "notes": null,
@@ -43,6 +48,20 @@
         },
         {
           "url": "https://www.palloiirot.fi/seura/4098/turnausinfo",
+          "accessed": "2026-12-19",
+          "supports": [
+            "venue"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/pallo-iirot",
+          "accessed": "2026-12-19",
+          "supports": [
+            "team_count"
+          ]
+        },
+        {
+          "url": "https://www.palloiirot.fi/seura/4710/itapoiju-turnaus-28-29112026",
           "accessed": "2026-12-19",
           "supports": [
             "venue"
@@ -62,12 +81,17 @@
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
       "team_count_text": null,
       "registration_url": null,
       "official_url": "https://www.gameresultsonline.com/pallo-iirot/marrasturnaus",
+      "contacts": [],
       "status": "unknown",
       "confidence": "low",
-      "notes": "Marraskuun halliturnaus Äijänsuon hallissa (n. +15 astetta). Ikäluokkia ja 2025-2027 tietoja ei löytynyt.",
+      "notes": "Viimeisin tieto 2024 (16.–23.11.2024, 81 joukkuetta, Äijänsuon halli). Seuran sivulla marraskuussa 2026 Itäpoiju-turnaus 28.–29.11.2026 (P7–P11). 2027-tietoja ei löytynyt.",
       "sources": [
         {
           "url": "https://www.gameresultsonline.com/pallo-iirot/marrasturnaus",
@@ -78,6 +102,20 @@
         },
         {
           "url": "https://www.palloiirot.fi/seura/4098/turnausinfo",
+          "accessed": "2026-12-19",
+          "supports": [
+            "venue"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/pallo-iirot",
+          "accessed": "2026-12-19",
+          "supports": [
+            "team_count"
+          ]
+        },
+        {
+          "url": "https://www.palloiirot.fi/seura/4710/itapoiju-turnaus-28-29112026",
           "accessed": "2026-12-19",
           "supports": [
             "venue"

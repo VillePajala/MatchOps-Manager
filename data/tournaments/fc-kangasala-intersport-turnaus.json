@@ -73,17 +73,22 @@
           "format": "11v11"
         }
       ],
-      "categories_text": "P7 Haaste 5v5; T8 Haaste 5v5; P11 Kilpa, Haaste, Harraste 8v8 (1x25 min); T12 Haaste 8v8; T14 Haaste 11v11; P18 Haaste 11v11 (2009-2010)",
-      "fee_text": "5v5 110 €/joukkue, 8v8 170 €/joukkue, 11v11 250 €/joukkue",
+      "categories_text": "P2020 Haaste 5v5; T2019 Haaste 5v5; P2016 Kilpa, Haaste, Harraste 8v8; T2015 Haaste 8v8; T2013 Haaste 11v11; P2009–2010 Haaste 11v11",
+      "fee_text": "5v5: 110 €/joukkue; 8v8: 170 €/joukkue; 11v11: 250 €/joukkue",
       "fee_min_eur": 110,
       "fee_max_eur": 250,
       "packages_text": null,
-      "team_count_text": null,
+      "level_text": "Kilpa: alle 12-vuotiailla pääsääntöisesti Taso 1, vanhemmilla Lännen Ykkönen–Kakkonen; Haaste: alle 12-vuotiailla pääsääntöisesti Taso 2, vanhemmilla Lännen Kakkonen–Kolmonen; Harraste: alle 12-vuotiailla pääsääntöisesti Taso 3, vanhemmilla Lännen Kolmonen–Nelonen. Tasot ovat ohjeellisia.",
+      "games_text": "5v5 ja 8v8: 4 ottelua; 11v11: 3 ottelua; Peliaika: P2020 ja T2019 1 × 20 min; P2016 1 × 25 min; T2015 1 × 30 min; T2013 ja P2009–2010 2 × 20 min",
+      "results_text": "Kaksi lohkoa ja sijoituspelit; Alle 12-vuotiaille kaikille mitalit; 12-vuotiaat ja vanhemmat: kolmelle parhaalle mitalit ja voittajalle pokaali",
+      "terms_text": "Ilmoittautuminen päättyy 30.6.2027; Laskun eräpäivä 1.7.2027; Peruutus kuluitta viimeiseen ilmoittautumispäivään asti, sen jälkeen perutaan sarjan mukainen maksu; Pakollinen tapaturmavakuutus joukkueelle",
+      "team_count_text": "5v5 ja 8v8: 8 joukkuetta per sarja; 11v11: 6 joukkuetta per sarja",
       "registration_url": "https://intersportturnaus.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=fckangasala_0010",
       "official_url": "https://intersportturnaus.torneopal.fi/",
+      "contacts": [],
       "status": "registration_open",
       "confidence": "high",
-      "notes": "Lauantai 14.8.2027. Pelit Suoraman, Lamminrahkan ja Kyötikkälän kentillä. 5v5/8v8: 8 joukkuetta/sarja, 11v11: 6 joukkuetta/sarja; 4 ottelua (11v11: 3). Ilmoittautuminen päättyy 30.6.2027, laskun eräpäivä 1.7.2027; peruutus kuluitta siihen asti. Tasot kilpa/haaste/harraste ohjeellisia (läntisen alueen sarjatasot).",
+      "notes": "Lauantai 14.8.2027, pelit Suoraman, Lamminrahkan ja Kyötikkälän kentillä. Joukkuemäärät ovat alustavia ja voivat muuttua ilmoittautumisten mukaan. Yhteystietoja ei näy sivulla.",
       "sources": [
         {
           "url": "https://intersportturnaus.torneopal.fi/",
@@ -100,6 +105,24 @@
           "accessed": "2026-12-19",
           "supports": [
             "dates"
+          ]
+        },
+        {
+          "url": "https://intersportturnaus.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=fckangasala_0010",
+          "accessed": "2026-12-19",
+          "supports": [
+            "registration_deadline",
+            "fee",
+            "terms",
+            "registration_url"
+          ]
+        },
+        {
+          "url": "https://intersportturnaus.torneopal.fi/taso/saannot.php?turnaus=fckangasala_0010",
+          "accessed": "2026-12-19",
+          "supports": [
+            "results",
+            "terms"
           ]
         }
       ]

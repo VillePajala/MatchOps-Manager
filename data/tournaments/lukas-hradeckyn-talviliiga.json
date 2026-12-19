@@ -59,17 +59,35 @@
           "format": "8v8"
         }
       ],
-      "categories_text": "Sarjat (8v8): P2014 Haaste, P2014 Harraste, T2014-2015 Yleissarja, P2015 Haaste, P2016 Haaste, T2016 Yleissarja. Poikien sarjat sarjatason 2 tai alemmille joukkueille. Lauantaisin, 2-3 ottelua per tapahtuma.",
-      "fee_text": "525 €/joukkue (eräpäivä 1.9.2026)",
+      "categories_text": "Sarjat 8v8: P2014 Haaste; P2014 Harraste; T2014–2015 Yleissarja; P2015 Haaste; P2016 Haaste; T2016 Yleissarja. Pelataan lauantaisin.",
+      "fee_text": "525 €/joukkue",
       "fee_min_eur": 525,
       "fee_max_eur": 525,
       "packages_text": null,
+      "level_text": "Poikien sarjat Haaste ja Harraste, suunnattu sarjatasolle 2 tai alemmille joukkueille; Tytöt: Yleissarja",
+      "games_text": "Alkusarja 7 ottelua 1 × 25 min; jatkosarja 3 ottelua 1 × 30 min; sijoitusottelut 1 ottelu 2 × 20 min; 2–3 ottelua per tapahtuma",
+      "results_text": "Alkusarja yksinkertaisena sarjana; jatkopelit ylä- ja alaloppusarjoissa; sijoitusottelut maaliskuussa; kolme parasta palkitaan mitaleilla",
+      "terms_text": "Lasku Torneopalista, eräpäivä 1.9.2026; Maksuton peruutus 1.9.2026 asti; sen jälkeen maksuja ei palauteta; Peruutus sähköpostilla tuuli.laurikainen@fctps.fi",
       "team_count_text": null,
       "registration_url": "https://tpstalviliiga2627.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=tpsj_0020",
       "official_url": "https://fc.tps.fi/turnaus-ja-tapahtuma/lukas-hradeckyn-talviliiga-2026-2027/",
+      "contacts": [
+        {
+          "name": "Tuuli Laurikainen",
+          "role": "Sarjavastaava",
+          "email": "tuuli.laurikainen@fctps.fi",
+          "phone": "040 358 0099"
+        },
+        {
+          "name": "Mari Jäppilä",
+          "role": "Hallintopäällikkö (laskutusasiat)",
+          "email": "mari.jappila@fctps.fi",
+          "phone": null
+        }
+      ],
       "status": "registration_closed",
       "confidence": "high",
-      "notes": "Talviliiga (sarja) kaudelle 2026-2027 Impivaara Areenalla. Alkusarja 7 peliä, jatkosarja 3 peliä, sijoitusottelut maaliskuussa. Ilmoittautuminen päättyi 10.10.2026. Ei tulospalvelun turnausrekisterissä.",
+      "notes": "Talviliiga (sarja) Impivaara Areenalla, Nummisuutarinkatu 3, Turku. Ilmoittautuminen päättyi 10.10.2026. Sarjat täytettiin ilmoittautumisjärjestyksessä.",
       "sources": [
         {
           "url": "https://fc.tps.fi/turnaus-ja-tapahtuma/lukas-hradeckyn-talviliiga-2026-2027/",

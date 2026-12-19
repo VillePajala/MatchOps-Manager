@@ -35,17 +35,29 @@
           "format": null
         }
       ],
-      "categories_text": "P11 (2016) haaste- ja harrastesarjat, max 8 joukkuetta/sarja",
+      "categories_text": "P11 (2016): Haaste, Harraste",
       "fee_text": "150 €; early bird 125 € 31.12.2026 asti",
       "fee_min_eur": 125,
       "fee_max_eur": 150,
       "packages_text": "Ruokailu kentällä 12 €/hlö (ennakkotilaus)",
-      "team_count_text": null,
+      "level_text": "Haaste; Harraste",
+      "games_text": null,
+      "results_text": "Sarjan voittajalle pokaali, kolmelle parhaalle mitalit",
+      "terms_text": "Ilmoittautuminen vahvistetaan, kun maksu on maksettu; täyttyessä otetaan varasijoilta",
+      "team_count_text": "Enintään 8 joukkuetta/sarja",
       "registration_url": "https://terastyoturnaus.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=fculvila_0014",
       "official_url": "https://terastyoturnaus.torneopal.fi/",
+      "contacts": [
+        {
+          "name": "Maria Kukkamäki-Vesa",
+          "role": "Lisätiedot ja ruokatilaukset",
+          "email": "jojomaikku16@gmail.com",
+          "phone": "044 551 8177"
+        }
+      ],
       "status": "registration_open",
       "confidence": "high",
-      "notes": "Mynsterin tekonurmi, Ulvila. P11 Haaste täynnä 19.12.2026 (jonotuslista), harrastesarjassa tilaa. Lisätiedot Maria Kukkamäki-Vesa 044 551 8177. Ei tulospalvelun turnausrekisterissä.",
+      "notes": "Mynsterin tekonurmi, Ulvila. Ilmoittautumisen päättymispäivää ei ole julkaistu.",
       "sources": [
         {
           "url": "https://terastyoturnaus.torneopal.fi/",

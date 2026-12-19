@@ -27,9 +27,14 @@
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
       "team_count_text": null,
       "registration_url": null,
       "official_url": null,
+      "contacts": [],
       "status": "finished",
       "confidence": "low",
       "notes": null,
@@ -52,17 +57,35 @@
       "registration_opens": null,
       "registration_deadline": null,
       "categories": [],
-      "categories_text": "2026: F6-7 / T6-7 (la 16.5. ap), F8 / T8 (su 17.5. ip), F9 / T9 (la 16.5. ip), F10 / T10 (la–su), F11 / T11 (la–su)",
+      "categories_text": null,
       "fee_text": null,
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
       "team_count_text": null,
       "registration_url": "https://junior.ffjaro.fi/lomakkeet",
       "official_url": "https://junior.ffjaro.fi/seura/5177/ff-jaro-girls-cup",
+      "contacts": [
+        {
+          "name": null,
+          "role": "FF Jaro Junior",
+          "email": "juniorinfo@ffjaro.fi",
+          "phone": null
+        },
+        {
+          "name": "Jessica Korva",
+          "role": null,
+          "email": null,
+          "phone": "+358 44 9024433"
+        }
+      ],
       "status": "unknown",
       "confidence": "low",
-      "notes": "Premiärupplaga / ensimmäinen turnaus pelattiin 16.–17.5.2026 Tellushallenissa (vuosi päätelty viikonpäivistä: la 16.5. = 2026). Maksua ei mainita. 2027 tietoja ei vielä. Yhteys juniorinfo@ffjaro.fi, Jessica Korva.",
+      "notes": "Ensimmäinen turnaus pelattiin 16.–17.5.2026 Tellushallissa. 2027 tietoja ei vielä julkaistu.",
       "sources": [
         {
           "url": "https://junior.ffjaro.fi/seura/5177/ff-jaro-girls-cup",

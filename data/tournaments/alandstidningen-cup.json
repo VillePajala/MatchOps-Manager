@@ -25,9 +25,14 @@
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
       "team_count_text": "Max 24 joukkuetta / ikäluokka",
       "registration_url": null,
       "official_url": null,
+      "contacts": [],
       "status": "finished",
       "confidence": "low",
       "notes": null,
@@ -70,17 +75,47 @@
           "format": "11v11"
         }
       ],
-      "categories_text": "Girls U12/Boys U12 (born 2012), 11-a-side (lähteen merkintä)",
-      "fee_text": "400 euroa",
+      "categories_text": "T2012 ja P2012 11v11",
+      "fee_text": "400 €",
       "fee_min_eur": 400,
       "fee_max_eur": 400,
-      "packages_text": null,
-      "team_count_text": null,
+      "packages_text": "Matka-, majoitus- ja ruokapaketit yhteistyökumppaneilta (Viking Line, Ålandhotels, Eckerö Linjen); hinnat tarjouspyynnöllä",
+      "level_text": "Ei tasojakoja; Yleensä harraste, haaste ja kilpa",
+      "games_text": "Peliaika 2 × 20 min; Vähintään 4 ottelua per joukkue",
+      "results_text": "Turnaus- tai sarjaotteluina; Finaali pelataan yleensä sunnuntaina klo 12.00",
+      "terms_text": "Ilmoittautuminen ja osallistumismaksu suoraan valitulle yhteistyökumppanille; Viimeinen ilmoittautumispäivä 5 viikkoa ennen turnauksen alkua; Myöhemmin voi ilmoittautua, jos paikkoja on jäljellä",
+      "team_count_text": "Noin 16 joukkuetta per turnaus (tytöt ja pojat yhteensä)",
       "registration_url": null,
       "official_url": "https://fotboll.ifkmariehamn.com/turnaukset",
+      "contacts": [
+        {
+          "name": "Rezgar Amani",
+          "role": "Sääntökysymykset",
+          "email": "rezgar.amani@ifkmariehamn.com",
+          "phone": null
+        },
+        {
+          "name": "Viking Line",
+          "role": "Ilmoittautuminen ja paketit (yhteistyökumppani)",
+          "email": "sportaland@vikingline.com",
+          "phone": null
+        },
+        {
+          "name": "Ålandhotels",
+          "role": "Ilmoittautuminen ja paketit (yhteistyökumppani)",
+          "email": "info@alandhotels.fi",
+          "phone": "+358 18 15555"
+        },
+        {
+          "name": "Eckerö Linjen",
+          "role": "Ilmoittautuminen ja paketit (yhteistyökumppani)",
+          "email": "grupp@eckerolinjen.se",
+          "phone": "+46 175 25800"
+        }
+      ],
       "status": "announced",
-      "confidence": "medium",
-      "notes": "Kevään 2027 tiedot matkatoimisto Gothian artikkelista (lokakuu 2026), ei järjestäjän omalta sivulta. Lisäksi syksyllä 2027 uusi Ålandstidningen Cup (päivät ei tiedossa). Ilmoittautuminen IFK:n yhteistyökumppanin kautta (Viking Line, Ålandhotels, Eckerö Linjen), viimeistään 5 viikkoa ennen turnausta. Noin 16 joukkuetta/turnaus.",
+      "confidence": "high",
+      "notes": "Keväällä 20.–21.3. T2012 ja P2012 11v11, 400 €; syksyllä 2.–3.10. T2015 ja P2015 8v8, 250 €. Pelipaikka Wiklöf Holding Arena.",
       "sources": [
         {
           "url": "https://olka.se/cuper/fotboll/aland/alandstidningen-cup-p2014-f2014",

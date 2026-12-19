@@ -25,9 +25,14 @@
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
       "team_count_text": null,
       "registration_url": null,
       "official_url": null,
+      "contacts": [],
       "status": "finished",
       "confidence": "low",
       "notes": null,
@@ -48,6 +53,13 @@
             "past_dates",
             "registration"
           ]
+        },
+        {
+          "url": "https://www.palloiirot.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "no_2026_2027_edition_listed"
+          ]
         }
       ]
     },
@@ -63,12 +75,17 @@
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
       "team_count_text": null,
       "registration_url": null,
       "official_url": "https://www.gameresultsonline.com/pallo-iirot/rauman-futisfestivaalit",
+      "contacts": [],
       "status": "unknown",
       "confidence": "low",
-      "notes": "Uusi turnaus 2025: 2014-2018 syntyneet. P2017-2018 ja T2016-2017 5v5 yksipäiväinen; P2014-2016 ja T2014-2015 7v7 kaksipäiväinen, sunnuntaina A- ja B-finaalit. Konseptissa live-musiikkia ja ruokaa. 2026 painosta ei löytynyt, joten jatkuvuus epävarma. Yhteys: akseli.jylha@palloiirot.fi.",
+      "notes": "Järjestettiin ensimmäisen kerran 6.–7.9.2025 2014–2018 syntyneille; sunnuntaina A- ja B-finaalit. Turnaussivu on piilotettu, eikä seuran sivuilla ole 2026 tai 2027 painosta, joten jatkuvuus on epävarma.",
       "sources": [
         {
           "url": "https://palloiirot.fi/uutiset/144306/raumalle-rantautuu-aivan-uusi-festari-syksylla-2025",
@@ -85,6 +102,13 @@
           "supports": [
             "past_dates",
             "registration"
+          ]
+        },
+        {
+          "url": "https://www.palloiirot.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "no_2026_2027_edition_listed"
           ]
         }
       ]

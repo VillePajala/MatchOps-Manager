@@ -11,7 +11,7 @@
     "Kupittaan TN"
   ],
   "surface": "outdoor",
-  "recurring": null,
+  "recurring": true,
   "first_held_year": null,
   "notes": null,
   "editions": [
@@ -35,17 +35,29 @@
           "format": "7v7"
         }
       ],
-      "categories_text": "2017-ikäluokka, 7v7: kilpa (kutsu) ja haaste; alkulohko + sijoituspelit, min. 5 ottelua, 1x20 min",
+      "categories_text": "P2017 7v7: Kilpa (kutsu) ja Haaste",
       "fee_text": "250 €/joukkue",
       "fee_min_eur": 250,
       "fee_max_eur": 250,
       "packages_text": null,
+      "level_text": "Kilpa (kutsu); Haaste",
+      "games_text": "Alkulohko ja sijoituspelit; vähintään 5 ottelua/joukkue; 1 × 20 min",
+      "results_text": null,
+      "terms_text": "Kutsusarjan vapaita paikkoja voi tiedustella järjestäjältä",
       "team_count_text": null,
       "registration_url": null,
       "official_url": "https://www.fudisturnaus.com/t/tunl-2017-x-joni-kauko-coaching-cup",
+      "contacts": [
+        {
+          "name": "Jasmin Varjonen",
+          "role": "Ilmoittautumiset ja lisätiedot",
+          "email": "jasmin.varjonen@live.com",
+          "phone": null
+        }
+      ],
       "status": "announced",
       "confidence": "high",
-      "notes": "Helatorstaina, Kupittaan tekonurmi (Blomberginaukio 4). Järjestäjä TuNL:n P2017 edustusjoukkue. Ilmoittautumiset: Jasmin Varjonen, jasmin.varjonen@live.com.",
+      "notes": "Helatorstaina 6.5.2027, Kupittaan tekonurmi (Blomberginaukio 4). Järjestäjänä TuNL:n P2017-edustusjoukkue.",
       "sources": [
         {
           "url": "https://www.fudisturnaus.com/t/tunl-2017-x-joni-kauko-coaching-cup",

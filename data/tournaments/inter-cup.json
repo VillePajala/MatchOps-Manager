@@ -30,9 +30,14 @@
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
       "team_count_text": null,
       "registration_url": null,
       "official_url": null,
+      "contacts": [],
       "status": "finished",
       "confidence": "low",
       "notes": null,
@@ -74,9 +79,14 @@
       "fee_min_eur": 260,
       "fee_max_eur": 290,
       "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
       "team_count_text": null,
       "registration_url": "https://www.gameresultsonline.com/fc-inter-turku/inter-cup-3-4102026",
       "official_url": null,
+      "contacts": [],
       "status": "finished",
       "confidence": "medium",
       "notes": null,
@@ -103,6 +113,13 @@
           "supports": [
             "past_dates"
           ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/fc-inter-turku/inter-cup-3-4102026",
+          "accessed": "2026-12-19",
+          "supports": [
+            "existence"
+          ]
         }
       ]
     },
@@ -118,12 +135,24 @@
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
       "team_count_text": null,
       "registration_url": null,
       "official_url": "https://fcinter.fi/juniorit/ajankohtaista/intercup-2026-ilmoittautuminen-auki-nyt",
+      "contacts": [
+        {
+          "name": "Elina Hirvonen",
+          "role": "Junioritoiminnan johtaja",
+          "email": "elina.hirvonen@fcinter.fi",
+          "phone": "040 060 0159"
+        }
+      ],
       "status": "unknown",
       "confidence": "medium",
-      "notes": "Vuoden 2027 tietoja ei vielä julkaistu. 2026: 3.-4.10.2026 Kupittaa, 2014-2016 syntyneet, Early Bird 260 €/joukkue, normaali 290 €, ilmoittautuminen GameResultsOnline-palvelussa, päättyi 31.8.2026.",
+      "notes": "Vuoden 2027 tietoja ei vielä julkaistu; sivut näyttävät vuoden 2026 turnauksen. Ilmoittautuminen GameResultsOnline-palvelussa.",
       "sources": [
         {
           "url": "https://fcinter.fi/juniorit/ajankohtaista/intercup-2026-ilmoittautuminen-auki-nyt",
@@ -146,6 +175,13 @@
           "accessed": "2026-12-19",
           "supports": [
             "past_dates"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/fc-inter-turku/inter-cup-3-4102026",
+          "accessed": "2026-12-19",
+          "supports": [
+            "existence"
           ]
         }
       ]

@@ -20,35 +20,73 @@
       "start_date": "2027-01-06",
       "end_date": "2027-01-06",
       "registration_opens": null,
-      "registration_deadline": null,
+      "registration_deadline": "2026-12-21",
       "categories": [
         {
           "gender": "P",
           "birth_year": 2014,
-          "level": null,
-          "format": null
+          "level": "Harraste",
+          "format": "8v8"
         },
         {
           "gender": "P",
           "birth_year": 2015,
-          "level": null,
-          "format": null
+          "level": "Harraste",
+          "format": "8v8"
         }
       ],
-      "categories_text": "P2014, P2015",
-      "fee_text": null,
-      "fee_min_eur": null,
-      "fee_max_eur": null,
+      "categories_text": "P2015 8v8 harraste, pelit noin klo 9–15; P2014 8v8 harraste, pelit noin klo 14.30–19.30",
+      "fee_text": "155 €/joukkue",
+      "fee_min_eur": 155,
+      "fee_max_eur": 155,
       "packages_text": null,
-      "team_count_text": null,
-      "registration_url": null,
-      "official_url": "https://www.fudisturnaus.com/t/loppiaisturnaus-ff15df69-c7c0-4b24-91bb-efe24b6f5596",
-      "status": "announced",
-      "confidence": "medium",
-      "notes": "Karhuhalli (Urheilutie 9, Pori). Vain otteluohjelmapalvelun tiedot; hinta ja ilmoittautuminen eivät näy.",
+      "level_text": "Harraste",
+      "games_text": "4 ottelua per joukkue; 1 × 25 min; Palloliiton sarjakohtaiset säännöt",
+      "results_text": "Kolme parasta palkitaan",
+      "terms_text": null,
+      "team_count_text": "Enintään 8 joukkuetta per sarja",
+      "registration_url": "https://forms.cloud.microsoft/r/2DQUEwGiGM",
+      "official_url": "https://musansalama.fi/loppiasturnaus/",
+      "contacts": [
+        {
+          "name": "Samu Selviranta",
+          "role": "Turnauksen ruokatilaukset",
+          "email": "samu.selviranta@pesakarhut.fi",
+          "phone": "0452326067"
+        }
+      ],
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "Pelipaikka Karhuhalli (Urheilutie 9, Pori) tekonurmi. Ilmoittautuminen 21.12. mennessä.",
       "sources": [
         {
           "url": "https://www.fudisturnaus.com/t/loppiaisturnaus-ff15df69-c7c0-4b24-91bb-efe24b6f5596",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "categories",
+            "venues"
+          ]
+        },
+        {
+          "url": "https://musansalama.fi/loppiasturnaus/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "categories",
+            "fee",
+            "registration_deadline",
+            "registration_url",
+            "level",
+            "games",
+            "results",
+            "team_count",
+            "contacts",
+            "packages"
+          ]
+        },
+        {
+          "url": "https://www.fudisturnaus.com/api/v1/public/tournaments/loppiaisturnaus-ff15df69-c7c0-4b24-91bb-efe24b6f5596",
           "accessed": "2026-12-19",
           "supports": [
             "dates",

@@ -29,11 +29,16 @@
       "fee_min_eur": 150,
       "fee_max_eur": 165,
       "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
       "team_count_text": "2025: yli 100 joukkuetta",
       "registration_url": null,
       "official_url": null,
+      "contacts": [],
       "status": "finished",
-      "confidence": "medium",
+      "confidence": "low",
       "notes": null,
       "sources": [
         {
@@ -66,12 +71,24 @@
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
       "team_count_text": null,
       "registration_url": null,
       "official_url": "https://musansalama.fi/porin-paivan-turnaus/",
+      "contacts": [
+        {
+          "name": "Jukka Ranne",
+          "role": "Lisätiedot",
+          "email": "jukka.ranne@musansalama.fi",
+          "phone": "+358 44 2475475"
+        }
+      ],
       "status": "unknown",
-      "confidence": "medium",
-      "notes": "Vuoden 2027 tietoja ei vielä julkaistu. 2026: 26.-27.9.2026, P2014-P2019; 8v8 165 €/joukkue, 5v5 150 €/joukkue, early bird -15 %. Vuonna 2025 yli 100 joukkuetta.",
+      "confidence": "low",
+      "notes": "Vuoden 2027 tietoja ei ole vielä julkaistu. 2026: 26.–27.9., 8v8 165 €/joukkue ja 5v5 150 €/joukkue, early bird -15 %, 4 peliä/joukkue (25 min), ilmainen peruutus 31.7. asti, sen jälkeen 50 % maksusta.",
       "sources": [
         {
           "url": "https://musansalama.fi/porin-paivan-turnaus/",

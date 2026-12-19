@@ -35,17 +35,22 @@
           "format": null
         }
       ],
-      "categories_text": "P2017 Taso1 ja P2017 Taso2",
+      "categories_text": "P2017 Taso 1; P2017 Taso 2",
       "fee_text": null,
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
+      "level_text": "Taso 1; Taso 2",
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
       "team_count_text": "10 joukkuetta",
       "registration_url": null,
       "official_url": "https://www.fudisturnaus.com/t/uudenvuodenturnaus",
+      "contacts": [],
       "status": "registration_closed",
       "confidence": "medium",
-      "notes": "Junioriturnaus 2017-syntyneille pojille Seinäjoki Areenassa (Kirkkokatu 23). Otteluohjelma jo julkaistu fudisturnaus.comissa (joukkueina mm. SJK-j, WFA, MuSa, VPS), joten ilmoittautuminen käytännössä päättynyt. KORJATTU: järjestäjä SJK-juniorit, kohderyhmä juniorit (ei aikuiset). Maksua ei löytynyt; järjestäjän omaa turnaussivua ei löytynyt.",
+      "notes": "Junioriturnaus P2017-pojille Seinäjoki Areenassa (Kirkkokatu 23); otteluohjelma on jo julkaistu. Maksua tai yhteystietoja ei ole julkaistu turnaussivulla.",
       "sources": [
         {
           "url": "https://www.fudisturnaus.com/",
@@ -64,6 +69,13 @@
             "organizer",
             "categories",
             "team_count"
+          ]
+        },
+        {
+          "url": "https://www.fudisturnaus.com/t/uudenvuodenturnaus",
+          "accessed": "2026-12-19",
+          "supports": [
+            "official_url"
           ]
         }
       ]

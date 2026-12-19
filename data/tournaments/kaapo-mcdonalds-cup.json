@@ -131,17 +131,29 @@
           "format": "5v5"
         }
       ],
-      "categories_text": "La 31.7.2027: P2019 enemmän/vähemmän pelanneet, P2017 ja P2015 Kilpa/Haaste/Harraste. Su 1.8.2027: P2020 ja P2018 enemmän/vähemmän pelanneet, P2016 ja P2014 Kilpa/Haaste/Harraste. P2017 pelaa 8v8 ja P2020 5v5 (kauden 2028 pelimuodot).",
-      "fee_text": "P2018-P2020 (5v5) 110 €/joukkue (Early Bird 90 €), P2014-P2017 (8v8) 160 €/joukkue (Early Bird 130 €); Early Bird 31.12.2026 asti, laskutus 15.1.2027. Useamman joukkueen alennus pyydettäessä.",
+      "categories_text": "La 31.7.: P2019 enemmän ja vähemmän pelanneet; P2017, P2015 Kilpa, Haaste ja Harraste. Su 1.8.: P2020, P2018 enemmän ja vähemmän pelanneet; P2016, P2014 Kilpa, Haaste ja Harraste. P2017 pelaa 8v8 ja P2020 5v5 (kauden 2028 pelimuodot)",
+      "fee_text": "P2018–P2020 (5v5): 110 €/joukkue (Early Bird 90 € 31.12.2026 asti); P2014–P2017 (8v8): 160 €/joukkue (Early Bird 130 € 31.12.2026 asti). Early Bird -laskutus 15.1.2027. Useamman joukkueen alennus pyydettäessä.",
       "fee_min_eur": 90,
       "fee_max_eur": 160,
-      "packages_text": "Lounas 10,50 €/henkilö kenttien vieressä, varaukset 20.7.2027 mennessä.",
-      "team_count_text": "III McDonald's Cup",
+      "packages_text": "Lounas 10,50 €/hlö kenttien läheisyydessä, varaukset 20.7.2027 mennessä",
+      "level_text": "8v8: Kilpa, Haaste ja Harraste; 5v5: enemmän pelanneet ja vähemmän pelanneet",
+      "games_text": "P2014–P2017: 2 × 15 min, 8v8; P2018–P2020: 1 × 20 min, 5v5",
+      "results_text": "5v5-ikäluokissa ei lasketa taulukoita eikä sijoituksia; P10–P13: kolme parasta joukkuetta palkitaan mitalein",
+      "terms_text": "Peruutus veloituksetta ilmoittautumisajan loppuun asti; ilmoittautuminen vahvistuu maksulla",
+      "team_count_text": null,
       "registration_url": "https://kaapoturnaus.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=kaapo_0010",
       "official_url": "https://kaapoturnaus.torneopal.fi/",
+      "contacts": [
+        {
+          "name": "Joni Palonen",
+          "role": "Yhteystiedot",
+          "email": "kaapoturnaus@kaapo.fi",
+          "phone": "045 209 9290"
+        }
+      ],
       "status": "registration_open",
       "confidence": "high",
-      "notes": "Kaarinan luonnonnurmi- ja tekonurmikentät (Olavi Kuikka -jalkapallopuisto). Paikat täytetään ilmoittautumisjärjestyksessä, peruutus veloituksetta ilmoittautumisajan loppuun. Yhteys Joni Palonen, kaapoturnaus@kaapo.fi, 045 209 9290.",
+      "notes": "III McDonald's Cup, pojat. Kaarinan luonnonnurmi- ja tekonurmikentät; sarjapaikat täytetään ilmoittautumisjärjestyksessä.",
       "sources": [
         {
           "url": "https://kaapoturnaus.torneopal.fi/",
@@ -166,6 +178,14 @@
           "accessed": "2026-12-19",
           "supports": [
             "dates"
+          ]
+        },
+        {
+          "url": "https://kaapoturnaus.torneopal.fi/taso/saannot.php",
+          "accessed": "2026-12-19",
+          "supports": [
+            "games",
+            "results"
           ]
         }
       ]

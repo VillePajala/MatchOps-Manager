@@ -26,20 +26,38 @@
           "gender": "P",
           "birth_year": 2016,
           "level": "kilpa/haaste (yhdistetty)",
-          "format": null
+          "format": "8v8"
         }
       ],
-      "categories_text": "P11 (2016 synt.): kilpa/haaste (yhdistetty); 6 joukkuetta, 5 ottelua/joukkue",
-      "fee_text": "Ilmoittautumismaksu 200 €/joukkue, laskutetaan etukäteen ilmoittautumisen päätyttyä; peruutus maksutta viimeiseen ilmoittautumispäivään asti",
+      "categories_text": "P2016: yhdistetty kilpa/haaste-sarja",
+      "fee_text": "200 €/joukkue; laskutetaan etukäteen ilmoittautumisen päätyttyä",
       "fee_min_eur": 200,
       "fee_max_eur": 200,
-      "packages_text": "Turnauspaketti 40 €/hlö (lounas ja päivällinen opiston buffet-ravintolassa)",
-      "team_count_text": "6 joukkuetta, 5 ottelua/joukkue",
+      "packages_text": "Turnauspaketti 40 €/hlö: lounas ja päivällinen opiston buffet-ravintolassa; Bussi Seinäjoen rautatieasemalta: arkisin ja la 280 €/suunta; pyhinä 390 €/suunta; meno-paluu arkisin 560 €; meno-paluu arki–su 670 €; hinnat bussikohtaisia (50 hlö)",
+      "level_text": "Yhdistetty kilpa/haaste-sarja",
+      "games_text": "5 ottelua/joukkue; 2 × 15 min; 8v8",
+      "results_text": "Yksinkertainen sarja; kolme parasta joukkuetta palkitaan pokaalein",
+      "terms_text": "Maksuton peruutus viimeiseen ilmoittautumispäivään asti; sen jälkeen veloitetaan ilmoittautumismaksu (200 €); Turnauspaketti laskutetaan koko joukkueelta turnauksen jälkeen",
+      "team_count_text": "6 joukkuetta",
       "registration_url": "https://www.gameresultsonline.com/sjk/sjk-cup-2027-p11/join",
       "official_url": "https://www.gameresultsonline.com/sjk/sjk-cup-2027-p11",
+      "contacts": [
+        {
+          "name": null,
+          "role": "Kutsupyynnöt (ikäluokan sähköposti)",
+          "email": "p2016@sjk-juniorit.fi",
+          "phone": null
+        },
+        {
+          "name": null,
+          "role": "Bussikuljetus Seinäjoen rautatieasemalta",
+          "email": "turnaukset@sjk-juniorit.fi",
+          "phone": null
+        }
+      ],
       "status": "registration_closed",
       "confidence": "high",
-      "notes": "SJK CUP on SJK-juniorien talviturnaussarja Kuortaneen Urheiluopiston Ilkka Pohjalainen Areenassa (halli, n. 13 °C). Jokainen ikäluokka on erillinen tapahtuma omilla päivillään, ilmoittautumisellaan ja maksuillaan – siksi omat tietueet ikäluokittain. Ilmoittautuminen vain kutsun saaneille joukkueille; kutsua voi pyytää ikäluokan sähköpostista. Bussikuljetus Seinäjoen rautatieasemalta tilattavissa (turnaukset@sjk-juniorit.fi). KORJATTU: yksipäiväinen la 2.1.2027 (ei 2.–3.1.). Ilmoittautuminen päättyi 27.11.2026.",
+      "notes": "SJK CUP on SJK-juniorien talviturnaussarja Kuortaneen Urheiluopiston Ilkka Pohjalainen Areenan tekonurmella (sisälämpö noin 13 °C). Ilmoittautuminen vain kutsun saaneille joukkueille; kutsua voi pyytää ikäluokan sähköpostista.",
       "sources": [
         {
           "url": "https://www.gameresultsonline.com/sjk",
@@ -74,6 +92,25 @@
             "categories",
             "venue",
             "team_count"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/sjk/sjk-cup-2027-p11",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "official_url",
+            "registration_url"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/sjk/sjk-cup-2027-p11/pages/saannot",
+          "accessed": "2026-12-19",
+          "supports": [
+            "level",
+            "games",
+            "results",
+            "categories"
           ]
         }
       ]

@@ -67,17 +67,22 @@
           "format": "11v11"
         }
       ],
-      "categories_text": "P8 Haaste, Harraste 5v5; P12 Haaste, Harraste 8v8 (1x30 min); P14 Haaste, Harraste 11v11; P16 Haaste 11v11",
-      "fee_text": "5v5 110 €/joukkue, 8v8 170 €/joukkue, 11v11 250 €/joukkue",
+      "categories_text": "P8: Haaste, Harraste 5v5; P12: Haaste, Harraste 8v8; P14: Haaste, Harraste 11v11; P16: Haaste 11v11",
+      "fee_text": "5v5: 110 €/joukkue; 8v8: 170 €/joukkue; 11v11: 250 €/joukkue",
       "fee_min_eur": 110,
       "fee_max_eur": 250,
       "packages_text": null,
-      "team_count_text": null,
+      "level_text": "Kilpa: alle 12-vuotiailla pääsääntöisesti taso 1, vanhemmilla Lännen Ykkönen–Kakkonen; Haaste: alle 12-vuotiailla pääsääntöisesti taso 2, vanhemmilla Lännen Kakkonen–Kolmonen; Harraste: alle 12-vuotiailla pääsääntöisesti taso 3, vanhemmilla Lännen Kolmonen–Nelonen. Tasot ovat ohjeellisia",
+      "games_text": "5v5 ja 8v8: 4 ottelua/joukkue; 11v11: 3 ottelua/joukkue; P8 5v5: 1 × 20 min; P12 8v8: 1 × 30 min; P14 ja P16 11v11: 2 × 20 min",
+      "results_text": "Alle 12-vuotiaiden sarjoissa kaikille mitalit; 12-vuotiaat ja vanhemmat: kolme parasta palkitaan, voittajalle pokaali",
+      "terms_text": "Ilmoittautumisen voi perua kuluitta 30.6.2027 asti; sen jälkeen peruuttaneelta joukkueelta peritään sarjan mukainen maksu; laskun eräpäivä 1.7.2027",
+      "team_count_text": "5v5 ja 8v8: 8 joukkuetta/sarja; 11v11: 6 joukkuetta/sarja",
       "registration_url": "https://kangasalansanomat.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=fckangasala_0011",
       "official_url": "https://kangasalansanomat.torneopal.fi/",
+      "contacts": [],
       "status": "registration_open",
       "confidence": "high",
-      "notes": "Sunnuntai 15.8.2027. Pelit Suoraman, Lamminrahkan ja Kyötikkälän kentillä. 5v5/8v8: 8 joukkuetta/sarja, 11v11: 6 joukkuetta/sarja; 4 ottelua (11v11: 3). Ilmoittautuminen päättyy 30.6.2027, laskun eräpäivä 1.7.2027; peruutus kuluitta siihen asti. Tasot kilpa/haaste/harraste ohjeellisia (läntisen alueen sarjatasot).",
+      "notes": "Pelit Suoraman, Lamminrahkan ja Kyötikkälän kentillä. Turnaussivulla ei ole yhteystietoja; fckangasala.fi-sivu palautti 403, ei tarkistettu.",
       "sources": [
         {
           "url": "https://kangasalansanomat.torneopal.fi/",
@@ -94,6 +99,23 @@
           "accessed": "2026-12-19",
           "supports": [
             "dates"
+          ]
+        },
+        {
+          "url": "https://kangasalansanomat.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=fckangasala_0011",
+          "accessed": "2026-12-19",
+          "supports": [
+            "registration_deadline",
+            "terms",
+            "fee",
+            "registration_url"
+          ]
+        },
+        {
+          "url": "https://kangasalansanomat.torneopal.fi/taso/saannot.php?turnaus=fckangasala_0011",
+          "accessed": "2026-12-19",
+          "supports": [
+            "results"
           ]
         }
       ]

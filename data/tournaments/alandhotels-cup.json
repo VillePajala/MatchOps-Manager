@@ -15,22 +15,65 @@
   "editions": [
     {
       "year": 2027,
-      "start_date": null,
-      "end_date": null,
+      "start_date": "2027-09-25",
+      "end_date": "2027-09-26",
       "registration_opens": null,
       "registration_deadline": null,
-      "categories": [],
-      "categories_text": null,
-      "fee_text": null,
-      "fee_min_eur": null,
-      "fee_max_eur": null,
-      "packages_text": null,
-      "team_count_text": null,
+      "categories": [
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": null,
+          "format": "7v7"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": null,
+          "format": "7v7"
+        }
+      ],
+      "categories_text": "T2017 ja P2017 7v7",
+      "fee_text": "250 €",
+      "fee_min_eur": 250,
+      "fee_max_eur": 250,
+      "packages_text": "Matka-, majoitus- ja ruokapaketit yhteistyökumppaneilta (Viking Line, Ålandhotels, Eckerö Linjen); hinnat tarjouspyynnöllä",
+      "level_text": "Ei tasojakoja; Yleensä harraste, haaste ja kilpa",
+      "games_text": "Peliaika 2 × 20 min; Vähintään 4 ottelua per joukkue",
+      "results_text": "Turnaus- tai sarjaotteluina; Finaali pelataan yleensä sunnuntaina klo 12.00",
+      "terms_text": "Ilmoittautuminen ja osallistumismaksu suoraan valitulle yhteistyökumppanille; Viimeinen ilmoittautumispäivä 5 viikkoa ennen turnauksen alkua; Myöhemmin voi ilmoittautua, jos paikkoja on jäljellä",
+      "team_count_text": "Noin 16 joukkuetta per turnaus (tytöt ja pojat yhteensä)",
       "registration_url": null,
       "official_url": "https://fotboll.ifkmariehamn.com/turnaukset",
-      "status": "unknown",
-      "confidence": "low",
-      "notes": "Gothian mukaan Ålandhotels Cup pelataan syksyllä 2027 (päivät ei vielä tiedossa). Gothian F15-sivu mainitsee 26.-28. huhtikuuta ilman vuotta. IFK Mariehamnin turnaus, ilmoittautuminen yhteistyökumppanin kautta.",
+      "contacts": [
+        {
+          "name": "Rezgar Amani",
+          "role": "Sääntökysymykset",
+          "email": "rezgar.amani@ifkmariehamn.com",
+          "phone": null
+        },
+        {
+          "name": "Viking Line",
+          "role": "Ilmoittautuminen ja paketit (yhteistyökumppani)",
+          "email": "sportaland@vikingline.com",
+          "phone": null
+        },
+        {
+          "name": "Ålandhotels",
+          "role": "Ilmoittautuminen ja paketit (yhteistyökumppani)",
+          "email": "info@alandhotels.fi",
+          "phone": "+358 18 15555"
+        },
+        {
+          "name": "Eckerö Linjen",
+          "role": "Ilmoittautuminen ja paketit (yhteistyökumppani)",
+          "email": "grupp@eckerolinjen.se",
+          "phone": "+46 175 25800"
+        }
+      ],
+      "status": "announced",
+      "confidence": "medium",
+      "notes": "Pelipaikka Wiklöf Holding Arena. Alkaa lauantaina klo 9.00, päättyy sunnuntaina viimeistään klo 13.00.",
       "sources": [
         {
           "url": "https://gothiasportstravel.se/alandhotels-cup-f15/",
@@ -46,6 +89,22 @@
           "accessed": "2026-12-19",
           "supports": [
             "existence"
+          ]
+        },
+        {
+          "url": "https://fotboll.ifkmariehamn.com/turnaukset",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "categories",
+            "fee",
+            "level",
+            "games",
+            "results",
+            "terms",
+            "packages",
+            "team_count",
+            "contacts"
           ]
         }
       ]

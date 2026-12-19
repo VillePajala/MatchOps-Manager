@@ -7,7 +7,9 @@
   },
   "city": "Maarianhamina (Mariehamn)",
   "region": "Ahvenanmaa",
-  "venues": [],
+  "venues": [
+    "Wiklöf Holding Arena"
+  ],
   "surface": "unknown",
   "recurring": true,
   "first_held_year": null,
@@ -33,17 +35,47 @@
           "format": "11v11"
         }
       ],
-      "categories_text": "Girls U13/Boys U13 (born 2013), 11-a-side (lähteen merkintä)",
-      "fee_text": "400 euroa",
+      "categories_text": "T2013 ja P2013, 11v11",
+      "fee_text": "400 €/joukkue",
       "fee_min_eur": 400,
       "fee_max_eur": 400,
-      "packages_text": null,
-      "team_count_text": null,
+      "packages_text": "Matkanjärjestäjät (Viking Line, Ålandhotels, Eckerö Linjen) tarjoavat majoitus- ja ruokailupaketteja; hinnat tarjouspyynnöstä",
+      "level_text": "Ei tasojakoja; yleensä harraste, haaste ja kilpa",
+      "games_text": "2 × 20 min; vähintään neljä ottelua per joukkue on IFK:n turnauksissa normaalia",
+      "results_text": null,
+      "terms_text": "Ilmoittautuminen ja maksut suoraan matkanjärjestäjälle; viimeinen ilmoittautumispäivä 5 viikkoa ennen turnausta",
+      "team_count_text": "Tilaa noin 16 joukkueelle per turnaus (tytöt ja pojat yhteensä)",
       "registration_url": null,
       "official_url": "https://fotboll.ifkmariehamn.com/turnaukset",
+      "contacts": [
+        {
+          "name": null,
+          "role": "Ilmoittautuminen: Viking Line",
+          "email": "sportaland@vikingline.com",
+          "phone": null
+        },
+        {
+          "name": null,
+          "role": "Ilmoittautuminen: Ålandhotels",
+          "email": "info@alandhotels.fi",
+          "phone": "+358 18 15555"
+        },
+        {
+          "name": null,
+          "role": "Ilmoittautuminen: Eckerö Linjen",
+          "email": "grupp@eckerolinjen.se",
+          "phone": "+46 175 25800"
+        },
+        {
+          "name": "Rezgar Amani",
+          "role": "Säännöt (kysymykset)",
+          "email": "rezgar.amani@ifkmariehamn.com",
+          "phone": null
+        }
+      ],
       "status": "announced",
-      "confidence": "medium",
-      "notes": "Tiedot matkatoimisto Gothian artikkelista, ei järjestäjän sivulta. Järjestäjä IFK Mariehamn; ilmoittautuminen yhteistyökumppanin (Viking Line, Ålandhotels, Eckerö Linjen) kautta, viimeistään 5 viikkoa ennen. Syksyllä 2027 myös toinen Mariehamn Cup (päivät ei tiedossa).",
+      "confidence": "high",
+      "notes": "Pelipaikka Wiklöf Holding Arena. Toinen Mariehamn Cup (T2013/P2013, 11v11) 9.–10.10.2027. Ilmoittautuneina toistaiseksi vain IFK Mariehamn.",
       "sources": [
         {
           "url": "https://gothiasportstravel.se/mariehamncup-p11-mars-mariehamn-aland/",

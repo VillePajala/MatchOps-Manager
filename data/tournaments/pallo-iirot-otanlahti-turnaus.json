@@ -27,9 +27,14 @@
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
-      "team_count_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": "8 joukkuetta per sarja",
       "registration_url": null,
       "official_url": null,
+      "contacts": [],
       "status": "finished",
       "confidence": "medium",
       "notes": null,
@@ -57,12 +62,24 @@
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
       "team_count_text": null,
       "registration_url": null,
       "official_url": "https://www.palloiirot.fi/seura/5248/turnausinfo",
+      "contacts": [
+        {
+          "name": "Pasi Lehtonen",
+          "role": "Turnauspäällikkö ja ilmoittautumiset",
+          "email": "pasi.lehtonen@palloiirot.fi",
+          "phone": null
+        }
+      ],
       "status": "unknown",
       "confidence": "medium",
-      "notes": "Vuoden 2027 tietoja ei vielä julkaistu. 2026: la-su 15.-16.8.2026 Rauman Otanlahden nurmikentät, P9-P11 kilpa ja haaste, 7v7, 8 joukkuetta/sarja, 5 ottelua/joukkue. Osallistujille vapaa pääsy Rauman maauimalaan. Ilmoittautumiset Pasi Lehtonen, pasi.lehtonen@palloiirot.fi.",
+      "notes": "Vuoden 2027 tietoja ei ole julkaistu. 2026: 15.–16.8., P9–P11 kilpa ja haaste 7v7, 8 joukkuetta per sarja, 5 ottelua per joukkue; osallistujille ilmainen pääsy Rauman maauimalaan.",
       "sources": [
         {
           "url": "https://www.palloiirot.fi/seura/5248/turnausinfo",

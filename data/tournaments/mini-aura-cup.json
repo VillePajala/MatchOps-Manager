@@ -26,74 +26,86 @@
           "gender": "T",
           "birth_year": 2018,
           "level": "Enemmän pelanneet",
-          "format": null
+          "format": "5v5"
         },
         {
           "gender": "T",
           "birth_year": 2018,
           "level": "Vähemmän pelanneet",
-          "format": null
+          "format": "5v5"
         },
         {
           "gender": "T",
           "birth_year": 2019,
           "level": "Yleinen",
-          "format": null
+          "format": "5v5"
         },
         {
           "gender": "T",
           "birth_year": 2020,
           "level": "Yleinen",
-          "format": null
+          "format": "5v5"
         },
         {
           "gender": "P",
           "birth_year": 2018,
           "level": "Enemmän pelanneet",
-          "format": null
+          "format": "5v5"
         },
         {
           "gender": "P",
           "birth_year": 2018,
           "level": "Vähemmän pelanneet",
-          "format": null
+          "format": "5v5"
         },
         {
           "gender": "P",
           "birth_year": 2019,
           "level": "Enemmän pelanneet",
-          "format": null
+          "format": "5v5"
         },
         {
           "gender": "P",
           "birth_year": 2019,
           "level": "Vähemmän pelanneet",
-          "format": null
+          "format": "5v5"
         },
         {
           "gender": "P",
           "birth_year": 2020,
           "level": "Enemmän pelanneet (2020-2021)",
-          "format": null
+          "format": "5v5"
         },
         {
           "gender": "P",
           "birth_year": 2020,
           "level": "Vähemmän pelanneet (2020-2021)",
-          "format": null
+          "format": "5v5"
         }
       ],
-      "categories_text": "Tytöt: T2018 Enemmän ja Vähemmän pelanneet, T2019 Yleinen, T2020 Yleinen. Pojat: P2018, P2019 ja P2020-2021 Enemmän ja Vähemmän pelanneet. P2018 ja T2018 la 17.4., muut su 18.4.2027. Yksipäiväinen, 5 ottelua.",
-      "fee_text": "120 €/joukkue, erääntyy 27.2.2027",
+      "categories_text": "Tytöt: T2018 Enemmän ja Vähemmän pelanneet; T2019 Yleinen; T2020 Yleinen. Pojat: P2018, P2019 ja P2020–2021 Enemmän ja Vähemmän pelanneet. P2018 ja T2018 la 17.4.; muut su 18.4.",
+      "fee_text": "120 €/joukkue",
       "fee_min_eur": 120,
       "fee_max_eur": 120,
-      "packages_text": "Lounasruokailu 11 €/ruokailija, tilataan ilmoittautumisen yhteydessä (muokattavissa 14.3.2027 asti).",
+      "packages_text": "Lounas 11 €/ruokailija; tilataan ilmoittautumisen yhteydessä",
+      "level_text": "Enemmän pelanneet; Vähemmän pelanneet; Yleinen (T2019, T2020)",
+      "games_text": "Yksipäiväinen turnaus; 5 ottelua per joukkue; 5v5; 1 × 20 min",
+      "results_text": null,
+      "terms_text": "Lasku ilmoittautumisen yhteydessä annettuun sähköpostiin, eräpäivä 27.2.2027; Maksuton peruutus 27.2.2027 asti; sen jälkeen ei hyvitystä",
       "team_count_text": null,
       "registration_url": "https://miniauracup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=tpsj_0018",
       "official_url": "https://fc.tps.fi/turnaus-ja-tapahtuma/mini-aura-cup-2027/",
+      "contacts": [
+        {
+          "name": "Tuuli Laurikainen",
+          "role": "Turnauspäällikkö",
+          "email": "tuuli.laurikainen@fctps.fi",
+          "phone": "040 358 0099"
+        }
+      ],
       "status": "registration_open",
       "confidence": "high",
-      "notes": "Pelipaikka Turun Urheilupuiston Yläkenttä. Peruutus kuluitta 27.2.2027 asti. P2018 Enemmän ja Vähemmän pelanneet -sarjat täynnä 19.12.2026.",
+      "notes": "Pelipaikka Turun Urheilupuiston Yläkenttä, Neitsytpolku. Ilmoittautuminen päättyy 14.3.2027.",
       "sources": [
         {
           "url": "https://fc.tps.fi/turnaus-ja-tapahtuma/mini-aura-cup-2027/",
@@ -118,6 +130,13 @@
           "supports": [
             "full_categories",
             "fee"
+          ]
+        },
+        {
+          "url": "https://miniauracup.torneopal.fi/taso/saannot.php?turnaus=tpsj_0018",
+          "accessed": "2026-12-19",
+          "supports": [
+            "games"
           ]
         }
       ]

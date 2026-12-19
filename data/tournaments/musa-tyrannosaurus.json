@@ -22,17 +22,22 @@
       "registration_opens": null,
       "registration_deadline": null,
       "categories": [],
-      "categories_text": "Haaste- ja Kilpa-sarjat, 8v8, 1x25 min, puolikenttäpaitsio, kortit käytössä (ikäluokkaa ei mainita)",
+      "categories_text": "Sarjat: Kilpa; Haaste. Ikäluokkaa ei mainita.",
       "fee_text": null,
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
+      "level_text": "Kilpa; Haaste",
+      "games_text": "8v8; 1 × 25 min; puolikenttäpaitsio; sivurajaheitot ja kulmapotkut normaalisti; kortit käytössä",
+      "results_text": null,
+      "terms_text": null,
       "team_count_text": null,
       "registration_url": null,
       "official_url": "https://www.fudisturnaus.com/t/tyrannosaurus",
+      "contacts": [],
       "status": "announced",
       "confidence": "medium",
-      "notes": "Karhuhalli, Pori. Vain otteluohjelmapalvelun tiedot; edellinen 24.1.2026.",
+      "notes": "Karhuhalli, Pori. Hintaa ja ilmoittautumistietoja ei löytynyt; vain otteluohjelmapalvelun tiedot. Edellinen 24.1.2026.",
       "sources": [
         {
           "url": "https://www.fudisturnaus.com/t/tyrannosaurus",
@@ -41,6 +46,24 @@
             "dates",
             "categories",
             "venues"
+          ]
+        },
+        {
+          "url": "https://www.fudisturnaus.com/api/v1/public/tournaments/tyrannosaurus",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "categories",
+            "games",
+            "level",
+            "venues"
+          ]
+        },
+        {
+          "url": "https://musansalama.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "organizer"
           ]
         }
       ]

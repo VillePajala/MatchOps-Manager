@@ -27,92 +27,104 @@
           "gender": "T",
           "birth_year": 2014,
           "level": "Kilpa",
-          "format": null
+          "format": "8v8"
         },
         {
           "gender": "T",
           "birth_year": 2014,
           "level": "Haaste",
-          "format": null
+          "format": "8v8"
         },
         {
           "gender": "T",
           "birth_year": 2015,
           "level": "Kilpa",
-          "format": null
+          "format": "8v8"
         },
         {
           "gender": "T",
           "birth_year": 2015,
           "level": "Haaste",
-          "format": null
+          "format": "8v8"
         },
         {
           "gender": "T",
           "birth_year": 2016,
           "level": "EP",
-          "format": null
+          "format": "8v8"
         },
         {
           "gender": "T",
           "birth_year": 2016,
           "level": "VP",
-          "format": null
+          "format": "8v8"
         },
         {
           "gender": "T",
           "birth_year": 2017,
           "level": "EP",
-          "format": null
+          "format": "5v5"
         },
         {
           "gender": "T",
           "birth_year": 2017,
           "level": "VP",
-          "format": null
+          "format": "5v5"
         },
         {
           "gender": "T",
           "birth_year": 2018,
           "level": "EP",
-          "format": null
+          "format": "5v5"
         },
         {
           "gender": "T",
           "birth_year": 2018,
           "level": "VP",
-          "format": null
+          "format": "5v5"
         },
         {
           "gender": "T",
           "birth_year": 2019,
           "level": "EP",
-          "format": null
+          "format": "5v5"
         },
         {
           "gender": "T",
           "birth_year": 2019,
           "level": "VP",
-          "format": null
+          "format": "5v5"
         },
         {
           "gender": "T",
           "birth_year": 2020,
           "level": null,
-          "format": null
+          "format": "4v4"
         }
       ],
-      "categories_text": "Tyttöjen sarjat T2014 Kilpa/Haaste, T2015 Kilpa/Haaste, T2016-T2019 EP/VP, T2020. T7-T9 yksipäiväisiä (T7 ja T8 la 29.5., T9 su 30.5.), T10-T13 kaksipäiväisiä 29.-30.5.2027.",
-      "fee_text": "T7, T8 ja T9 170 €/joukkue (Early Bird 130 €), T10 220 € (Early Bird 160 €), T11-T13 270 € (Early Bird 200 €); Early Bird 31.12.2026 asti. Useamman joukkueen tarjous puheenjohtaja@kaapo.fi.",
+      "categories_text": "T2014 ja T2015 Kilpa ja Haaste; T2016–T2019 EP ja VP; T2020. T7 ja T8 la 29.5., T9 su 30.5. (yksipäiväiset); T10–T13 29.–30.5. (kaksipäiväiset)",
+      "fee_text": "T7–T9: 170 €/joukkue (Early Bird 130 €); T10: 220 €/joukkue (Early Bird 160 €); T11–T13: 270 €/joukkue (Early Bird 200 €). Early Bird 31.12.2026 asti. Useamman joukkueen tarjous pyydettäessä.",
       "fee_min_eur": 130,
       "fee_max_eur": 270,
-      "packages_text": "Turnaushotelli Scandic Julia, Turku (varauskoodi Kaarina Turnaus): 1-2 hh 120 €/yö/huone, 3 hh 130 €, 4 hh 150 €, sis. aamiaisen; bussikuljetus hotellilta kentälle. Ruokailut turnausruokalassa 10,50 €/ateria.",
-      "team_count_text": "30. Kaarina-turnaus (juhlavuosi)",
+      "packages_text": "Scandic Julia, Turku (varauskoodi Kaarina Turnaus): 1 hh 120 €/yö; 2 hh 120 €/yö; 3 hh 130 €/yö; 4 hh 150 €/yö, hinnat sisältävät aamiaisen; bussikuljetus hotellilta kentälle; turnausruokalassa lounas la, päivällinen la ja lounas su, kukin 10,50 €/hlö",
+      "level_text": "T12–T13 (2014–2015): Kilpa ja Haaste; T11–T8 (2016–2019): EP ja VP; T7: yksi sarja",
+      "games_text": "T12–T13 ja T11: 2 × 15 min, 8v8; T10–T8: 1 × 20 min, 5v5; T7: 1 × 20 min, 4v4",
+      "results_text": "5v5-ikäluokissa ei lasketa taulukoita eikä sijoituksia; T10–T13: kolme parasta joukkuetta palkitaan mitalein",
+      "terms_text": "Peruutus veloituksetta ilmoittautumisajan loppuun asti; ilmoittautuminen vahvistuu maksulla; ruokapakettien muutokset 1.4.2027 mennessä, sen jälkeen ruokamaksuja ei palauteta; hotellihuoneet varattava 28.4.2027 mennessä",
+      "team_count_text": "30. Kaarina-turnaus",
       "registration_url": "https://kaarinaturnaus.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=kaapo_0009",
       "official_url": "https://kaarinaturnaus.torneopal.fi/",
+      "contacts": [
+        {
+          "name": null,
+          "role": "Useamman joukkueen tarjouspyyntö",
+          "email": "puheenjohtaja@kaapo.fi",
+          "phone": null
+        }
+      ],
       "status": "registration_open",
       "confidence": "high",
-      "notes": "Perinteinen tyttöjen turnaus, Olavi Kuikka -jalkapallopuisto ja Littoinen (Reunakivi Areena). Paikat täytetään ilmoittautumisjärjestyksessä; peruutus veloituksetta ilmoittautumisajan loppuun. Ruokapakettimuutokset viimeistään 1.4.2027. Tulospalvelu listaa erikseen 28.5. ja 29.-30.5.2027.",
+      "notes": "Tyttöjen turnaus Olavi Kuikka -jalkapallopuistossa ja Littoisissa (Reunakivi Areena); sarjapaikat täytetään ilmoittautumisjärjestyksessä.",
       "sources": [
         {
           "url": "https://kaarinaturnaus.torneopal.fi/",
@@ -139,6 +151,15 @@
             "registration_url",
             "categories",
             "packages"
+          ]
+        },
+        {
+          "url": "https://kaarinaturnaus.torneopal.fi/taso/saannot.php",
+          "accessed": "2026-12-19",
+          "supports": [
+            "games",
+            "results",
+            "level"
           ]
         }
       ]

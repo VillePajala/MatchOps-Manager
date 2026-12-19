@@ -9,10 +9,43 @@
   "region": "Varsinais-Suomi",
   "venues": [],
   "surface": "unknown",
-  "recurring": null,
+  "recurring": true,
   "first_held_year": null,
   "notes": null,
   "editions": [
+    {
+      "year": 2025,
+      "start_date": "2025-09-13",
+      "end_date": "2025-09-14",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.fudisturnaus.com/t/23-jukka-paatelo-turnaus",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_edition"
+          ]
+        }
+      ]
+    },
     {
       "year": 2026,
       "start_date": null,
@@ -25,9 +58,14 @@
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
       "team_count_text": null,
       "registration_url": null,
       "official_url": null,
+      "contacts": [],
       "status": "finished",
       "confidence": "low",
       "notes": null,
@@ -53,18 +91,30 @@
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
       "team_count_text": null,
       "registration_url": null,
       "official_url": "https://www.turunnappulaliiga.fi/toiminta/turnaukset/",
+      "contacts": [],
       "status": "unknown",
       "confidence": "low",
-      "notes": "Vain 2026 painos (2015-ikäluokka) löytyi; ei päiviä.",
+      "notes": "Vuoden 2027 tietoja ei löytynyt. TuNL:n oma sivu esti haun (403), joten sitä ei voitu tarkistaa.",
       "sources": [
         {
           "url": "https://www.turunnappulaliiga.fi/toiminta/turnaukset/",
           "accessed": "2026-12-19",
           "supports": [
             "existence"
+          ]
+        },
+        {
+          "url": "https://www.fudisturnaus.com/t/23-jukka-paatelo-turnaus",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_edition"
           ]
         }
       ]

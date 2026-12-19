@@ -26,26 +26,44 @@
           "gender": "T",
           "birth_year": 2014,
           "level": "kilpa",
-          "format": null
+          "format": "8v8"
         },
         {
           "gender": "T",
           "birth_year": 2014,
           "level": "haaste",
-          "format": null
+          "format": "8v8"
         }
       ],
-      "categories_text": "T13 (2014 synt.): kilpa, haaste; Kilpa- ja Haastesarja, kumpaankin 8 joukkuetta, 5 ottelua/joukkue",
-      "fee_text": "Ilmoittautumismaksu 200 €/joukkue, laskutetaan etukäteen ilmoittautumisen päätyttyä; peruutus maksutta viimeiseen ilmoittautumispäivään asti",
+      "categories_text": "T2014: kilpa; T2014: haaste",
+      "fee_text": "200 €/joukkue; laskutetaan etukäteen ilmoittautumisen päätyttyä",
       "fee_min_eur": 200,
       "fee_max_eur": 200,
-      "packages_text": "Turnauspaketti 119 €/hlö (ilman majoitusta 90 €/hlö), 169 €/hlö jos majoittuminen jo edellisenä päivänä; sis. majoitus Kuortaneen Urheiluopistolla, ruokailut buffet-ravintolassa ja luentotilat; laskutetaan turnauksen jälkeen",
-      "team_count_text": "Kilpa- ja Haastesarja, kumpaankin 8 joukkuetta, 5 ottelua/joukkue",
+      "packages_text": "Turnauspaketti 119 €/hlö (ilman majoitusta 90 €/hlö); Turnauspaketti 169 €/hlö jos majoittuminen jo perjantaina; Sisältää majoituksen, ruokailut (la lounas, päivällinen, iltapala; su aamupala, lounas) ja luentotilat; Bussi Seinäjoen rautatieasemalta: arkisin ja la 280 €/suunta; pyhinä 390 €/suunta; meno-paluu arkisin 560 €; meno-paluu arki–su 670 €; hinnat bussikohtaisia (50 hlö)",
+      "level_text": "Kilpa- ja haastesarja, kummassakin 8 joukkuetta",
+      "games_text": "5 ottelua/joukkue: 3 alkulohkon ottelua ja sijoitusottelut; 2 × 20 min; 8v8",
+      "results_text": "Alkulohkot ja sijoitusottelut; kummankin sarjan kolme parasta joukkuetta palkitaan pokaalein",
+      "terms_text": "Maksuton peruutus viimeiseen ilmoittautumispäivään asti; sen jälkeen veloitetaan ilmoittautumismaksu (200 €); Turnauspaketti laskutetaan koko joukkueelta turnauksen jälkeen",
+      "team_count_text": "Kilpa 8 joukkuetta; haaste 8 joukkuetta",
       "registration_url": "https://www.gameresultsonline.com/sjk/sjk-cup-2027-t13/join",
       "official_url": "https://www.gameresultsonline.com/sjk/sjk-cup-2027-t13",
+      "contacts": [
+        {
+          "name": null,
+          "role": "Kutsupyynnöt (ikäluokan sähköposti)",
+          "email": "t2014@sjk-juniorit.fi",
+          "phone": null
+        },
+        {
+          "name": null,
+          "role": "Bussikuljetus Seinäjoen rautatieasemalta",
+          "email": "turnaukset@sjk-juniorit.fi",
+          "phone": null
+        }
+      ],
       "status": "registration_closed",
       "confidence": "high",
-      "notes": "SJK CUP on SJK-juniorien talviturnaussarja Kuortaneen Urheiluopiston Ilkka Pohjalainen Areenassa (halli, n. 13 °C). Jokainen ikäluokka on erillinen tapahtuma omilla päivillään, ilmoittautumisellaan ja maksuillaan – siksi omat tietueet ikäluokittain. Ilmoittautuminen vain kutsun saaneille joukkueille; kutsua voi pyytää ikäluokan sähköpostista. Bussikuljetus Seinäjoen rautatieasemalta tilattavissa (turnaukset@sjk-juniorit.fi). Ilmoittautuminen päättyi 16.12.2026.",
+      "notes": "SJK CUP on SJK-juniorien talviturnaussarja Kuortaneen Urheiluopiston Ilkka Pohjalainen Areenan tekonurmella (sisälämpö noin 13 °C). Ilmoittautuminen vain kutsun saaneille joukkueille; kutsua voi pyytää ikäluokan sähköpostista.",
       "sources": [
         {
           "url": "https://www.gameresultsonline.com/sjk",
@@ -80,6 +98,25 @@
             "categories",
             "venue",
             "team_count"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/sjk/sjk-cup-2027-t13",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "official_url",
+            "registration_url"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/sjk/sjk-cup-2027-t13/pages/saannot",
+          "accessed": "2026-12-19",
+          "supports": [
+            "level",
+            "games",
+            "results",
+            "categories"
           ]
         }
       ]
