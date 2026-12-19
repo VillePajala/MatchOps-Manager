@@ -1,0 +1,96 @@
+{
+  "id": "jouluterwa",
+  "name": "Jouluterwa",
+  "organizer": {
+    "name": "Tervarit Juniorit ry",
+    "website": "https://www.tervaritjuniorit.fi/"
+  },
+  "city": "Oulu",
+  "region": "Pohjois-Pohjanmaa",
+  "venues": [
+    "Heinäpään halli"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-12-12",
+      "end_date": "2026-12-13",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.tervaritjuniorit.fi/seura/1158/jouluterwa-12-13122026",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "fee",
+            "categories"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": "P10 (2016) 5v5 EP ja VP; P8 (2018) 5v5 EP ja VP; P9 (2017) 5v5 EP ja VP",
+      "fee_text": "90 €/joukkue",
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": "3–4 ottelua/päivä, 1 × 25 min",
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.tervaritjuniorit.fi/seura/1158/jouluterwa-12-13122026",
+      "contacts": [
+        {
+          "name": null,
+          "role": "Ilmoittautumiset",
+          "email": "pekka.kainu@tervaritjuniorit.fi",
+          "phone": "+358 50 412 9540"
+        }
+      ],
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "Jokainen joukkue palkitaan.",
+      "sources": [
+        {
+          "url": "https://www.tervaritjuniorit.fi/seura/1158/jouluterwa-12-13122026",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "fee",
+            "categories"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "id": "hercules-endgames",
+  "name": "Hercules Endgames",
+  "organizer": {
+    "name": "Hercules Juniorit ry",
+    "website": "https://www.herculesjuniorit.fi/"
+  },
+  "city": "Kempele",
+  "region": "Pohjois-Pohjanmaa",
+  "venues": [
+    "Linnakankaan tekonurmi",
+    "Kempele Areena",
+    "Sarkkirannan urheilualue",
+    "Heinäpään halli"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-10-03",
+      "end_date": "2026-10-11",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.herculesjuniorit.fi/seura/4246/hercules-endgames-2026",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "fee",
+            "categories"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": "P6–P12 (2014–2020 synt.); T6–T13 (2013–2019 synt.); Kilpa/EP- ja Haaste/VP-sarjat",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.herculesjuniorit.fi/seura/4246/hercules-endgames-2026",
+      "contacts": [],
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "Futiskauden päätösturnaus. Vuonna 2026 pelattiin 3.–4.10. ja 10.–11.10.; joukkueelle yksipäiväinen.",
+      "sources": [
+        {
+          "url": "https://www.herculesjuniorit.fi/seura/4246/hercules-endgames-2026",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "fee",
+            "categories"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -62,5 +62,53 @@
     "kind": "new",
     "year": 2027,
     "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "hercules-endgames",
+    "name": "Hercules Endgames",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "tp-47-marrasturnaus",
+    "name": "TP-47 Marrasturnaus",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "tp-47-tyttojen-jalkapallopaiva",
+    "name": "Tyttöjen oma jalkapallopäivä (Tornio)",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "jouluterwa",
+    "name": "Jouluterwa",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "kajaanin-syyscup",
+    "name": "Kajaanin Syyscup",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "kajaanin-joulupukkiturnaus",
+    "name": "Kajaanin Joulupukkiturnaus",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
   }
 ]

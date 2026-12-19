@@ -1,0 +1,87 @@
+{
+  "id": "tp-47-tyttojen-jalkapallopaiva",
+  "name": "Tyttöjen oma jalkapallopäivä (Tornio)",
+  "organizer": {
+    "name": "Tornion Pallo -47 ry",
+    "website": "https://www.tp47.com/"
+  },
+  "city": "Tornio",
+  "region": "Lappi",
+  "venues": [],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-11-07",
+      "end_date": "2026-11-07",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.tp47.com/uutiset/151344/tyttojen-oma-jalkapallopaiva-turnaus",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "fee",
+            "categories"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": "T13 8v8; T11 5v5; T9 5v5; T7 5v5",
+      "fee_text": "8v8: 150 €/joukkue; 5v5: 85 €/joukkue",
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": "Vähintään 3 ottelua/joukkue",
+      "results_text": "Tuloksia ja sarjataulukoita ei julkaista",
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.tp47.com/uutiset/151344/tyttojen-oma-jalkapallopaiva-turnaus",
+      "contacts": [],
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "Tyttöjoukkueiden hallikauden avaus. Kaikki pelaajat saavat osallistumisdiplomin.",
+      "sources": [
+        {
+          "url": "https://www.tp47.com/uutiset/151344/tyttojen-oma-jalkapallopaiva-turnaus",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "fee",
+            "categories"
+          ]
+        }
+      ]
+    }
+  ]
+}

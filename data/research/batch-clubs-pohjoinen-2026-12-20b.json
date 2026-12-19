@@ -1,0 +1,346 @@
+[
+  {
+    "series_id": "hercules-endgames",
+    "name": "Hercules Endgames",
+    "organizer": {
+      "name": "Hercules Juniorit ry",
+      "website": "https://www.herculesjuniorit.fi/"
+    },
+    "city": "Kempele",
+    "region": "Pohjois-Pohjanmaa",
+    "venues": [
+      "Linnakankaan tekonurmi",
+      "Kempele Areena",
+      "Sarkkirannan urheilualue",
+      "Heinäpään halli"
+    ],
+    "surface": "outdoor",
+    "recurring": true,
+    "first_held_year": null,
+    "edition": {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": "P6–P12 (2014–2020 synt.); T6–T13 (2013–2019 synt.); Kilpa/EP- ja Haaste/VP-sarjat",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.herculesjuniorit.fi/seura/4246/hercules-endgames-2026",
+      "contacts": [],
+      "status": "unknown"
+    },
+    "past_editions_seen": [
+      {
+        "year": 2026,
+        "start_date": "2026-10-03",
+        "end_date": "2026-10-11",
+        "team_count_text": null
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.herculesjuniorit.fi/seura/4246/hercules-endgames-2026",
+        "accessed": "2026-12-20",
+        "supports": [
+          "dates",
+          "fee",
+          "categories"
+        ]
+      }
+    ],
+    "confidence": "low",
+    "notes": "Futiskauden päätösturnaus. Vuonna 2026 pelattiin 3.–4.10. ja 10.–11.10.; joukkueelle yksipäiväinen."
+  },
+  {
+    "series_id": "tp-47-marrasturnaus",
+    "name": "TP-47 Marrasturnaus",
+    "organizer": {
+      "name": "Tornion Pallo -47 ry",
+      "website": "https://www.tp47.com/"
+    },
+    "city": "Tornio",
+    "region": "Lappi",
+    "venues": [
+      "Lappiahalli"
+    ],
+    "surface": "indoor",
+    "recurring": true,
+    "first_held_year": null,
+    "edition": {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": "P9 (2017) 5v5; P8 (2018) 5v5; T8/T7 (2018–2019) 5v5; P7 (2019) 5v5; PT6 (2020) 3v3; PT5 (2021) 3v3",
+      "fee_text": "5v5: 85 €/joukkue; 3v3: 30 €/joukkue",
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": "Vähintään 3 ottelua/joukkue",
+      "results_text": "Tuloksia ei julkaista",
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.tp47.com/uutiset/151453/kutsu-tp-47-marrasturnaus-2026-u9-nuoremmat",
+      "contacts": [],
+      "status": "unknown"
+    },
+    "past_editions_seen": [
+      {
+        "year": 2026,
+        "start_date": "2026-11-21",
+        "end_date": "2026-11-21",
+        "team_count_text": null
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.tp47.com/uutiset/151453/kutsu-tp-47-marrasturnaus-2026-u9-nuoremmat",
+        "accessed": "2026-12-20",
+        "supports": [
+          "dates",
+          "fee",
+          "categories"
+        ]
+      }
+    ],
+    "confidence": "low",
+    "notes": "Hallikauden avaus U9 ja nuoremmille."
+  },
+  {
+    "series_id": "tp-47-tyttojen-jalkapallopaiva",
+    "name": "Tyttöjen oma jalkapallopäivä (Tornio)",
+    "organizer": {
+      "name": "Tornion Pallo -47 ry",
+      "website": "https://www.tp47.com/"
+    },
+    "city": "Tornio",
+    "region": "Lappi",
+    "venues": [],
+    "surface": "indoor",
+    "recurring": true,
+    "first_held_year": null,
+    "edition": {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": "T13 8v8; T11 5v5; T9 5v5; T7 5v5",
+      "fee_text": "8v8: 150 €/joukkue; 5v5: 85 €/joukkue",
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": "Vähintään 3 ottelua/joukkue",
+      "results_text": "Tuloksia ja sarjataulukoita ei julkaista",
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.tp47.com/uutiset/151344/tyttojen-oma-jalkapallopaiva-turnaus",
+      "contacts": [],
+      "status": "unknown"
+    },
+    "past_editions_seen": [
+      {
+        "year": 2026,
+        "start_date": "2026-11-07",
+        "end_date": "2026-11-07",
+        "team_count_text": null
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.tp47.com/uutiset/151344/tyttojen-oma-jalkapallopaiva-turnaus",
+        "accessed": "2026-12-20",
+        "supports": [
+          "dates",
+          "fee",
+          "categories"
+        ]
+      }
+    ],
+    "confidence": "low",
+    "notes": "Tyttöjoukkueiden hallikauden avaus. Kaikki pelaajat saavat osallistumisdiplomin."
+  },
+  {
+    "series_id": "jouluterwa",
+    "name": "Jouluterwa",
+    "organizer": {
+      "name": "Tervarit Juniorit ry",
+      "website": "https://www.tervaritjuniorit.fi/"
+    },
+    "city": "Oulu",
+    "region": "Pohjois-Pohjanmaa",
+    "venues": [
+      "Heinäpään halli"
+    ],
+    "surface": "indoor",
+    "recurring": true,
+    "first_held_year": null,
+    "edition": {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": "P10 (2016) 5v5 EP ja VP; P8 (2018) 5v5 EP ja VP; P9 (2017) 5v5 EP ja VP",
+      "fee_text": "90 €/joukkue",
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": "3–4 ottelua/päivä, 1 × 25 min",
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.tervaritjuniorit.fi/seura/1158/jouluterwa-12-13122026",
+      "contacts": [
+        {
+          "name": null,
+          "role": "Ilmoittautumiset",
+          "email": "pekka.kainu@tervaritjuniorit.fi",
+          "phone": "+358 50 412 9540"
+        }
+      ],
+      "status": "unknown"
+    },
+    "past_editions_seen": [
+      {
+        "year": 2026,
+        "start_date": "2026-12-12",
+        "end_date": "2026-12-13",
+        "team_count_text": null
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.tervaritjuniorit.fi/seura/1158/jouluterwa-12-13122026",
+        "accessed": "2026-12-20",
+        "supports": [
+          "dates",
+          "fee",
+          "categories"
+        ]
+      }
+    ],
+    "confidence": "low",
+    "notes": "Jokainen joukkue palkitaan."
+  },
+  {
+    "series_id": "kajaanin-syyscup",
+    "name": "Kajaanin Syyscup",
+    "organizer": {
+      "name": "Kajaanin Haka ry",
+      "website": "https://www.kajaaninhaka.fi/"
+    },
+    "city": "Kajaani",
+    "region": "Kainuu",
+    "venues": [],
+    "surface": "indoor",
+    "recurring": true,
+    "first_held_year": null,
+    "edition": {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.kajaaninhaka.fi/seura/5014/syyscup-2026",
+      "contacts": [],
+      "status": "unknown"
+    },
+    "past_editions_seen": [],
+    "sources": [
+      {
+        "url": "https://www.kajaaninhaka.fi/seura/5014/syyscup-2026",
+        "accessed": "2026-12-20",
+        "supports": [
+          "dates",
+          "fee",
+          "categories"
+        ]
+      }
+    ],
+    "confidence": "low",
+    "notes": "Vuoden 2026 turnausta ei järjestetty, koska Kajaanin pallohalli asetettiin käyttökieltoon maaliskuussa 2026. Turnaus palaa ohjelmaan kaudelle 2027 uudessa hallissa."
+  },
+  {
+    "series_id": "kajaanin-joulupukkiturnaus",
+    "name": "Kajaanin Joulupukkiturnaus",
+    "organizer": {
+      "name": "Kajaanin Haka ry",
+      "website": "https://www.kajaaninhaka.fi/"
+    },
+    "city": "Kajaani",
+    "region": "Kainuu",
+    "venues": [],
+    "surface": "indoor",
+    "recurring": true,
+    "first_held_year": null,
+    "edition": {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.kajaaninhaka.fi/seura/5015/joulupukkiturnaus-28-29112026",
+      "contacts": [],
+      "status": "unknown"
+    },
+    "past_editions_seen": [],
+    "sources": [
+      {
+        "url": "https://www.kajaaninhaka.fi/seura/5015/joulupukkiturnaus-28-29112026",
+        "accessed": "2026-12-20",
+        "supports": [
+          "dates",
+          "fee",
+          "categories"
+        ]
+      }
+    ],
+    "confidence": "low",
+    "notes": "Vuoden 2026 turnausta ei järjestetty, koska Kajaanin pallohalli asetettiin käyttökieltoon maaliskuussa 2026. Turnaus palaa ohjelmaan kaudelle 2027 uudessa hallissa."
+  }
+]
