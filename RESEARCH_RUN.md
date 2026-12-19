@@ -8,7 +8,9 @@ Each run starts in a fresh session on this repository.
 2. **Re-check known tournaments.** For every file in `data/tournaments/`, take the upcoming edition
    (end_date in the future, or no dates). Prioritize ones whose newest source `accessed` date is oldest,
    whose dates are still null, whose `registration_url` and `official_url` are both null (the site then
-   falls back to a "Lähde" button), or whose registration deadline is within 30 days. Visit the official
+   falls back to a "Lähde" button), or whose registration deadline is within 30 days.
+   When you re-check a tournament, also rewrite its text fields that break SCHEMA.md's "Text fields" rules
+   (long blobs, English, guesses like "todennäköisesti") from the source you opened. Visit the official
    page / registration page and look for changes: dates, deadlines, status (full, cancelled), fees,
    categories, registration link. Also check whether the next year's edition has been announced for
    tournaments whose current edition has finished.

@@ -16,6 +16,14 @@ import path from "node:path";
 import { TournamentSchema, type Edition, type Tournament } from "../src/lib/schema";
 import { ChangeSchema, diffTournament, type Change } from "../src/lib/changes";
 import { todayHelsinki } from "../src/lib/logic";
+import { normalizeText } from "../src/lib/textFormat";
+
+const TEXT_FIELDS = ["categories_text", "fee_text", "packages_text", "team_count_text", "notes"];
+/** Text-field shape rules (SCHEMA.md "Text fields"), enforced mechanically for any source. */
+function tidy(e: Record<string, any>) { // eslint-disable-line @typescript-eslint/no-explicit-any
+  for (const k of TEXT_FIELDS) if (typeof e[k] === "string" && e[k] !== "__null__") e[k] = normalizeText(e[k]) || null;
+  return e;
+}
 import { TOURNAMENT_DIR } from "./load";
 
 type Raw = Record<string, any>; // eslint-disable-line @typescript-eslint/no-explicit-any
@@ -63,14 +71,14 @@ for (const file of files) {
     const id = slug(rec.series_id ?? rec.tournament_id ?? rec.name ?? "");
     if (!id) { skipped++; continue; }
     const sources = (rec.sources ?? []).filter((s: Raw) => s?.url);
-    const ed: Raw = { ...(rec.edition ?? {}), confidence: rec.confidence, notes: rec.notes ?? null, sources };
+    const ed: Raw = tidy({ ...(rec.edition ?? {}), confidence: rec.confidence, notes: rec.notes ?? null, sources });
     // Clean up categories the parser can't accept rather than dropping the whole record.
     ed.categories = (ed.categories ?? []).filter((c: Raw) => ["P", "T", "S", "M", "N"].includes(c?.gender));
     for (const k of ["registration_url", "official_url"]) if (ed[k] && !/^https?:\/\//.test(ed[k])) ed[k] = null;
 
     const history: Raw[] = (rec.past_editions_seen ?? [])
       .filter((p: Raw) => p?.year && p.year !== ed.year)
-      .map((p: Raw) => ({ ...p, status: "finished", confidence: rec.confidence ?? "low", sources }));
+      .map((p: Raw) => tidy({ ...p, status: "finished", confidence: rec.confidence ?? "low", sources }));
 
     const fp = path.join(TOURNAMENT_DIR, `${id}.json`);
     const existing: Tournament | null = existsSync(fp) ? TournamentSchema.parse(JSON.parse(readFileSync(fp, "utf8"))) : null;

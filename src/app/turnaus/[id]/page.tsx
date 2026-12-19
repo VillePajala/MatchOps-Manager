@@ -4,6 +4,7 @@ import { loadTournaments } from "@/lib/data";
 import { formatDateRange, registrationState, ticketStub, todayHelsinki, toRows } from "@/lib/logic";
 import { RegistrationBadge } from "../../RegistrationBadge";
 import { ActionBar } from "@/components/ActionBar";
+import { RichText } from "@/components/RichText";
 import { toClientRow } from "@/lib/clientRow";
 
 export const revalidate = 3600;
@@ -52,13 +53,13 @@ export default async function TournamentPage({ params }: { params: Promise<{ id:
           <dl>
             <Field label="Ilmoittautuminen alkaa" value={e.registration_opens && formatDateRange(e.registration_opens, null)} />
             <Field label="Ilmoittautuminen päättyy" value={e.registration_deadline && formatDateRange(e.registration_deadline, null)} />
-            <Field label="Ikäluokat ja sarjat" value={e.categories_text} />
-            <Field label="Osallistumismaksu" value={e.fee_text} />
-            <Field label="Majoitus ja ruokailut" value={e.packages_text} />
+            <Field label="Ikäluokat ja sarjat" value={e.categories_text && <RichText text={e.categories_text} />} />
+            <Field label="Osallistumismaksu" value={e.fee_text && <RichText text={e.fee_text} />} />
+            <Field label="Majoitus ja ruokailut" value={e.packages_text && <RichText text={e.packages_text} />} />
             <Field label="Joukkueita" value={e.team_count_text} />
             <Field label="Järjestäjä" value={tournament.organizer.name} />
             <Field label="Pelipaikat" value={tournament.venues.join(", ")} />
-            <Field label="Lisätietoja" value={e.notes} />
+            <Field label="Lisätietoja" value={e.notes && <RichText text={e.notes} />} />
           </dl>
           <div className="mt-4">
             <ActionBar row={toClientRow(row)} sourceUrl={e.sources[0]?.url} />

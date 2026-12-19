@@ -45,6 +45,23 @@ Rules
 - Every record needs at least one source URL.
 - Finnish football (jalkapallo) and futsal only if clearly marked; set notes "futsal" for futsal. Focus on junior (juniori) tournaments; include adult/veteran ones too if you find them, but don't hunt for them.
 
+Text fields (`categories_text`, `fee_text`, `packages_text`, `team_count_text`, `notes`)
+These rules apply to every source, whatever its format (web page, PDF, Torneopal/MyClub/Jopox page,
+Palloliitto register, an API, a social media post). Extract the facts and rewrite them in this shape; never
+paste a page's layout, bullets or marketing copy. The site turns this shape into a readable list.
+- Finnish, as the organiser writes it; translate English or Swedish wording, keep proper names.
+- One fact per item, items separated by "; " (semicolon + space). No line breaks, bullets (•, -, *), emoji
+  or HTML.
+- An item about one day starts with the date as `D.M.` (or a range `D.–D.M.`): `13.2. P2014 8v8`.
+- A heading that covers the whole list goes first, ending in ": ": `Yksipäiväiset turnaukset: 21.11. P2017 5v5; …`.
+- Labelled items as `Label: value`: `Pojat: P2016–P2011; Tytöt: T2017–T2010`.
+- A general remark goes last as its own sentence after the final item: `…; 20.3. P2013 11v11. Useimmat sarjat täynnä.`
+- Series names as Palloliitto writes them (P2016, T2014–2015, 5v5/8v8/11v11), fees as `140 €/joukkue`.
+- Facts only, as stated by the source. No guesses or hedges ("todennäköisesti", "luultavasti", "probably"):
+  if the source doesn't say it, leave it out.
+- Keep each field short: at most about 15 items or 600 characters; details beyond that belong on the
+  organiser's page, which the site links to.
+
 Verification runs
 - To update a tournament already in `data/tournaments/<id>.json`, use that file name (without .json) as `series_id`.
 - Include the full current edition object with every field you verified. A field you could not check may stay null (null never erases existing data).
