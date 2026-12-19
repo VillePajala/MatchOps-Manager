@@ -76,7 +76,11 @@ League-style winter series from the register (talvisarjat, Winterliiga) were lef
    that auto-merges (see below). Manage at https://claude.ai/code/routines.
    Owner chose **automatic updates**: `automerge-research.yml` merges research PRs (data/ only + CI
    green), and the site shows what changed on `/muutokset` with a weekly summary on the front page.
-3. **Data quality**: some round-1 text fields are English (should be Finnish as on the source);
+3. **Backfill 2026-12-19**: editions got `contacts` (only as the tournament's own page publishes them;
+   names OK, owner decision) and `level_text`, `games_text`, `results_text`, `terms_text`. Four one-off
+   per-area runs (etela/lansi/ita/pohjoinen, `CHANGE_TAG` so their PRs don't conflict) fill them; check
+   their PRs merged and read each "could not verify" list.
+4. **Data quality**: some round-1 text fields are English (should be Finnish as on the source);
    check low-confidence records; refresh the Tulospalvelu snapshot in each run.
 
 ## Backlog / ideas
@@ -85,7 +89,10 @@ League-style winter series from the register (talvisarjat, Winterliiga) were lef
   GitHub secrets `SUPABASE_URL` + `SUPABASE_SERVICE_ROLE_KEY`, re-enable the push trigger in `sync.yml`,
   Vercel env `NEXT_PUBLIC_SUPABASE_URL` + `NEXT_PUBLIC_SUPABASE_ANON_KEY`).
 - Login + follows/notes/team synced across devices; deadline/change/new-match alerts (email, later push).
-- Map/distance filter from home town; price filter; level filter (harraste/kilpa) once categories are rich.
+- Ideas agreed for next (2026-12-19): school-holiday clash flag (per region, public dates), compare
+  2-3 tournaments side by side. Later: "sopiiko meille" profile chips, overnight-needed flag, cost per
+  player, same-weekend alternatives, season planner, JoJo reviews (needs login).
+- Price filter; level filter (harraste/kilpa) once categories are rich.
 - Tournament history page (editions, how fast it filled) from `tournament_changes`.
 - Featured listings + sponsor slots (clearly labelled, never affect ranking). See `docs/VISION.md`.
 - Phase 2 JoJo app; sharing teams with matchOps.
