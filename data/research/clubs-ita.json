@@ -26,7 +26,7 @@
       "website": "https://jippo.fi/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [
         "jippo-p14-halliturnaus"
       ]
@@ -37,7 +37,7 @@
       "website": "https://jippo.fi/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [
         "jippo-spring-cup-2015"
       ]
@@ -48,7 +48,7 @@
       "website": "https://jippo.fi/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [
         "jippo-kevatturnaus-u12"
       ]
@@ -59,7 +59,7 @@
       "website": "https://jippo.fi/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [
         "jippo-u11-tammihaaste"
       ]
@@ -70,7 +70,7 @@
       "website": "https://jippo.fi/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [
         "jippo-u11-kevatturnaus"
       ]
@@ -81,7 +81,7 @@
       "website": "https://jippo.fi/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [
         "jippo-helmicup"
       ]
@@ -90,9 +90,9 @@
       "name": "JJK (P2015-joukkue)",
       "town": "Jyväskylä",
       "website": "https://juniorit.jjk.fi/",
-      "tournaments_page": null,
+      "tournaments_page": "https://juniorit.jjk.fi/uutiset/146534/tapahtumat",
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [
         "jjk-p12-tammiturnaus"
       ]
@@ -101,9 +101,11 @@
       "name": "JPS Juniorit (Jyväskylän Seudun Palloseura)",
       "town": "Jyväskylä",
       "website": "https://www.gameresultsonline.com/jps-juniorit",
-      "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
+      "tournaments_page": "https://www.gameresultsonline.com/jps-juniorit",
+      "platforms": [
+        "gameresultsonline"
+      ],
+      "last_checked": "2026-12-20",
       "tournament_ids": [
         "jps-junior-cup",
         "jps-kevat-cup"
@@ -152,9 +154,11 @@
       "name": "Keuruun Pallo (KeuPa)",
       "town": "Keuruu",
       "website": "https://www.gameresultsonline.com/keuruun-pallo",
-      "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
+      "tournaments_page": "https://www.gameresultsonline.com/keuruun-pallo",
+      "platforms": [
+        "gameresultsonline"
+      ],
+      "last_checked": "2026-12-20",
       "tournament_ids": [
         "keupa-fiilis-tyttoturnaus",
         "keupa-megacup"
@@ -166,7 +170,7 @@
       "website": "https://www.kuopionelo.fi/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [
         "kuopion-elo-syysturnaus"
       ]
@@ -177,7 +181,7 @@
       "website": "https://www.kuopionelo.fi/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [
         "kuopion-elo-kevatturnaus"
       ]
@@ -188,7 +192,7 @@
       "website": "https://www.juniorikups.fi/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [
         "kups-p12-tammiturnaus",
         "kups-p2015-huhtiturnaus"
@@ -200,7 +204,7 @@
       "website": "https://www.juniorikups.fi/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [
         "kups-p2016-talviturnaus"
       ]
@@ -211,7 +215,7 @@
       "website": "https://www.juniorikups.fi/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [
         "kups-p2016-vesileppis-turnaus"
       ]
@@ -222,7 +226,7 @@
       "website": "https://www.juniorikups.fi/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [
         "kups-p2017-talviturnaus",
         "rytina-cup"
@@ -234,7 +238,7 @@
       "website": "https://www.juniorikups.fi/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [
         "kups-p2017-vesileppis-kevatturnaus"
       ]
@@ -243,9 +247,9 @@
       "name": "KuPS ry (Kuopion Palloseura, juniorit)",
       "town": "Kuopio",
       "website": "https://www.jalkapallokuopio.fi/",
-      "tournaments_page": null,
+      "tournaments_page": "https://www.jalkapallokuopio.fi/jalkapallotapahtumat/",
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [
         "kuopio-cup",
         "ronaltiina"
@@ -255,9 +259,9 @@
       "name": "Mikkelin Pallo-Kissat (MiPK)",
       "town": "Mikkeli",
       "website": "https://mikkelinpallokissat.fi/",
-      "tournaments_page": null,
+      "tournaments_page": "https://mikkelinpallokissat.fi/tapahtumat/",
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [
         "mikkeliturnaus",
         "mipk-halliturnaus-2014-2015",
@@ -272,7 +276,7 @@
       "website": "https://mikkelinpalloilijat.fi/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [
         "mp-halliturnaukset",
         "mp-kesaturnaus-mikkeli"
@@ -304,9 +308,11 @@
       "name": "Palokan Riento",
       "town": "Jyväskylä",
       "website": "https://www.heinacup.fi/",
-      "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
+      "tournaments_page": "https://www.heinacup.fi/",
+      "platforms": [
+        "gameresultsonline:palokan-riento"
+      ],
+      "last_checked": "2026-12-20",
       "tournament_ids": [
         "heinacup"
       ]
@@ -315,9 +321,11 @@
       "name": "PU-62",
       "town": "Mikkeli",
       "website": "https://www.gameresultsonline.com/pu-62",
-      "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
+      "tournaments_page": "https://www.gameresultsonline.com/pu-62",
+      "platforms": [
+        "gameresultsonline"
+      ],
+      "last_checked": "2026-12-20",
       "tournament_ids": [
         "pu-62-helmiturnaus",
         "pu-62-t12-elvera-cup"
@@ -327,9 +335,11 @@
       "name": "Warkauden Jalkapalloklubi (WJK), pojat 2011 -joukkue",
       "town": "Savonlinna",
       "website": "https://www.gameresultsonline.com/wjk-pojat-2011",
-      "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
+      "tournaments_page": "https://www.gameresultsonline.com/wjk-pojat-2011",
+      "platforms": [
+        "gameresultsonline"
+      ],
+      "last_checked": "2026-12-20",
       "tournament_ids": [
         "tanhuvaara-cup-p2011",
         "tanhuvaara-cup-p2016",
@@ -340,13 +350,31 @@
       "name": "Äänekosken Huima (Huima Juniorijalkapallo)",
       "town": "Äänekoski",
       "website": "https://www.huimajuniorijalkapallo.fi/",
-      "tournaments_page": null,
+      "tournaments_page": "https://www.huimajuniorijalkapallo.fi/seura/1347/timantti-turnaukset-2026-2027-halli",
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [
         "huima-timantti-halliturnaukset",
         "huima-timantti-turnaukset"
       ]
+    },
+    {
+      "name": "FC Siili / SiPS (Siilinjärvi)",
+      "town": "Siilinjärvi",
+      "website": null,
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": []
+    },
+    {
+      "name": "FC Saarijärvi",
+      "town": "Saarijärvi",
+      "website": null,
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": null,
+      "tournament_ids": []
     }
   ]
 }
