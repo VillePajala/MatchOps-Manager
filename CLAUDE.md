@@ -26,8 +26,9 @@ Next.js 16 (App Router) + React 19 + TypeScript + Tailwind 4 + Supabase + zod, J
 - **Tournament** = a recurring event (one cup); file `data/tournaments/<id>.json`; table `tournaments`.
 - **Edition** = one year of it (`editions[]`; table `tournament_editions`). Past editions are kept forever.
 - **Series** is reserved for **league series (sarjat)**, a planned later addition with its own tables.
-- **No user data is saved anywhere**, not even in the browser (decided 2026-12-19: without login there
-  is no phone/desktop sync, so no follows/notes/team). Filters live in the URL (`/?v=2015&s=T&m=Uusimaa`,
+- **No user data is saved**, except the **home town in localStorage** (`turnauskalenteri:koti`; owner
+  2026-12-19: setting it once per device is fine). No follows/notes/team: without login they can't sync
+  between phone and desktop. Filters live in the URL (`/?v=2015&s=T&m=Uusimaa`,
   keys in `logic.ts` `filtersFromParams`) so a team's view can be bookmarked or shared.
 
 ## Code map

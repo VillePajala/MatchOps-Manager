@@ -15,7 +15,7 @@ then improve data quality. Steps below.
 - **App** (Finnish UI, mobile-first): tournament list with search, chips and a filter bottom sheet
   (birth year, boys/girls, region, month, indoor/outdoor, registration open); filters live in the URL
   so a team's view can be bookmarked; tournament pages with .ics export and a sticky "Ilmoittaudu" bar.
-  Saves nothing, not even in the browser (see decisions).
+  Saves nothing except the home town in the browser (see decisions).
 - **Data**: `data/tournaments/*.json`, one file per tournament, editions per year, sources per edition.
   `npm run data:validate` checks everything.
 - **Supabase migration** `supabase/migrations/20261219000000_tournaments.sql`: tables `tournaments`,
@@ -60,7 +60,8 @@ League-style winter series from the register (talvisarjat, Winterliiga) were lef
 - 2026-12-19: **no Supabase for now.** The owner's free org already has 2 active projects (matchOps
   prod + staging); a paused project doesn't free a slot. Supabase gets added when needed, on a
   separate Supabase account (Claude's MCP then gets a second, project-local `supabase-manager` server).
-- 2026-12-19: **save nothing in the browser.** Without login, follows/notes/team can't sync between a
+- 2026-12-19: **save nothing in the browser** (later the same day: except the home town, which is
+  remembered per device). Without login, follows/notes/team can't sync between a
   manager's phone and desktop, so they were removed (in git history). They return with login in Phase 1.5.
 - Cloud environment **jojo-turnaukset** (owner's personal Claude Code cloud environment) has
   unrestricted network so research runs can open the 130+ club/tournament domains.

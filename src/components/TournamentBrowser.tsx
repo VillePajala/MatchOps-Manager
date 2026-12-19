@@ -1,5 +1,5 @@
 "use client";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import type { ClientRow } from "@/lib/clientRow";
 import { AREAS, PLACE_NAMES, coordsOf, kmBetween, type AreaId } from "@/lib/geo";
@@ -9,13 +9,24 @@ import { TournamentCard } from "./TournamentCard";
 type Props = { rows: ClientRow[]; today: string; regions: string[] };
 
 const KMS = [50, 100, 200, 300];
+/** The home town is the one thing saved on the device (owner decision 2026-12-19); everything else lives in the URL. */
+const HOME_KEY = "turnauskalenteri:koti";
+function saveHome(home: string | undefined) {
+  try {
+    if (home) localStorage.setItem(HOME_KEY, home);
+    else localStorage.removeItem(HOME_KEY);
+  } catch {
+    // storage blocked (private mode): the URL still works
+  }
+}
 const MONTHS = ["tammi", "helmi", "maalis", "huhti", "touko", "kesä", "heinä", "elo", "syys", "loka", "marras", "joulu"];
 
 /** Filters live in the URL (nothing is stored on the device), so a filtered view can be bookmarked or shared. */
 export function TournamentBrowser({ rows, today, regions }: Props) {
   const filters = filtersFromParams(useSearchParams());
   const [sheet, setSheet] = useState(false);
-  const [homeText, setHomeText] = useState(filters.home ?? "");
+  // null = show the active home town; a string = what the user is typing.
+  const [homeText, setHomeText] = useState<string | null>(null);
   const set = (patch: Partial<Filters>) => {
     const qs = filtersToParams({ ...filters, ...patch }).toString();
     window.history.replaceState(null, "", qs ? `?${qs}` : window.location.pathname);
@@ -44,9 +55,25 @@ export function TournamentBrowser({ rows, today, regions }: Props) {
     set({ area, region: area && filters.region && !(AREAS[area].regions as readonly string[]).includes(filters.region) ? undefined : filters.region });
   const onHome = (text: string) => {
     setHomeText(text);
-    if (!text) set({ home: undefined });
-    else if (coordsOf(text)) set({ home: text }); // no distance limit until the user picks one
+    if (!text) {
+      saveHome(undefined);
+      set({ home: undefined, km: undefined });
+    } else if (coordsOf(text)) {
+      saveHome(text);
+      set({ home: text }); // no distance limit until the user picks one
+    }
   };
+  // Restore the saved home town once, unless the link already names one (a shared or bookmarked view wins).
+  useEffect(() => {
+    if (filters.home) return;
+    let saved: string | null = null;
+    try {
+      saved = localStorage.getItem(HOME_KEY);
+    } catch {
+      return;
+    }
+    if (saved && coordsOf(saved)) set({ home: saved });
+  }, []); // eslint-disable-line react-hooks/exhaustive-deps
 
   // chip: on the dark page; opt: inside the paper-coloured filter sheet.
   const chip = (active: boolean) =>
@@ -64,7 +91,7 @@ export function TournamentBrowser({ rows, today, regions }: Props) {
             aria-label="Hae turnausta tai kaupunkia"
             value={filters.q ?? ""}
             onChange={(e) => set({ q: e.target.value || undefined })}
-            placeholder="Hae turnausta tai kaupunkia"
+            placeholder="Hae turnausta"
             enterKeyHint="search"
             className={`h-11 w-full rounded-lg bg-ink-2 pl-3 pr-11 text-base text-paper placeholder:text-line focus:outline-2 focus:outline-accent [&::-webkit-search-cancel-button]:hidden ${filters.q ? "outline-2 outline-accent" : ""}`}
           />
@@ -135,7 +162,7 @@ export function TournamentBrowser({ rows, today, regions }: Props) {
             <Field label="Kotikaupunki ja etäisyys (linnuntietä)">
               <input
                 list="places"
-                value={homeText}
+                value={homeText ?? filters.home ?? ""}
                 onChange={(e) => onHome(e.target.value)}
                 placeholder="Esim. Jyväskylä"
                 autoComplete="off"
@@ -143,6 +170,7 @@ export function TournamentBrowser({ rows, today, regions }: Props) {
               />
               <datalist id="places">{PLACE_NAMES.map((n) => <option key={n} value={n} />)}</datalist>
               {homeText && !filters.home && <p className="mt-1 text-xs text-flag">Valitse paikkakunta listasta.</p>}
+              {filters.home && <p className="mt-1 text-xs text-muted">Kotikaupunki muistetaan tällä laitteella.</p>}
               {filters.home && (
                 <div className="mt-2 flex flex-wrap gap-2">
                   {KMS.map((k) => <button key={k} className={opt(filters.km === k)} onClick={() => set({ km: k })}>≤ {k} km</button>)}
@@ -172,7 +200,7 @@ export function TournamentBrowser({ rows, today, regions }: Props) {
               </div>
             </Field>
             <div className="flex gap-2 pt-2">
-              <button onClick={() => { setHomeText(""); set({ q: undefined, openOnly: undefined, surface: undefined, birthYear: undefined, gender: undefined, area: undefined, region: undefined, home: undefined, km: undefined, month: undefined }); }} className="h-12 flex-1 rounded-lg border border-line bg-white font-medium">Tyhjennä</button>
+              <button onClick={() => { setHomeText(""); saveHome(undefined); set({ q: undefined, openOnly: undefined, surface: undefined, birthYear: undefined, gender: undefined, area: undefined, region: undefined, home: undefined, km: undefined, month: undefined }); }} className="h-12 flex-1 rounded-lg border border-line bg-white font-medium">Tyhjennä</button>
               <button onClick={() => setSheet(false)} className="h-12 flex-1 rounded-lg bg-ink font-bold text-paper">Näytä {shown.length}</button>
             </div>
           </div>
