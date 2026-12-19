@@ -1,0 +1,16 @@
+[
+  {
+    "date": "2026-12-19",
+    "id": "oulu-girls-cup",
+    "name": "Oulu Girls Cup 2027",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "packages_text",
+        "old": "Koulumajoitus- ja ruokailupaketit (laskutus 16.12.2026; määrät ilmoitettava 15.12. mennessä ogcpostit@onssi.fi). Majoitustarjous Nallikarin lomakylästä (PDF sivulla).",
+        "new": "Koulumajoitus: 109 €/hlö (majoitus, aamiaiset la–su, ruokailupaketti; rajoitettu määrä); Ruokailupaketti: 42 €/hlö (pe päivällinen, la lounas ja päivällinen, su lounas); Perjantain lounas: 12 €/hlö; Nallikarin lomakylä: tarjous PDF:ssä; Hotel Arina: hinta kysyttävä hotellilta"
+      }
+    ]
+  }
+]

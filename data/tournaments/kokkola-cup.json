@@ -30,9 +30,14 @@
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
       "team_count_text": null,
       "registration_url": null,
       "official_url": null,
+      "contacts": [],
       "status": "finished",
       "confidence": "high",
       "notes": null,
@@ -251,9 +256,33 @@
       "fee_min_eur": 280,
       "fee_max_eur": 490,
       "packages_text": "Koulumajoitus- ja ruokailupaketti 145 €/hlö; oppilasasuntolamajoitus- ja ruokailupaketti 210 €/hlö (rajoitetusti); ruokailupaketti ilman majoitusta 126 €/hlö. Koulumajoitus ke-illasta sunnuntaihin, oma makuupussi ja -alusta. Maksut 15.6.2027 mennessä.",
+      "level_text": "P/T2017 ja vanhemmat: A-loppusarja; B-loppusarja",
+      "games_text": "11v11 (P2009–2013, T2009–2013): 2 × 25 min; 8v8 P/T2014–2015: 2 × 20 min; 8v8 P/T2016: 2 × 15 min; 5v5 P/T2017–2019: 2 × 15 min; 4v4 P/T2020: 2 × 15 min; Mini 4v4: 2 × 12 min. Alkulohkoissa (4–6 joukkuetta) jokainen pelaa kaikkia vastaan kerran.",
+      "results_text": "P/T2017 ja vanhemmat: alkulohkot, A- ja B-loppusarjat ja sarjataulukot; P/T2018 ja nuoremmat: ei sarjataulukoita",
+      "terms_text": "Ilmoittautumismaksun eräpäivä 30.4.2027; Ilmoittautuminen vahvistuu kun maksu on saapunut; Ilmoittautumismaksua ei palauteta 30.4.2027 jälkeen; Pelioikeusmaksu ja paketit viim. 15.6.2027",
       "team_count_text": "Yli 400 joukkuetta 4–6 maasta (tormatch); yli 10 000 osallistujaa vuosittain (kokkolacup.fi)",
       "registration_url": "https://kokkolacup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=GBK_0012",
       "official_url": "https://www.kokkolacup.fi/",
+      "contacts": [
+        {
+          "name": null,
+          "role": "Kokkola Cup",
+          "email": "info@kokkolacup.fi",
+          "phone": null
+        },
+        {
+          "name": null,
+          "role": "Majoitus",
+          "email": "majoitus@kokkolacup.fi",
+          "phone": null
+        },
+        {
+          "name": "Jonne Sandberg",
+          "role": "Majoituskysymykset",
+          "email": null,
+          "phone": "044-7809093"
+        }
+      ],
       "status": "registration_open",
       "confidence": "high",
       "notes": "46. Kokkola Cup. Ilmoittautuminen Torneopalissa (linkki seuran etusivulla ja uutisessa 17.9.2026). Viimeinen ilmoittautumis- ja maksupäivä 30.4.2027; ilmoittautuminen vahvistuu kun maksu saapunut, ei palautusta 30.4. jälkeen. 10-v ja vanhemmat: alkulohkot + A/B-loppusarjat; 9-v ja nuoremmat ilman sarjataulukoita. 5v5/4v4 pelataan to–la. Pelitapa uudistettu 2027 (uutinen 17.9.2026). Kaksikielinen (fi/sv). Yhteys info@kokkolacup.fi.",
@@ -318,6 +347,20 @@
           "accessed": "2026-12-19",
           "supports": [
             "categories"
+          ]
+        },
+        {
+          "url": "https://www.kokkolacup.fi/seura/1049/majoitus",
+          "accessed": "2026-12-19",
+          "supports": [
+            "contacts"
+          ]
+        },
+        {
+          "url": "https://www.kokkolacup.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "contacts"
           ]
         }
       ]

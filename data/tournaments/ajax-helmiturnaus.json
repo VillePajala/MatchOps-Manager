@@ -27,9 +27,14 @@
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
       "team_count_text": "kilpa 1, kilpa 2 (max 8 joukkuetta), haaste 1, haaste 2 (max 6)",
       "registration_url": null,
       "official_url": null,
+      "contacts": [],
       "status": "finished",
       "confidence": "medium",
       "notes": null,
@@ -103,9 +108,27 @@
       "fee_min_eur": 300,
       "fee_max_eur": 300,
       "packages_text": null,
+      "level_text": "Liiga; Ykkönen; Kakkonen; Kolmonen. Enintään 8 joukkuetta/taso",
+      "games_text": "5 ottelua/joukkue; 1 × 25 min",
+      "results_text": "Tulokset julkaistaan Otteluohjelma ja tulokset -sivulla; Sarjajärjestys ratkaistaan mm. keskinäisillä otteluilla ja maalierolla",
+      "terms_text": "Ilmoittautuminen sitova; Ilmoittautuminen/peruminen viim. 31.1.2027; Lasku ilmoittautumisen päätyttyä, eräpäivä 7.2.2027; Maksua ei palauteta peruutuksesta määräajan jälkeen",
       "team_count_text": "enintään 32 joukkuetta (4 sarjaa x 8)",
       "registration_url": "https://www.ajaxsarkkiranta.fi/lomakkeet/14355/ilmoittautuminen-jouluturnaus-2911-tai-joulusarkkis-3011-tam",
       "official_url": "https://www.ajaxsarkkiranta.fi/seura/1483/info-saannot-ja-ilmoittautuminen",
+      "contacts": [
+        {
+          "name": "Ville Rautio",
+          "role": "Yhteyshenkilö",
+          "email": "ville.rautio@ajaxsarkkiranta.fi",
+          "phone": "050 4664 257"
+        },
+        {
+          "name": "Raine Pernu",
+          "role": "Yhteyshenkilö",
+          "email": "raine.pernu@ajaxsarkkiranta.fi",
+          "phone": "050 3019 539"
+        }
+      ],
       "status": "registration_open",
       "confidence": "high",
       "notes": "Kempele Areena (Pelaajapolku 3). Liiga ja Ykkönen la, Kakkonen ja Kolmonen su. Sitova ilmoittautuminen/peruminen 31.1.2027 mennessä. Ilmoittautuneita 17.12.2026 mm. Hercules, KuPS, OLS, FC Ylivieska – kaikissa sarjoissa vielä tilaa. Lomake on yhteinen seuran muiden turnausten kanssa (pois käytöstä hetken 12.1. alkaen). Palloliiton listaus: 13.–14.2.2027 Linnakangas.",

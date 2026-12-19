@@ -27,9 +27,14 @@
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
       "team_count_text": "53 joukkuetta",
       "registration_url": null,
       "official_url": null,
+      "contacts": [],
       "status": "finished",
       "confidence": "high",
       "notes": null,
@@ -176,9 +181,27 @@
       "fee_min_eur": 80,
       "fee_max_eur": 120,
       "packages_text": null,
+      "level_text": null,
+      "games_text": "8v8: vähintään 4 ottelua, 2 × 15 min; 5v5: 4 ottelua, 1 × 25 min",
+      "results_text": "Sarjataulukon tasapelit ratkaistaan pisteillä, keskinäisillä otteluilla, maalierolla, maaleilla ja arvalla; 8v8 tasapelin voittaja ratkaistaan rangaistuspotkukilpailulla; 8v8: kolme parasta saa pokaalin; 5v5: kaikki pelaajat saavat mitalin",
+      "terms_text": "Ilmoittautuminen päättyy 12.6.2027; Lasku ilmoittautumisen päätyttyä; Vastalausemaksu 100 € (palautetaan jos vastalause hyväksytään)",
       "team_count_text": null,
       "registration_url": "https://www.fcraahe.fi/lomakkeet/17611/raahe-cup-2027-ilmoittautuminen",
       "official_url": "https://www.fcraahe.fi/seura/3716/ssab-raahe-cup-2027",
+      "contacts": [
+        {
+          "name": "Jani Sillanpää",
+          "role": "Turnauspäällikkö",
+          "email": null,
+          "phone": "044 283 2627"
+        },
+        {
+          "name": null,
+          "role": "Seuran sähköposti",
+          "email": "fcraahe@gmail.com",
+          "phone": null
+        }
+      ],
       "status": "registration_open",
       "confidence": "high",
       "notes": "Raahe Cup III. KORJATTU: päivät 17.–18.7.2027 (ei 16.–17.7.). Pelipaikka Koivuluodon urheilupuisto (Ollinkalliontie 9). Ilmoittautuminen 12.6.2027 mennessä. 5v5-sarjoissa joukkue voi ilmoittaa tasonsa. 8v8 kolme parasta pokaali, 5v5 kaikille mitali. Turnauspäällikkö Jani Sillanpää, 044 283 2627.",
