@@ -52,6 +52,19 @@ Watch: JyPK (Jyväskylä) announced on 15.12.2026 that the club is winding down;
 (Hippoturnaus, Winter Girls' Elite Cup, Huhta Cup) are uncertain.
 League-style winter series from the register (talvisarjat, Winterliiga) were left out on purpose.
 
+## Finding every tournament (2026-12-20)
+Helsingin Kevätturnaus was missing: not in Palloliitto's register (which fills up as permits are granted) and
+found by no search. Owner chose to build the base club by club:
+- `data/research/clubs-<area>.json`: every organiser per area (seeded with the 107 in our data; runs add the rest).
+- Monthly club check per area (RESEARCH_RUN.md "Monthly club check"), cloud scheduled tasks at 03:00 Helsinki:
+  Etelä 1st (trig_01HEZdt4FX1hs8Kk2gc9JMaD), Länsi 8th (trig_0171ppw5PZ8uKzrgZFWpAFYB),
+  Itä 15th (trig_016jLN5VVwF4ZmkgTD3GW7J6), Pohjoinen 22nd (trig_01FHhKj8EcDjrKddKPieyTkz). These have
+  WebSearch + WebFetch. All four were also run once on 2026-12-20 to build the base.
+- Platforms: each run records in SOURCES.md which platforms can list their tournaments.
+- The weekly run does a required search sweep (season names, towns, Torneopal, 5 clubs).
+- Not built yet (owner may want later): a "Puuttuuko turnaus?" link for users, and recording how each tournament
+  was found, which would let us estimate how many are still missing.
+
 ## Decisions made (with the owner)
 - Same stack as matchOps; product name **MatchOps-Manager**; site UI in Finnish.
 - Git JSON = source of truth, reviewed via PRs; Supabase = synced copy + history.
