@@ -1,0 +1,41 @@
+[{
+ "series_id":"espoon-talvisarja",
+ "name":"Espoon Talvisarja",
+ "organizer":{"name":"Espoon Palloseura (EPS)","website":"https://www.espoonpalloseura.fi/"},
+ "city":"Espoo","region":"Uusimaa",
+ "venues":["Myntinsyrjän halli","Espoonlahden urheilupuisto"],
+ "surface":"mixed","recurring":true,"first_held_year":null,
+ "edition":{
+  "year":2026,"start_date":"2026-10-24","end_date":"2027-04-18",
+  "registration_opens":null,"registration_deadline":null,
+  "categories":[
+   {"gender":"P","birth_year":2016,"level":"haaste / harraste","format":"8v8"},
+   {"gender":"P","birth_year":2017,"level":"kilpa","format":"7v7"},
+   {"gender":"T","birth_year":2017,"level":"kilpa","format":"7v7"},
+   {"gender":"P","birth_year":2018,"level":null,"format":"5v5"},
+   {"gender":"T","birth_year":2018,"level":null,"format":"5v5"},
+   {"gender":"P","birth_year":2019,"level":null,"format":"5v5"},
+   {"gender":"T","birth_year":2019,"level":null,"format":"5v5"},
+   {"gender":"P","birth_year":2020,"level":null,"format":"4v4"},
+   {"gender":"T","birth_year":2020,"level":null,"format":"4v4"},
+   {"gender":"S","birth_year":2021,"level":null,"format":"4v4"}
+  ],
+  "categories_text":"Espoonlahti: P2016 (8v8, haaste ja harraste), P2017 ja T2017 (7v7, kilpa); Myntinsyrjän halli: U10 5v5 (P taso 2–3, T taso 2), U9 ja U8 5v5, U7 ja U6 4v4",
+  "fee_text":"355–445 € / joukkue sarjasta riippuen (8v8 395 €; 7v7 365 €; U10 5v5 445 €; U9, U8, U7 ja U6 355 €)",
+  "fee_min_eur":355,"fee_max_eur":445,
+  "packages_text":null,"level_text":null,"games_text":null,"results_text":null,
+  "terms_text":"Ilmoittautumisen voi perua kuluitta 31.7.2026 asti; sen jälkeen palautetaan 50 %; 30.9.2026 jälkeen perutusta veloitetaan koko maksu",
+  "team_count_text":null,
+  "registration_url":"https://espoontalvisarja.torneopal.fi/",
+  "official_url":"https://espoontalvisarja.torneopal.fi/",
+  "contacts":[{"name":null,"role":"Turnauksen sähköposti","email":"tapahtumat@espoonpalloseura.fi","phone":null}],
+  "status":"registration_closed"
+ },
+ "past_editions_seen":[],
+ "sources":[
+  {"url":"https://espoontalvisarja.torneopal.fi/","accessed":"2026-12-20","supports":["dates","fee","categories","venues","terms","contacts","registration_url"]},
+  {"url":"https://www.espoonpalloseura.fi/tapahtumat/turnaukset/","accessed":"2026-12-20","supports":["existence"]}
+ ],
+ "confidence":"medium",
+ "notes":"Talvisarja pelataan pelipäivinä lokakuusta huhtikuuhun; Espoonlahden pelipäivät 31.10., 21.11., 5.12.2026, 16.1.2027 ja finaalit 13.3.2027"
+}]
