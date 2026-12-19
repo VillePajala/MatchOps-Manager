@@ -1,0 +1,50 @@
+[
+  {
+    "date": "2026-12-20",
+    "id": "lansi-savo-turnaus",
+    "name": "Länsi-Savo-turnaus",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "kylaseppa-cup",
+    "name": "Kyläseppä Cup",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "art-gelato-cup",
+    "name": "Art Gelato Shop & Cafe Cup",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "santa-cup-stps",
+    "name": "Santa Cup",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "loska-cup-stps",
+    "name": "Loska Cup",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "helmiturnaus-stps",
+    "name": "Helmiturnaus",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  }
+]
