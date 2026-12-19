@@ -491,7 +491,7 @@
       "website": null,
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "6011",
       "note": "Ei verkkosivua Palloliiton seurahakemistossa"
@@ -503,7 +503,7 @@
       "website": "https://www.akaafutsal.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "4087",
       "note": "Sivu ei avautunut: HTTP Error 403: Forbidden"
@@ -515,7 +515,7 @@
       "website": "https://www.alaharmankisa.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3084",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -527,7 +527,7 @@
       "website": "https://aufutsal.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "2856",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -539,7 +539,7 @@
       "website": "https://www.apv.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3085",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -551,7 +551,7 @@
       "website": "https://www.bashkimi-ry.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3279",
       "note": "Sivu ei avautunut: <urlopen error Tunnel connection failed: 502 Bad Gateway>"
@@ -577,7 +577,7 @@
       "website": "https://bk48.fi/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3086",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -589,7 +589,7 @@
       "website": null,
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3281",
       "note": "Ei verkkosivua Palloliiton seurahakemistossa"
@@ -601,7 +601,7 @@
       "website": "https://bosnisk-fotbollsforening-gazije-rf.business.site",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3304",
       "note": "Sivu ei avautunut: HTTP Error 404: Not Found"
@@ -613,7 +613,7 @@
       "website": "https://www.esseik.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "2989",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -640,7 +640,7 @@
       "website": "https://eviju.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3526",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -652,7 +652,7 @@
       "website": "https://www.fceurajoki.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "632",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -664,7 +664,7 @@
       "website": "https://fcfolk.sporttisaitti.com",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "42",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -676,7 +676,7 @@
       "website": "https://fchalikko.com",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "150",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -688,7 +688,7 @@
       "website": "https://www.fckiisto.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "443",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -700,7 +700,7 @@
       "website": "https://www.fckomu.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "272",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -712,7 +712,7 @@
       "website": "https://fckyps.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3379",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -724,7 +724,7 @@
       "website": "https://fcloppi.sporttisaitti.com",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "225",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -736,7 +736,7 @@
       "website": "https://www.virtainpallokarhut.com/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3066",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -748,7 +748,7 @@
       "website": null,
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "5245",
       "note": "Ei verkkosivua Palloliiton seurahakemistossa"
@@ -760,7 +760,7 @@
       "website": "https://fcruskonpallo.fi/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "2858",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -772,7 +772,7 @@
       "website": "https://fcsport.fi/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3087",
       "note": "Sivu ei avautunut: HTTP Error 403: Forbidden"
@@ -784,7 +784,7 @@
       "website": "https://fcvapsi.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "76",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -810,7 +810,7 @@
       "website": null,
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "5914",
       "note": "Ei verkkosivua Palloliiton seurahakemistossa"
@@ -822,7 +822,7 @@
       "website": "https://www.fcunited.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "2990",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -834,7 +834,7 @@
       "website": "https://www.fcinter.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "54",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -846,7 +846,7 @@
       "website": "https://fcnokia.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "2829",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -858,7 +858,7 @@
       "website": "https://www.fjk.fi/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "2830",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -870,7 +870,7 @@
       "website": "https://www.fckuffen.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "539",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -882,7 +882,7 @@
       "website": "https://www.ffjaro.fi/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "2991",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -894,7 +894,7 @@
       "website": "https://www.futsalmadmax.com",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3275",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -906,7 +906,7 @@
       "website": "https://kiilat.jopox.fi/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "2993",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -918,7 +918,7 @@
       "website": "https://harjavallanpallo.yhdistysavain.fi/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3049",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -930,7 +930,7 @@
       "website": "https://harjunpaantuisku.net",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "5805",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -942,7 +942,7 @@
       "website": "https://www.hovsalabk.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "2994",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -954,7 +954,7 @@
       "website": "https://www.vifk.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3090",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -966,7 +966,7 @@
       "website": "https://www.aifk.fi/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "2860",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -978,7 +978,7 @@
       "website": "https://kraftff.com",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3091",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -990,7 +990,7 @@
       "website": null,
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "2995",
       "note": "Ei verkkosivua Palloliiton seurahakemistossa"
@@ -1002,7 +1002,7 @@
       "website": "https://www.ikmyran.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "2996",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -1014,7 +1014,7 @@
       "website": "https://www.ikaalistenurheilijat.fi/jalkapallo",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "2833",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -1026,7 +1026,7 @@
       "website": "https://ilmajoenkisailijat.jopox.fi/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3093",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -1038,7 +1038,7 @@
       "website": "https://www.ilves.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "21",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -1050,7 +1050,7 @@
       "website": "https://www.ilveskissatjuniorit.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "5806",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -1062,7 +1062,7 @@
       "website": "https://ilvesfutisliiga.fi/pirkkala/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3219",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -1074,7 +1074,7 @@
       "website": "https://www.ijbk.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3094",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -1086,7 +1086,7 @@
       "website": "https://jalasjarvenjalas.fi/jalkapallo",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3095",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -1098,7 +1098,7 @@
       "website": "https://www.sepsi78.net",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3114",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -1110,7 +1110,7 @@
       "website": "https://www.janakkalanpallo.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "2835",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -1122,7 +1122,7 @@
       "website": "https://www.jokioistenurheiluseura.com",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "5714",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -1148,7 +1148,7 @@
       "website": "https://www.facebook.com/people/Jurva-70/100057425021365/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3096",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -1160,7 +1160,7 @@
       "website": "https://www.jpk-ry.com",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "5836",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -1172,7 +1172,7 @@
       "website": "https://www.karhu-futis.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "107",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -1184,7 +1184,7 @@
       "website": "https://www.kaana.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "2861",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -1211,7 +1211,7 @@
       "website": "https://kankaanpaanpallo.sporttisaitti.com",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3051",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -1223,7 +1223,7 @@
       "website": "https://www.kannuksenura.fi/jalkapallo",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3001",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -1235,7 +1235,7 @@
       "website": "https://kauhavankanuunat.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3098",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -1247,7 +1247,7 @@
       "website": "https://veikot.kaustinen.fi/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3002",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -1259,7 +1259,7 @@
       "website": "https://ksf.sporttisaitti.com/fotboll/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "2863",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -1271,7 +1271,7 @@
       "website": "https://kk-v.fi/jalkapallo",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3052",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -1283,7 +1283,7 @@
       "website": null,
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "5837",
       "note": "Ei verkkosivua Palloliiton seurahakemistossa"
@@ -1295,7 +1295,7 @@
       "website": "https://kortesjarven-jarviveikot.sporttisaitti.com",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3100",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -1307,7 +1307,7 @@
       "website": "https://kuortaneenkunto.com/jalkapallo",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3950",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -1333,7 +1333,7 @@
       "website": "https://laihianluja.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3103",
       "note": "Sivu ei avautunut: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
@@ -1345,7 +1345,7 @@
       "website": "https://laitilanjyske.sporttisaitti.com",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "2864",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -1357,7 +1357,7 @@
       "website": "https://lappajarvenveikot.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "4178",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -1369,7 +1369,7 @@
       "website": "https://www.ponnistus.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3104",
       "note": "Sivu ei avautunut: HTTP Error 403: Forbidden"
@@ -1381,7 +1381,7 @@
       "website": "https://lapuanvirkia.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3105",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -1393,7 +1393,7 @@
       "website": null,
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3005",
       "note": "Ei verkkosivua Palloliiton seurahakemistossa"
@@ -1419,7 +1419,7 @@
       "website": "https://www.facebook.com/Lemlandsif/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3129",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -1431,7 +1431,7 @@
       "website": "https://www.liedonpallo.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "2865",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -1471,7 +1471,7 @@
       "website": "https://www.luvianveto.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3054",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -1483,7 +1483,7 @@
       "website": "https://malaxif.idrott.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3107",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -1495,7 +1495,7 @@
       "website": "https://www.marttilanmurto.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "2868",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -1507,7 +1507,7 @@
       "website": "https://maskunpalloseura.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "2869",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -1519,7 +1519,7 @@
       "website": "https://merikarvianinto.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3056",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -1531,7 +1531,7 @@
       "website": "https://mouhijarvenmalli.sporttisaitti.com",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3068",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -1543,7 +1543,7 @@
       "website": "https://www.mynpa.fi/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "2870",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -1555,7 +1555,7 @@
       "website": "https://www.mantanvalo.fi/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "2838",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -1567,7 +1567,7 @@
       "website": "https://www.nakkilannasta.fi/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3058",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -1579,7 +1579,7 @@
       "website": "https://www.nops.fi/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "2839",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -1591,7 +1591,7 @@
       "website": "https://www.nokianpyry.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "2840",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -1603,7 +1603,7 @@
       "website": "https://www.noormarkunkoitto.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3060",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -1615,7 +1615,7 @@
       "website": "https://www.norrvallaff.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "175",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -1627,7 +1627,7 @@
       "website": null,
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3008",
       "note": "Ei verkkosivua Palloliiton seurahakemistossa"
@@ -1653,7 +1653,7 @@
       "website": "https://www.oulaistenhuima.fi/lajit/jalkapallo/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3009",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -1665,7 +1665,7 @@
       "website": "https://www.paimionhaka.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "2871",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -1677,7 +1677,7 @@
       "website": "https://palosaarenurheiluseura.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3456",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -1689,7 +1689,7 @@
       "website": "https://www.piffootball.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "2872",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -1701,7 +1701,7 @@
       "website": "https://parkunmaenapassit.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "2843",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -1727,7 +1727,7 @@
       "website": "https://www.peff.nu",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3010",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -1739,7 +1739,7 @@
       "website": "https://peimariunited.com",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "2873",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -1751,7 +1751,7 @@
       "website": "https://www.peu.fi/jalkapallo",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "2874",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -1763,7 +1763,7 @@
       "website": "https://ptusport.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3062",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -1775,7 +1775,7 @@
       "website": "https://www.pips.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "2875",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -1787,7 +1787,7 @@
       "website": "https://pjk.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "36",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -1799,7 +1799,7 @@
       "website": null,
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3577",
       "note": "Ei verkkosivua Palloliiton seurahakemistossa"
@@ -1811,7 +1811,7 @@
       "website": null,
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3627",
       "note": "Ei verkkosivua Palloliiton seurahakemistossa"
@@ -1823,7 +1823,7 @@
       "website": "https://www.poytyankaima.fi/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3718",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -1835,7 +1835,7 @@
       "website": "https://fi-fi.facebook.com/pages/category/Community/Reisjärven-Voima-523716481012824",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "5448",
       "note": "Sivu ei avautunut: 'ascii' codec can't encode character '\\xe4' in position 35: "
@@ -1847,7 +1847,7 @@
       "website": "https://www.raifu.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "2876",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -1859,7 +1859,7 @@
       "website": null,
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "628",
       "note": "Ei verkkosivua Palloliiton seurahakemistossa"
@@ -1871,7 +1871,7 @@
       "website": null,
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3078",
       "note": "Ei verkkosivua Palloliiton seurahakemistossa"
@@ -1883,7 +1883,7 @@
       "website": null,
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "5590",
       "note": "Ei verkkosivua Palloliiton seurahakemistossa"
@@ -1895,7 +1895,7 @@
       "website": "https://salonpalloilijat.jopox.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "114",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -1907,7 +1907,7 @@
       "website": "https://www.sauvonurheilijat.fi/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "2879",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -1919,7 +1919,7 @@
       "website": "https://sjk.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3307",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -1957,7 +1957,7 @@
       "website": "https://www.seinajoensisu.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3112",
       "note": "Sivu ei avautunut: HTTP Error 403: Forbidden"
@@ -1969,7 +1969,7 @@
       "website": "https://sievinsisu.sporttisaitti.com",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3243",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -1981,7 +1981,7 @@
       "website": "https://www.soininpalloseura.net",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3115",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -1993,7 +1993,7 @@
       "website": "https://fotboll.solfik.fi/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3116",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -2005,7 +2005,7 @@
       "website": "https://someronvoima.sporttisaitti.com/jalkapallo/joukkueet",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "2880",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -2017,7 +2017,7 @@
       "website": "https://www.sportingkristina.com",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3117",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -2029,7 +2029,7 @@
       "website": "https://www.sundomif.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3118",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -2041,7 +2041,7 @@
       "website": null,
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "2846",
       "note": "Ei verkkosivua Palloliiton seurahakemistossa"
@@ -2070,7 +2070,7 @@
       "website": "https://tammelanryske.fi/jalkapallo",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3473",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -2097,7 +2097,7 @@
       "website": "https://www.terjarvus.net/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3013",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -2109,7 +2109,7 @@
       "website": "https://www.pato.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "2852",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -2121,7 +2121,7 @@
       "website": null,
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3119",
       "note": "Ei verkkosivua Palloliiton seurahakemistossa"
@@ -2147,7 +2147,7 @@
       "website": "https://www.toholamminurheilijat.com",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3014",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -2171,7 +2171,7 @@
       "website": "https://www.turunkisaveikot.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "2882",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -2183,7 +2183,7 @@
       "website": "https://www.turunpallokerho.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "2884",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -2195,7 +2195,7 @@
       "website": "https://tuto.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3082",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -2207,7 +2207,7 @@
       "website": "https://www.turunweikot.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "2886",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -2219,7 +2219,7 @@
       "website": "https://urps.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "2854",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -2231,7 +2231,7 @@
       "website": "https://www.fcupk.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "2887",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -2243,7 +2243,7 @@
       "website": "https://www.vg-62.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "2890",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -2255,7 +2255,7 @@
       "website": "https://www.vepsu.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "440",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -2281,7 +2281,7 @@
       "website": "https://vesvi.sporttisaitti.com",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3071",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -2293,7 +2293,7 @@
       "website": "https://vetu.sporttisaitti.com",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3015",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -2319,7 +2319,7 @@
       "website": "https://vavi.sporttisaitti.com",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3121",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -2331,7 +2331,7 @@
       "website": "https://www.wasafotbollsakademi.fi/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "5350",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -2343,7 +2343,7 @@
       "website": "https://www.ylaneenkiri.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "2891",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -2369,7 +2369,7 @@
       "website": "https://ysikaksnivala.fi/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3016",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
@@ -2381,7 +2381,7 @@
       "website": "https://kieha.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3083",
       "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"

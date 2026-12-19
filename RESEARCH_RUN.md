@@ -62,8 +62,20 @@ file and the batch after every ~10 clubs) so nothing is lost if the session ends
    a "turnaukset" / "tapahtumat" / "cup" page, recent news, its Torneopal site (`<name>.torneopal.fi`, Taso
    `ilmoitajoukkue.php?turnaus=<code>`), Jopox, MyClub, fudisturnaus.com, GameResultsOnline. Record `tournaments_page`,
    `platforms` (e.g. "torneopal:unitedkevatturnaus", "jopox", "myclub"), the ids of its tournaments in our data, and
-   `last_checked` = today. A club with no tournaments, no website or a site that won't open still gets `last_checked`
-   (write the reason in `note`), so the rotation moves on.
+   `last_checked` = today.
+   **Dig deeper when the first look finds nothing.** A front page without tournament links is not "no tournaments":
+   many clubs post them only in news, on a single team's page or on a platform. Before marking such a club, do all of:
+   - its sitemap (`/sitemap.xml`, `/wp-sitemap.xml`, `/sitemap_index.xml`): open every URL containing turnaus, cup,
+     tapahtum, kisa, liiga or a year;
+   - search `site:<domain> turnaus` and `site:<domain> cup`, and open the hits from the last 18 months;
+   - its news ("ajankohtaista", "uutiset") for the last 12 months, and its team pages (P2014, T2016…): teams often
+     run their own tournaments;
+   - the club's name on the platforms: GameResultsOnline, `<club> torneopal`, fudisturnaus.com, Jopox/MyClub
+     notifications, and as organiser in the latest `data/research/tulospalvelu-*.txt`;
+   - a web search `"<club name>" turnaus` (this year and next).
+   Then set `depth` to "deep" and list in `note` what was searched. A club whose site won't open still gets the
+   platform and web searches. Only then set `last_checked`, so the rotation moves on. A run counts deep-checked clubs
+   towards its 40; a quick look alone does not count.
 3. **Add what is missing.** Every tournament a club shows for this or the next year that is not in `data/tournaments/`
    (check name, city and month) goes into the batch in SCHEMA format, from the club's or tournament's own page. Also
    update known tournaments whose details on the page differ from our data.

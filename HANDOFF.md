@@ -62,7 +62,8 @@ found by no search. Owner chose to build the base club by club:
   Helsinki: Etelä Tue (trig_01HEZdt4FX1hs8Kk2gc9JMaD), Länsi Wed (trig_0171ppw5PZ8uKzrgZFWpAFYB),
   Itä Fri (trig_016jLN5VVwF4ZmkgTD3GW7J6), Pohjoinen Sat (trig_01FHhKj8EcDjrKddKPieyTkz). WebSearch + WebFetch.
   First runs (2026-12-20) stopped after 2-6 min "to save time" (6-26 clubs each); fixed by an explicit
-  no-minutes-limit rule and the 40-club minimum.
+  no-minutes-limit rule and the 40-club minimum. Clubs where a first look finds nothing get a deep check
+  (sitemap, site search, news, team pages, platforms, web search; `depth: "deep"`), owner request 2026-12-20.
 - Platforms: each run records in SOURCES.md which platforms can list their tournaments.
 - The weekly run does a required search sweep (season names, towns, Torneopal, 5 clubs).
 - Not built yet (owner may want later): a "Puuttuuko turnaus?" link for users, and recording how each tournament
