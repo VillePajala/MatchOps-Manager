@@ -1,6 +1,7 @@
 import { readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
 import { TournamentSchema, type Tournament } from "../src/lib/schema";
+import { areaOf, coordsOf } from "../src/lib/geo";
 
 export const TOURNAMENT_DIR = path.join(process.cwd(), "data", "tournaments");
 
@@ -21,6 +22,10 @@ export function loadAll(): { tournaments: Tournament[]; errors: string[] } {
         continue;
       }
       if (`${parsed.data.id}.json` !== f) errors.push(`${f}: id "${parsed.data.id}" must match file name`);
+      if (!coordsOf(parsed.data.city))
+        errors.push(`${f}: city "${parsed.data.city}" not in src/lib/places.json (use the municipality name; see scripts/build-places.ts)`);
+      if (parsed.data.region && !areaOf(parsed.data.region))
+        errors.push(`${f}: region "${parsed.data.region}" is not a maakunta listed in AREAS (src/lib/geo.ts)`);
       const years = parsed.data.editions.map((e) => e.year);
       if (new Set(years).size !== years.length) errors.push(`${f}: duplicate edition years`);
       for (const e of parsed.data.editions) {

@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import Link from "next/link";
+import { DM_Mono, DM_Sans } from "next/font/google";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -9,25 +10,30 @@ export const metadata: Metadata = {
   appleWebApp: { capable: true, title: "Turnaukset" },
 };
 
+const sans = DM_Sans({ subsets: ["latin", "latin-ext"], display: "swap", variable: "--font-dm-sans" });
+const mono = DM_Mono({ subsets: ["latin", "latin-ext"], weight: ["400", "500"], display: "swap", variable: "--font-dm-mono" });
+
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   viewportFit: "cover",
-  themeColor: "#047857",
+  themeColor: "#2b2d42",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="fi">
+    <html lang="fi" className={`${sans.variable} ${mono.variable}`}>
       <body>
-        <header className="border-b border-slate-200 bg-white pt-[env(safe-area-inset-top)]">
-          <div className="mx-auto max-w-5xl px-4 py-3">
-            <Link href="/" className="text-lg font-bold text-emerald-700">⚽ Turnauskalenteri</Link>
+        <header className="pt-[env(safe-area-inset-top)]">
+          <div className="mx-auto max-w-5xl px-4 pt-4">
+            <Link href="/" className="font-mono text-xs tracking-[0.14em] text-accent">TURNAUSKALENTERI</Link>
           </div>
         </header>
         <main className="mx-auto max-w-5xl px-4 pb-28 pt-3 md:pb-10">{children}</main>
-        <footer className="mx-auto max-w-5xl px-4 pb-28 text-xs text-slate-500 md:pb-8">
+        <footer className="mx-auto max-w-5xl px-4 pb-28 text-xs text-line md:pb-8">
           Tiedot kootaan julkisista lähteistä ja tarkistetaan säännöllisesti. Varmista tiedot turnauksen omilta sivuilta ennen ilmoittautumista.
+          <br />
+          Etäisyydet linnuntietä, paikkakuntien koordinaatit: <a href="https://www.geonames.org" className="underline">GeoNames</a> (CC BY 4.0).
         </footer>
       </body>
     </html>

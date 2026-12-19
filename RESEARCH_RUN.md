@@ -7,7 +7,8 @@ Each run starts in a fresh session on this repository.
 1. Read `data/research/SCHEMA.md` (output format and rules) and `data/research/SOURCES.md` (where to look).
 2. **Re-check known tournaments.** For every file in `data/tournaments/`, take the upcoming edition
    (end_date in the future, or no dates). Prioritize ones whose newest source `accessed` date is oldest,
-   whose dates are still null, or whose registration deadline is within 30 days. Visit the official
+   whose dates are still null, whose `registration_url` and `official_url` are both null (the site then
+   falls back to a "Lähde" button), or whose registration deadline is within 30 days. Visit the official
    page / registration page and look for changes: dates, deadlines, status (full, cancelled), fees,
    categories, registration link. Also check whether the next year's edition has been announced for
    tournaments whose current edition has finished.
@@ -30,6 +31,8 @@ Each run starts in a fresh session on this repository.
   (Playwright) and save the text as `data/research/tulospalvelu-<date>.txt`; compare with the database.
 
 ## Rules
+- `city` must be a municipality name found in `src/lib/places.json` and `region` a maakunta listed in
+  `src/lib/geo.ts` AREAS; `npm run data:validate` enforces both (distance and area filters depend on them).
 - Never guess. Unknown is null. Every changed value needs a source URL accessed today.
 - Don't delete tournaments. If one seems discontinued, say so in the PR body.
 - Respect robots.txt and terms of use; at most a few requests per site per run; no logins.

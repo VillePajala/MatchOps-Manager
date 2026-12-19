@@ -1,4 +1,17 @@
 @import "tailwindcss";
 
-:root { color-scheme: light; }
-body { @apply bg-slate-50 text-slate-900 antialiased; }
+/* "Pääsylippu" (ticket) look: dark ink page, paper-coloured ticket cards, orange accent. */
+@theme inline {
+  --font-sans: var(--font-dm-sans);
+  --font-mono: var(--font-dm-mono);
+  --color-ink: #2b2d42;
+  --color-ink-2: #3a3d56;
+  --color-paper: #edf2f4;
+  --color-line: #b8bdd0;
+  --color-muted: #5a5f78;
+  --color-accent: #f4a259;
+  --color-flag: #c2410c;
+}
+
+:root { color-scheme: dark; }
+body { @apply bg-ink font-sans text-paper antialiased; }

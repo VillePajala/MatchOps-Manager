@@ -13,11 +13,11 @@ export default async function Home() {
   const regions = [...new Set(rows.map((r) => r.region).filter((r): r is string => !!r))].sort((a, b) => a.localeCompare(b, "fi"));
   return (
     <div>
-      <h1 className="text-xl font-bold md:text-2xl">Jalkapalloturnaukset</h1>
-      <p className="text-sm text-slate-600">Ikäluokat, päivämäärät, hinnat ja ilmoittautumislinkit. Tallenna suodatettu näkymä kirjanmerkiksi.</p>
+      <h1 className="text-3xl font-bold leading-tight md:text-4xl">Valitse seuraava turnaus</h1>
+      <p className="mt-1 text-sm text-line">Ikäluokat, päivämäärät, hinnat ja ilmoittautumislinkit. Tallenna suodatettu näkymä kirjanmerkiksi.</p>
       <Suspense
         fallback={
-          <ul className="mt-14 space-y-2">
+          <ul className="mt-28 space-y-2.5">
             {rows.map((r) => <TournamentCard key={r.id} row={r} today={today} />)}
           </ul>
         }

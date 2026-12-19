@@ -1,4 +1,4 @@
-import { applyFilters, filtersFromParams, filtersToParams, formatDateRange, registrationState, toRows } from "../logic";
+import { applyFilters, filtersFromParams, filtersToParams, formatDateRange, registrationState, ticketStub, toRows } from "../logic";
 import { toClientRow } from "../clientRow";
 import { TournamentSchema, type Tournament } from "../schema";
 
@@ -51,5 +51,39 @@ describe("filters in the URL", () => {
   });
   it("ignores invalid values", () => {
     expect(filtersFromParams(new URLSearchParams("v=abc&s=X&kk=kesa&pinta=?"))).toEqual({});
+  });
+});
+
+describe("area and distance filters", () => {
+  const rows = toRows(
+    [
+      t({ id: "hki", city: "Helsinki", region: "Uusimaa" }, {}),
+      t({ id: "jkl", city: "Jyväskylä", region: "Keski-Suomi" }, {}),
+      t({ id: "mhamn", city: "Maarianhamina (Mariehamn)", region: "Ahvenanmaa" }, {}),
+    ],
+    today,
+  ).map(toClientRow);
+  const ids = (f: Parameters<typeof applyFilters>[1]) => applyFilters(rows, f, today).map((r) => r.id).sort();
+
+  it("filters by area", () => {
+    expect(ids({ area: "ita" })).toEqual(["jkl"]);
+    expect(ids({ area: "lansi" })).toEqual(["mhamn"]);
+  });
+  it("filters by straight-line distance from home town", () => {
+    expect(ids({ home: "Espoo", km: 50 })).toEqual(["hki"]);
+    expect(ids({ home: "Espoo", km: 300 })).toEqual(["hki", "jkl", "mhamn"]);
+  });
+  it("keeps area, home and km in the URL", () => {
+    const f = { area: "ita" as const, home: "Kuopio", km: 100 };
+    expect(filtersFromParams(filtersToParams(f))).toEqual(f);
+    expect(filtersFromParams(new URLSearchParams("alue=x&koti=Eiole&km=-5"))).toEqual({});
+  });
+});
+
+describe("ticketStub", () => {
+  it("shows month, day and length; year only when not this year", () => {
+    expect(ticketStub("2027-02-05", "2027-02-07", today)).toEqual({ mon: "HELMI", day: "5", len: "3 pv" });
+    expect(ticketStub("2026-11-21", "2027-03-20", today)).toEqual({ mon: "MARRAS 26", day: "21", len: "→ 20.3." });
+    expect(ticketStub(null, null, today)).toEqual({ mon: "", day: "?", len: "ei pvm" });
   });
 });

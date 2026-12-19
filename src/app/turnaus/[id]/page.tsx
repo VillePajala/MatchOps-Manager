@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { loadTournaments } from "@/lib/data";
-import { formatDateRange, registrationState, todayHelsinki, toRows } from "@/lib/logic";
+import { formatDateRange, registrationState, ticketStub, todayHelsinki, toRows } from "@/lib/logic";
 import { RegistrationBadge } from "../../RegistrationBadge";
 import { ActionBar } from "@/components/ActionBar";
 import { toClientRow } from "@/lib/clientRow";
@@ -10,8 +10,8 @@ export const revalidate = 3600;
 
 function Field({ label, value }: { label: string; value: React.ReactNode }) {
   return value ? (
-      <div className="grid gap-0.5 border-b border-slate-100 py-2 text-sm sm:grid-cols-3 sm:gap-2">
-        <dt className="text-slate-500">{label}</dt>
+      <div className="grid gap-0.5 border-b border-dashed border-line py-2.5 text-sm sm:grid-cols-3 sm:gap-2">
+        <dt className="font-mono text-xs uppercase tracking-wider text-muted">{label}</dt>
         <dd className="sm:col-span-2">{value}</dd>
       </div>
     ) : null;
@@ -25,23 +25,31 @@ export default async function TournamentPage({ params }: { params: Promise<{ id:
   const row = toRows([tournament], today)[0];
   const past = tournament.editions.filter((e) => e !== row?.edition).sort((a, b) => b.year - a.year);
   const e = row?.edition;
+  const stub = e ? ticketStub(e.start_date, e.end_date, today) : null;
 
   return (
     <article className="space-y-6">
-      <Link href="/" className="text-sm text-emerald-700">← Kaikki turnaukset</Link>
+      <Link href="/" className="inline-flex h-11 items-center text-sm text-accent">← Kaikki turnaukset</Link>
       <header>
-        <h1 className="text-xl font-bold md:text-2xl">{tournament.name}</h1>
-        <p className="text-slate-600">{[tournament.city, tournament.region].filter(Boolean).join(", ")}</p>
+        <h1 className="text-3xl font-bold leading-tight md:text-4xl">{tournament.name}</h1>
+        <p className="mt-1 text-line">{[tournament.city, tournament.region].filter(Boolean).join(", ")}</p>
       </header>
 
       {e && row && (
-        <section className="rounded-lg border border-slate-200 bg-white p-4">
-          <div className="mb-3 flex items-center justify-between">
-            <h2 className="font-semibold">{e.year}</h2>
-            <RegistrationBadge state={registrationState(row, today)} />
+        <section className="overflow-hidden rounded-xl bg-paper text-ink">
+          <div className="flex items-center gap-4 border-b-2 border-dashed border-line px-4 py-3">
+            <div className="text-center">
+              <p className="font-mono text-[11px] text-muted">{stub?.mon}</p>
+              <p className="text-3xl font-bold leading-none">{stub?.day}</p>
+              <p className="font-mono text-[11px] text-muted">{stub?.len}</p>
+            </div>
+            <div className="min-w-0 flex-1">
+              <h2 className="font-bold">{formatDateRange(e.start_date, e.end_date)}</h2>
+              <div className="mt-1"><RegistrationBadge state={registrationState(row, today)} /></div>
+            </div>
           </div>
+          <div className="px-4 pb-4">
           <dl>
-            <Field label="Ajankohta" value={formatDateRange(e.start_date, e.end_date)} />
             <Field label="Ilmoittautuminen alkaa" value={e.registration_opens && formatDateRange(e.registration_opens, null)} />
             <Field label="Ilmoittautuminen päättyy" value={e.registration_deadline && formatDateRange(e.registration_deadline, null)} />
             <Field label="Ikäluokat ja sarjat" value={e.categories_text} />
@@ -53,15 +61,16 @@ export default async function TournamentPage({ params }: { params: Promise<{ id:
             <Field label="Lisätietoja" value={e.notes} />
           </dl>
           <div className="mt-4">
-            <ActionBar row={toClientRow(row)} />
+            <ActionBar row={toClientRow(row)} sourceUrl={e.sources[0]?.url} />
+          </div>
           </div>
         </section>
       )}
 
       {past.length > 0 && (
         <section>
-          <h2 className="mb-2 font-semibold">Aiemmat vuodet</h2>
-          <ul className="text-sm text-slate-600">
+          <h2 className="mb-2 font-mono text-xs uppercase tracking-widest text-accent">Aiemmat vuodet</h2>
+          <ul className="text-sm text-line">
             {past.map((p) => (
               <li key={p.year}>{p.year}: {formatDateRange(p.start_date, p.end_date)}{p.team_count_text ? ` · ${p.team_count_text}` : ""}</li>
             ))}
@@ -70,8 +79,8 @@ export default async function TournamentPage({ params }: { params: Promise<{ id:
       )}
 
       {e && (
-        <section className="text-xs text-slate-500">
-          <h2 className="mb-1 font-semibold">Lähteet</h2>
+        <section className="text-xs text-line">
+          <h2 className="mb-1 font-mono uppercase tracking-widest text-accent">Lähteet</h2>
           <ul>
             {e.sources.map((s) => (
               <li key={s.url}>
