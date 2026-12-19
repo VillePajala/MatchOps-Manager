@@ -1,0 +1,89 @@
+{
+  "id": "kups-girls-power-cup",
+  "name": "KuPS Girls Power Cup",
+  "organizer": {
+    "name": "KuPS (T2013-joukkue)",
+    "website": "https://www.girlspowercup.fi/"
+  },
+  "city": "Leppävirta",
+  "region": "Pohjois-Savo",
+  "venues": [],
+  "surface": "mixed",
+  "recurring": null,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-05-22",
+      "end_date": "2026-05-24",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": "Enintään 8 joukkuetta sarjaa kohden",
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.gameresultsonline.com/kups-t12-ja-t13/kups-girls-power-cup-2026",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "categories",
+            "fee",
+            "games"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.girlspowercup.fi/",
+      "contacts": [],
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "2026: T2013 haaste- ja kilpasarja 8v8; peliaika 2 × 20 min; viisi ottelua jokaiselle joukkueelle; osallistumismaksu 275 €; majoitus ja ruokailut sisältyvät tapahtumaan. Sivun otsikossa 22.–24.5.2026, tekstissä 23.–24.5.2026. Vuoden 2027 painosta ei ole julkaistu.",
+      "sources": [
+        {
+          "url": "https://www.gameresultsonline.com/kups-t12-ja-t13/kups-girls-power-cup-2026",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "categories",
+            "fee",
+            "games"
+          ]
+        }
+      ]
+    }
+  ]
+}

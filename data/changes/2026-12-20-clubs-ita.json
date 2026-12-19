@@ -46,5 +46,77 @@
     "kind": "new",
     "year": 2027,
     "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "ips-talviturnaukset",
+    "name": "IPS talviturnaukset",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "jjk-talviliiga",
+    "name": "Talviliiga 26/27",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "kups-girls-power-cup",
+    "name": "KuPS Girls Power Cup",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "huima-timantti-turnaukset",
+    "name": "Huima AS-Timantti turnaus",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "registration_url",
+        "old": "https://huimaastimantti.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=%C2%A73017_0006",
+        "new": "https://huimaastimantti.torneopal.fi/"
+      },
+      {
+        "field": "fee_text",
+        "old": "5v5 ja 8v8 sarjat 140 €/joukkue ja 11v11 sarjat 160 €/joukkue",
+        "new": "5v5 ja 8v8: 140 €/joukkue; 11v11: 160 €/joukkue"
+      },
+      {
+        "field": "categories_text",
+        "old": "Lauantaina T9 (2018–2019), T10 (2017), T11 (2016), T13 (2014–2015), T15 (2012–2013), P13 (2014), P8 (2019) ja P15 (2012). Sunnuntaina P9 (2018), P10 (2017), P11 (2016), P12 (2015), P14 (2013) ja P16 (2011).",
+        "new": "La 19.6.: T9 (2018–2019); T10 (2017); T11 (2016); T13 (2014–2015); T15 (2012–2013); P8 (2019); P15 (2012). Su 20.6.: P9 (2018); P10 (2017); P11 (2016); P12 (2015); P13 (2014); P14 (2013); P16 (2011)"
+      },
+      {
+        "field": "official_url",
+        "old": "https://huimaastimantti.torneopal.fi/",
+        "new": "https://www.huimajuniorijalkapallo.fi/seura/1349/huima-as-timantti-turnaus"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "id": "huima-timantti-halliturnaukset",
+    "name": "Huima Timantti-halliturnaukset (talvi 2026–2027)",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "status",
+        "old": "registration_open",
+        "new": "unknown"
+      },
+      {
+        "field": "fee_text",
+        "old": "5v5 ja 8v8 140 €/joukkue, 11v11 170 €",
+        "new": "5v5 ja 8v8: 140 €/joukkue; 11v11: 170 €/joukkue"
+      }
+    ]
   }
 ]

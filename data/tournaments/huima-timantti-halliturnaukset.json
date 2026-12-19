@@ -130,25 +130,36 @@
         }
       ],
       "categories_text": "Yksipäiväiset lauantaiturnaukset: 21.11. P2017 5v5; 28.11. P2018 5v5; 5.12. P2016 8v8; 12.12. T2014–2015 8v8; 19.12. P2019 5v5; 9.1. P18 (2009/2010) 11v11; 16.1. P2015 8v8; 23.1. T2012 11v11; 30.1. T2017–2018 5v5; 6.2. P2012 11v11; 13.2. P2014 8v8 (2 paikkaa vapaana 19.12.); 20.2. P2011 11v11; 27.2. T2013 11v11; 13.3. T2016 8v8 (4 paikkaa vapaana); 20.3. P2013 11v11. Useimmat sarjat täynnä.",
-      "fee_text": "5v5 ja 8v8 140 €/joukkue, 11v11 170 €",
+      "fee_text": "5v5 ja 8v8: 140 €/joukkue; 11v11: 170 €/joukkue",
       "fee_min_eur": 140,
       "fee_max_eur": 170,
       "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": "Maksuton peruutus ilmoittautumisen jälkeen 1 kk ennen turnausta",
       "team_count_text": null,
       "registration_url": "https://www.huimajuniorijalkapallo.fi/seura/1347/timantti-turnaukset-2026-2027-halli",
       "official_url": "https://www.huimajuniorijalkapallo.fi/seura/1347/timantti-turnaukset-2026-2027-halli",
-      "status": "registration_open",
-      "confidence": "high",
+      "contacts": [
+        {
+          "name": null,
+          "role": "Turnauksen sähköposti",
+          "email": "minna.porrassalmi@huimajuniorijalkapallo.fi",
+          "phone": null
+        }
+      ],
+      "status": "unknown",
+      "confidence": "medium",
       "notes": "Sarja yksittäisiä halliturnauksia; ilmoittautuminen kunkin turnauksen omalla lomakkeella seuran sivulla (avautui 1.8.). Maksuton peruutus 1 kk ennen turnausta.",
       "sources": [
         {
           "url": "https://www.huimajuniorijalkapallo.fi/seura/1347/timantti-turnaukset-2026-2027-halli",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "supports": [
-            "dates",
-            "categories",
             "fee",
-            "status"
+            "terms",
+            "contacts"
           ]
         }
       ]
