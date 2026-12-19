@@ -25,9 +25,14 @@
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
       "team_count_text": null,
       "registration_url": null,
       "official_url": null,
+      "contacts": [],
       "status": "finished",
       "confidence": "low",
       "notes": null,
@@ -37,6 +42,13 @@
           "accessed": "2026-12-19",
           "supports": [
             "past_dates"
+          ]
+        },
+        {
+          "url": "https://www.fcrauma.com/seura/3022/turnausinfo",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_edition"
           ]
         }
       ]
@@ -53,18 +65,30 @@
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
       "team_count_text": null,
       "registration_url": null,
       "official_url": "https://www.fcrauma.com/seura/3021/syysturnaus-10-11102026",
+      "contacts": [],
       "status": "unknown",
       "confidence": "low",
-      "notes": "Vain 2026 sivun otsikko löytyi; ikäluokat ja hinnat tuntemattomia.",
+      "notes": "Sivulla vain vuoden 2026 syysturnaus (10.–11.10.2026, Äijänsuon talviharjoitteluhalli, 5v5 ja 8v8); vuoden 2027 tietoja ei ole julkaistu.",
       "sources": [
         {
           "url": "https://www.fcrauma.com/seura/3021/syysturnaus-10-11102026",
           "accessed": "2026-12-19",
           "supports": [
             "past_dates"
+          ]
+        },
+        {
+          "url": "https://www.fcrauma.com/seura/3022/turnausinfo",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_edition"
           ]
         }
       ]

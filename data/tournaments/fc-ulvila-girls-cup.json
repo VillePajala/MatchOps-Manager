@@ -29,17 +29,29 @@
           "format": "8v8"
         }
       ],
-      "categories_text": "T13 (2014) haaste, 8v8, 2x15 min, vähintään neljä ottelua",
+      "categories_text": "T13 (2014) Haaste 8v8",
       "fee_text": "150 €/joukkue",
       "fee_min_eur": 150,
       "fee_max_eur": 150,
       "packages_text": "Ruokailu kentällä 12 €/hlö (ennakkotilaus 28.3.2027 mennessä)",
+      "level_text": "Haaste",
+      "games_text": "8v8; 2 × 15 min; kolme alkulohkon ottelua ja yksi sijoitusottelu; vähintään 4 ottelua/joukkue; yli-ikäisiä kolme pelaajaa/peli",
+      "results_text": "Alkulohkot ja sijoitusottelut; voittajalle pokaali, kolmelle parhaalle mitalit",
+      "terms_text": "Ilmoittautuminen vahvistuu vasta maksun jälkeen; maksettu maksu palautetaan vain, jos peruu ilmoittautumisen päättymiseen mennessä (28.3.2027); täyttyessä otetaan varasijoilta",
       "team_count_text": null,
       "registration_url": "https://ulvilagirlscup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=fculvila_0017",
       "official_url": "https://ulvilagirlscup.torneopal.fi/",
+      "contacts": [
+        {
+          "name": "Belinda Vähäsalo",
+          "role": "Lisätiedot ja ruokatilaukset",
+          "email": "Belinda.vahasalo@hotmail.com",
+          "phone": "0445689844"
+        }
+      ],
       "status": "registration_open",
       "confidence": "high",
-      "notes": "Mynsterin tekonurmi, Ulvila. Yli-ikäisiä kolme pelaajaa/peli. Lisätiedot Belinda Vähäsalo 044 568 9844. Lomakkeen teksti mainitsee \"toukokuussa\", turnaussivu ja tulospalvelu 24.4.2027.",
+      "notes": "Mynsterin tekonurmi, Ulvila. Ilmoittautumislomakkeen johdantoteksti mainitsee toukokuun, turnaussivu ja tulospalvelu 24.4.2027.",
       "sources": [
         {
           "url": "https://ulvilagirlscup.torneopal.fi/",
@@ -63,6 +75,14 @@
           "accessed": "2026-12-19",
           "supports": [
             "dates"
+          ]
+        },
+        {
+          "url": "https://ulvilagirlscup.torneopal.fi/taso/saannot.php?turnaus=fculvila_0017",
+          "accessed": "2026-12-19",
+          "supports": [
+            "games_text",
+            "results"
           ]
         }
       ]

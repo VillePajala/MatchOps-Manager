@@ -22,7 +22,7 @@
       "start_date": "2027-06-19",
       "end_date": "2027-06-20",
       "registration_opens": "2026-11-06",
-      "registration_deadline": null,
+      "registration_deadline": "2027-03-31",
       "categories": [
         {
           "gender": "P",
@@ -109,17 +109,29 @@
           "format": "5v5"
         }
       ],
-      "categories_text": "Poikien sarjat P7-P18: P18 (2009) 11v11, P16 (2011) 11v11, P15 (2012) 11v11, P14 Kilpa/Haaste ja Harraste (2013) 11v11, P13 Kilpa/Haaste ja Harraste (2014) 8v8, P12 Kilpa/Haaste ja Harraste (2015) 8v8, P11 Haaste/Harraste (2016) 8v8, P10 Haaste/Harraste (2017) 5v5 la, P9 Haaste/Harraste (2018) 5v5 su, P8 (2019) 5v5 la, P7 (2020) 5v5 su.",
-      "fee_text": "P18-P13: 280 €/joukkue, P12-P11: 250 €/joukkue, P10-P7: 100 €/joukkue",
+      "categories_text": "Pojat: P18 (2009) 11v11; P16 (2011) 11v11; P15 (2012) 11v11; P14 (2013) 11v11 Kilpa/Haaste ja Harraste; P13 (2014) 8v8 Kilpa/Haaste ja Harraste; P12 (2015) 8v8 Kilpa/Haaste ja Harraste; P11 (2016) 8v8 Haaste/Harraste; P10 (2017) 5v5 la; P9 (2018) 5v5 su; P8 (2019) 5v5 la; P7 (2020) 5v5 su",
+      "fee_text": "P18–P13: 280 €/joukkue; P12–P11: 250 €/joukkue; P10–P7: 100 €/joukkue",
       "fee_min_eur": 100,
       "fee_max_eur": 280,
-      "packages_text": "Majoitus Sokos Hotel Kupittaa, ruokailut Ravintola Mauno TriviumCity (ks. Majoitus ja Ruokailut -sivu).",
+      "packages_text": "Original Sokos Hotel Kupittaa 18.–20.6.2027, aamiainen sisältyy: 1hh 99 €/yö; 2hh 109 €/yö; 2hh + lisävuode 129 €/yö; 2hh + kaksi lisävuodetta 149 €/yö. Ruokailut Ravintola Mauno TriviumCity, hinnat päivitetään myöhemmin",
+      "level_text": "Kilpa/Haaste ja Harraste: P14, P13, P12; Haaste/Harraste: P11, P10, P9",
+      "games_text": "5–6 ottelua/joukkue (P10–P7 4–5); P18–P13 2 × 20 min; P12–P11 2 × 15 min; P10–P7 1 × 20 min",
+      "results_text": null,
+      "terms_text": "Ilmoittautuminen auki 31.3.2027 asti; Hotellivaraukset 4.6.2027 klo 16.30 mennessä Sokos Hotels Myyntipalvelun kautta (varauskoodi TPK Soccer Cup 2027)",
       "team_count_text": null,
       "registration_url": "https://www.turunpallokerho.fi/lomakkeet/17520/tpk-soccer-cup-2027-ilmoittautuminen",
       "official_url": "https://www.turunpallokerho.fi/seura/5489/tpk-soccer-cup-2027-info",
+      "contacts": [
+        {
+          "name": "Ville Koskinen",
+          "role": "Lisätiedot ja ilmoittautuminen",
+          "email": "toimisto@turunpallokerho.fi",
+          "phone": "0400 186 736"
+        }
+      ],
       "status": "registration_open",
       "confidence": "high",
-      "notes": "Kupittaan nurmi- ja keinonurmikentät, Veritas Stadion ja Urheilupuiston yläkenttä. 5-6 ottelua/joukkue (P10-P7 4-5). Yhteys Ville Koskinen 0400 186 736, toimisto@turunpallokerho.fi.",
+      "notes": "Pelipaikat Kupittaan nurmi- ja keinonurmikentät, Veritas Stadion ja Urheilupuiston yläkenttä. Vain poikasarjat. Sarjan kolme parasta palkitaan mitalein, voittaja pokaalilla.",
       "sources": [
         {
           "url": "https://www.turunpallokerho.fi/seura/5489/tpk-soccer-cup-2027-info",
@@ -145,6 +157,22 @@
           "accessed": "2026-12-19",
           "supports": [
             "dates"
+          ]
+        },
+        {
+          "url": "https://www.turunpallokerho.fi/seura/5513/tpk-soccer-cup-2027-majoitus-ja-ruokailut",
+          "accessed": "2026-12-19",
+          "supports": [
+            "packages",
+            "terms"
+          ]
+        },
+        {
+          "url": "https://www.turunpallokerho.fi/seura/5514/tpk-soccer-cup-2027-ilmoittautuminen",
+          "accessed": "2026-12-19",
+          "supports": [
+            "registration_deadline",
+            "contacts"
           ]
         }
       ]

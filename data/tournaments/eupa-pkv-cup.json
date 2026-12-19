@@ -81,17 +81,22 @@
           "format": null
         }
       ],
-      "categories_text": "Sarjat turnaussivulla: P10 (2017) Haaste ja Kilpa, P11 (2016) Harraste, P12 (2015) Haaste ja Harraste, P13 (2014) Haaste ja Harraste, T10 (2017), T11 (2016) ja T13 (2014/15) Yleissarja",
+      "categories_text": "Pojat: P2017 Kilpa, Haaste; P2016 Harraste; P2015 Haaste, Harraste; P2014 Haaste, Harraste; Tytöt: T2017 yleissarja; T2016 yleissarja; T2014–2015 yleissarja",
       "fee_text": null,
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
+      "level_text": "Kilpa: P2017; Haaste: P2017, P2015, P2014; Harraste: P2016, P2015, P2014; Yleissarja: tytöt",
+      "games_text": "Peliaika 8v8 2 × 20 min; Peliaika 5v5 1 × 20 min; Jokainen joukkue pelaa kuusi ottelua",
+      "results_text": "Runkosarja ja sijoitusottelut; Voittajajoukkueille pokaali ja kolmelle parhaalle mitalit (enintään 15 kpl per joukkue)",
+      "terms_text": "Ilmoittautuminen on päättynyt",
       "team_count_text": null,
       "registration_url": null,
       "official_url": "https://pkvcup.torneopal.fi/",
+      "contacts": [],
       "status": "registration_closed",
       "confidence": "medium",
-      "notes": "Talvisarja kaudelle 2026-2027 (Torneopal-sivun otsikko \"PKV Cup 2026\"), pelit käynnissä. Ajankohta tulospalvelun mukaan 1.10.2026-31.3.2027. Hinta ja ilmoittautumistiedot eivät näy.",
+      "notes": "Talvisarja OP-Areenalla Eurassa (sivun otsikko PKV Cup 2026, ent. Eupan TalviCup). Pelipäivät lauantaisin 9.1., 16.1., 23.1., 30.1., 6.2., 13.2., 6.3., 13.3. ja 20.3.2027. Hinta ei näy.",
       "sources": [
         {
           "url": "https://pkvcup.torneopal.fi/",
@@ -106,6 +111,22 @@
           "accessed": "2026-12-19",
           "supports": [
             "dates"
+          ]
+        },
+        {
+          "url": "https://pkvcup.torneopal.fi/taso/saannot.php",
+          "accessed": "2026-12-19",
+          "supports": [
+            "games",
+            "results"
+          ]
+        },
+        {
+          "url": "https://pkvcup.torneopal.fi/taso/ilmoitajoukkue.php",
+          "accessed": "2026-12-19",
+          "supports": [
+            "status",
+            "terms"
           ]
         }
       ]

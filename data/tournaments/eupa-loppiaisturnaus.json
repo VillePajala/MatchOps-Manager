@@ -53,17 +53,22 @@
           "format": null
         }
       ],
-      "categories_text": "Tytöt 2018/19; Pojat 2018 Haaste ja Harraste; Pojat 2019 Haaste ja Harraste. Peliaika 1x20 min.",
+      "categories_text": "Tytöt: T2018–2019; Pojat: P2018 Haaste, Harraste; P2019 Haaste, Harraste",
       "fee_text": null,
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
-      "team_count_text": null,
+      "level_text": "Pojat: Haaste ja Harraste",
+      "games_text": "6.1. Peliaika 1 × 20 min; Alusta tekonurmi; Pelinohjaajina Euran Pallon koulutetut pelinohjaajat",
+      "results_text": "Kaikille osallistujille mitalit (enintään 10 kpl per joukkue)",
+      "terms_text": null,
+      "team_count_text": "29 ilmoittautunutta joukkuetta",
       "registration_url": null,
       "official_url": "https://www.fudisturnaus.com/t/eupan-loppiaisturnaus",
+      "contacts": [],
       "status": "announced",
       "confidence": "medium",
-      "notes": "OP-Areena (Nummentie 28, Eura), tekonurmi. Pelinohjaajina Euran Pallon koulutetut pelinohjaajat; kaikille mitalit. Hinta ja ilmoittautumistapa eivät näy. Tulospalvelussa nimellä \"Loppiasturnaus\", paikka Euran urheilukeskus.",
+      "notes": "OP-Areena, Nummentie 28, Eura. Kioski paikalla. Hinta, ilmoittautumistapa ja yhteystiedot eivät näy sivulla.",
       "sources": [
         {
           "url": "https://www.fudisturnaus.com/t/eupan-loppiaisturnaus",

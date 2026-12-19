@@ -28,9 +28,14 @@
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
       "team_count_text": null,
       "registration_url": null,
       "official_url": null,
+      "contacts": [],
       "status": "finished",
       "confidence": "medium",
       "notes": null,
@@ -63,12 +68,24 @@
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
       "team_count_text": null,
       "registration_url": null,
       "official_url": "https://paasiaisturnaus.torneopal.fi/",
+      "contacts": [
+        {
+          "name": null,
+          "role": "Asiakaspalvelu (puhelinpäivystys keskiviikkoisin 12:00–14:00)",
+          "email": "jpturnaukset@ilves.fi",
+          "phone": "040 757 7020"
+        }
+      ],
       "status": "unknown",
       "confidence": "medium",
-      "notes": "Vuoden 2027 tietoja ei vielä julkaistu. 2026: 3.-5.4.2026, P8-P12 (kilpa/haaste, P8-P9 taso 1/2), Kaupin urheilupuisto, Ilveskenttä Vuores, Ahvenisjärvi; majoituspaketit Scandic-hotelleissa.",
+      "notes": "Vuoden 2027 tietoja ei vielä julkaistu; sivu näyttää vuoden 2026 turnauksen.",
       "sources": [
         {
           "url": "https://paasiaisturnaus.torneopal.fi/",

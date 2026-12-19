@@ -28,9 +28,14 @@
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
       "team_count_text": null,
       "registration_url": null,
       "official_url": "https://ilvescup.torneopal.fi/",
+      "contacts": [],
       "status": "finished",
       "confidence": "medium",
       "notes": null,
@@ -65,12 +70,42 @@
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
       "team_count_text": null,
       "registration_url": null,
       "official_url": "https://ilvescup.torneopal.fi/",
+      "contacts": [
+        {
+          "name": null,
+          "role": "Asiakaspalvelu (puhelinpäivystys keskiviikkoisin 12:00–14:00)",
+          "email": "jpturnaukset@ilves.fi",
+          "phone": "040 757 7020"
+        },
+        {
+          "name": null,
+          "role": "Kutsutiedustelut P12",
+          "email": "petri.plym@ilves.fi",
+          "phone": null
+        },
+        {
+          "name": null,
+          "role": "Kutsutiedustelut P11 ja P10",
+          "email": "gokhan.celik@ilves.fi",
+          "phone": null
+        },
+        {
+          "name": null,
+          "role": "Kutsutiedustelut P9 ja P8",
+          "email": "herman.maenalanen@ilves.fi",
+          "phone": null
+        }
+      ],
       "status": "unknown",
       "confidence": "medium",
-      "notes": "Kutsuturnaus (vain kutsutut joukkueet). Vuoden 2027 tietoja ei vielä julkaistu (19.12.2026 sivu näyttää 2026). 2026: 12.-14.6.2026, P8-P12, Kaupin urheilupuisto ja Ilveskenttä Vuores, majoituspaketit Scandic Hämeenpuisto/Rosendahl. Asiakaspalvelu jpturnaukset@ilves.fi.",
+      "notes": "Kutsuturnaus: ilmoittautua voivat vain kutsun saaneet joukkueet. Vuoden 2027 tietoja ei vielä julkaistu.",
       "sources": [
         {
           "url": "https://ilvescup.torneopal.fi/",

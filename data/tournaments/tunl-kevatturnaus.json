@@ -41,17 +41,29 @@
           "format": "5v5"
         }
       ],
-      "categories_text": "2018-ikäluokka: kilpa- ja haastesarjat; 2019-ikäluokka: yksi yhteinen sarja. 5v5, 1x25 min; 8 joukkuetta/sarja kahdessa lohkossa.",
+      "categories_text": "5v5: 2018-ikäluokka Kilpa ja Haaste; 2019-ikäluokka yksi yhteinen sarja",
       "fee_text": "140 €/joukkue",
       "fee_min_eur": 140,
       "fee_max_eur": 140,
       "packages_text": null,
-      "team_count_text": "8 joukkuetta / sarja",
+      "level_text": "2018: Kilpa ja Haaste; 2019: yksi yhteinen sarja",
+      "games_text": "1 × 25 min; kaksi lohkoa, finaali, pronssiottelu ja sijoituspelit sijoista 5–8",
+      "results_text": "Sarjataulukot lohkoittain; kolme parasta palkitaan mitalein, voittaja pokaalilla",
+      "terms_text": null,
+      "team_count_text": "8 joukkuetta/sarja",
       "registration_url": null,
       "official_url": "https://www.fudisturnaus.com/t/tunl-kevatturnaus-2027",
+      "contacts": [
+        {
+          "name": "Karri Haapanen",
+          "role": "Ilmoittautuminen ja lisätiedot",
+          "email": "karri.haapanen@gmail.com",
+          "phone": null
+        }
+      ],
       "status": "announced",
       "confidence": "high",
-      "notes": "TuNL:n 2018 edustusjoukkueen järjestämä, Impivaaran jalkapallohalli (Eskonkatu 1, Turku). Ilmoittautuminen sähköpostilla: Karri Haapanen, karri.haapanen@gmail.com.",
+      "notes": "Impivaaran jalkapallohalli (Eskonkatu 1), tekonurmi kumirouhepinnalla; 200-paikkainen katsomo ja buffet yläkerrassa. Järjestäjänä TuNL:n 2018-edustusjoukkue.",
       "sources": [
         {
           "url": "https://www.fudisturnaus.com/t/tunl-kevatturnaus-2027",

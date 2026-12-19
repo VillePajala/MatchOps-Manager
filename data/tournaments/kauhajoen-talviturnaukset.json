@@ -94,12 +94,17 @@
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
       "team_count_text": null,
       "registration_url": null,
       "official_url": null,
+      "contacts": [],
       "status": "announced",
       "confidence": "low",
-      "notes": "Vain Palloliiton turnauslistauksesta: 11 erillistä yksipäiväistä turnausta Kauhajoen keskuskentällä (halli/talviolosuhde ei selvinnyt). Listauksessa myös 'Karhun talviturnaus' 9.1.–18.4.2027 Kauhajoki – todennäköisesti sama sarja (yläotsikko). birth_year päätelty ikäluokista (P13 = 2014 jne.). Seuran sivuilta (kauhajoenkarhu.fi) ei löytynyt jalkapallotietoja; maksut ja ilmoittautuminen eivät selvinneet.",
+      "notes": "Tiedot vain Palloliiton turnauslistauksesta; seuran sivulta ei saatu jalkapallotietoja, joten maksuja ja ilmoittautumista ei voitu tarkistaa.",
       "sources": [
         {
           "url": "https://tulospalvelu.palloliitto.fi/tournaments",
@@ -109,6 +114,13 @@
             "venue",
             "organizer",
             "categories"
+          ]
+        },
+        {
+          "url": "https://www.kauhajoenkarhu.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "existence"
           ]
         }
       ]

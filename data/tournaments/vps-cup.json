@@ -33,9 +33,14 @@
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
       "team_count_text": null,
       "registration_url": null,
       "official_url": null,
+      "contacts": [],
       "status": "finished",
       "confidence": "medium",
       "notes": null,
@@ -98,17 +103,41 @@
           "format": "5v5"
         }
       ],
-      "categories_text": "Pojat U12 (2015) 8v8, U11 (2016) 8v8, U10 (2017) 5v5, U9 (2018) 5v5; jokaisessa kolme tasoa (Taso 1–3); 5–6 peliä/joukkue, 2 x 15 min; max 14 pelaajaa",
-      "fee_text": "U11–U12: 300 €/joukkue, U9–U10 (5v5): 180 €/joukkue; ei palautusta 15.3.2027 jälkeen",
+      "categories_text": "Pojat: U12 (2015) 8v8; U11 (2016) 8v8; U10 (2017) 5v5; U9 (2018) 5v5",
+      "fee_text": "U11–U12: 300 €/joukkue; U9–U10 (5v5): 180 €/joukkue",
       "fee_min_eur": 180,
       "fee_max_eur": 300,
-      "packages_text": "Koulumajoitus 2 yötä 110 €/hlö (sis. lounaat la&su, päivällinen la, ilta- ja aamupalat), 1 yö 90 €/hlö; ruokailu 10 €/hlö (vain ennakkoon)",
+      "packages_text": "Koulumajoitus 2 yötä 110 €/hlö (sis. lounaat la ja su, päivällinen la, ilta- ja aamupalat); 1 yö 90 €/hlö; ruokailu 10 €/hlö, vain ennakkoon",
+      "level_text": "Taso 1; Taso 2; Taso 3 kaikissa ikäluokissa",
+      "games_text": "5–6 ottelua/joukkue; 2 × 15 min; enintään 14 pelaajaa/joukkue",
+      "results_text": null,
+      "terms_text": "Sitovat ilmoittautumiset 15.3.2027 mennessä; Lasku turnausmaksusta ilmoittautumisen yhteydessä annettuun sähköpostiin, osallistuminen vahvistuu maksulla; Peruutuksesta 15.3.2027 jälkeen tai turnauksen keskeytyksestä maksua ei palauteta; Turnauksen peruuntuessa maksu palautetaan kokonaan",
       "team_count_text": null,
       "registration_url": "https://vpscup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=VPS_0006",
       "official_url": "https://www.vpscup.fi/",
+      "contacts": [
+        {
+          "name": null,
+          "role": "Kisatoimisto",
+          "email": "info@vpscup.fi",
+          "phone": null
+        },
+        {
+          "name": "Sama Hassan",
+          "role": "Turnauspäällikkö",
+          "email": null,
+          "phone": "0453596905"
+        },
+        {
+          "name": null,
+          "role": "Laskutus",
+          "email": "krista@vpsjuniorit.fi",
+          "phone": null
+        }
+      ],
       "status": "registration_open",
       "confidence": "high",
-      "notes": "Kaikki pelit tekonurmilla Vaasassa ja lähialueella (mm. Escarmat Areena, Botniahalli, Isolahti, Variska, Kamratvallen, Ehnvallen, Lemonsoft Stadion). Sitovat ilmoittautumiset ja pakettien osallistujamäärät 15.3.2027 mennessä. Turnausvastaava Sama Hassan, info@vpscup.fi. Kolmikielinen (fi/sv/en).",
+      "notes": "Vain pojat. Kaikki pelit tekonurmilla Vaasassa ja lähialueilla. Kolmikielinen sivusto.",
       "sources": [
         {
           "url": "https://vpscup.fi/",
@@ -159,6 +188,13 @@
             "categories",
             "registration_url",
             "venue"
+          ]
+        },
+        {
+          "url": "https://www.vpscup.fi/yhteystiedot",
+          "accessed": "2026-12-19",
+          "supports": [
+            "contacts"
           ]
         }
       ]

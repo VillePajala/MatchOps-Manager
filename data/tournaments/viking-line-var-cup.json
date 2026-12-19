@@ -47,17 +47,35 @@
           "format": "8v8"
         }
       ],
-      "categories_text": "Girls U14 and Boys U14 (born 2014), Girls U15 and Boys U15 (born 2015); 8 v 8, 2 x 20 min (lähteen merkintä)",
-      "fee_text": "250 euroa",
+      "categories_text": "8v8: T14 ja P14 (2014); T15 ja P15 (2015)",
+      "fee_text": "250 €/joukkue",
       "fee_min_eur": 250,
       "fee_max_eur": 250,
       "packages_text": "Gothian matkapaketit alkaen 170 €/hlö (laiva, 2 yötä, täysihoito)",
+      "level_text": "Ei tasojakoja; yleensä harraste/haaste/kilpa",
+      "games_text": "2 × 20 min; vähintään 4 ottelua/joukkue IFK Mariehamnin turnauksissa",
+      "results_text": null,
+      "terms_text": "Ilmoittautuminen yhteistyökumppanin kautta viimeistään 5 viikkoa ennen turnausta; Osallistumismaksu maksetaan valitulle matkanjärjestäjälle",
       "team_count_text": null,
       "registration_url": null,
       "official_url": "https://fotboll.ifkmariehamn.com/turnaukset",
+      "contacts": [
+        {
+          "name": "Viking Line",
+          "role": "Ilmoittautuminen (yhteistyökumppani)",
+          "email": "sportaland@vikingline.com",
+          "phone": null
+        },
+        {
+          "name": "Ålandhotels",
+          "role": "Ilmoittautuminen (yhteistyökumppani)",
+          "email": "info@alandhotels.fi",
+          "phone": "+358 18 15555"
+        }
+      ],
       "status": "announced",
       "confidence": "medium",
-      "notes": "IFK Mariehamnin ja Ålandhotelsin turnaus Wiklöf Holding Arenalla. Tiedot matkatoimisto Gothian artikkelista. Ilmoittautuminen IFK:n yhteistyökumppanin kautta viimeistään 5 viikkoa ennen.",
+      "notes": "Turnaus 13.–14.3.2027 Wiklöf Holding Arenalla; alkaa la klo 9.00, päättyy su viimeistään klo 13.00. Ilmoittautuneet joukkueet listattu sivulla. Gothian sivu esittää Vikingline Vårcupin eri päivinä (4.–6.4.), järjestäjän sivun päivät on käytetty.",
       "sources": [
         {
           "url": "https://www.gothiasportstravel.com/the-aland-tournaments-2027/",
@@ -67,6 +85,20 @@
             "categories",
             "fee",
             "venues"
+          ]
+        },
+        {
+          "url": "https://fotboll.ifkmariehamn.com/turnaukset",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "categories",
+            "fee",
+            "venues",
+            "games",
+            "level",
+            "terms",
+            "contacts"
           ]
         }
       ]

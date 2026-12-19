@@ -18,7 +18,7 @@
       "start_date": "2027-07-09",
       "end_date": "2027-07-11",
       "registration_opens": "2026-10-15",
-      "registration_deadline": null,
+      "registration_deadline": "2027-05-21",
       "categories": [
         {
           "gender": "P",
@@ -153,17 +153,29 @@
           "format": "11v11"
         }
       ],
-      "categories_text": "Girls/Boys 6 (2021 tai myöhemmin, 5v5, kaksipäiväinen la–su), 7 (2020), 8 (2019), 9 (2018) 5v5 ilman pisteitä; 10 (2017) 8v8 turnausmuoto TAI 5v5 lohkomuoto; 11 (2016), 12 (2015), 13 (2014) 8v8; 14 (2013) ja 15-16 (2011 tai myöhemmin) 11v11. Vähintään 5 ottelua/joukkue.",
-      "fee_text": "Ilmoittautumismaksu: 11v11 ja 8v8 280 €, 5v5 180 € (31.12.2026 mennessä ilmoittautuneille -50 %: 140 € / 90 €). Saman sarjan lisäjoukkueet 150 € (2026 hinnasto). Osallistumismaksu 35 €/pelaaja, maksettava 4.6.2027 mennessä. Ilmoittautumismaksua ei palauteta, jos joukkue peruu 21.5.2027 jälkeen.",
+      "categories_text": "Tytöt (G) ja pojat (B): 6 (2021 tai myöhemmin) 5v5 la–su; 7 (2020) 5v5; 8 (2019) 5v5; 9 (2018) 5v5; 10 (2017) 8v8 tai 5v5; 11 (2016) 8v8; 12 (2015) 8v8; 13 (2014) 8v8; 14 (2013) 11v11; 15–16 (2011 tai myöhemmin) 11v11",
+      "fee_text": "Ilmoittautumismaksu: 11v11 ja 8v8 280 €/joukkue, 5v5 180 €/joukkue; ilmoittautumisalennus -50 % (140 € / 90 €) 31.12.2026 mennessä ilmoittautuneille, myös lisäjoukkueille; Osallistumismaksu 35 €/pelaaja (ei G6/B6)",
       "fee_min_eur": 90,
       "fee_max_eur": 280,
-      "packages_text": null,
-      "team_count_text": "411 joukkuetta (ennätys; vuosi ei täysin selvä lähteestä)",
+      "packages_text": "Koulumajoitus ja ruokailupaketit sisältyvät osallistumismaksuun, jos ne varataan; yhteistyöhotellit ryhmille (esim. GreenStar Hotel Vaasa 1hh 95 €/yö, 2hh 107 €/yö, 2hh + lisävuode 119 €/yö aamiaisella, varaukset 9.6.2027 mennessä)",
+      "level_text": null,
+      "games_text": "Vähintään 5 ottelua/joukkue; peliaika 2 × 15 min tai 2 × 20 min ikäluokan mukaan; kaikki pelaavat pe–su, G6/B6 la–su",
+      "results_text": "G/B6–9: ei pisteitä eikä sijoituksia; G/B10–16: lohkovaihe ja finaalit",
+      "terms_text": "Ilmoittautumismaksu maksettava viikon sisällä ilmoittautumisesta, ilmoittautuminen vahvistuu maksulla; Ilmoittautumismaksua ei palauteta, jos joukkue peruu 21.5.2027 jälkeen; Osallistumismaksu maksettava 4.6.2027 mennessä, sen jälkeen muutoksia ei voi tehdä; Erillistä laskua ei lähetetä",
+      "team_count_text": null,
       "registration_url": "https://wasafootballcup.com/j/public/reg",
       "official_url": "https://wasafootballcup.com/",
+      "contacts": [
+        {
+          "name": "Casper Källberg",
+          "role": "Toiminnanjohtaja (ilmoittautuminen, maksut, säännöt, majoitus)",
+          "email": "wfc@wasafootballcup.com",
+          "phone": "+358 41 3132278"
+        }
+      ],
       "status": "registration_open",
       "confidence": "high",
-      "notes": "39. kerta. -50 % ilmoittautumismaksusta, kun ilmoittautuu 31.12.2026 mennessä – toimi heti! Ilmoittautumismaksu maksettava viikon sisällä ilmoittautumisesta; ei palautusta jos joukkue peruu 21.5.2027 jälkeen. Osallistumismaksu pelaajilta (ei G6/B6) maksettava 4.6.2027 mennessä. Hinnaston eurosummat eivät näkyneet sivun tekstissä (aiempi fee_text perustuu 2026-hinnastoon, ei varmistettu 19.12.2026). Uutta 2027: B10/G10 voi ilmoittaa sekä 8v8- että 5v5-sarjaan. Ei Palloliiton turnauslistauksessa. Kolmikielinen (fi/sv/en).",
+      "notes": "39. kerta; turnaus pe–su 9.–11.7.2027. Järjestäjänä Wasa Youth Footballcup ry yhteistyössä Palloliiton kanssa. Uutta 2027: B10/G10 voi ilmoittaa sekä 8v8- että 5v5-sarjaan. Kolmikielinen sivusto.",
       "sources": [
         {
           "url": "https://wasafootballcup.com/en/wasa-footballcup-2027--registration-opens-on-octob",
@@ -231,6 +243,48 @@
           "accessed": "2026-12-19",
           "supports": [
             "categories"
+          ]
+        },
+        {
+          "url": "https://wasafootballcup.com/en/important-dates",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "registration_opens",
+            "registration_deadline",
+            "terms"
+          ]
+        },
+        {
+          "url": "https://wasafootballcup.com/en/fees-and-payment",
+          "accessed": "2026-12-19",
+          "supports": [
+            "fee",
+            "terms",
+            "contacts"
+          ]
+        },
+        {
+          "url": "https://wasafootballcup.com/en/rules-1",
+          "accessed": "2026-12-19",
+          "supports": [
+            "games",
+            "results",
+            "contacts"
+          ]
+        },
+        {
+          "url": "https://wasafootballcup.com/en/contact-information",
+          "accessed": "2026-12-19",
+          "supports": [
+            "contacts"
+          ]
+        },
+        {
+          "url": "https://wasafootballcup.com/en/cooperation-hotels",
+          "accessed": "2026-12-19",
+          "supports": [
+            "packages"
           ]
         }
       ]

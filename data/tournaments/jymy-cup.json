@@ -16,11 +16,61 @@
   "notes": null,
   "editions": [
     {
+      "year": 2026,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": "123 joukkuetta",
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "finished",
+      "confidence": "high",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://jymycup.torneopal.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "categories",
+            "fee",
+            "registration_deadline",
+            "games",
+            "terms",
+            "packages",
+            "contacts",
+            "team_count"
+          ]
+        },
+        {
+          "url": "https://jymycup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=apu_0011",
+          "accessed": "2026-12-19",
+          "supports": [
+            "registration_url",
+            "terms",
+            "contacts"
+          ]
+        }
+      ]
+    },
+    {
       "year": 2027,
       "start_date": "2027-07-24",
       "end_date": "2027-08-01",
       "registration_opens": null,
-      "registration_deadline": null,
+      "registration_deadline": "2027-06-30",
       "categories": [
         {
           "gender": "T",
@@ -137,17 +187,29 @@
           "format": "8v8"
         }
       ],
-      "categories_text": "5v5 24.-25.7.2027: T7 Harraste (2020), P6 Harraste (2021), P7 Harraste ja Haaste (2020), P8 Haaste ja Kilpa (2019), P9 Haaste ja Kilpa (2018), T9-10 Haaste (2017-2018); P6 ja T7 yksipäiväisiä la 24.7. 8v8 30.7.-1.8.2027: P10 Haaste ja Kilpa (2017) pe-la, P11 Kilpa ja Haaste (2016) pe-la, T11-12 Haaste (2015-2016) la-su, P12 Kilpa ja Haaste (2015) la-su, P13 Haaste (2014) la-su. Peliaika 1x25 min.",
-      "fee_text": "Ilmoittautumislomakkeella 19.12.2026: 5v5-sarjat 159 €, 8v8-sarjat 179 €, P6 ja T7 harraste 50 € (early bird -hinnat; aiemman tiedon mukaan normaalihinnat 179 € / 199 € / 69 €).",
+      "categories_text": "5v5 24.–25.7.: T7 Harraste (2020); P6 Harraste (2021); P7 Harraste ja Haaste (2020); P8 Kilpa ja Haaste (2019); P9 Kilpa ja Haaste (2018); T9–10 Haaste (2017–2018). 8v8 30.7.–1.8.: P10 Kilpa ja Haaste (2017); P11 Kilpa ja Haaste (2016); P12 Kilpa ja Haaste (2015); P13 Haaste (2014); T11–12 Haaste (2015–2016). P6 ja T7 yksipäiväisiä la 24.7.",
+      "fee_text": "5v5: 179 €/joukkue (Early Bird 31.1.2027 asti 159 €); 8v8: 199 €/joukkue (Early Bird 31.1.2027 asti 179 €); P6 ja T7 Harraste: 69 €/joukkue (Early Bird 50 €)",
       "fee_min_eur": 50,
       "fee_max_eur": 199,
-      "packages_text": null,
-      "team_count_text": "Järjestyksessään 12. Jymy Cup",
+      "packages_text": "Majoitusta ja ruokailuja ei ole tarjolla; kentän laidalla buffet",
+      "level_text": "Harraste: P6, T7, P7; Haaste: P7–P13, T9–10, T11–12; Kilpa: P8–P12",
+      "games_text": "Peliaika 1 × 25 min kaikissa sarjoissa; P6 ja T7: 3–4 ottelua; muut sarjat: vähintään 5 ottelua",
+      "results_text": null,
+      "terms_text": "Peruutus kuluitta 30.4.2027 asti, sen jälkeen osallistumismaksua ei palauteta; osallistuminen vahvistuu maksulla",
+      "team_count_text": "12. Jymy Cup; 2026: 123 joukkuetta",
       "registration_url": "https://jymycup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=apu_0011",
       "official_url": "https://jymycup.torneopal.fi/",
+      "contacts": [
+        {
+          "name": null,
+          "role": "Lisätiedot",
+          "email": "aputurnaus@gmail.com",
+          "phone": null
+        }
+      ],
       "status": "registration_open",
       "confidence": "high",
-      "notes": "Kaksi erillistä viikonloppua: 5v5 24.-25.7. ja 8v8 30.7.-1.8.2027, Auran urheilupuiston nurmikentät. Peruutus kuluitta 30.4.2027 mennessä; paikka vahvistuu maksulla. P9 Haaste (2018) täynnä 19.12.2026. Yhteys aputurnaus@gmail.com.",
+      "notes": "Kaksi erillistä viikonloppua; kaikki ottelut Auran urheilupuiston nurmikentillä.",
       "sources": [
         {
           "url": "https://jymycup.torneopal.fi/",

@@ -27,9 +27,14 @@
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
       "team_count_text": null,
       "registration_url": null,
       "official_url": null,
+      "contacts": [],
       "status": "finished",
       "confidence": "low",
       "notes": null,
@@ -64,11 +69,16 @@
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
-      "team_count_text": "8 joukkuetta (FC Jazz, Ilves, TPS, VPS, FC Lahti, KäPa, VIFK, Pallo-Iirot)",
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": "8 joukkuetta; P2013 ja P2012",
       "registration_url": null,
       "official_url": null,
+      "contacts": [],
       "status": "finished",
-      "confidence": "low",
+      "confidence": "medium",
       "notes": null,
       "sources": [
         {
@@ -86,6 +96,14 @@
           "supports": [
             "past_dates"
           ]
+        },
+        {
+          "url": "https://www.fudisturnaus.com/t/veikko-hakamaki-turnaus-2026",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_dates",
+            "team_count"
+          ]
         }
       ]
     },
@@ -101,9 +119,14 @@
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
-      "team_count_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": "10 joukkuetta; U14 (P2013) ja U15 (P2012)",
       "registration_url": null,
       "official_url": null,
+      "contacts": [],
       "status": "finished",
       "confidence": "medium",
       "notes": null,
@@ -113,6 +136,15 @@
           "accessed": "2026-12-19",
           "supports": [
             "past_edition"
+          ]
+        },
+        {
+          "url": "https://juniorit.fcjazz.com/uutiset/148415/fc-jazz-talvikauden-kilpatason-kutsuturnaukset",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_dates",
+            "categories",
+            "team_count"
           ]
         }
       ]
@@ -129,12 +161,17 @@
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
       "team_count_text": null,
       "registration_url": null,
       "official_url": "https://juniorit.fcjazz.com/uutiset/148415/fc-jazz-talvikauden-kilpatason-kutsuturnaukset",
+      "contacts": [],
       "status": "unknown",
       "confidence": "medium",
-      "notes": "Kansallisen kilpatason kutsuturnaus Porin Karhuhallissa. 2026 pelattiin 12.-13.12.2026: U14 (P2013) ja U15 (P2012). Seuraava painos todennäköisesti joulukuussa 2027 (ei vahvistettu).",
+      "notes": "Kutsuturnaus Karhuhallissa; vuoden 2027 päiviä ei ole julkaistu.",
       "sources": [
         {
           "url": "https://juniorit.fcjazz.com/uutiset/148415/fc-jazz-talvikauden-kilpatason-kutsuturnaukset",

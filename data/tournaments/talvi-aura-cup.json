@@ -90,17 +90,35 @@
           "format": "5v5"
         }
       ],
-      "categories_text": "11v11 kutsuturnaus: P15 ja P18 9.-10.1.2027, T15 ja T18 16.-17.1.2027 (Impivaara Areena). Lomakkeella Tytöt U18 (2009-2011), Tytöt U15 (2012). 5v5: P2018 ja T2018 la 9.1.2027, P2017 ja T2017 su 10.1.2027 (Impivaaran jalkapallohalli); Kilpa ja Haaste.",
-      "fee_text": "Kaikissa sarjoissa 150 €/joukkue. 11v11-sarjoissa lisäksi osallistujakohtainen pakollinen majoituspaketti.",
+      "categories_text": "11v11 kutsuturnaus (Impivaara Areena): 9.–10.1. P15 ja P18; 16.–17.1. T15 ja T18. 5v5 (Impivaaran jalkapallohalli): 9.1. P2018 ja T2018; 10.1. P2017 ja T2017",
+      "fee_text": "150 €/joukkue kaikissa sarjoissa; 11v11-sarjoissa lisäksi pakollinen osallistujakohtainen majoituspaketti",
       "fee_min_eur": 150,
       "fee_max_eur": 150,
-      "packages_text": "Sokos Hotel Kupittaa. Pe-su paketit per hlö: 3hh 225 €, 2hh 245 €, 1hh 330 €. La-su: 3hh 185 €, 2hh 195 €, 1hh 235 €. Sisältävät ruokailut. Jokainen 11v11-joukkue yöpyy järjestäjän kautta.",
+      "packages_text": "Sokos Hotel Kupittaa, sisältää ruokailut; pe–su: 3hh 225 €/hlö, 2hh 245 €/hlö, 1hh 330 €/hlö; la–su: 3hh 185 €/hlö, 2hh 195 €/hlö, 1hh 235 €/hlö. Jokainen 11v11-joukkue yöpyy järjestäjän kautta",
+      "level_text": "11v11 U15 ja U18: kutsuturnaus",
+      "games_text": "5v5: 6 ottelua/joukkue, 20 min/ottelu",
+      "results_text": null,
+      "terms_text": "Järjestäjä voi muuttaa joukkue- ja ottelumääriä sekä sarjamuotoja ilmoittautuneiden määrän mukaan; luvattu peliminuuttimäärä toteutuu",
       "team_count_text": null,
       "registration_url": "https://talviauracup2027.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=tpsj_0019",
       "official_url": "https://fc.tps.fi/turnaus-ja-tapahtuma/talvi-aura-cup-2026-2/",
+      "contacts": [
+        {
+          "name": "Miro Varhelahti",
+          "role": "Valmennuspäällikkö (kutsuturnauksen osallistumistiedustelut)",
+          "email": "miro.varhelahti@fctps.fi",
+          "phone": null
+        },
+        {
+          "name": "Tuuli Laurikainen",
+          "role": "Turnauspäällikkö",
+          "email": "tuuli.laurikainen@fctps.fi",
+          "phone": null
+        }
+      ],
       "status": "registration_closed",
       "confidence": "high",
-      "notes": "Ilmoittautuminen päättyi 1.12.2026; otteluohjelma julkaistu talviauracup2027.torneopal.fi. Useimmat sarjat täynnä 19.12.2026 (avoinna vain P9 Haaste 2018 ja T9 Kilpa 2018). U15/U18 kutsuturnaus, tiedustelut miro.varhelahti@fctps.fi. Tulospalvelu: 9.-17.1.2027.",
+      "notes": "U15/U18-sarjat ovat kutsuturnaus; osallistumismahdollisuutta voi tiedustella Miro Varhelahdelta. Ilmoittautuminen päättyi 1.12.2026, useimmat sarjat täynnä (tilanne aiemmin tarkistettu). Majoitushinnat ja ilmoittautumisen päättymispäivä aiemmin tarkistettu Torneopalista, ei uudelleen tarkistettu 19.12.",
       "sources": [
         {
           "url": "https://fc.tps.fi/turnaus-ja-tapahtuma/talvi-aura-cup-2026-2/",

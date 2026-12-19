@@ -54,17 +54,35 @@
           "format": "5v5"
         }
       ],
-      "categories_text": "Haastetaso: P12 8v8 (2x20 min), P11 8v8 (2x15 min), T11/12 8v8 (2x15 min), P10 5v5 (2x15 min). Kolme alkusarjan ottelua lauantaina ja kaksi sijoitusottelua sunnuntaina.",
-      "fee_text": "P12: 270,00 €/joukkue (Early bird 25.1.2027 mennessä 250 €). P10, P11, T11-12: 250,00 €/joukkue (Early bird 230 €).",
+      "categories_text": "Haastetaso: P12 8v8 (2 × 20 min); P11 8v8 (2 × 15 min); T11/12 8v8 (2 × 15 min); P10 5v5 (2 × 15 min)",
+      "fee_text": "P12: 270 €/joukkue (early bird 250 €); P10, P11, T11/12: 250 €/joukkue (early bird 230 €). Early bird -hinta 25.1.2027 mennessä ilmoittautuville",
       "fee_min_eur": 230,
       "fee_max_eur": 270,
-      "packages_text": "Turnauskiintiö Sokos Hotel Kupittaa nimellä Spring Cup 2027. Lounas molempina päivinä, buffetti.",
+      "packages_text": "Turnauskiintiö Sokos Hotel Kupittaalla nimellä Spring Cup 2027; turnausalueella buffetti ja lounas molempina päivinä",
+      "level_text": "Haaste",
+      "games_text": "3 alkusarjan ottelua la; 2 sijoitusottelua su; P12 2 × 20 min; P11, T11/12 ja P10 2 × 15 min",
+      "results_text": null,
+      "terms_text": "Ilmoittautuminen viimeistään 28.2.2027; Peruutuksesta sen jälkeen osallistumismaksua ei palauteta",
       "team_count_text": null,
       "registration_url": "https://springcup.torneopal.fi/",
       "official_url": "https://springcup.torneopal.fi/",
+      "contacts": [
+        {
+          "name": "Iida Laitila",
+          "role": "Seurakoordinaattori",
+          "email": "iida.laitila@ffaifk.fi",
+          "phone": "0413278019"
+        },
+        {
+          "name": "Lena Hindström-Pesu",
+          "role": "Toiminnanjohtaja",
+          "email": "lena.hindstrom-pesu@ffaifk.fi",
+          "phone": "0405259029"
+        }
+      ],
       "status": "announced",
       "confidence": "high",
-      "notes": "Pelikentät Kupittaa 2A/2B ja 5A/5B (keinonurmi). Ilmoittautuminen Torneopalin kautta; 19.12.2026 sivulla ei vielä aktiivista lomakelinkkiä. KORJAUS: aiempi päivämäärä 23.-24.4. oli väärä, järjestäjän sivun mukaan la-su 24.-25.4.2027 (sama kuin tulospalvelu). Yhteys Iida Laitila iida.laitila@ffaifk.fi.",
+      "notes": "Pelikentät Kupittaa 2A/2B ja 5A/5B (keinonurmi). Ilmoittautuminen Torneopalin kautta; ilmoittautumislomaketta ei vielä aktiivisena 19.12.2026. Voittajajoukkueet palkitaan pokaalein, kaikki joukkueet saavat mitalit.",
       "sources": [
         {
           "url": "https://tulospalvelu.palloliitto.fi/tournaments",

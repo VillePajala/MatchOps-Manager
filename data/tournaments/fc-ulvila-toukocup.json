@@ -35,17 +35,29 @@
           "format": "8v8"
         }
       ],
-      "categories_text": "2015-ikäluokka, Haaste ja Harraste, 8v8, 1x25 min, 8 joukkuetta/sarja",
-      "fee_text": "170 €/joukkue; 15.1.2027 mennessä ilmoittautuneille earlybird 150 €/joukkue",
+      "categories_text": "2015-ikäluokka: Haaste, Harraste 8v8",
+      "fee_text": "170 €/joukkue; 15.1.2027 mennessä ilmoittautuneille early bird 150 €/joukkue",
       "fee_min_eur": 150,
       "fee_max_eur": 170,
-      "packages_text": "Turnausruokailu 10 €/hlö ennakkoon",
-      "team_count_text": null,
+      "packages_text": "Turnausruokailu 10 €/hlö (ennakkotilaus)",
+      "level_text": "Haaste; Harraste",
+      "games_text": "8v8; 1 × 25 min; kolme alkulohkon peliä ja yksi sijoitusottelu/joukkue",
+      "results_text": "Alkulohkot ja sijoitusottelut; molempien sarjojen sijoille 1–3 mitalit ja pokaali",
+      "terms_text": "Ilmoittautuminen vahvistetaan vasta maksun jälkeen; maksettu maksu palautetaan vain, jos peruu heinäkuun aikana; täyttyessä otetaan varasijoilta",
+      "team_count_text": "8 joukkuetta/sarja",
       "registration_url": "https://toukocup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=fculvila_0016",
       "official_url": "https://toukocup.torneopal.fi/",
+      "contacts": [
+        {
+          "name": "Jenni Polsa",
+          "role": "Lisätiedot",
+          "email": "fculvila2015@gmail.com",
+          "phone": "044 358 3191"
+        }
+      ],
       "status": "registration_open",
       "confidence": "high",
-      "notes": "Mynsterin tekonurmi, Ulvila. 3 alkulohkon peliä ja sijoitusottelu. Lisätiedot Jenni Polsa, fculvila2015@gmail.com.",
+      "notes": "Mynsterin tekonurmi, Ulvila. Ilmoittautumisen päättymispäivää ei ole julkaistu.",
       "sources": [
         {
           "url": "https://toukocup.torneopal.fi/",

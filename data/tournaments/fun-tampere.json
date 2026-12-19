@@ -28,9 +28,14 @@
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
       "team_count_text": null,
       "registration_url": null,
       "official_url": null,
+      "contacts": [],
       "status": "finished",
       "confidence": "low",
       "notes": null,
@@ -64,9 +69,14 @@
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
       "team_count_text": null,
       "registration_url": null,
       "official_url": null,
+      "contacts": [],
       "status": "finished",
       "confidence": "medium",
       "notes": null,
@@ -92,6 +102,13 @@
           "supports": [
             "existence"
           ]
+        },
+        {
+          "url": "https://funtampere.torneopal.fi/taso/saannot.php",
+          "accessed": "2026-12-19",
+          "supports": [
+            "existence"
+          ]
         }
       ]
     },
@@ -107,12 +124,24 @@
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
       "team_count_text": null,
       "registration_url": null,
       "official_url": "https://funtampere.torneopal.fi/",
+      "contacts": [
+        {
+          "name": null,
+          "role": "Asiakaspalvelu (puhelinpäivystys keskiviikkoisin 12:00–14:00)",
+          "email": "jpturnaukset@ilves.fi",
+          "phone": "040 757 7020"
+        }
+      ],
       "status": "unknown",
       "confidence": "medium",
-      "notes": "Vuoden 2027 tietoja ei vielä julkaistu. 2026: 5.-6.9.2026, P7-P12 kilpa ja haaste, Kaupin urheilupuisto ja Ilveskenttä Vuores, majoituspaketit Scandic Koskipuisto.",
+      "notes": "Vuoden 2027 tietoja ei vielä julkaistu; sivu näyttää vuoden 2026 turnauksen.",
       "sources": [
         {
           "url": "https://funtampere.torneopal.fi/",
@@ -131,6 +160,13 @@
         },
         {
           "url": "https://ilvesjalkapallo.fi/turnaukset/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "existence"
+          ]
+        },
+        {
+          "url": "https://funtampere.torneopal.fi/taso/saannot.php",
           "accessed": "2026-12-19",
           "supports": [
             "existence"

@@ -27,18 +27,30 @@
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
       "team_count_text": null,
       "registration_url": null,
       "official_url": null,
+      "contacts": [],
       "status": "announced",
       "confidence": "low",
-      "notes": "Vain Palloliiton tulospalvelun turnausrekisterissä (14.8.2027, Pellonpuisto). Järjestäjän turnaussivua ei löytynyt.",
+      "notes": "Vain Palloliiton turnausrekisterissä (14.8.2027, Pellonpuisto). Seuran etusivulla ei mainintaa turnauksesta.",
       "sources": [
         {
           "url": "https://tulospalvelu.palloliitto.fi/tournaments",
           "accessed": "2026-12-19",
           "supports": [
             "dates",
+            "organizer"
+          ]
+        },
+        {
+          "url": "https://www.lauttakylanluja.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
             "organizer"
           ]
         }

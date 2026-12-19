@@ -30,17 +30,41 @@
           "format": "futsal"
         }
       ],
-      "categories_text": "P2014 joukkueet, max 8 joukkuetta",
+      "categories_text": "P2014; enintään 8 joukkuetta",
       "fee_text": "150 €/joukkue",
       "fee_min_eur": 150,
       "fee_max_eur": 150,
-      "packages_text": "Oheisohjelmaa ja mahdollisuus joukkueruokailuun",
+      "packages_text": "Joukkueruokailu ennakkovarauksella, lisätiedot lähempänä turnausta",
+      "level_text": null,
+      "games_text": "2 × 15 min; 4 sekunnin sääntö",
+      "results_text": "Sarjajärjestys tasapisteissä keskinäiset ottelut, maaliero, tehdyt maalit; finaalipelit Hirvihovissa; 1.–3. sijojen pelaajille mitalit",
+      "terms_text": "Maksuton peruutus 31.10.2026 asti; sen jälkeen osallistumismaksua ei palauteta; paikat varataan ilmoittautumisjärjestyksessä",
       "team_count_text": "8/8 joukkuetta (täynnä)",
       "registration_url": "https://lopsfutsalcup2027.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=lops_0003",
       "official_url": "https://lopsfutsalcup2027.torneopal.fi/",
+      "contacts": [
+        {
+          "name": null,
+          "role": "Turnaustiimi",
+          "email": "lops2014futsal@gmail.com",
+          "phone": null
+        },
+        {
+          "name": "Mikko Kärri",
+          "role": "Turnausvastaava (turnauspäivänä)",
+          "email": null,
+          "phone": "045-128 7877"
+        },
+        {
+          "name": "Raisa Kankaanpää",
+          "role": "Turnaustiimi (turnauspäivänä)",
+          "email": null,
+          "phone": "0400-761448"
+        }
+      ],
       "status": "full",
       "confidence": "high",
-      "notes": "Futsal. Kaikki paikat varattu (8/8). Pelipaikat Hirvihovin Liikuntakeskus (Kuusitie 1) ja Loimaan liikuntahalli (Puistokatu 16). Ennakkovarauksella joukkueruokailu. Yhteys lops2014futsal@gmail.com.",
+      "notes": "Futsal. Kaikki 8 paikkaa varattu. Pelipaikat Hirvihovin Liikuntakeskus (Kuusitie 1) ja Loimaan liikuntahalli (Puistokatu 16); finaalit Hirvihovissa.",
       "sources": [
         {
           "url": "https://www.lops.fi/junioriturnaukset-2026-2027",
@@ -61,6 +85,21 @@
             "status",
             "venues",
             "registration_deadline"
+          ]
+        },
+        {
+          "url": "https://lopsfutsalcup2027.torneopal.fi/taso/saannot.php?turnaus=lops_0003",
+          "accessed": "2026-12-19",
+          "supports": [
+            "games"
+          ]
+        },
+        {
+          "url": "https://lopsfutsalcup2027.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=lops_0003",
+          "accessed": "2026-12-19",
+          "supports": [
+            "status",
+            "registration_url"
           ]
         }
       ]

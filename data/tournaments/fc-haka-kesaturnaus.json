@@ -42,6 +42,12 @@
         {
           "gender": "P",
           "birth_year": 2015,
+          "level": "Kilpa",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
           "level": "Haaste",
           "format": null
         },
@@ -54,6 +60,12 @@
         {
           "gender": "P",
           "birth_year": 2016,
+          "level": "Kilpa",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
           "level": "Haaste",
           "format": null
         },
@@ -61,6 +73,12 @@
           "gender": "P",
           "birth_year": 2016,
           "level": "Harraste",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "Kilpa",
           "format": null
         },
         {
@@ -96,21 +114,81 @@
         {
           "gender": "P",
           "birth_year": 2019,
-          "level": null,
+          "level": "Kilpa",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": "Haaste",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": "Harraste",
           "format": null
         }
       ],
-      "categories_text": "P2014-P2019, kilpa-, haaste- ja harrastesarjat (kilpasarjat kutsuturnauksena). P2018 yksipäiväinen (lauantai), P2019 yksipäiväinen (sunnuntai). Peliaika 2x20 min (P2014-P2017), 1x25 min (P2018-P2019).",
-      "fee_text": "Majoittuvat joukkueet 150 €, ei-majoittuvat 300 €; yhden päivän sarjat 125 €",
+      "categories_text": "Pojat: P2014 Haaste, Harraste; P2015–P2019 Kilpa, Haaste, Harraste. P2018 pelataan lauantaina ja P2019 sunnuntaina.",
+      "fee_text": "Majoittuvat joukkueet 150 €; Ei-majoittuvat 300 €; Yhden päivän sarjat 125 €",
       "fee_min_eur": 125,
       "fee_max_eur": 300,
-      "packages_text": "Turnauspaketti: koulumajoitus Sorrilan koululla + la lounas, päivällinen, iltapala, su aamiainen ja lounas 90 €/henkilö. Ruokailut ilman pakettia 10 €/kpl.",
-      "team_count_text": "8 joukkuetta kaksipäiväisiin sarjoihin, 12 yksipäiväisiin",
+      "packages_text": "Turnauspaketti 90 €/hlö: koulumajoitus ja la lounas, päivällinen ja iltapala sekä su aamiainen ja lounas; Ruokailut ilman pakettia 10 €/kpl",
+      "level_text": "Kilpa: kutsuturnaus; Haaste; Harraste",
+      "games_text": "P2014–P2017: 2 × 20 min, la 3 ottelua ja su 2 ottelua; P2018–P2019: 1 × 25 min, 4 ottelua",
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": "Kaksipäiväisiin sarjoihin 8 joukkuetta; Yksipäiväisiin sarjoihin 12 joukkuetta",
       "registration_url": "https://kesaturnaus.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=fchakaj_0010",
       "official_url": "https://kesaturnaus.torneopal.fi/",
+      "contacts": [
+        {
+          "name": "Tero Ylä-Peräinen",
+          "role": "Turnauspäällikkö",
+          "email": "turnaukset@fchakajuniorit.fi",
+          "phone": "040 1628686"
+        },
+        {
+          "name": "Jaakko Salo",
+          "role": "P2014 joukkueenjohtaja",
+          "email": null,
+          "phone": "040 0628868"
+        },
+        {
+          "name": "Salla Säteri",
+          "role": "P2015 joukkueenjohtaja",
+          "email": null,
+          "phone": "040 5647515"
+        },
+        {
+          "name": "Kalle Vuorinen",
+          "role": "P2016 joukkueenjohtaja",
+          "email": null,
+          "phone": "040 0774117"
+        },
+        {
+          "name": "Timo Westman",
+          "role": "P2017 joukkueenjohtaja",
+          "email": null,
+          "phone": "040 5845300"
+        },
+        {
+          "name": "Mika Saarinen",
+          "role": "P2018 joukkueenjohtaja",
+          "email": null,
+          "phone": "044 5188880"
+        },
+        {
+          "name": "Kasper Grönroos",
+          "role": "P2019 joukkueenjohtaja",
+          "email": null,
+          "phone": "040 3587343"
+        }
+      ],
       "status": "registration_open",
       "confidence": "high",
-      "notes": "Järjestetään yhdessä FC Hakan kanssa. Tehtaan kenttä, Palloiluhalli ja Sahara (tekonurmet) sekä Roukon, Rauhalan ja Apian nurmikentät; turnauskeskus Sorrilan koulu. Turnauspäällikkö Tero Ylä-Peräinen 040 162 8686, turnaukset@fchakajuniorit.fi.",
+      "notes": "Ensimmäiset pelit la noin klo 9, viimeiset su noin klo 16. Turnauskeskus Sorrilan koulu. Kilpasarjat pelataan kutsuturnauksena.",
       "sources": [
         {
           "url": "https://kesaturnaus.torneopal.fi/",
@@ -135,6 +213,15 @@
           "accessed": "2026-12-19",
           "supports": [
             "dates"
+          ]
+        },
+        {
+          "url": "https://www.fchakajuniorit.fi/turnaukset/kesaturnaus-2027/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "fee",
+            "contacts"
           ]
         }
       ]

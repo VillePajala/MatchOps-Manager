@@ -25,33 +25,45 @@
         {
           "gender": "P",
           "birth_year": 2019,
-          "level": null,
+          "level": "Taso 1 ja Taso 2",
           "format": "4v4"
         },
         {
           "gender": "P",
           "birth_year": 2018,
-          "level": null,
+          "level": "Taso 1 ja Taso 2",
           "format": "4v4"
         },
         {
           "gender": "P",
           "birth_year": 2017,
-          "level": null,
+          "level": "Taso 1 ja Taso 2",
           "format": "5v5"
         }
       ],
-      "categories_text": "P8 (2019) ja P9 (2018) 4v4, P10 (2017) 5v5. Pelipäivät 22.11.2026, 6.12.2026 ja 21.3.2027.",
+      "categories_text": "P8 (2019) 4v4; P9 (2018) 4v4; P10 (2017) 5v5. Pelipäivät 22.11.2026, 6.12.2026 ja 21.3.2027.",
       "fee_text": null,
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
+      "level_text": "Taso 1; Taso 2",
+      "games_text": "3 turnauspäivää; P8 ja P9 neljä ottelua per päivä, P10 kolme; P8–P9 4v4 1 × 18 min; P10 5v5 1 × 20 min",
+      "results_text": null,
+      "terms_text": null,
       "team_count_text": null,
       "registration_url": "https://pirkanmaantalvisarja26-27.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=ilvesjp_0032",
       "official_url": "https://pirkanmaantalvisarja26-27.torneopal.fi/",
+      "contacts": [
+        {
+          "name": null,
+          "role": "Tiedustelut (junioripalloturnaukset)",
+          "email": "jpturnaukset@ilves.fi",
+          "phone": null
+        }
+      ],
       "status": "registration_closed",
       "confidence": "high",
-      "notes": "Talvisarja kaudelle 2026-2027: kolme turnauspäivää, P8/P9 neljä peliä ja P10 kolme peliä per tapahtuma, Tammelan Stadion (lämmitetty tekonurmi). KORJAUS: aiempi tieto kuudesta pelipäivästä alkaen 15.11. oli väärä. Ilmoittautuminen suljettu. Hinta ei näy sivulla. Tulospalvelu: 1.11.2026-31.3.2027. Tiedustelut jpturnaukset@ilves.fi.",
+      "notes": "Tammelan Stadion, lämmitetty tekonurmi; kioski jokaisena turnauspäivänä. Ilmoittautuminen suljettu. Hintaa ei sivulla.",
       "sources": [
         {
           "url": "https://ilvesjalkapallo.fi/pirkanmaan-talvisarja-tarjoaa-laadukkaita-peleja-juniorijoukkueille-2/",
@@ -77,6 +89,14 @@
           "accessed": "2026-12-19",
           "supports": [
             "status"
+          ]
+        },
+        {
+          "url": "https://pirkanmaantalvisarja26-27.torneopal.fi/taso/saannot.php?turnaus=ilvesjp_0032",
+          "accessed": "2026-12-19",
+          "supports": [
+            "games",
+            "format"
           ]
         }
       ]

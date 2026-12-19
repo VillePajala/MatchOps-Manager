@@ -27,9 +27,14 @@
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
       "team_count_text": null,
       "registration_url": null,
       "official_url": null,
+      "contacts": [],
       "status": "finished",
       "confidence": "high",
       "notes": null,
@@ -58,6 +63,44 @@
           "supports": [
             "venue"
           ]
+        },
+        {
+          "url": "https://www.fcrauma.com/seura/2469/finn-lamex-turnaus-301-3112027",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "categories",
+            "fee",
+            "registration_deadline",
+            "level_text",
+            "games_text",
+            "team_count",
+            "contacts",
+            "terms"
+          ]
+        },
+        {
+          "url": "https://www.fcrauma.com/seura/2470/turnausinfo",
+          "accessed": "2026-12-19",
+          "supports": [
+            "venues",
+            "contacts",
+            "terms"
+          ]
+        },
+        {
+          "url": "https://www.fcrauma.com/seura/2471/turnaussaannot",
+          "accessed": "2026-12-19",
+          "supports": [
+            "results"
+          ]
+        },
+        {
+          "url": "https://www.fcrauma.com/seura/2472/ilmoittautuminen-turnaukseen",
+          "accessed": "2026-12-19",
+          "supports": [
+            "registration_url"
+          ]
         }
       ]
     },
@@ -66,7 +109,7 @@
       "start_date": "2027-01-30",
       "end_date": "2027-01-31",
       "registration_opens": null,
-      "registration_deadline": null,
+      "registration_deadline": "2026-12-31",
       "categories": [
         {
           "gender": "P",
@@ -123,17 +166,35 @@
           "format": "8v8"
         }
       ],
-      "categories_text": "La 30.1.2027 (4v4 + 5v5): P7 (2020) 4v4, T8 (2019), P8 (2019), P9 (2018), T10 (2017), P10 (2017) 5v5. Su 31.1.2027 (8v8): P11 (2016), P12 (2015), P13 (2014). Toivotaan 2. tai 3. tason joukkueita; peliaika 1x25 min, 4 peliä/joukkue.",
-      "fee_text": "P7-P10: 130 €, P11-P13: 180 € / joukkue. Early bird -30 € 31.8.2026 mennessä (päättynyt).",
+      "categories_text": "30.1. P7 (2020) 4v4; 30.1. T8 (2019), P8 (2019), P9 (2018), T10 (2017), P10 (2017) 5v5; 31.1. P11 (2016), P12 (2015), P13 (2014) 8v8",
+      "fee_text": "30.1. sarjat: 130 €/joukkue; 31.1. sarjat: 180 €/joukkue",
       "fee_min_eur": 130,
       "fee_max_eur": 180,
       "packages_text": null,
-      "team_count_text": null,
+      "level_text": "Yksi sarja per ikäluokka; toivotaan 2. tai 3. tason joukkueita",
+      "games_text": "4 peliä/joukkue; peliaika 1 × 25 min",
+      "results_text": "30.1. sarjat: pisteitä ja sijoituksia ei lasketa, kaikille pelaajille mitalit; 31.1. P11 ja P13: alkulohkot ja sijoitusottelut; 31.1. P12: yksinkertainen sarja; 31.1. kolmelle parhaalle pokaali ja mitalit",
+      "terms_text": "Turnausmaksu laskulla; ilmoittautuminen astuu voimaan vasta kun maksu on maksettu; sarjat täytetään ilmoittautumisjärjestyksessä",
+      "team_count_text": "30.1. tytöt 6 joukkuetta/sarja; 30.1. pojat 8 joukkuetta/sarja; 31.1. P11 ja P13 8 joukkuetta/sarja; 31.1. P12 5 joukkuetta/sarja",
       "registration_url": "https://www.fcrauma.com/seura/2472/ilmoittautuminen-turnaukseen",
       "official_url": "https://www.fcrauma.com/seura/2469/finn-lamex-turnaus-301-3112027",
+      "contacts": [
+        {
+          "name": null,
+          "role": "Tiedustelut (juniorit)",
+          "email": "juniorit@fcrauma.com",
+          "phone": null
+        },
+        {
+          "name": "Kirsi Mäkelä",
+          "role": "Päivystää turnauksen aikana",
+          "email": null,
+          "phone": "044 0228290"
+        }
+      ],
       "status": "registration_open",
       "confidence": "high",
-      "notes": "Äijänsuon talviharjoitteluhalli (Teollisuuskatu 19, tekonurmi). P10 (2017) ja P12 (2015) SOLD OUT. Turnausmaksu maksetaan ilmoittautumisen yhteydessä. Tiedustelut juniorit@fcrauma.com.",
+      "notes": "Äijänsuon talviharjoitteluhalli, Teollisuuskatu 19, tekonurmi. Early bird -tarjousta ei enää mainita sivulla. Ilmoittautumislomakkeen sarjakohtaista täyttymistilannetta ei voitu tarkistaa.",
       "sources": [
         {
           "url": "https://www.fcrauma.com/seura/2469/finn-lamex-turnaus-171-1812026",
@@ -174,6 +235,35 @@
             "categories",
             "fee",
             "dates"
+          ]
+        },
+        {
+          "url": "https://www.fcrauma.com/seura/2469/finn-lamex-turnaus-301-3112027",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "categories",
+            "fee",
+            "registration_deadline",
+            "level_text",
+            "games_text",
+            "team_count",
+            "contacts",
+            "terms"
+          ]
+        },
+        {
+          "url": "https://www.fcrauma.com/seura/2471/turnaussaannot",
+          "accessed": "2026-12-19",
+          "supports": [
+            "results"
+          ]
+        },
+        {
+          "url": "https://www.fcrauma.com/seura/2472/ilmoittautuminen-turnaukseen",
+          "accessed": "2026-12-19",
+          "supports": [
+            "registration_url"
           ]
         }
       ]

@@ -27,12 +27,17 @@
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
       "team_count_text": null,
       "registration_url": null,
       "official_url": null,
+      "contacts": [],
       "status": "announced",
       "confidence": "low",
-      "notes": "Vain Palloliiton turnauslistauksesta (4.–5.9.2027, Kauhajoen keskuskenttä, Kauhajoen Karhu). Sarjat, maksut ja ilmoittautuminen eivät selvinneet.",
+      "notes": "Vain Palloliiton turnausrekisterissä (4.–5.9.2027, Kauhajoen keskuskenttä). Järjestäjän sivua ei löytynyt.",
       "sources": [
         {
           "url": "https://tulospalvelu.palloliitto.fi/tournaments",
@@ -40,6 +45,13 @@
           "supports": [
             "dates",
             "venue",
+            "organizer"
+          ]
+        },
+        {
+          "url": "https://www.kauhajoenkarhu.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
             "organizer"
           ]
         }

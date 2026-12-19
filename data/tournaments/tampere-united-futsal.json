@@ -27,12 +27,17 @@
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
       "team_count_text": null,
       "registration_url": null,
       "official_url": null,
+      "contacts": [],
       "status": "announced",
       "confidence": "low",
-      "notes": "Futsal. Vain tulospalvelun rekisterissä: United Futsal 2.1.2027 Kauppi Sports Center; samana päivänä rekisterissä myös nimetön Tampere Unitedin tapahtuma. Järjestäjän sivulta ei löytynyt tietoja.",
+      "notes": "Futsal. Vain Palloliiton tulospalvelun rekisterissä (2.1.2027 Kauppi Sports Center); Tampere Unitedin omilta sivuilta ei löytynyt tietoja turnauksesta.",
       "sources": [
         {
           "url": "https://tulospalvelu.palloliitto.fi/tournaments",
@@ -40,6 +45,13 @@
           "supports": [
             "dates",
             "organizer"
+          ]
+        },
+        {
+          "url": "https://tampereunited.fi/juniorit",
+          "accessed": "2026-12-19",
+          "supports": [
+            "existence"
           ]
         }
       ]
