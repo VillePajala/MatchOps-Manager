@@ -1,32 +1,75 @@
-# MatchOps-Manager — handoff, status 2026-12-19
+# MatchOps-Manager — handoff
 
-Started in a Claude Code cloud session (no access to the owner's GitHub/Vercel/Supabase MCPs there).
-Continue locally with those tools.
+Written 2026-12-19 at the end of the first build session (a Claude Code **cloud** session started from
+the mobile app). That session had no access to the owner's local GitHub/Vercel/Supabase MCPs or logins,
+which is why deployment was left for a session on the owner's computer.
 
-## Done
-- Next.js 16 / React 19 / Tailwind 4 / Supabase / zod app, same stack as matchOps. `npm run ci` passes.
-- Finnish, mobile-first UI: tournament list with filters + "Oma joukkue" default filter, tournament pages,
-  follow (★) with Kiinnostaa/Ilmoittauduttu status and notes, "Seuratut" view (deadlines, changes since
-  last seen, waiting for info), .ics export, share link. User data is local (localStorage) for now.
-- Knowledge base: `data/tournaments/<id>.json` (tournament → yearly editions → sources), ~120+ tournaments.
-  Research round 1 was search-snippet based; round 2 (verification against organisers' pages + Palloliitto
-  register `data/research/tulospalvelu-2026-12-19.txt`) ran in the cloud session.
-- Supabase migration `supabase/migrations/20261219000000_tournaments.sql` (tables + RLS + change log).
-- Sync script `npm run data:sync` and GitHub workflows (`ci.yml`, `sync.yml`).
+## TL;DR for the next session
+The app works locally (`npm install && npm run dev`) with ~120+ real tournaments from JSON files.
+Not deployed yet. Your job: **set up Supabase → GitHub secrets → Vercel → scheduled research run**,
+then improve data quality. Steps below.
 
-## Next (in order)
-1. Supabase: decide new project vs. existing org project (free tier allows 2 active projects; matchOps uses
-   prod + staging). Apply the migration. Never touch matchOps production.
-2. GitHub secrets for sync: `SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY`. Run the sync workflow once.
-3. Vercel project from this repo; env `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY`
-   (without them the site reads the JSON files directly, which also works).
-4. Weekly research run: a Claude Code scheduled task (cloud environment "jojo-turnaukset", which has open
-   web access) with the prompt in `RESEARCH_RUN.md`; it opens a PR per run for review.
-5. Data quality: some text fields are in English from round 1; prefer Finnish as on the source pages.
+## What exists
+- **App** (Finnish UI, mobile-first): tournament list with search, chips and a filter bottom sheet
+  (birth year, boys/girls, region, month, indoor/outdoor, registration open); "Oma joukkue" (my team)
+  saved as default filter; tournament pages with sticky "Seuraa / Ilmoittaudu" bar; follow (★) with
+  status Kiinnostaa/Ilmoittauduttu and notes; "Seuratut" view grouped into Vaatii huomiota (deadline
+  ≤14 days or data changed since last seen) / Ilmoittauduttu / Kiinnostaa / Odottaa tietoja; .ics export;
+  share link `/seuratut?jaa=id1,id2`. User data in localStorage.
+- **Data**: `data/tournaments/*.json`, one file per tournament, editions per year, sources per edition.
+  `npm run data:validate` checks everything.
+- **Supabase migration** `supabase/migrations/20261219000000_tournaments.sql`: tables `tournaments`,
+  `tournament_editions`, `tournament_sources`, `tournament_changes` (append-only history), public-read RLS.
+- **Scripts**: `scripts/import-research.ts` (merge research batches; null never erases; "__null__"
+  clears a wrong value), `scripts/sync-to-supabase.ts`, `scripts/validate-data.ts`.
+- **CI**: `.github/workflows/ci.yml` (validate, lint, type-check, test, build), `sync.yml` (sync on
+  push to main when `data/tournaments/**` changes).
 
-## Open decisions / ideas
-- Tulospalvelu (Palloliitto register) data comes from Torneopal's undocumented API; owner chose to read the
-  public page for now. Ask Palloliitto/Torneopal for official access (also a partnership opening).
-- Later: league series (sarjat) as their own tables; login + Supabase sync of follows; email alerts;
-  sponsors/featured listings (keep listings neutral, label paid placement); a JoJo app (budget, RSVPs,
-  carpools, payments) sharing teams with matchOps.
+## How the data was gathered
+1. Round 1: 4 regional research agents + 1 source-mapping agent. The network was blocked, so values
+   came from **search snippets only** (marked by low/medium confidence). Spot check: Helsinki Cup matched
+   its live site exactly.
+2. Round 2: verification agents opened the organisers' own pages, filled registration links, fees and
+   structured age groups, and added missing tournaments from Palloliitto's register snapshot
+   `data/research/tulospalvelu-2026-12-19.txt` (134 entries, Dec 2026 → Oct 2027).
+   Batches are in `data/research/batch-*.json` and `batch-v2-*.json`.
+3. Findings (details in `data/research/SOURCES.md`):
+   - Clubs need a Palloliitto tournament permit (applied in Taso); approved tournaments appear in
+     **Tulospalvelu** (tulospalvelu.palloliitto.fi/tournaments) → near-complete register, best for discovery.
+     No registration links there; dates often one day off from organisers' pages.
+   - Registration mostly on `<name>.torneopal.fi` sites, club sites (Jopox, MyClub) or the cups' own sites.
+   - No existing Finnish tournament aggregator found → the gap this product fills.
+   - Tulospalvelu is a JS app over Torneopal's undocumented API (spl.torneopal.net). Owner decided:
+     read the **public page** (browser render) for now; ask Palloliitto/Torneopal for official data
+     access (also a partnership opening). Don't call the API directly with its embedded key.
+
+## Decisions made (with the owner)
+- Same stack as matchOps; product name **MatchOps-Manager**; site UI in Finnish.
+- Git JSON = source of truth, reviewed via PRs; Supabase = synced copy + history.
+- Knowledge base that grows over time (editions + change log); league series (sarjat) later.
+- Follow/organize features and mobile-first design (owner: "used a lot with phone").
+- Cloud environment **jojo-turnaukset** (owner's personal Claude Code cloud environment) has
+  unrestricted network so research runs can open the 130+ club/tournament domains.
+
+## Next steps (in order)
+1. **Supabase.** Ask the owner: new project, or reuse an existing org? (Free tier = 2 active projects;
+   matchOps already uses `matchops-cloud` (prod) and `matchops-staging` — never touch those.)
+   Create the project in region eu-north-1 and apply the migration
+   (`supabase db push`, or the SQL editor / Management API).
+2. **GitHub secrets** on VillePajala/matchops-manager: `SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY`.
+   Run the "Sync tournaments to Supabase" workflow once (workflow_dispatch) and check row counts.
+3. **Vercel**: import the repo, env `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY`
+   (production + preview). Without them the site reads the JSON files, which also works.
+4. **Scheduled research run**: a Claude Code scheduled task on this repo, cloud environment
+   **jojo-turnaukset**, weekly (twice a week Jan–Apr and Aug–Oct), prompt = "Follow RESEARCH_RUN.md".
+   Each run opens a PR "Turnausdata <date>" for the owner to review and merge.
+5. **Data quality**: some round-1 text fields are English (should be Finnish as on the source);
+   check low-confidence records; refresh the Tulospalvelu snapshot in each run.
+
+## Backlog / ideas
+- "Ilmoita virheestä" (report an error) button per tournament; organizer claim/correct flow.
+- Login + sync of follows; deadline/change/new-match alerts (email, later push).
+- Map/distance filter from home town; price filter; level filter (harraste/kilpa) once categories are rich.
+- Tournament history page (editions, how fast it filled) from `tournament_changes`.
+- Featured listings + sponsor slots (clearly labelled, never affect ranking). See `docs/VISION.md`.
+- Phase 2 JoJo app; sharing teams with matchOps.
