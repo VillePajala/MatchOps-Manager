@@ -79,7 +79,8 @@ League-style winter series from the register (talvisarjat, Winterliiga) were lef
 3. **Backfill 2026-12-19**: editions got `contacts` (only as the tournament's own page publishes them;
    names OK, owner decision) and `level_text`, `games_text`, `results_text`, `terms_text`. Four one-off
    per-area runs (etela/lansi/ita/pohjoinen, `CHANGE_TAG` so their PRs don't conflict) fill them; check
-   their PRs merged and read each "could not verify" list.
+   their PRs merged and read each "could not verify" list. DONE same evening: all 4 PRs (#1-#4)
+   auto-merged; of 197 tournaments 123 have contacts, 123 level, 119 games, 91 results, 112 terms.
 4. **Data quality**: some round-1 text fields are English (should be Finnish as on the source);
    check low-confidence records; refresh the Tulospalvelu snapshot in each run.
 
@@ -89,6 +90,9 @@ League-style winter series from the register (talvisarjat, Winterliiga) were lef
   GitHub secrets `SUPABASE_URL` + `SUPABASE_SERVICE_ROLE_KEY`, re-enable the push trigger in `sync.yml`,
   Vercel env `NEXT_PUBLIC_SUPABASE_URL` + `NEXT_PUBLIC_SUPABASE_ANON_KEY`).
 - Login + follows/notes/team synced across devices; deadline/change/new-match alerts (email, later push).
+- 2026-12-19 SHIPPED from the visual mock: full dates on the stub, stamps, sticky month headers,
+  registration timeline, card→page morph + cascade. Owner keeps the current colours. Not built (optional):
+  hole punch, stadium font, barcode/serial, paper grain. Mock canvas: claude.ai/artifact/ATURJnPuSfsPCuwofJkqr6
 - Ideas agreed for next (2026-12-19): school-holiday clash flag (per region, public dates), compare
   2-3 tournaments side by side. Later: "sopiiko meille" profile chips, overnight-needed flag, cost per
   player, same-weekend alternatives, season planner, JoJo reviews (needs login).
