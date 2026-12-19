@@ -1,0 +1,117 @@
+{
+  "id": "poikien-op-lohja-cup",
+  "name": "Poikien OP Lohja Cup",
+  "organizer": {
+    "name": "Lohjan Pallo",
+    "website": "https://www.lohjanpallo.fi"
+  },
+  "city": "Lohja",
+  "region": "Uusimaa",
+  "venues": [
+    "Asemanpellon kentät",
+    "Taimiston tekonurmi"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-06-12",
+      "end_date": "2027-06-20",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2013,
+          "level": "haaste / harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": "kilpa / haaste / harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "kilpa / haaste / harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "kilpa / haaste / harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "kilpa / haaste / harraste",
+          "format": "8v8 / 5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "kilpa / haaste / harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": "kilpa / haaste / harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": null,
+          "format": "5v5"
+        }
+      ],
+      "categories_text": "12.6. P2016 8v8; 12.6. P2018 5v5; 13.6. P2015 8v8; 13.6. P2019 5v5; 13.6. P2020 5v5; 19.6. P2014 8v8; 19.–20.6. P2017 5v5; 20.6. P2013 8v8",
+      "fee_text": "8v8: 150 €/joukkue, 165 € 1.2.2027 alkaen; 5v5: 120 €/joukkue, 135 € 1.2.2027 alkaen; early bird 31.1.2027 asti",
+      "fee_min_eur": 120,
+      "fee_max_eur": 165,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": "1 × 25 min",
+      "results_text": null,
+      "terms_text": "Maksua ei palauteta, jos joukkue peruu 1.5.2027 jälkeen",
+      "team_count_text": null,
+      "registration_url": "https://www.lohjanpallo.fi/17-poikien-op-lohja-cup",
+      "official_url": "https://www.lohjanpallo.fi/17-poikien-op-lohja-cup",
+      "contacts": [
+        {
+          "name": "Jussi Sarakivi",
+          "role": "Turnauspäällikkö",
+          "email": "jussi.sarakivi@lohjanpallo.fi",
+          "phone": null
+        },
+        {
+          "name": "Antti Lehikoinen",
+          "role": "Kaikki Pelaa -vastaava",
+          "email": "antti.lehikoinen@lohjanpallo.fi",
+          "phone": null
+        }
+      ],
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "17. kerran järjestettävä turnaus; 2027 5v5-sarjat pelataan tekonurmella. Ilmoittautuminen Tourno-järjestelmässä.",
+      "sources": [
+        {
+          "url": "https://www.lohjanpallo.fi/17-poikien-op-lohja-cup",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "fee",
+            "categories"
+          ]
+        }
+      ]
+    }
+  ]
+}

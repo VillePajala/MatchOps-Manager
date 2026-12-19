@@ -1,0 +1,68 @@
+{
+  "id": "ponnari-cup-p2018",
+  "name": "Ponnari Cup P2018",
+  "organizer": {
+    "name": "Helsingin Ponnistus",
+    "website": "https://www.helsinginponnistus.fi"
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [
+    "Haapaniemen kenttä"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-04-24",
+      "end_date": "2027-04-24",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "kilpa / haaste / harraste",
+          "format": "5v5"
+        }
+      ],
+      "categories_text": "Pojat 2018: kilpa; haaste; harraste (8 joukkuetta/sarja)",
+      "fee_text": "95 €/joukkue, early bird 85 € 6.1.2027 asti",
+      "fee_min_eur": 85,
+      "fee_max_eur": 95,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": "4 ottelua: 3 lohkopeliä ja ratkaisuottelu; 1 × 20 min; rankkarikisa ratkaisuottelun jälkeen",
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.helsinginponnistus.fi/turnaukset/2027-ponnari-cup-p2018/",
+      "contacts": [
+        {
+          "name": null,
+          "role": "Turnauksen sähköposti",
+          "email": "helsinginponnistus.pojat2018@gmail.com",
+          "phone": null
+        }
+      ],
+      "status": "announced",
+      "confidence": "high",
+      "notes": "Kutsuturnaus helsinkiläisille seuroille.",
+      "sources": [
+        {
+          "url": "https://www.helsinginponnistus.fi/turnaukset/2027-ponnari-cup-p2018/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "fee",
+            "categories"
+          ]
+        }
+      ]
+    }
+  ]
+}

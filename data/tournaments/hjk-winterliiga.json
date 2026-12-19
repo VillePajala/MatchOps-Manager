@@ -1,0 +1,53 @@
+{
+  "id": "hjk-winterliiga",
+  "name": "Winterliiga",
+  "organizer": {
+    "name": "HJK Juniorit",
+    "website": "https://www.hjk-j.fi"
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [
+    "Pajamäen halli"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-10-31",
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": "7–15 ottelua tasolohkoissa",
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.hjk-j.fi/palvelut/turnaukset-ja-sarjat/winterliiga/",
+      "contacts": [],
+      "status": "registration_closed",
+      "confidence": "medium",
+      "notes": "Talvisarja kaikille lapsille, nuorille ja aikuisille; järjestetään seitsemättä kertaa 31.10.2026 alkaen ja päättyy maaliskuussa. Pelit lämmitetyillä kentillä ja kolmessa hallissa pääkaupunkiseudulla.",
+      "sources": [
+        {
+          "url": "https://www.hjk-j.fi/palvelut/turnaukset-ja-sarjat/winterliiga/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "format"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "id": "rosenstrom-cup-p2016",
+  "name": "Fenno Optiikka Rosenström Cup P2016",
+  "organizer": {
+    "name": "Nummelan Palloseura",
+    "website": "https://www.nups.fi"
+  },
+  "city": "Vihti",
+  "region": "Uusimaa",
+  "venues": [],
+  "surface": "unknown",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-12-12",
+      "end_date": "2026-12-12",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.nups.fi/uutiset/fenno-optiikka-rosenstr%C3%B6m-cup-12.12",
+          "accessed": "2026-12-20",
+          "supports": [
+            "past edition",
+            "fee"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "kilpa / haaste / harraste",
+          "format": "8v8"
+        }
+      ],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.nups.fi/uutiset/fenno-optiikka-rosenstr%C3%B6m-cup-12.12",
+      "contacts": [],
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "2026: 225 €/joukkue; 8v8, 4 peliä/joukkue, 25 min; jokaisen lohkon kolme parasta palkitaan. Turnaussivusto fudisturnaus.com. 2027 päivämäärää ei vielä julkaistu.",
+      "sources": [
+        {
+          "url": "https://www.nups.fi/uutiset/fenno-optiikka-rosenstr%C3%B6m-cup-12.12",
+          "accessed": "2026-12-20",
+          "supports": [
+            "past edition",
+            "fee"
+          ]
+        }
+      ]
+    }
+  ]
+}

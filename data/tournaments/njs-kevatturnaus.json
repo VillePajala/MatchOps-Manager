@@ -1,0 +1,92 @@
+{
+  "id": "njs-kevatturnaus",
+  "name": "NJS Kevätturnaus",
+  "organizer": {
+    "name": "Nurmijärven Jalkapalloseura",
+    "website": "https://www.njs.fi"
+  },
+  "city": "Nurmijärvi",
+  "region": "Uusimaa",
+  "venues": [],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-04-18",
+      "end_date": "2026-04-19",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.njs.fi/seura/2677/njs-kevatturnaus",
+          "accessed": "2026-12-20",
+          "supports": [
+            "past edition",
+            "fee"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "kilpa / haaste / harraste",
+          "format": "8v8"
+        }
+      ],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.njs.fi/seura/2677/njs-kevatturnaus",
+      "contacts": [],
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "2026: P2015 kilpa, haaste ja harraste; kaksipäiväinen, 6 peliä/joukkue, 8v8, 1 × 25 min; 220 €. Klaukkala.",
+      "sources": [
+        {
+          "url": "https://www.njs.fi/seura/2677/njs-kevatturnaus",
+          "accessed": "2026-12-20",
+          "supports": [
+            "past edition",
+            "fee"
+          ]
+        }
+      ]
+    }
+  ]
+}

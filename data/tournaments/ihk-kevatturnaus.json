@@ -1,0 +1,74 @@
+{
+  "id": "ihk-kevatturnaus",
+  "name": "I-HK Kevätturnaus P2013",
+  "organizer": {
+    "name": "Itä-Hakkilan Kilpa",
+    "website": "https://ita-hakkilankilpa.fi"
+  },
+  "city": "Vantaa",
+  "region": "Uusimaa",
+  "venues": [
+    "Itä-Hakkilan tekonurmi, Kehruukuja 14"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-04-18",
+      "end_date": "2027-04-18",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2013,
+          "level": "taso 2–3",
+          "format": "11v11"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2013,
+          "level": "taso 5–6",
+          "format": "11v11"
+        }
+      ],
+      "categories_text": "P2013 taso 2–3; P2013 taso 5–6",
+      "fee_text": "220 €/peliryhmä, early bird 15.1.2027 asti; sen jälkeen 250 €/peliryhmä",
+      "fee_min_eur": 220,
+      "fee_max_eur": 250,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": "3 alkulohkopeliä + sijoitusottelu; 1 × 25 min; 11v11",
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://ita-hakkilankilpa.fi/i-hk-kevatturnaus-p2013-su-18-4-2027/",
+      "contacts": [
+        {
+          "name": "Santtu Kottila",
+          "role": "Lisätietoja",
+          "email": null,
+          "phone": "040 184 3287"
+        }
+      ],
+      "status": "announced",
+      "confidence": "high",
+      "notes": "Ilmoittautuminen sähköpostilla: joukkueen nimi, sarja ja taso, yhteyshenkilö ja laskutustiedot. Taso 2–3 pelit noin klo 10–14, taso 5–6 noin klo 14–18.",
+      "sources": [
+        {
+          "url": "https://ita-hakkilankilpa.fi/i-hk-kevatturnaus-p2013-su-18-4-2027/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "fee",
+            "categories"
+          ]
+        }
+      ]
+    }
+  ]
+}

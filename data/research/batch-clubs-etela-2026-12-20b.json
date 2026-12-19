@@ -1,0 +1,1480 @@
+[
+ {
+  "series_id": "ihk-kevatturnaus",
+  "name": "I-HK Kevätturnaus P2013",
+  "organizer": {
+   "name": "Itä-Hakkilan Kilpa",
+   "website": "https://ita-hakkilankilpa.fi"
+  },
+  "city": "Vantaa",
+  "region": "Uusimaa",
+  "venues": [
+   "Itä-Hakkilan tekonurmi, Kehruukuja 14"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-04-18",
+   "end_date": "2027-04-18",
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [
+    {
+     "gender": "P",
+     "birth_year": 2013,
+     "level": "taso 2–3",
+     "format": "11v11"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2013,
+     "level": "taso 5–6",
+     "format": "11v11"
+    }
+   ],
+   "categories_text": "P2013 taso 2–3; P2013 taso 5–6",
+   "fee_text": "220 €/peliryhmä, early bird 15.1.2027 asti; sen jälkeen 250 €/peliryhmä",
+   "fee_min_eur": 220,
+   "fee_max_eur": 250,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": "3 alkulohkopeliä + sijoitusottelu; 1 × 25 min; 11v11",
+   "results_text": null,
+   "terms_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": "https://ita-hakkilankilpa.fi/i-hk-kevatturnaus-p2013-su-18-4-2027/",
+   "contacts": [
+    {
+     "name": "Santtu Kottila",
+     "role": "Lisätietoja",
+     "email": null,
+     "phone": "040 184 3287"
+    }
+   ],
+   "status": "announced"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://ita-hakkilankilpa.fi/i-hk-kevatturnaus-p2013-su-18-4-2027/",
+    "accessed": "2026-12-20",
+    "supports": [
+     "dates",
+     "fee",
+     "categories"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Ilmoittautuminen sähköpostilla: joukkueen nimi, sarja ja taso, yhteyshenkilö ja laskutustiedot. Taso 2–3 pelit noin klo 10–14, taso 5–6 noin klo 14–18."
+ },
+ {
+  "series_id": "ponnari-cup-p2018",
+  "name": "Ponnari Cup P2018",
+  "organizer": {
+   "name": "Helsingin Ponnistus",
+   "website": "https://www.helsinginponnistus.fi"
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [
+   "Haapaniemen kenttä"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-04-24",
+   "end_date": "2027-04-24",
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "kilpa / haaste / harraste",
+     "format": "5v5"
+    }
+   ],
+   "categories_text": "Pojat 2018: kilpa; haaste; harraste (8 joukkuetta/sarja)",
+   "fee_text": "95 €/joukkue, early bird 85 € 6.1.2027 asti",
+   "fee_min_eur": 85,
+   "fee_max_eur": 95,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": "4 ottelua: 3 lohkopeliä ja ratkaisuottelu; 1 × 20 min; rankkarikisa ratkaisuottelun jälkeen",
+   "results_text": null,
+   "terms_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": "https://www.helsinginponnistus.fi/turnaukset/2027-ponnari-cup-p2018/",
+   "contacts": [
+    {
+     "name": null,
+     "role": "Turnauksen sähköposti",
+     "email": "helsinginponnistus.pojat2018@gmail.com",
+     "phone": null
+    }
+   ],
+   "status": "announced"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://www.helsinginponnistus.fi/turnaukset/2027-ponnari-cup-p2018/",
+    "accessed": "2026-12-20",
+    "supports": [
+     "dates",
+     "fee",
+     "categories"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Kutsuturnaus helsinkiläisille seuroille."
+ },
+ {
+  "series_id": "ponnari-cup-p2017",
+  "name": "Ponnari Cup P2017",
+  "organizer": {
+   "name": "Helsingin Ponnistus",
+   "website": "https://www.helsinginponnistus.fi"
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [
+   "Haapaniemen kenttä"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": null,
+   "end_date": null,
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "kilpa / haaste / harraste",
+     "format": "5v5"
+    }
+   ],
+   "categories_text": null,
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": null,
+   "results_text": null,
+   "terms_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": "https://www.helsinginponnistus.fi/turnaukset/2027-ponnari-cup-p2017/",
+   "contacts": [],
+   "status": "unknown"
+  },
+  "past_editions_seen": [
+   {
+    "year": 2026,
+    "start_date": "2026-04-17",
+    "end_date": "2026-04-17",
+    "team_count_text": null
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.helsinginponnistus.fi/turnaukset/2027-ponnari-cup-p2017/",
+    "accessed": "2026-12-20",
+    "supports": [
+     "past edition"
+    ]
+   }
+  ],
+  "confidence": "low",
+  "notes": "2026: 90 €/joukkue; 5v5 1 × 20 min; kolme alkulohkopeliä ja ratkaisuottelu. 2027 päivämäärää ei vielä julkaistu."
+ },
+ {
+  "series_id": "sibbo-cup",
+  "name": "Sibbo Cup",
+  "organizer": {
+   "name": "IF Sibbo-Vargarna",
+   "website": "https://sibbo-vargarna.fi"
+  },
+  "city": "Sipoo",
+  "region": "Uusimaa",
+  "venues": [],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-06-19",
+   "end_date": "2027-06-20",
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [
+    {
+     "gender": "M",
+     "birth_year": null,
+     "level": null,
+     "format": "7v7"
+    },
+    {
+     "gender": "N",
+     "birth_year": null,
+     "level": null,
+     "format": "7v7"
+    }
+   ],
+   "categories_text": "Miehet 19.6.; naiset 20.6.",
+   "fee_text": "150 €/joukkue",
+   "fee_min_eur": 150,
+   "fee_max_eur": 150,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": "Vähintään 3 ottelua; 1+6 pelaajaa pienellä kentällä; 25 min",
+   "results_text": null,
+   "terms_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": "https://sibbo-vargarna.fi/fotboll/turneringar-och-evenemang/sibbo-cup/",
+   "contacts": [],
+   "status": "announced"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://sibbo-vargarna.fi/fotboll/turneringar-och-evenemang/sibbo-cup/",
+    "accessed": "2026-12-20",
+    "supports": [
+     "dates",
+     "fee"
+    ]
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Aikuisten turnaus; ilmoittautuminen aukeaa keväällä 2027. Sopii kaveriporukoille ja harrastajille."
+ },
+ {
+  "series_id": "sipoon-kevatturnaus",
+  "name": "Sipoon kevätturnaus",
+  "organizer": {
+   "name": "IF Sibbo-Vargarna",
+   "website": "https://sibbo-vargarna.fi"
+  },
+  "city": "Sipoo",
+  "region": "Uusimaa",
+  "venues": [
+   "Lival-halli, Lukkarintie 2 Nikkilä (5v5)",
+   "Söderkullan tekonurmi, Koulutie 3 (8v8)"
+  ],
+  "surface": "mixed",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": null,
+   "end_date": null,
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [
+    {
+     "gender": "S",
+     "birth_year": null,
+     "level": null,
+     "format": "5v5"
+    },
+    {
+     "gender": "S",
+     "birth_year": null,
+     "level": null,
+     "format": "8v8"
+    }
+   ],
+   "categories_text": null,
+   "fee_text": "8v8: 140 €, early bird 120 €; 5v5: 120 €, early bird 100 €",
+   "fee_min_eur": 100,
+   "fee_max_eur": 140,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": null,
+   "results_text": null,
+   "terms_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": "https://sibbo-vargarna.fi/fi/jalkapallo/tapahtumat/sipoon-kevatturnaus/",
+   "contacts": [
+    {
+     "name": null,
+     "role": "Turnauksen sähköposti",
+     "email": "turnaukset@sibbo-vargarna.fi",
+     "phone": null
+    }
+   ],
+   "status": "unknown"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://sibbo-vargarna.fi/fi/jalkapallo/tapahtumat/sipoon-kevatturnaus/",
+    "accessed": "2026-12-20",
+    "supports": [
+     "fee",
+     "venues"
+    ]
+   }
+  ],
+  "confidence": "low",
+  "notes": "5v5-sarjojen joukkueet palkitaan mitalein (enintään 9/joukkue); 8v8-sarjoissa kolme parasta mitalein ja voittaja pokaalilla. Päivämääriä ei vielä julkaistu."
+ },
+ {
+  "series_id": "vbo-syysturnaus-sipoossa",
+  "name": "VBO Syysturnaus Sipoossa",
+  "organizer": {
+   "name": "IF Sibbo-Vargarna",
+   "website": "https://sibbo-vargarna.fi"
+  },
+  "city": "Sipoo",
+  "region": "Uusimaa",
+  "venues": [
+   "Söderkullan tekonurmi",
+   "Massbyn nurmi",
+   "Jokipuiston nurmi",
+   "Nikkilän keskuskentän nurmi"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": null,
+   "end_date": null,
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [
+    {
+     "gender": "S",
+     "birth_year": null,
+     "level": null,
+     "format": "5v5"
+    },
+    {
+     "gender": "S",
+     "birth_year": null,
+     "level": null,
+     "format": "8v8"
+    }
+   ],
+   "categories_text": null,
+   "fee_text": "8v8: 130 €/peliryhmä; 5v5: 100 €/peliryhmä",
+   "fee_min_eur": 100,
+   "fee_max_eur": 130,
+   "packages_text": null,
+   "level_text": "Elite/Kilpa; Yleis; Harraste (1–3 tasoa sarjasta riippuen)",
+   "games_text": "3–5 ottelua sarjasta riippuen",
+   "results_text": null,
+   "terms_text": "Maksuehto 14 päivää netto ilmoittautumisen jälkeen",
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": "https://sibbo-vargarna.fi/fi/jalkapallo/tapahtumat/vbo-syysturnaus-sipoossa/",
+   "contacts": [
+    {
+     "name": null,
+     "role": "Turnauksen sähköposti",
+     "email": "turnaukset@sibbo-vargarna.fi",
+     "phone": null
+    }
+   ],
+   "status": "unknown"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://sibbo-vargarna.fi/fi/jalkapallo/tapahtumat/vbo-syysturnaus-sipoossa/",
+    "accessed": "2026-12-20",
+    "supports": [
+     "fee",
+     "venues"
+    ]
+   }
+  ],
+  "confidence": "low",
+  "notes": "Ilmoittautuminen ei vielä auki; päivämääriä ei julkaistu."
+ },
+ {
+  "series_id": "hjk-winterliiga",
+  "name": "Winterliiga",
+  "organizer": {
+   "name": "HJK Juniorit",
+   "website": "https://www.hjk-j.fi"
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [
+   "Pajamäen halli"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2026,
+   "start_date": "2026-10-31",
+   "end_date": null,
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [],
+   "categories_text": null,
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": "7–15 ottelua tasolohkoissa",
+   "results_text": null,
+   "terms_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": "https://www.hjk-j.fi/palvelut/turnaukset-ja-sarjat/winterliiga/",
+   "contacts": [],
+   "status": "registration_closed"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://www.hjk-j.fi/palvelut/turnaukset-ja-sarjat/winterliiga/",
+    "accessed": "2026-12-20",
+    "supports": [
+     "dates",
+     "format"
+    ]
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Talvisarja kaikille lapsille, nuorille ja aikuisille; järjestetään seitsemättä kertaa 31.10.2026 alkaen ja päättyy maaliskuussa. Pelit lämmitetyillä kentillä ja kolmessa hallissa pääkaupunkiseudulla."
+ },
+ {
+  "series_id": "hifk-palis-cup",
+  "name": "Palis Cup",
+  "organizer": {
+   "name": "HIFK Fotboll",
+   "website": "https://hifkfotboll.fi"
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [
+   "Töölön pallokenttä"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": null,
+   "end_date": null,
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [
+    {
+     "gender": "M",
+     "birth_year": null,
+     "level": "harraste / puulaaki / muta",
+     "format": "7v7"
+    },
+    {
+     "gender": "N",
+     "birth_year": null,
+     "level": "puulaaki",
+     "format": "7v7"
+    }
+   ],
+   "categories_text": null,
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": null,
+   "results_text": null,
+   "terms_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": "https://hifkfotboll.fi/2026/07/hifk-jarjestaa-palis-cupin-jalleen-lokakuussa/",
+   "contacts": [],
+   "status": "unknown"
+  },
+  "past_editions_seen": [
+   {
+    "year": 2026,
+    "start_date": "2026-10-09",
+    "end_date": "2026-10-10",
+    "team_count_text": null
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://hifkfotboll.fi/2026/07/hifk-jarjestaa-palis-cupin-jalleen-lokakuussa/",
+    "accessed": "2026-12-20",
+    "supports": [
+     "past edition",
+     "fee"
+    ]
+   }
+  ],
+  "confidence": "low",
+  "notes": "Aikuisten turnaus. 2026: 275 €/joukkue; 7v7, 2 × 12,5 min; sarjat miesten harraste, puulaaki ja muta sekä naisten puulaaki; ilmoittautuminen Torneopalissa."
+ },
+ {
+  "series_id": "kopse-kevatpotku-cup",
+  "name": "Kevätpotku Cup",
+  "organizer": {
+   "name": "Korson Palloseura",
+   "website": "https://www.kopse.org"
+  },
+  "city": "Vantaa",
+  "region": "Uusimaa",
+  "venues": [],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-05-15",
+   "end_date": "2027-05-15",
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [],
+   "categories_text": null,
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": null,
+   "results_text": null,
+   "terms_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": "https://www.kopseturnaukset.com/",
+   "contacts": [],
+   "status": "announced"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://www.kopseturnaukset.com/",
+    "accessed": "2026-12-20",
+    "supports": [
+     "dates"
+    ]
+   }
+  ],
+  "confidence": "low",
+  "notes": "Kopse-turnaukset Koillis-Vantaalla; sivulla vain päivämäärä."
+ },
+ {
+  "series_id": "kopse-futisfest",
+  "name": "Futisfest",
+  "organizer": {
+   "name": "Korson Palloseura",
+   "website": "https://www.kopse.org"
+  },
+  "city": "Vantaa",
+  "region": "Uusimaa",
+  "venues": [],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-05-29",
+   "end_date": "2027-05-29",
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [],
+   "categories_text": null,
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": null,
+   "results_text": null,
+   "terms_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": "https://www.kopseturnaukset.com/",
+   "contacts": [],
+   "status": "announced"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://www.kopseturnaukset.com/",
+    "accessed": "2026-12-20",
+    "supports": [
+     "dates"
+    ]
+   }
+  ],
+  "confidence": "low",
+  "notes": "Kopse-turnaukset Koillis-Vantaalla; sivulla vain päivämäärä."
+ },
+ {
+  "series_id": "kartsi-cup-p2015",
+  "name": "Kartsi Cup P2015",
+  "organizer": {
+   "name": "Pakkalan Palloseura",
+   "website": "https://www.pakkalanpalloseura.fi"
+  },
+  "city": "Vantaa",
+  "region": "Uusimaa",
+  "venues": [
+   "Kartanonkosken urheilupuisto"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-04-17",
+   "end_date": "2027-04-17",
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "harraste",
+     "format": "8v8"
+    }
+   ],
+   "categories_text": "P2015 kilpa 8v8; P2015 haaste 8v8; P2015 harraste 8v8 (enintään 8 joukkuetta/sarja)",
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": null,
+   "results_text": null,
+   "terms_text": "Peruutus maksutta 31.12.2026 asti; sen jälkeen osallistumismaksua ei palauteta; ilmoittautuminen suljetaan kaksi viikkoa ennen tapahtumaa",
+   "team_count_text": "Enintään 8 joukkuetta/sarja",
+   "registration_url": null,
+   "official_url": "https://www.pakkalanpalloseura.fi/tapahtumat/kartsi-cup-p2015",
+   "contacts": [],
+   "status": "announced"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://www.pakkalanpalloseura.fi/tapahtumat/kartsi-cup-p2015",
+    "accessed": "2026-12-20",
+    "supports": [
+     "dates",
+     "categories",
+     "terms"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Ilmoittaudu viimeistään 3.4.2027. Kunkin sarjan kolme parasta palkitaan pokaaleilla."
+ },
+ {
+  "series_id": "kartsi-cup-t1516",
+  "name": "Kartsi Cup T1516",
+  "organizer": {
+   "name": "Pakkalan Palloseura",
+   "website": "https://www.pakkalanpalloseura.fi"
+  },
+  "city": "Vantaa",
+  "region": "Uusimaa",
+  "venues": [
+   "Kartanonkosken urheilupuisto"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-04-24",
+   "end_date": "2027-04-24",
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [
+    {
+     "gender": "T",
+     "birth_year": 2015,
+     "level": "kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2015,
+     "level": "haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2016,
+     "level": "kilpa",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2016,
+     "level": "haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2015,
+     "level": "harraste",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2016,
+     "level": "harraste",
+     "format": "5v5"
+    }
+   ],
+   "categories_text": "T2015 kilpa 8v8; T2015 haaste 8v8; T2016 kilpa 8v8; T2016 haaste 8v8; T2015–2016 harraste 5v5",
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": null,
+   "results_text": null,
+   "terms_text": "Peruutus maksutta 31.12.2026 asti; sen jälkeen osallistumismaksua ei palauteta; ilmoittautuminen suljetaan kaksi viikkoa ennen tapahtumaa",
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": "https://www.pakkalanpalloseura.fi/tapahtumat/kartsi-cup-t1516",
+   "contacts": [],
+   "status": "announced"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://www.pakkalanpalloseura.fi/tapahtumat/kartsi-cup-t1516",
+    "accessed": "2026-12-20",
+    "supports": [
+     "dates",
+     "categories",
+     "terms"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Ilmoittaudu viimeistään 17.4.2027."
+ },
+ {
+  "series_id": "pps-wapputurnaus",
+  "name": "PPS Wapputurnaus",
+  "organizer": {
+   "name": "Pakkalan Palloseura",
+   "website": "https://www.pakkalanpalloseura.fi"
+  },
+  "city": "Vantaa",
+  "region": "Uusimaa",
+  "venues": [
+   "Kartanonkosken tekonurmi"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-05-02",
+   "end_date": "2027-05-02",
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "kilpa / haaste / harraste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "kilpa / haaste / harraste",
+     "format": "5v5"
+    }
+   ],
+   "categories_text": "Pojat 2017 5v5 kilpa, haaste, harraste; Pojat 2019 5v5 kilpa, haaste, harraste",
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": "P2017: 3–4 ottelua, 25 min; P2019: 3 ottelua, 25 min",
+   "results_text": null,
+   "terms_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": "https://www.pakkalanpalloseura.fi/tapahtumat/pps-wapputurnaus-2027",
+   "contacts": [],
+   "status": "registration_open"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://www.pakkalanpalloseura.fi/tapahtumat/pps-wapputurnaus-2027",
+    "accessed": "2026-12-20",
+    "supports": [
+     "dates",
+     "categories"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Ilmoittaudu viimeistään 18.4.2027. P2017: kolme alkusarjapeliä ja mitalipelit lohkojen kahdelle parhaalle; P2019: osallistumismitalit kaikille."
+ },
+ {
+  "series_id": "rosenstrom-cup-p2016",
+  "name": "Fenno Optiikka Rosenström Cup P2016",
+  "organizer": {
+   "name": "Nummelan Palloseura",
+   "website": "https://www.nups.fi"
+  },
+  "city": "Vihti",
+  "region": "Uusimaa",
+  "venues": [],
+  "surface": "unknown",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": null,
+   "end_date": null,
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "kilpa / haaste / harraste",
+     "format": "8v8"
+    }
+   ],
+   "categories_text": null,
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": null,
+   "results_text": null,
+   "terms_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": "https://www.nups.fi/uutiset/fenno-optiikka-rosenstr%C3%B6m-cup-12.12",
+   "contacts": [],
+   "status": "unknown"
+  },
+  "past_editions_seen": [
+   {
+    "year": 2026,
+    "start_date": "2026-12-12",
+    "end_date": "2026-12-12",
+    "team_count_text": null
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.nups.fi/uutiset/fenno-optiikka-rosenstr%C3%B6m-cup-12.12",
+    "accessed": "2026-12-20",
+    "supports": [
+     "past edition",
+     "fee"
+    ]
+   }
+  ],
+  "confidence": "low",
+  "notes": "2026: 225 €/joukkue; 8v8, 4 peliä/joukkue, 25 min; jokaisen lohkon kolme parasta palkitaan. Turnaussivusto fudisturnaus.com. 2027 päivämäärää ei vielä julkaistu."
+ },
+ {
+  "series_id": "poikien-op-lohja-cup",
+  "name": "Poikien OP Lohja Cup",
+  "organizer": {
+   "name": "Lohjan Pallo",
+   "website": "https://www.lohjanpallo.fi"
+  },
+  "city": "Lohja",
+  "region": "Uusimaa",
+  "venues": [
+   "Asemanpellon kentät",
+   "Taimiston tekonurmi"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-06-12",
+   "end_date": "2027-06-20",
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [
+    {
+     "gender": "P",
+     "birth_year": 2013,
+     "level": "haaste / harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": "kilpa / haaste / harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "kilpa / haaste / harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "kilpa / haaste / harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "kilpa / haaste / harraste",
+     "format": "8v8 / 5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "kilpa / haaste / harraste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "kilpa / haaste / harraste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2020,
+     "level": null,
+     "format": "5v5"
+    }
+   ],
+   "categories_text": "12.6. P2016 8v8; 12.6. P2018 5v5; 13.6. P2015 8v8; 13.6. P2019 5v5; 13.6. P2020 5v5; 19.6. P2014 8v8; 19.–20.6. P2017 5v5; 20.6. P2013 8v8",
+   "fee_text": "8v8: 150 €/joukkue, 165 € 1.2.2027 alkaen; 5v5: 120 €/joukkue, 135 € 1.2.2027 alkaen; early bird 31.1.2027 asti",
+   "fee_min_eur": 120,
+   "fee_max_eur": 165,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": "1 × 25 min",
+   "results_text": null,
+   "terms_text": "Maksua ei palauteta, jos joukkue peruu 1.5.2027 jälkeen",
+   "team_count_text": null,
+   "registration_url": "https://www.lohjanpallo.fi/17-poikien-op-lohja-cup",
+   "official_url": "https://www.lohjanpallo.fi/17-poikien-op-lohja-cup",
+   "contacts": [
+    {
+     "name": "Jussi Sarakivi",
+     "role": "Turnauspäällikkö",
+     "email": "jussi.sarakivi@lohjanpallo.fi",
+     "phone": null
+    },
+    {
+     "name": "Antti Lehikoinen",
+     "role": "Kaikki Pelaa -vastaava",
+     "email": "antti.lehikoinen@lohjanpallo.fi",
+     "phone": null
+    }
+   ],
+   "status": "registration_open"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://www.lohjanpallo.fi/17-poikien-op-lohja-cup",
+    "accessed": "2026-12-20",
+    "supports": [
+     "dates",
+     "fee",
+     "categories"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "17. kerran järjestettävä turnaus; 2027 5v5-sarjat pelataan tekonurmella. Ilmoittautuminen Tourno-järjestelmässä."
+ },
+ {
+  "series_id": "tyttojen-op-lohja-cup",
+  "name": "Tyttöjen OP Lohja Cup",
+  "organizer": {
+   "name": "Lohjan Pallo",
+   "website": "https://www.lohjanpallo.fi"
+  },
+  "city": "Lohja",
+  "region": "Uusimaa",
+  "venues": [
+   "Taimiston tekonurmi"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-08-07",
+   "end_date": "2027-08-08",
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [
+    {
+     "gender": "T",
+     "birth_year": 2014,
+     "level": "harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2015,
+     "level": "harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2016,
+     "level": "harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2017,
+     "level": "haaste / harraste",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2018,
+     "level": "haaste / harraste",
+     "format": "5v5"
+    }
+   ],
+   "categories_text": "7.8. T2014 8v8; 7.8. T2015 8v8; 8.8. T2016 8v8; 8.8. T2017 5v5; 8.8. T2018 5v5",
+   "fee_text": "8v8: 150 €/joukkue, 165 € 1.2.2027 alkaen; 5v5: 120 €/joukkue, 135 € 1.2.2027 alkaen; early bird 31.1.2027 asti",
+   "fee_min_eur": 120,
+   "fee_max_eur": 165,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": "1 × 25 min",
+   "results_text": null,
+   "terms_text": "Maksua ei palauteta, jos joukkue peruu 1.7.2027 jälkeen",
+   "team_count_text": null,
+   "registration_url": "https://www.lohjanpallo.fi/14-tyttojen-op-lohja-cup",
+   "official_url": "https://www.lohjanpallo.fi/14-tyttojen-op-lohja-cup",
+   "contacts": [
+    {
+     "name": "Jussi Sarakivi",
+     "role": "Turnauspäällikkö",
+     "email": "jussi.sarakivi@lohjanpallo.fi",
+     "phone": null
+    },
+    {
+     "name": "Antti Lehikoinen",
+     "role": "Kaikki Pelaa -vastaava",
+     "email": "antti.lehikoinen@lohjanpallo.fi",
+     "phone": null
+    }
+   ],
+   "status": "registration_open"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://www.lohjanpallo.fi/14-tyttojen-op-lohja-cup",
+    "accessed": "2026-12-20",
+    "supports": [
+     "dates",
+     "fee",
+     "categories"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "14. kerran järjestettävä turnaus. Ilmoittautuminen Tourno-järjestelmässä."
+ },
+ {
+  "series_id": "energinen-huhtari-cup",
+  "name": "Energinen Huhtari Cup",
+  "organizer": {
+   "name": "PEPO Lappeenranta",
+   "website": "https://www.pepofutis.net"
+  },
+  "city": "Lappeenranta",
+  "region": "Etelä-Karjala",
+  "venues": [
+   "Sammonlahden jalkapallokeskus",
+   "Kielo Areena"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": null,
+   "end_date": null,
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [
+    {
+     "gender": "T",
+     "birth_year": 2018,
+     "level": "yleissarja",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2016,
+     "level": "yleissarja",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": "kilpa / haaste",
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "kilpa / haaste",
+     "format": "8v8"
+    }
+   ],
+   "categories_text": null,
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": null,
+   "results_text": null,
+   "terms_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": "https://www.pepofutis.net/huhtari-cup/",
+   "contacts": [],
+   "status": "unknown"
+  },
+  "past_editions_seen": [
+   {
+    "year": 2026,
+    "start_date": "2026-04-18",
+    "end_date": "2026-04-19",
+    "team_count_text": "8 joukkuetta/sarja"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.pepofutis.net/huhtari-cup/",
+    "accessed": "2026-12-20",
+    "supports": [
+     "past edition",
+     "fee"
+    ]
+   }
+  ],
+  "confidence": "low",
+  "notes": "2026 (27. kerta): T8, T10, P8–P11; 5v5 140 €/joukkue (2 joukkuetta 240 €), 8v8 200 €/joukkue (2 joukkuetta 350 €). 2027 päivämäärää ei vielä julkaistu."
+ },
+ {
+  "series_id": "kapyla-united-kevatturnaus",
+  "name": "Käpylä United Kevätturnaus",
+  "organizer": {
+   "name": "Käpylä United",
+   "website": "https://www.kapylaunited.fi"
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": null,
+   "end_date": null,
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [],
+   "categories_text": null,
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": null,
+   "results_text": null,
+   "terms_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": "https://kapylaunited.fi/kevatturnaus/",
+   "contacts": [],
+   "status": "unknown"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://kapylaunited.fi/kevatturnaus/",
+    "accessed": "2026-12-20",
+    "supports": [
+     "description"
+    ]
+   }
+  ],
+  "confidence": "low",
+  "notes": "Yksipäiväinen turnaus toukokuussa 2011–2018 syntyneille joukkueille; mukana joukkueita ympäri Suomea ja Virosta; pelit useilla kentillä Helsingissä."
+ },
+ {
+  "series_id": "kapyla-united-u10-u11-kutsuturnaus",
+  "name": "Käpylä United U10/U11 Kutsuturnaus",
+  "organizer": {
+   "name": "Käpylä United",
+   "website": "https://www.kapylaunited.fi"
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [
+   "Myllypuron Myllyhalli"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-01-30",
+   "end_date": "2027-01-31",
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [
+    {
+     "gender": "S",
+     "birth_year": 2016,
+     "level": null,
+     "format": "7v7"
+    },
+    {
+     "gender": "S",
+     "birth_year": 2017,
+     "level": null,
+     "format": "7v7"
+    }
+   ],
+   "categories_text": "2016- ja 2017-syntyneet 7v7",
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": "Lauantaina alkulohkon pelit; sunnuntaina sijoituspelit",
+   "results_text": null,
+   "terms_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": "https://kapylaunited.fi/u10u11turnaus/",
+   "contacts": [
+    {
+     "name": "Timo Maakannas",
+     "role": "Ilmoittautuminen ja ruokailut",
+     "email": "timo@kapylaunited.fi",
+     "phone": null
+    },
+    {
+     "name": "Jenna Hupli",
+     "role": "Otteluohjelma",
+     "email": "jenna@kapylaunited.fi",
+     "phone": null
+    }
+   ],
+   "status": "announced"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://kapylaunited.fi/u10u11turnaus/",
+    "accessed": "2026-12-20",
+    "supports": [
+     "dates",
+     "categories"
+    ]
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Neljäs kerta; kutsuturnaus. Otteluohjelma julkaistaan tammikuun alussa 2027."
+ },
+ {
+  "series_id": "njs-kevatturnaus",
+  "name": "NJS Kevätturnaus",
+  "organizer": {
+   "name": "Nurmijärven Jalkapalloseura",
+   "website": "https://www.njs.fi"
+  },
+  "city": "Nurmijärvi",
+  "region": "Uusimaa",
+  "venues": [],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": null,
+   "end_date": null,
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "kilpa / haaste / harraste",
+     "format": "8v8"
+    }
+   ],
+   "categories_text": null,
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": null,
+   "results_text": null,
+   "terms_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": "https://www.njs.fi/seura/2677/njs-kevatturnaus",
+   "contacts": [],
+   "status": "unknown"
+  },
+  "past_editions_seen": [
+   {
+    "year": 2026,
+    "start_date": "2026-04-18",
+    "end_date": "2026-04-19",
+    "team_count_text": null
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.njs.fi/seura/2677/njs-kevatturnaus",
+    "accessed": "2026-12-20",
+    "supports": [
+     "past edition",
+     "fee"
+    ]
+   }
+  ],
+  "confidence": "low",
+  "notes": "2026: P2015 kilpa, haaste ja harraste; kaksipäiväinen, 6 peliä/joukkue, 8v8, 1 × 25 min; 220 €. Klaukkala."
+ },
+ {
+  "series_id": "njs-k-citymarket-klaukkala-turnaus",
+  "name": "K-Citymarket Klaukkala Turnaus",
+  "organizer": {
+   "name": "Nurmijärven Jalkapalloseura",
+   "website": "https://www.njs.fi"
+  },
+  "city": "Nurmijärvi",
+  "region": "Uusimaa",
+  "venues": [],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": null,
+   "end_date": null,
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [
+    {
+     "gender": "S",
+     "birth_year": 2017,
+     "level": null,
+     "format": "5v5"
+    },
+    {
+     "gender": "S",
+     "birth_year": 2018,
+     "level": null,
+     "format": "5v5"
+    },
+    {
+     "gender": "S",
+     "birth_year": 2019,
+     "level": null,
+     "format": "5v5"
+    },
+    {
+     "gender": "S",
+     "birth_year": 2020,
+     "level": null,
+     "format": "5v5"
+    }
+   ],
+   "categories_text": null,
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": null,
+   "results_text": null,
+   "terms_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": "https://www.njs.fi/seura/433/k-citymarket-klaukkala-turnaus",
+   "contacts": [],
+   "status": "unknown"
+  },
+  "past_editions_seen": [
+   {
+    "year": 2026,
+    "start_date": "2026-09-19",
+    "end_date": "2026-09-26",
+    "team_count_text": null
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.njs.fi/seura/433/k-citymarket-klaukkala-turnaus",
+    "accessed": "2026-12-20",
+    "supports": [
+     "past edition"
+    ]
+   }
+  ],
+  "confidence": "low",
+  "notes": "Vuodesta 2008 pelattu 5v5-turnaus 2017–2020 syntyneille; 2026: 19.9. ja 26.9., 3 peliä/joukkue, 1 × 20 min."
+ }
+]

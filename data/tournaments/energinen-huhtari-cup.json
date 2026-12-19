@@ -1,0 +1,113 @@
+{
+  "id": "energinen-huhtari-cup",
+  "name": "Energinen Huhtari Cup",
+  "organizer": {
+    "name": "PEPO Lappeenranta",
+    "website": "https://www.pepofutis.net"
+  },
+  "city": "Lappeenranta",
+  "region": "Etelä-Karjala",
+  "venues": [
+    "Sammonlahden jalkapallokeskus",
+    "Kielo Areena"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-04-18",
+      "end_date": "2026-04-19",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": "8 joukkuetta/sarja",
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.pepofutis.net/huhtari-cup/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "past edition",
+            "fee"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": "yleissarja",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": "yleissarja",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "kilpa / haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "kilpa / haaste",
+          "format": "8v8"
+        }
+      ],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.pepofutis.net/huhtari-cup/",
+      "contacts": [],
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "2026 (27. kerta): T8, T10, P8–P11; 5v5 140 €/joukkue (2 joukkuetta 240 €), 8v8 200 €/joukkue (2 joukkuetta 350 €). 2027 päivämäärää ei vielä julkaistu.",
+      "sources": [
+        {
+          "url": "https://www.pepofutis.net/huhtari-cup/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "past edition",
+            "fee"
+          ]
+        }
+      ]
+    }
+  ]
+}

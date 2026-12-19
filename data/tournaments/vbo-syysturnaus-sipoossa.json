@@ -1,0 +1,76 @@
+{
+  "id": "vbo-syysturnaus-sipoossa",
+  "name": "VBO Syysturnaus Sipoossa",
+  "organizer": {
+    "name": "IF Sibbo-Vargarna",
+    "website": "https://sibbo-vargarna.fi"
+  },
+  "city": "Sipoo",
+  "region": "Uusimaa",
+  "venues": [
+    "Söderkullan tekonurmi",
+    "Massbyn nurmi",
+    "Jokipuiston nurmi",
+    "Nikkilän keskuskentän nurmi"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "S",
+          "birth_year": null,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "S",
+          "birth_year": null,
+          "level": null,
+          "format": "8v8"
+        }
+      ],
+      "categories_text": null,
+      "fee_text": "8v8: 130 €/peliryhmä; 5v5: 100 €/peliryhmä",
+      "fee_min_eur": 100,
+      "fee_max_eur": 130,
+      "packages_text": null,
+      "level_text": "Elite/Kilpa; Yleis; Harraste (1–3 tasoa sarjasta riippuen)",
+      "games_text": "3–5 ottelua sarjasta riippuen",
+      "results_text": null,
+      "terms_text": "Maksuehto 14 päivää netto ilmoittautumisen jälkeen",
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://sibbo-vargarna.fi/fi/jalkapallo/tapahtumat/vbo-syysturnaus-sipoossa/",
+      "contacts": [
+        {
+          "name": null,
+          "role": "Turnauksen sähköposti",
+          "email": "turnaukset@sibbo-vargarna.fi",
+          "phone": null
+        }
+      ],
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "Ilmoittautuminen ei vielä auki; päivämääriä ei julkaistu.",
+      "sources": [
+        {
+          "url": "https://sibbo-vargarna.fi/fi/jalkapallo/tapahtumat/vbo-syysturnaus-sipoossa/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "fee",
+            "venues"
+          ]
+        }
+      ]
+    }
+  ]
+}

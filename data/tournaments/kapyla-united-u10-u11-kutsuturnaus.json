@@ -1,0 +1,79 @@
+{
+  "id": "kapyla-united-u10-u11-kutsuturnaus",
+  "name": "Käpylä United U10/U11 Kutsuturnaus",
+  "organizer": {
+    "name": "Käpylä United",
+    "website": "https://www.kapylaunited.fi"
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [
+    "Myllypuron Myllyhalli"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-01-30",
+      "end_date": "2027-01-31",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "S",
+          "birth_year": 2016,
+          "level": null,
+          "format": "7v7"
+        },
+        {
+          "gender": "S",
+          "birth_year": 2017,
+          "level": null,
+          "format": "7v7"
+        }
+      ],
+      "categories_text": "2016- ja 2017-syntyneet 7v7",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": "Lauantaina alkulohkon pelit; sunnuntaina sijoituspelit",
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://kapylaunited.fi/u10u11turnaus/",
+      "contacts": [
+        {
+          "name": "Timo Maakannas",
+          "role": "Ilmoittautuminen ja ruokailut",
+          "email": "timo@kapylaunited.fi",
+          "phone": null
+        },
+        {
+          "name": "Jenna Hupli",
+          "role": "Otteluohjelma",
+          "email": "jenna@kapylaunited.fi",
+          "phone": null
+        }
+      ],
+      "status": "announced",
+      "confidence": "medium",
+      "notes": "Neljäs kerta; kutsuturnaus. Otteluohjelma julkaistaan tammikuun alussa 2027.",
+      "sources": [
+        {
+          "url": "https://kapylaunited.fi/u10u11turnaus/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "categories"
+          ]
+        }
+      ]
+    }
+  ]
+}
