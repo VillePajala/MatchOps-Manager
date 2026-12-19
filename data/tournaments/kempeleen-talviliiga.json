@@ -1,0 +1,81 @@
+{
+  "id": "kempeleen-talviliiga",
+  "name": "Talviliiga 2026–2027 (Kempele)",
+  "organizer": {
+    "name": "Ajax-Sarkkiranta ry ja Tervarit-juniorit",
+    "website": "https://sites.google.com/tervaritjuniorit.fi/talviliiga/"
+  },
+  "city": "Kempele",
+  "region": "Pohjois-Pohjanmaa",
+  "venues": [],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": "2026-09-28",
+      "categories": [],
+      "categories_text": "8v8: P14-15 (2012-2013), P13 (2014), P12 (2015), P11 (2016), T12-13 (2014-2015), T11 (2016); 5v5: P10 (2017), P9 (2018), P8 (2019), T10 (2017), T9 (2018), T8 (2019); 4v4: P7 (2020), P6 (2021), T7 (2020), T6 (2021)",
+      "fee_text": "4v4 (PT5-7) 350 € / joukkue; 5v5 (PT8-10) 390 € / joukkue; 8v8 540 € / joukkue sisältäen tuomarikulut",
+      "fee_min_eur": 350,
+      "fee_max_eur": 540,
+      "packages_text": null,
+      "level_text": "8v8 ja 5v5: EP ja VP -tasot; 4v4: ei tasojakoa",
+      "games_text": "4v4 ja 5v5: noin 15 peliä, 5-6 tapahtumaa viikonloppuisin talven aikana; 8v8: 12 peliä; peliaika 25 min / peli",
+      "results_text": null,
+      "terms_text": "Ilmoittautuminen päättyy 28.9.2026; ilmoittautumiset sitovia 8.10.2026 jälkeen; osallistumismaksu laskutetaan marraskuussa; esteellisyydet ilmoitettava viimeistään 4 viikkoa ennen pelipäivää",
+      "team_count_text": null,
+      "registration_url": "https://sites.google.com/tervaritjuniorit.fi/talviliiga/etusivu/ilmoittautumiset",
+      "official_url": "https://sites.google.com/tervaritjuniorit.fi/talviliiga/",
+      "contacts": [
+        {
+          "name": null,
+          "role": "4v4 ja 5v5 vastuuhenkilö",
+          "email": "pekka.kainu@tervaritjuniorit.fi",
+          "phone": null
+        },
+        {
+          "name": null,
+          "role": "8v8 vastuuhenkilö",
+          "email": "raine.pernu@ajaxsarkkiranta.fi",
+          "phone": null
+        }
+      ],
+      "status": "registration_closed",
+      "confidence": "medium",
+      "notes": "Pelipäivät ovat talven aikana viikonloppuisin, tarkat päivämäärät otteluohjelmassa (Google Sheets); ilmoittautuminen on päättynyt",
+      "sources": [
+        {
+          "url": "https://sites.google.com/tervaritjuniorit.fi/talviliiga/etusivu/säännöt",
+          "accessed": "2026-12-20",
+          "supports": [
+            "fee",
+            "categories",
+            "deadline",
+            "games"
+          ]
+        },
+        {
+          "url": "https://sites.google.com/tervaritjuniorit.fi/talviliiga/etusivu/ilmoittautumiset",
+          "accessed": "2026-12-20",
+          "supports": [
+            "fee",
+            "registration"
+          ]
+        },
+        {
+          "url": "https://www.ajaxsarkkiranta.fi/seura/160/talviliiga",
+          "accessed": "2026-12-20",
+          "supports": [
+            "organizer"
+          ]
+        }
+      ]
+    }
+  ]
+}
