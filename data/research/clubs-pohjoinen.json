@@ -154,10 +154,9 @@
       "website": "https://www.asmoon.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "350",
-      "depth": "quick",
       "note": "Front page, sitemap and text scan for turnaus/cup on 2026-12-20: no junior tournament found. Needs deep check (news, team pages, platforms)."
     },
     {
@@ -198,11 +197,10 @@
       "website": "https://www.fcsantaclausjuniorit.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "2943",
-      "note": "Front page, sitemap and text scan for turnaus/cup on 2026-12-20: no junior tournament found. Needs deep check (news, team pages, platforms).",
-      "depth": "quick"
+      "note": "Front page, sitemap and text scan for turnaus/cup on 2026-12-20: no junior tournament found. Needs deep check (news, team pages, platforms)."
     },
     {
       "name": "FC Wimma Kajaani",
@@ -211,10 +209,9 @@
       "website": "https://fcwimma.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "2924",
-      "depth": "quick",
       "note": "Front page, sitemap and text scan for turnaus/cup on 2026-12-20: no junior tournament found. Needs deep check (news, team pages, platforms)."
     },
     {
@@ -224,11 +221,10 @@
       "website": "https://www.gbk.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "2992",
-      "note": "Front page, sitemap and text scan for turnaus/cup on 2026-12-20: no junior tournament found. Needs deep check (news, team pages, platforms).",
-      "depth": "quick"
+      "note": "Front page, sitemap and text scan for turnaus/cup on 2026-12-20: no junior tournament found. Needs deep check (news, team pages, platforms)."
     },
     {
       "name": "Haukiputaan Pallo",
@@ -293,10 +289,9 @@
       "website": "https://www.kpv.fi/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3004",
-      "depth": "quick",
       "note": "Front page, sitemap and text scan for turnaus/cup on 2026-12-20: no junior tournament found. Needs deep check (news, team pages, platforms)."
     },
     {
@@ -306,10 +301,9 @@
       "website": "https://kainuunarjy.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "5192",
-      "depth": "quick",
       "note": "Front page, sitemap and text scan for turnaus/cup on 2026-12-20: no junior tournament found. Needs deep check (news, team pages, platforms)."
     },
     {
@@ -337,10 +331,9 @@
       "website": "https://kajaaninpalloilijat.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3530",
-      "depth": "quick",
       "note": "Front page, sitemap and text scan for turnaus/cup on 2026-12-20: no junior tournament found. Needs deep check (news, team pages, platforms)."
     },
     {
@@ -350,10 +343,9 @@
       "website": "https://kp55.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "2927",
-      "depth": "quick",
       "note": "Front page, sitemap and text scan for turnaus/cup on 2026-12-20: no junior tournament found. Needs deep check (news, team pages, platforms)."
     },
     {
@@ -363,12 +355,11 @@
       "website": "https://www.keps.fi",
       "tournaments_page": "https://www.keps.fi/ruskacup2027/",
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [
         "ruska-cup"
       ],
       "palloliitto_id": "2928",
-      "depth": "quick",
       "note": "Front page, sitemap and text scan for turnaus/cup on 2026-12-20: no junior tournament found. Needs deep check (news, team pages, platforms)."
     },
     {
@@ -378,10 +369,9 @@
       "website": "https://www.kkpjuniorit.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3975",
-      "depth": "quick",
       "note": "Front page, sitemap and text scan for turnaus/cup on 2026-12-20: no junior tournament found. Needs deep check (news, team pages, platforms)."
     },
     {
@@ -391,10 +381,9 @@
       "website": "https://www.kips.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "2930",
-      "depth": "quick",
       "note": "Front page, sitemap and text scan for turnaus/cup on 2026-12-20: no junior tournament found. Needs deep check (news, team pages, platforms)."
     },
     {
@@ -416,10 +405,9 @@
       "website": "https://www.kolarinkontio.com/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "2931",
-      "depth": "quick",
       "note": "Front page, sitemap and text scan for turnaus/cup on 2026-12-20: no junior tournament found. Needs deep check (news, team pages, platforms)."
     },
     {
@@ -429,10 +417,9 @@
       "website": "https://www.fcpaka.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3492",
-      "depth": "quick",
       "note": "Front page, sitemap and text scan for turnaus/cup on 2026-12-20: no junior tournament found. Needs deep check (news, team pages, platforms)."
     },
     {
@@ -442,10 +429,9 @@
       "website": "https://www.kalviantarmo.fi/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3000",
-      "depth": "quick",
       "note": "Front page, sitemap and text scan for turnaus/cup on 2026-12-20: no junior tournament found. Needs deep check (news, team pages, platforms)."
     },
     {
@@ -455,10 +441,9 @@
       "website": "https://www.limingankiekko.net/jalkapallo",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3534",
-      "depth": "quick",
       "note": "Front page, sitemap and text scan for turnaus/cup on 2026-12-20: no junior tournament found. Needs deep check (news, team pages, platforms)."
     },
     {
@@ -503,10 +488,9 @@
       "website": "https://ols.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "2935",
-      "depth": "quick",
       "note": "Front page, sitemap and text scan for turnaus/cup on 2026-12-20: no junior tournament found. Needs deep check (news, team pages, platforms)."
     },
     {
@@ -528,10 +512,9 @@
       "website": "https://www.otp.fi/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "5589",
-      "depth": "quick",
       "note": "Front page, sitemap and text scan for turnaus/cup on 2026-12-20: no junior tournament found. Needs deep check (news, team pages, platforms)."
     },
     {
@@ -543,11 +526,10 @@
       "platforms": [
         "jopox"
       ],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "2939",
-      "note": "Front page, sitemap and text scan for turnaus/cup on 2026-12-20: no junior tournament found. Needs deep check (news, team pages, platforms).",
-      "depth": "quick"
+      "note": "Front page, sitemap and text scan for turnaus/cup on 2026-12-20: no junior tournament found. Needs deep check (news, team pages, platforms)."
     },
     {
       "name": "Pellon Ponsi",
@@ -556,10 +538,9 @@
       "website": "https://pellonponsi.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "4229",
-      "depth": "quick",
       "note": "Front page, sitemap and text scan for turnaus/cup on 2026-12-20: no junior tournament found. Needs deep check (news, team pages, platforms)."
     },
     {
@@ -580,10 +561,9 @@
       "website": "https://www.ponkilanpantterit.com",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3442",
-      "depth": "quick",
       "note": "Front page, sitemap and text scan for turnaus/cup on 2026-12-20: no junior tournament found. Needs deep check (news, team pages, platforms)."
     },
     {
@@ -593,10 +573,9 @@
       "website": "https://rops.fi/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "2942",
-      "depth": "quick",
       "note": "Front page, sitemap and text scan for turnaus/cup on 2026-12-20: no junior tournament found. Needs deep check (news, team pages, platforms)."
     },
     {
@@ -606,10 +585,9 @@
       "website": "https://sodankylanpallo.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "2944",
-      "depth": "quick",
       "note": "Front page, sitemap and text scan for turnaus/cup on 2026-12-20: no junior tournament found. Needs deep check (news, team pages, platforms)."
     },
     {
@@ -619,10 +597,9 @@
       "website": "https://sups-nappulat.blogspot.com",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3904",
-      "depth": "quick",
       "note": "Front page, sitemap and text scan for turnaus/cup on 2026-12-20: no junior tournament found. Needs deep check (news, team pages, platforms)."
     },
     {
@@ -671,11 +648,10 @@
       "website": "https://www.tojk.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "2947",
-      "note": "Front page, sitemap and text scan for turnaus/cup on 2026-12-20: no junior tournament found. Needs deep check (news, team pages, platforms).",
-      "depth": "quick"
+      "note": "Front page, sitemap and text scan for turnaus/cup on 2026-12-20: no junior tournament found. Needs deep check (news, team pages, platforms)."
     },
     {
       "name": "Vuokatti Team Sport",
@@ -684,11 +660,10 @@
       "website": "https://www.vuokattiteamsport.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "5390",
-      "note": "Front page, sitemap and text scan for turnaus/cup on 2026-12-20: no junior tournament found. Needs deep check (news, team pages, platforms).",
-      "depth": "quick"
+      "note": "Front page, sitemap and text scan for turnaus/cup on 2026-12-20: no junior tournament found. Needs deep check (news, team pages, platforms)."
     }
   ]
 }

@@ -74,8 +74,9 @@ file and the batch after every ~10 clubs) so nothing is lost if the session ends
      notifications, and as organiser in the latest `data/research/tulospalvelu-*.txt`;
    - a web search `"<club name>" turnaus` (this year and next).
    Then set `depth` to "deep" and list in `note` what was searched. A club whose site won't open still gets the
-   platform and web searches. Only then set `last_checked`, so the rotation moves on. A run counts deep-checked clubs
-   towards its 40; a quick look alone does not count.
+   platform and web searches. Only then set `last_checked`, so the rotation moves on.
+   **Depth beats breadth.** Deep-check the next 40 clubs in order (more if time allows, each one deep). Never set
+   `depth` "quick" and never set `last_checked` on a club you only glanced at: leave it null for the next run.
 3. **Add what is missing.** Every tournament a club shows for this or the next year that is not in `data/tournaments/`
    (check name, city and month) goes into the batch in SCHEMA format, from the club's or tournament's own page. Also
    update known tournaments whose details on the page differ from our data.
