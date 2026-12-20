@@ -1,0 +1,145 @@
+{
+  "id": "noormarkku-cup",
+  "name": "Noormarkku Cup",
+  "organizer": {
+    "name": "Noormarkun Koitto",
+    "website": "https://www.noormarkunkoitto.fi"
+  },
+  "city": "Pori",
+  "region": "Satakunta",
+  "venues": [
+    "Noormarkun urheilukenttä"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2025,
+      "start_date": "2025-06-15",
+      "end_date": "2025-06-15",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.noormarkunkoitto.fi/jalkapallo/joukkueet/15898/uutiset/65050/noormarkku-cup-1462026",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "categories"
+          ]
+        },
+        {
+          "url": "https://fudisturnaus.com/api/v1/public/tournaments/5765",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "venues"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2026,
+      "start_date": "2026-06-13",
+      "end_date": "2026-06-13",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": "16 joukkuetta (P10 Haaste ja Harraste)",
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.noormarkunkoitto.fi/jalkapallo/joukkueet/15898/uutiset/65050/noormarkku-cup-1462026",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "categories"
+          ]
+        },
+        {
+          "url": "https://fudisturnaus.com/api/v1/public/tournaments/5765",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "venues"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.noormarkunkoitto.fi/jalkapallo/joukkueet/15898/uutiset/65050/noormarkku-cup-1462026",
+      "contacts": [],
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "2026: la 13.6. P10 haaste- ja harrastetasoilla, sijoituspelit ja finaalit, kolme parasta palkitaan; ilmoittautuminen päättyi 30.4.2026. 2025: su 15.6. P9 (2016). 2027 ei vielä ilmoitettu.",
+      "sources": [
+        {
+          "url": "https://www.noormarkunkoitto.fi/jalkapallo/joukkueet/15898/uutiset/65050/noormarkku-cup-1462026",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "categories"
+          ]
+        },
+        {
+          "url": "https://fudisturnaus.com/api/v1/public/tournaments/5765",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "venues"
+          ]
+        }
+      ]
+    }
+  ]
+}

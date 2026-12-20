@@ -1,0 +1,89 @@
+{
+  "id": "mainio-turnaus",
+  "name": "Mainio-turnaus",
+  "organizer": {
+    "name": "Mynämäen Pallo -53",
+    "website": "https://www.mynpa.fi/"
+  },
+  "city": "Mynämäki",
+  "region": "Varsinais-Suomi",
+  "venues": [
+    "Laurin koulun KHT"
+  ],
+  "surface": "unknown",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-05-02",
+      "end_date": "2026-05-02",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": "17 joukkuetta (T2014, T2015, T2016)",
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://fudisturnaus.com/api/v1/public/tournaments/7052",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "categories",
+            "venues"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "2026: la 2.5. tytöt T2014–T2016 (Laurin koulun KHT, Virastotie 3, Mynämäki). 2027 ei vielä ilmoitettu.",
+      "sources": [
+        {
+          "url": "https://fudisturnaus.com/api/v1/public/tournaments/7052",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "categories",
+            "venues"
+          ]
+        }
+      ]
+    }
+  ]
+}

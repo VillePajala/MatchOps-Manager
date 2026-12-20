@@ -1,0 +1,89 @@
+{
+  "id": "pomarkku-cup",
+  "name": "Pomarkku Cup",
+  "organizer": {
+    "name": "Pomarkun Ura (PomU)",
+    "website": "https://fudisturnaus.com/api/v1/public/tournaments/7085"
+  },
+  "city": "Pomarkku",
+  "region": "Satakunta",
+  "venues": [
+    "Pomarkun jalkapallokenttä"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-06-27",
+      "end_date": "2026-06-28",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://fudisturnaus.com/api/v1/public/tournaments/7085",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "categories",
+            "fee"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "Vuoden 2026 turnaus: 27.6. P8 (2018) 5v5; 28.6. P7 (2019) 5v5; 1 × 25 min, 3–4 ottelua/joukkue; 40 €/joukkue; suunnattu vähemmän pelanneille. Vuoden 2027 päivämääriä ei ole vielä julkaistu.",
+      "sources": [
+        {
+          "url": "https://fudisturnaus.com/api/v1/public/tournaments/7085",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "categories",
+            "fee"
+          ]
+        }
+      ]
+    }
+  ]
+}

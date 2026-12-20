@@ -181,3 +181,8 @@ last checked). The monthly club check in RESEARCH_RUN.md keeps them up to date.
 - fudisturnaus.com `/api/v1/public/tournaments` (use `curl -L`) lists club-run events with organiser names (e.g. "FC RP" = FC Ruskon Pallo); `/api/v1/public/tournaments/<id>` gives age groups and info text.
 - Any `<x>.torneopal.fi` answers 200 with a placeholder, so guessed subdomains prove nothing. gameresultsonline.com/<club> works only for exact slugs (fc-sport, fc-inter-turku, fcnokia, ff-jaro); a 404 proves nothing.
 - Jopox club sites are client-rendered with no sitemap; use WebFetch and open the menu and news pages. Floorball and senior futsal clubs in the club list host no junior football tournaments.
+
+## Club check findings (lansi, 2026-12-20, third pass)
+- peu.fi, laitilanjyske.fi, nops.fi, oulaistenhuima.fi answer automated requests with a CloudFront 403, and sporttisaitti.com sites with an empty bot-challenge page; these clubs stay unchecked (not worked around). PeU's sitemap lists a recurring Nappulafutsal event (2023–2026) whose 2027 edition could not be read.
+- fudisturnaus.com `/api/v1/public/tournaments/<id>` surfaced small club events missing from the Palloliitto list (Noormarkku Cup, Pomarkku Cup, Mainio-turnaus, GP-Cup Masku); web search for these clubs returned mostly generic results.
+- laihianluja.fi works only with the `www.` prefix.
