@@ -1,0 +1,353 @@
+{
+  "id": "tikkurila-cup",
+  "name": "Tikkurila Cup",
+  "organizer": {
+    "name": "Tikkurilan Palloseura (TiPS)",
+    "website": "https://www.tikkurilacup.fi/"
+  },
+  "city": "Vantaa",
+  "region": "Uusimaa",
+  "venues": [
+    "Tikkurilan urheilupuisto"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-07-30",
+      "end_date": "2027-08-01",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "S",
+          "birth_year": 2021,
+          "level": "enemmän pelanneet",
+          "format": null
+        },
+        {
+          "gender": "S",
+          "birth_year": 2021,
+          "level": "vähemmän pelanneet",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": "kilpa",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": "yleis",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": "harraste",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": "kilpa",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": "yleis",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": "harraste",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "kilpa",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "yleis",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "harraste",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "kilpa",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "yleis",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "harraste",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "kilpa",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "yleis",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "harraste",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "kilpa",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "yleis",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "harraste",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": "kilpa",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": "yleis",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": "harraste",
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2020,
+          "level": "enemmän pelanneet",
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2020,
+          "level": "vähemmän pelanneet",
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2019,
+          "level": "enemmän pelanneet",
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2019,
+          "level": "vähemmän pelanneet",
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": "kilpa",
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": "yleis",
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": "harraste",
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": "kilpa",
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": "yleis",
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": "harraste",
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": "kilpa",
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": "yleis",
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": "harraste",
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2015,
+          "level": "kilpa",
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2015,
+          "level": "yleis",
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2015,
+          "level": "harraste",
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2015,
+          "level": "kilpa",
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2015,
+          "level": "yleis",
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2015,
+          "level": "harraste",
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2014,
+          "level": "kilpa",
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2014,
+          "level": "yleis",
+          "format": null
+        }
+      ],
+      "categories_text": "Pojat ja tytöt 6v (2021): enemmän pelanneet, vähemmän pelanneet; Pojat 7v–13v (2020–2014): kilpa, yleis, harraste; Tytöt 7v–8v (2020–2019): enemmän pelanneet, vähemmän pelanneet; Tytöt 9v–12v (2018–2015): kilpa, yleis, harraste; Tytöt 13v (2014): kilpa, yleis. Pelitavat 5v5 ja 8v8",
+      "fee_text": "Osallistumismaksu 0 €",
+      "fee_min_eur": 0,
+      "fee_max_eur": 0,
+      "packages_text": null,
+      "level_text": "Kilpa/elite; Yleis; Harraste; Nuorimmissa ikäluokissa enemmän ja vähemmän pelanneet",
+      "games_text": "5v5: vähintään 4 ottelua, yksipäiväinen, 1 × 18 min; 8v8: 5–6 ottelua, kolmipäiväinen, 1 × 25 min",
+      "results_text": "5v5: pisteitä ei lasketa, ei sijoitusta, kaikki joukkueet palkitaan mitaleilla; 8v8: lohkopeleissä voitosta 3 p, tasapelistä 1 p, sarjan kolme parasta palkitaan mitaleilla",
+      "terms_text": "Osallistumismaksu 0 €; Maksuton peruutus 30.4.2027 asti; Peruutusmaksu/peliryhmä: 1.–31.5. 100 €; 1.–30.6. 200 €; 1.–16.7. 300 €; 17.7.–1.8. 500 €; Peruutus sähköpostilla tikkurilacup@tips.fi",
+      "team_count_text": "Useita satoja joukkueita; lähes 2000 peliä",
+      "registration_url": "https://tikkurilacup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=tips_0015",
+      "official_url": "https://www.tikkurilacup.fi/",
+      "contacts": [
+        {
+          "name": null,
+          "role": "Peruutukset",
+          "email": "tikkurilacup@tips.fi",
+          "phone": null
+        }
+      ],
+      "status": "registration_open",
+      "confidence": "medium",
+      "notes": "Osallistuminen ilmaista. Joukkue voi ilmoittaa samalle sarjatasolle enintään kaksi peliryhmää. Pojat 2017 kilpasarjassa pelimuoto alustavasti 8v8 (useampipäiväinen). Säännöt alustavat, lopulliset tarkentuvat myöhemmin. Järjestäjä ei vakuuta pelaajia. Turnauksen oma sivu tikkurilacup.fi palautti Cloudflare-esteen (403), joten sitä ei voitu tarkistaa; tiedot Torneopalin ilmoittautumis- ja sääntösivuilta. Viime vuonna turnaus täyttyi kolmessa tunnissa (sivun mukaan).",
+      "sources": [
+        {
+          "url": "https://tikkurilacup.torneopal.fi/",
+          "accessed": "2026-12-19",
+          "supports": [
+            "categories",
+            "registration_url"
+          ]
+        },
+        {
+          "url": "https://tikkurilacup.torneopal.fi/taso/saannot.php",
+          "accessed": "2026-12-19",
+          "supports": [
+            "categories"
+          ]
+        },
+        {
+          "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates"
+          ]
+        },
+        {
+          "url": "https://tikkurilacup.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=tips_0015",
+          "accessed": "2026-12-19",
+          "supports": [
+            "fee",
+            "terms",
+            "categories",
+            "level",
+            "games",
+            "dates",
+            "contacts",
+            "registration_url"
+          ]
+        }
+      ]
+    }
+  ]
+}

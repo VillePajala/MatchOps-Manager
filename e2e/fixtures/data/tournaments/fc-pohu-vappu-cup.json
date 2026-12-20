@@ -1,0 +1,161 @@
+{
+  "id": "fc-pohu-vappu-cup",
+  "name": "FC POHU Vappu Cup",
+  "organizer": {
+    "name": "Pohjois-Haagan Urheilijat FC POHU",
+    "website": "https://www.fcpohu.fi"
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [
+    "POHU Areena (Lassilan liikuntapuisto, Laurinniitynpolku 2)"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-04-25",
+      "end_date": "2027-04-25",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "T",
+          "birth_year": 2020,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2020,
+          "level": "harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2021,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2021,
+          "level": "harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": "harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2019,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2019,
+          "level": "harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": "kilpa",
+          "format": "7v7"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": "harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2015,
+          "level": "haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2015,
+          "level": "harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": "haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": "harraste",
+          "format": "8v8"
+        }
+      ],
+      "categories_text": "T6-7 (2020–2021) 5v5 klo 9–12; T8-9 (2018–2019) 5v5 klo 9–12; T10 (2017) kilpa 7v7, haaste ja harraste 5v5 klo 13–16; T11-12 (2015–2016) 8v8 klo 16–19",
+      "fee_text": "5v5: 105 €/joukkue (80 € 15.1.2027 asti); 7v7 ja 8v8: 115 €/joukkue (90 € 15.1.2027 asti)",
+      "fee_min_eur": 80,
+      "fee_max_eur": 115,
+      "packages_text": null,
+      "level_text": "Kilpa (T10 7v7); Haaste; Harraste",
+      "games_text": "3 ottelua/joukkue; 1 × 25 min; 4 joukkueen lohkot",
+      "results_text": "Pokaali lohkon voittajalle",
+      "terms_text": "Kaikki pelaa -säännöt",
+      "team_count_text": null,
+      "registration_url": "https://www.fcpohu.fi/turnaukset/vappucup2027/",
+      "official_url": "https://www.fcpohu.fi/turnaukset/vappucup2027/",
+      "contacts": [
+        {
+          "name": "Vappu Ylinen",
+          "role": "Turnausvastaava",
+          "email": "vappu.ylinen@fcpohu.fi",
+          "phone": "+358 40 702 1179"
+        },
+        {
+          "name": "Juha-Pekka Partanen",
+          "role": "Toiminnanjohtaja",
+          "email": "juha-pekka.partanen@fcpohu.fi",
+          "phone": null
+        }
+      ],
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "Tytöt; Paitsioalue rangaistusalueen rajasta 2015 ja 2016 8v8- sekä 2017 7v7 kilpa-sarjoissa",
+      "sources": [
+        {
+          "url": "https://www.fcpohu.fi/turnaukset/vappucup2027/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "categories",
+            "fee",
+            "games",
+            "contacts",
+            "registration"
+          ]
+        }
+      ]
+    }
+  ]
+}

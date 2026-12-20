@@ -6,3 +6,6 @@ next-env.d.ts
 coverage
 /*.png
 .vercel
+.next-e2e
+test-results
+playwright-report

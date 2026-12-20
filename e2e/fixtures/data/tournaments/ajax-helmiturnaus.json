@@ -1,0 +1,182 @@
+{
+  "id": "ajax-helmiturnaus",
+  "name": "Helmiturnaus P12 2027",
+  "organizer": {
+    "name": "Ajax-Sarkkiranta ry",
+    "website": "https://www.ajaxsarkkiranta.fi/"
+  },
+  "city": "Kempele",
+  "region": "Pohjois-Pohjanmaa",
+  "venues": [
+    "Kempele Areena"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": "kilpa 1, kilpa 2 (max 8 joukkuetta), haaste 1, haaste 2 (max 6)",
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "finished",
+      "confidence": "medium",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://ajaxsarkkiranta.jopox.fi/seura/400/turnausinfo",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "categories"
+          ]
+        },
+        {
+          "url": "https://ajaxsarkkiranta.jopox.fi/lomakkeet",
+          "accessed": "2026-12-19",
+          "supports": [
+            "registration_deadline"
+          ]
+        },
+        {
+          "url": "https://www.ajaxsarkkiranta.fi/uutiset/143968/ajax-ja-ols-hallitsivat-helmiturnauksen-sarjoja",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_edition"
+          ]
+        },
+        {
+          "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "venues"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": "2027-02-13",
+      "end_date": "2027-02-14",
+      "registration_opens": null,
+      "registration_deadline": "2027-01-31",
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "Liiga",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "Ykkönen",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "Kakkonen",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "Kolmonen",
+          "format": "8v8"
+        }
+      ],
+      "categories_text": "P12 (2015 synt.), sarjat Liiga, Ykkönen, Kakkonen ja Kolmonen; enintään 8 joukkuetta/sarja; 8v8, 5 ottelua, 1 x 25 min",
+      "fee_text": "Osallistumismaksu 300 € / joukkue (laskutetaan ilmoittautumisen päätyttyä, eräpäivä 7.2.2027)",
+      "fee_min_eur": 300,
+      "fee_max_eur": 300,
+      "packages_text": null,
+      "level_text": "Liiga; Ykkönen; Kakkonen; Kolmonen. Enintään 8 joukkuetta/taso",
+      "games_text": "5 ottelua/joukkue; 1 × 25 min",
+      "results_text": "Tulokset julkaistaan Otteluohjelma ja tulokset -sivulla; Sarjajärjestys ratkaistaan mm. keskinäisillä otteluilla ja maalierolla",
+      "terms_text": "Ilmoittautuminen sitova; Ilmoittautuminen/peruminen viim. 31.1.2027; Lasku ilmoittautumisen päätyttyä, eräpäivä 7.2.2027; Maksua ei palauteta peruutuksesta määräajan jälkeen",
+      "team_count_text": "enintään 32 joukkuetta (4 sarjaa x 8)",
+      "registration_url": "https://www.ajaxsarkkiranta.fi/lomakkeet/14355/ilmoittautuminen-jouluturnaus-2911-tai-joulusarkkis-3011-tam",
+      "official_url": "https://www.ajaxsarkkiranta.fi/seura/1483/info-saannot-ja-ilmoittautuminen",
+      "contacts": [
+        {
+          "name": "Ville Rautio",
+          "role": "Yhteyshenkilö",
+          "email": "ville.rautio@ajaxsarkkiranta.fi",
+          "phone": "050 4664 257"
+        },
+        {
+          "name": "Raine Pernu",
+          "role": "Yhteyshenkilö",
+          "email": "raine.pernu@ajaxsarkkiranta.fi",
+          "phone": "050 3019 539"
+        }
+      ],
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "Kempele Areena (Pelaajapolku 3). Liiga ja Ykkönen la, Kakkonen ja Kolmonen su. Sitova ilmoittautuminen/peruminen 31.1.2027 mennessä. Ilmoittautuneita 17.12.2026 mm. Hercules, KuPS, OLS, FC Ylivieska – kaikissa sarjoissa vielä tilaa. Lomake on yhteinen seuran muiden turnausten kanssa (pois käytöstä hetken 12.1. alkaen). Palloliiton listaus: 13.–14.2.2027 Linnakangas.",
+      "sources": [
+        {
+          "url": "https://ajaxsarkkiranta.jopox.fi/seura/400/turnausinfo",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "categories"
+          ]
+        },
+        {
+          "url": "https://ajaxsarkkiranta.jopox.fi/lomakkeet",
+          "accessed": "2026-12-19",
+          "supports": [
+            "registration_deadline"
+          ]
+        },
+        {
+          "url": "https://www.ajaxsarkkiranta.fi/uutiset/143968/ajax-ja-ols-hallitsivat-helmiturnauksen-sarjoja",
+          "accessed": "2026-12-19",
+          "supports": [
+            "past_edition"
+          ]
+        },
+        {
+          "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "venues"
+          ]
+        },
+        {
+          "url": "https://www.ajaxsarkkiranta.fi/seura/1483/info-saannot-ja-ilmoittautuminen",
+          "accessed": "2026-12-19",
+          "supports": [
+            "dates",
+            "venue",
+            "fee",
+            "categories",
+            "registration_deadline",
+            "registration_url",
+            "status"
+          ]
+        }
+      ]
+    }
+  ]
+}

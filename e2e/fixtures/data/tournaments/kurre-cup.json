@@ -1,0 +1,94 @@
+{
+  "id": "kurre-cup",
+  "name": "Kurre Cup",
+  "organizer": {
+    "name": "GrIFK Fotboll",
+    "website": "https://grifkfotboll.fi"
+  },
+  "city": "Kauniainen",
+  "region": "Uusimaa",
+  "venues": [
+    "GrIFK Areena"
+  ],
+  "surface": "unknown",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-12-06",
+      "end_date": "2026-12-06",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://grifkfotboll.fi/toiminta/turnaukset/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "past_edition",
+            "categories"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://grifkfotboll.fi/toiminta/turnaukset/",
+      "contacts": [
+        {
+          "name": "Jukka Aakko",
+          "role": "Harrastepäällikkö",
+          "email": "jukka.aakko@grifkfotboll.fi",
+          "phone": "+358 50 557 0012"
+        }
+      ],
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "2026: itsenäisyyspäivänä, pojat 2018–2021 (EP/VP-tasot), 5v5, 4 ottelua × 17 min; tytöt saivat pelata poikien sarjoissa",
+      "sources": [
+        {
+          "url": "https://grifkfotboll.fi/toiminta/turnaukset/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "past_edition",
+            "categories"
+          ]
+        }
+      ]
+    }
+  ]
+}

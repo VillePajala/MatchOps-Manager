@@ -152,7 +152,9 @@ export function formatDateRange(start: string | null, end: string | null): strin
   return `${s.day}.${s.m}.${s.y}–${e.day}.${e.m}.${e.y}`;
 }
 
+/** Today in Helsinki as YYYY-MM-DD. FIXED_TODAY pins it for end-to-end tests (server-side only). */
 export function todayHelsinki(): string {
+  if (process.env.FIXED_TODAY) return process.env.FIXED_TODAY;
   return new Intl.DateTimeFormat("sv-SE", { timeZone: "Europe/Helsinki" }).format(new Date());
 }
 
