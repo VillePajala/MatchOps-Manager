@@ -3,7 +3,7 @@
   "name": "Spring Cup",
   "organizer": {
     "name": "Fotbollsföreningen ÅIFK rf (Åbo IFK)",
-    "website": null
+    "website": "https://www.aifk.fi/"
   },
   "city": "Turku",
   "region": "Varsinais-Suomi",
@@ -55,14 +55,14 @@
         }
       ],
       "categories_text": "Haastetaso: P12 8v8 (2 × 20 min); P11 8v8 (2 × 15 min); T11/12 8v8 (2 × 15 min); P10 5v5 (2 × 15 min)",
-      "fee_text": "P12: 270 €/joukkue (early bird 250 €); P10, P11, T11/12: 250 €/joukkue (early bird 230 €). Early bird -hinta 25.1.2027 mennessä ilmoittautuville",
+      "fee_text": "P12: 270 €/joukkue (early bird 250 €); P10, P11, T11/12: 250 €/joukkue (early bird 230 €); Early bird -hinta 25.1.2027 mennessä ilmoittautuville",
       "fee_min_eur": 230,
       "fee_max_eur": 270,
-      "packages_text": "Turnauskiintiö Sokos Hotel Kupittaalla nimellä Spring Cup 2027; turnausalueella buffetti ja lounas molempina päivinä",
+      "packages_text": "Turnauskiintiö Sokos Hotel Kupittaalla nimellä Spring Cup 2027",
       "level_text": "Haaste",
-      "games_text": "3 alkusarjan ottelua la; 2 sijoitusottelua su; P12 2 × 20 min; P11, T11/12 ja P10 2 × 15 min",
+      "games_text": "3 alkusarjan ottelua la; 2 sijoitusottelua su",
       "results_text": null,
-      "terms_text": "Ilmoittautuminen viimeistään 28.2.2027; Peruutuksesta sen jälkeen osallistumismaksua ei palauteta",
+      "terms_text": "Ilmoittautuminen viimeistään 28.2.2027; Peruutuksesta sen jälkeen osallistumismaksua ei palauteta; Early bird -aikana ilmoittautuneet laskutetaan early bird -hinnoin",
       "team_count_text": null,
       "registration_url": "https://springcup.torneopal.fi/",
       "official_url": "https://springcup.torneopal.fi/",
@@ -80,9 +80,9 @@
           "phone": "0405259029"
         }
       ],
-      "status": "announced",
+      "status": "registration_open",
       "confidence": "high",
-      "notes": "Pelikentät Kupittaa 2A/2B ja 5A/5B (keinonurmi). Ilmoittautuminen Torneopalin kautta; ilmoittautumislomaketta ei vielä aktiivisena 19.12.2026. Voittajajoukkueet palkitaan pokaalein, kaikki joukkueet saavat mitalit.",
+      "notes": "Seura tiedotti 14.12.2026 ilmoittautumisen olevan auki.",
       "sources": [
         {
           "url": "https://tulospalvelu.palloliitto.fi/tournaments",
@@ -94,13 +94,25 @@
         },
         {
           "url": "https://springcup.torneopal.fi/",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "supports": [
             "dates",
             "categories",
             "fee",
             "registration_deadline",
-            "venues"
+            "venues",
+            "packages",
+            "contacts",
+            "status"
+          ]
+        },
+        {
+          "url": "https://www.aifk.fi/uutiset/68613/spring-cup-ilmoittautuminen-on-auki-spring-cup-anmalan-ar-op",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "fee",
+            "status"
           ]
         }
       ]

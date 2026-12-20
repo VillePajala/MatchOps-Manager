@@ -1,0 +1,472 @@
+[
+ {
+  "series_id": "spring-cup-turku",
+  "name": "Spring Cup",
+  "organizer": {
+   "name": "Fotbollsföreningen ÅIFK rf (Åbo IFK)",
+   "website": "https://www.aifk.fi/"
+  },
+  "city": "Turku",
+  "region": "Varsinais-Suomi",
+  "venues": [
+   "Kupittaa 2A/2B",
+   "Kupittaa 5A/5B"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-04-24",
+   "end_date": "2027-04-25",
+   "registration_opens": null,
+   "registration_deadline": "2027-02-28",
+   "categories": [
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": "Haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": "Haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2015,
+     "level": "Haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2016,
+     "level": "Haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": "Haaste",
+     "format": "5v5"
+    }
+   ],
+   "categories_text": "Haastetaso: P12 8v8 (2 × 20 min); P11 8v8 (2 × 15 min); T11/12 8v8 (2 × 15 min); P10 5v5 (2 × 15 min)",
+   "fee_text": "P12: 270 €/joukkue (early bird 250 €); P10, P11, T11/12: 250 €/joukkue (early bird 230 €); Early bird -hinta 25.1.2027 mennessä ilmoittautuville",
+   "fee_min_eur": 230,
+   "fee_max_eur": 270,
+   "packages_text": "Turnauskiintiö Sokos Hotel Kupittaalla nimellä Spring Cup 2027",
+   "level_text": "Haaste",
+   "games_text": "3 alkusarjan ottelua la; 2 sijoitusottelua su",
+   "results_text": null,
+   "terms_text": "Ilmoittautuminen viimeistään 28.2.2027; Peruutuksesta sen jälkeen osallistumismaksua ei palauteta; Early bird -aikana ilmoittautuneet laskutetaan early bird -hinnoin",
+   "team_count_text": null,
+   "registration_url": "https://springcup.torneopal.fi/",
+   "official_url": "https://springcup.torneopal.fi/",
+   "contacts": [
+    {
+     "name": "Iida Laitila",
+     "role": "Seurakoordinaattori",
+     "email": "iida.laitila@ffaifk.fi",
+     "phone": "0413278019"
+    },
+    {
+     "name": "Lena Hindström-Pesu",
+     "role": "Toiminnanjohtaja",
+     "email": "lena.hindstrom-pesu@ffaifk.fi",
+     "phone": "0405259029"
+    }
+   ],
+   "status": "registration_open"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://springcup.torneopal.fi/",
+    "accessed": "2026-12-20",
+    "supports": [
+     "dates",
+     "categories",
+     "fee",
+     "registration_deadline",
+     "venues",
+     "packages",
+     "contacts",
+     "status"
+    ]
+   },
+   {
+    "url": "https://www.aifk.fi/uutiset/68613/spring-cup-ilmoittautuminen-on-auki-spring-cup-anmalan-ar-op",
+    "accessed": "2026-12-20",
+    "supports": [
+     "dates",
+     "fee",
+     "status"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Seura tiedotti 14.12.2026 ilmoittautumisen olevan auki."
+ },
+ {
+  "series_id": "ilves-viking-line-turnaus",
+  "name": "Viking Line -turnaus (Ilves Futis-Liiga)",
+  "organizer": {
+   "name": "Ilves ry, Ilves Futis-Liiga",
+   "website": "https://ilvesfutisliiga.fi/"
+  },
+  "city": "Tampere",
+  "region": "Pirkanmaa",
+  "venues": [],
+  "surface": "unknown",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": null,
+   "end_date": null,
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [],
+   "categories_text": null,
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": null,
+   "results_text": null,
+   "terms_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": "https://ilvesfutisliiga.fi/peli-ja-kilpailutoiminta/",
+   "contacts": [],
+   "status": "unknown"
+  },
+  "past_editions_seen": [
+   {
+    "year": 2026,
+    "start_date": "2026-08-01",
+    "end_date": "2026-08-02",
+    "team_count_text": null
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ilvesfutisliiga.fi/peli-ja-kilpailutoiminta/",
+    "accessed": "2026-12-20",
+    "supports": [
+     "dates",
+     "categories"
+    ]
+   }
+  ],
+  "confidence": "low",
+  "notes": "Ilves Futis-Liigan kauden huipennus. Osa 2 (P14, P16–P15, T14–T13, T16–T15, naisten harraste) 1.–2.8.2026 oli avoin kaikille tason 4 ja 5 joukkueille. Osa 1 (P5–P13, T6–T5–T12–T11) 25.–26.7.2026 on Futis-Liigan omille ikäluokille."
+ },
+ {
+  "series_id": "fc-komu-cup",
+  "name": "KoMu Cup",
+  "organizer": {
+   "name": "FC KoMu",
+   "website": "https://www.fckomu.fi"
+  },
+  "city": "Mustasaari",
+  "region": "Pohjanmaa",
+  "venues": [
+   "Smedsby Gräsplan"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": null,
+   "end_date": null,
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [],
+   "categories_text": null,
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": "P12: 8v8, 2 × 15 min; P10: 8v8, 1 × 25 min",
+   "results_text": null,
+   "terms_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": "https://fudisturnaus.com/t/komu-cup-p12",
+   "contacts": [],
+   "status": "unknown"
+  },
+  "past_editions_seen": [
+   {
+    "year": 2026,
+    "start_date": "2026-09-19",
+    "end_date": "2026-09-25",
+    "team_count_text": null
+   },
+   {
+    "year": 2025,
+    "start_date": "2025-09-20",
+    "end_date": "2025-09-21",
+    "team_count_text": null
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://fudisturnaus.com/api/v1/public/tournaments/komu-cup-p12",
+    "accessed": "2026-12-20",
+    "supports": [
+     "dates",
+     "games",
+     "venues"
+    ]
+   },
+   {
+    "url": "https://fudisturnaus.com/api/v1/public/tournaments/komu-cup-p10",
+    "accessed": "2026-12-20",
+    "supports": [
+     "dates",
+     "games",
+     "venues"
+    ]
+   }
+  ],
+  "confidence": "low",
+  "notes": "Syyskuun yksipäiväisiä ikäluokkaturnauksia Smedsby Gräsplanilla. 2026: 19.9. P12 haaste 8v8; 25.9. P10 haaste 8v8; P7 28.9. peruttu. 2025: 20.9. P11; 21.9. P8 ja P9 miniturnaus. Vuoden 2027 päivät eivät ole vielä julkaistu."
+ },
+ {
+  "series_id": "ruskaturnaus",
+  "name": "Ruskaturnaus",
+  "organizer": {
+   "name": "FC Ruskon Pallo",
+   "website": "https://fcruskonpallo.fi/"
+  },
+  "city": "Rusko",
+  "region": "Varsinais-Suomi",
+  "venues": [
+   "Ruskon KHT, Talkootie 3"
+  ],
+  "surface": "unknown",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": null,
+   "end_date": null,
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [],
+   "categories_text": null,
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": null,
+   "results_text": null,
+   "terms_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": null,
+   "contacts": [],
+   "status": "unknown"
+  },
+  "past_editions_seen": [
+   {
+    "year": 2026,
+    "start_date": "2026-09-05",
+    "end_date": "2026-09-05",
+    "team_count_text": null
+   },
+   {
+    "year": 2025,
+    "start_date": "2025-09-06",
+    "end_date": "2025-09-06",
+    "team_count_text": null
+   },
+   {
+    "year": 2024,
+    "start_date": "2024-09-07",
+    "end_date": "2024-09-07",
+    "team_count_text": null
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://fudisturnaus.com/api/v1/public/tournaments/8471",
+    "accessed": "2026-12-20",
+    "supports": [
+     "past_dates",
+     "existence",
+     "categories"
+    ]
+   },
+   {
+    "url": "https://fudisturnaus.com/api/v1/public/tournaments/4743",
+    "accessed": "2026-12-20",
+    "supports": [
+     "past_dates"
+    ]
+   },
+   {
+    "url": "https://fudisturnaus.com/api/v1/public/tournaments/848",
+    "accessed": "2026-12-20",
+    "supports": [
+     "past_dates"
+    ]
+   },
+   {
+    "url": "https://fcruskonpallo.fi/uutiset/150894/pt19-ruskaturnauksessa",
+    "accessed": "2026-12-20",
+    "supports": [
+     "past_dates"
+    ]
+   }
+  ],
+  "confidence": "low",
+  "notes": "Seuran oma syysturnaus Ruskon KHT:lla, pelattu syyskuun alussa lauantaina 2024–2026; 5.9.2026 sarjat P7 enemmän pelanneet, P7 vähemmän pelanneet ja P8; 6.9.2025 haastesarja, ei pistelaskua, kaikille mitali; 7.9.2024 P11 kilpa ja haaste. Vuoden 2027 päivämääriä ei ole julkaistu."
+ },
+ {
+  "series_id": "ff-jaro-amada-cup",
+  "name": "FF Jaro AMADA Cup",
+  "organizer": {
+   "name": "FF Jaro junior",
+   "website": "https://junior.ffjaro.fi/"
+  },
+  "city": "Pietarsaari",
+  "region": "Pohjanmaa",
+  "venues": [
+   "Raatimiehenhaka"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": null,
+   "end_date": null,
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [],
+   "categories_text": null,
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": null,
+   "results_text": null,
+   "terms_text": null,
+   "team_count_text": null,
+   "registration_url": "https://junior.ffjaro.fi/lomakkeet",
+   "official_url": "https://junior.ffjaro.fi/seura/1761/ff-jaro-amada-cup",
+   "contacts": [
+    {
+     "name": null,
+     "role": "Lisätiedot",
+     "email": "juniorinfo@ffjaro.fi",
+     "phone": null
+    }
+   ],
+   "status": "unknown"
+  },
+  "past_editions_seen": [
+   {
+    "year": 2026,
+    "start_date": "2026-06-03",
+    "end_date": "2026-09-16",
+    "team_count_text": null
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://junior.ffjaro.fi/seura/1761/ff-jaro-amada-cup",
+    "accessed": "2026-12-20",
+    "supports": [
+     "dates",
+     "categories",
+     "contacts"
+    ]
+   }
+  ],
+  "confidence": "low",
+  "notes": "2026: sarjat T6-7, T8-9, P6, P7, P8 ja P9; pelattiin keskiviikkoisin 3.–24.6. ja 5.8.–16.9.2026 (11 kierrosta) Raatimiehenhaassa Pietarsaaressa. 2027 tietoja ei vielä julkaistu."
+ },
+ {
+  "series_id": "ff-jaro-future-cup",
+  "name": "FF Jaro Future Cup",
+  "organizer": {
+   "name": "FF Jaro junior",
+   "website": "https://junior.ffjaro.fi/"
+  },
+  "city": "Pietarsaari",
+  "region": "Pohjanmaa",
+  "venues": [],
+  "surface": "unknown",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": null,
+   "end_date": null,
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [],
+   "categories_text": null,
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": null,
+   "results_text": null,
+   "terms_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": "https://junior.ffjaro.fi/seura/1763/ff-jaro-future-cup",
+   "contacts": [
+    {
+     "name": null,
+     "role": "Lisätiedot",
+     "email": "juniorinfo@ffjaro.fi",
+     "phone": null
+    }
+   ],
+   "status": "unknown"
+  },
+  "past_editions_seen": [
+   {
+    "year": 2026,
+    "start_date": "2026-11-27",
+    "end_date": "2026-12-06",
+    "team_count_text": "P2012 27.–29.11. 5 joukkuetta; P2013 4.–6.12. 8 joukkuetta"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://junior.ffjaro.fi/seura/1763/ff-jaro-future-cup",
+    "accessed": "2026-12-20",
+    "supports": [
+     "categories",
+     "contacts"
+    ]
+   },
+   {
+    "url": "https://gameresultsonline.com/ff-jaro",
+    "accessed": "2026-12-20",
+    "supports": [
+     "dates",
+     "team_count"
+    ]
+   }
+  ],
+  "confidence": "low",
+  "notes": "Kutsuturnaus pojille, yksi ikäluokka per viikonloppu. 2026: P2012 27.–29.11. ja P2013 4.–6.12. Pietarsaaressa. 2027 päivämääriä ei vielä julkaistu."
+ }
+]
