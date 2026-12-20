@@ -1,0 +1,90 @@
+{
+  "id": "gnistan-wapputurnaus",
+  "name": "Aktia Wapputurnaus",
+  "organizer": {
+    "name": "IF Gnistan",
+    "website": "https://gnistan.fi"
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [
+    "Markku.fi Areena, Oulunkylä",
+    "Pikkupekka-areena, Oulunkylä"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-05-01",
+      "end_date": "2027-05-02",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "S",
+          "birth_year": 2020,
+          "level": null,
+          "format": "5v5"
+        }
+      ],
+      "categories_text": "P2017 kilpa, haaste ja harraste 8v8; P2018 kilpa, haaste ja harraste 5v5; P2019 kilpa, haaste ja harraste 5v5; PT2020/2021 enemmän ja vähemmän pelanneet 5v5",
+      "fee_text": "P2017 kilpa 200 €/joukkue; P2017 haaste ja harraste 170 €/joukkue; P2018 155 €/joukkue; P2019 155 €/joukkue; PT2020/2021 135 €/joukkue",
+      "fee_min_eur": 135,
+      "fee_max_eur": 200,
+      "packages_text": null,
+      "level_text": "Kilpa; Haaste; Harraste",
+      "games_text": "Ottelun pituus 1 × 25 min; P2017 kilpa vähintään 5 ottelua; P2017 haaste ja harraste 4–5 ottelua; P2018 ja P2019 4 ottelua; PT2020/2021 3 ottelua",
+      "results_text": "P2017: kolme parasta saa mitalit ja sarjan voittaja joukkuepystin; muissa ikäluokissa kaikki pelaajat saavat mitalin",
+      "terms_text": "Maksuton peruutus 28.2.2027 asti; sen jälkeen 50 % maksusta",
+      "team_count_text": null,
+      "registration_url": "https://forms.gle/V89BYWG6CTZGVBCt5",
+      "official_url": "https://gnistan.fi/wapputurnaus",
+      "contacts": [
+        {
+          "name": null,
+          "role": "Turnauksen sähköposti",
+          "email": "wapputurnaus.gnistan@gmail.com",
+          "phone": null
+        }
+      ],
+      "status": "announced",
+      "confidence": "high",
+      "notes": "Järjestäjinä IF Gnistanin P2017- ja P2018-joukkueet. Ottelut Markku.fi- ja Pikkupekka-areenoilla. Sarjakohtaiset aikataulut alustavia.",
+      "sources": [
+        {
+          "url": "https://gnistan.fi/wapputurnaus",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "fee",
+            "categories",
+            "games",
+            "terms",
+            "contacts"
+          ]
+        }
+      ]
+    }
+  ]
+}

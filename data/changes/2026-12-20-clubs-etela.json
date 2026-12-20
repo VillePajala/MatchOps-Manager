@@ -158,5 +158,117 @@
     "kind": "new",
     "year": 2027,
     "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "koips-p17-tekova-cup",
+    "name": "KoiPS P17 Tekova Cup",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "koips-u11-sujuva-cup",
+    "name": "U11 Boys Sujuva Cup",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "gnistan-wapputurnaus",
+    "name": "Aktia Wapputurnaus",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "gnistan-skidi-cup",
+    "name": "Skidi Cup",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "gnistan-kipinaturnaus",
+    "name": "Kipinäturnaus",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "gnistan-kipinagames",
+    "name": "Gnistan KipinäGames",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "gnistan-5v5-cup",
+    "name": "5v5 Cup",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "jatkasaari-summer-cup",
+    "name": "Jätkäsaari Summer Cup",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "registration_url",
+        "old": null,
+        "new": "https://ppjsummercup.torneopal.fi"
+      },
+      {
+        "field": "fee_text",
+        "old": null,
+        "new": "139 €/joukkue; 129 €/joukkue ilmoittautuminen ennen 30.1.2027"
+      },
+      {
+        "field": "categories_text",
+        "old": null,
+        "new": "P2019; tyttöjoukkueet tervetulleita; tasot Elite, Kilpa, Haaste, Harraste"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "id": "kapa-paivakoticup",
+    "name": "Päiväkoti Cup",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "lps-syysturnaus",
+    "name": "LPS Syysturnaus",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "lps-elocup",
+    "name": "LPS Elocup",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "pk-35-junioriapu-turnaus",
+    "name": "PK-35 Junioriapu-turnaus",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
   }
 ]

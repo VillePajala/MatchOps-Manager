@@ -1,0 +1,62 @@
+{
+  "id": "kapa-paivakoticup",
+  "name": "Päiväkoti Cup",
+  "organizer": {
+    "name": "Käpylän Pallo",
+    "website": "https://kapylanpallo.fi"
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [
+    "KäPa Campus, Vallilanlaakso"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "S",
+          "birth_year": null,
+          "level": null,
+          "format": "5v5"
+        }
+      ],
+      "categories_text": "Esikoulu- ja viskariryhmät, 5–7-vuotiaat, alueen päiväkodeista",
+      "fee_text": "Maksuton",
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": "2–4 ottelua/joukkue; 10 min",
+      "results_text": null,
+      "terms_text": "Ilmoittautuminen alkaa alkuvuodesta 2027",
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://kapylanpallo.fi/turnaukset/paivakoticup",
+      "contacts": [],
+      "status": "announced",
+      "confidence": "medium",
+      "notes": "Turnaus keväällä 2027, tarkka päivä ei vielä tiedossa; Käpylän Pallon valmentajat toimivat tuomareina; kaikki pelaajat saavat mitalin ja kunniakirjan; pallo koko 3.",
+      "sources": [
+        {
+          "url": "https://kapylanpallo.fi/turnaukset/paivakoticup",
+          "accessed": "2026-12-20",
+          "supports": [
+            "fee",
+            "categories",
+            "games",
+            "venue"
+          ]
+        }
+      ]
+    }
+  ]
+}

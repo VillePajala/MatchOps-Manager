@@ -1,0 +1,761 @@
+[
+ {
+  "series_id": "koips-p17-tekova-cup",
+  "name": "KoiPS P17 Tekova Cup",
+  "organizer": {
+   "name": "Koivukylän Palloseura",
+   "website": "https://www.koips.fi"
+  },
+  "city": "Vantaa",
+  "region": "Uusimaa",
+  "venues": [
+   "Sinelli Areena"
+  ],
+  "surface": "unknown",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": null,
+   "end_date": null,
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [],
+   "categories_text": null,
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": null,
+   "results_text": null,
+   "terms_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": "https://koips.fi/tapahtumat/turnaukset",
+   "contacts": [],
+   "status": "unknown"
+  },
+  "past_editions_seen": [
+   {
+    "year": 2026,
+    "start_date": "2026-09-05",
+    "end_date": "2026-09-05",
+    "team_count_text": "Kilpa, Haaste ja Harraste 10 joukkuetta/taso"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://koips.fi/tapahtumat/turnaukset",
+    "accessed": "2026-12-20",
+    "supports": [
+     "dates",
+     "categories",
+     "fee"
+    ]
+   }
+  ],
+  "confidence": "low",
+  "notes": "2026: 5.9. P2017 5v5, 4 ottelua à 25 min, 140 €/joukkue (lisäjoukkueet samasta seurasta 120 €)."
+ },
+ {
+  "series_id": "koips-u11-sujuva-cup",
+  "name": "U11 Boys Sujuva Cup",
+  "organizer": {
+   "name": "Koivukylän Palloseura",
+   "website": "https://www.koips.fi"
+  },
+  "city": "Vantaa",
+  "region": "Uusimaa",
+  "venues": [
+   "Sinelli Areena"
+  ],
+  "surface": "unknown",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": null,
+   "end_date": null,
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [],
+   "categories_text": null,
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": null,
+   "results_text": null,
+   "terms_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": "https://sujuvacup.torneopal.fi/",
+   "contacts": [],
+   "status": "unknown"
+  },
+  "past_editions_seen": [
+   {
+    "year": 2026,
+    "start_date": "2026-08-30",
+    "end_date": "2026-08-30",
+    "team_count_text": "Kilpa, Haaste ja Harraste 8 joukkuetta/taso"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://koips.fi/tapahtumat/turnaukset",
+    "accessed": "2026-12-20",
+    "supports": [
+     "dates",
+     "categories",
+     "fee"
+    ]
+   }
+  ],
+  "confidence": "low",
+  "notes": "2026: 30.8. P2015 ja nuoremmat 8v8, 4 ottelua à 25 min, 150 €/joukkue."
+ },
+ {
+  "series_id": "gnistan-wapputurnaus",
+  "name": "Aktia Wapputurnaus",
+  "organizer": {
+   "name": "IF Gnistan",
+   "website": "https://gnistan.fi"
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [
+   "Markku.fi Areena, Oulunkylä",
+   "Pikkupekka-areena, Oulunkylä"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-05-01",
+   "end_date": "2027-05-02",
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": null,
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": null,
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": null,
+     "format": "5v5"
+    },
+    {
+     "gender": "S",
+     "birth_year": 2020,
+     "level": null,
+     "format": "5v5"
+    }
+   ],
+   "categories_text": "P2017 kilpa, haaste ja harraste 8v8; P2018 kilpa, haaste ja harraste 5v5; P2019 kilpa, haaste ja harraste 5v5; PT2020/2021 enemmän ja vähemmän pelanneet 5v5",
+   "fee_text": "P2017 kilpa 200 €/joukkue; P2017 haaste ja harraste 170 €/joukkue; P2018 155 €/joukkue; P2019 155 €/joukkue; PT2020/2021 135 €/joukkue",
+   "fee_min_eur": 135,
+   "fee_max_eur": 200,
+   "packages_text": null,
+   "level_text": "Kilpa; Haaste; Harraste",
+   "games_text": "Ottelun pituus 1 × 25 min; P2017 kilpa vähintään 5 ottelua; P2017 haaste ja harraste 4–5 ottelua; P2018 ja P2019 4 ottelua; PT2020/2021 3 ottelua",
+   "results_text": "P2017: kolme parasta saa mitalit ja sarjan voittaja joukkuepystin; muissa ikäluokissa kaikki pelaajat saavat mitalin",
+   "terms_text": "Maksuton peruutus 28.2.2027 asti; sen jälkeen 50 % maksusta",
+   "team_count_text": null,
+   "registration_url": "https://forms.gle/V89BYWG6CTZGVBCt5",
+   "official_url": "https://gnistan.fi/wapputurnaus",
+   "contacts": [
+    {
+     "name": null,
+     "role": "Turnauksen sähköposti",
+     "email": "wapputurnaus.gnistan@gmail.com",
+     "phone": null
+    }
+   ],
+   "status": "announced"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://gnistan.fi/wapputurnaus",
+    "accessed": "2026-12-20",
+    "supports": [
+     "dates",
+     "fee",
+     "categories",
+     "games",
+     "terms",
+     "contacts"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Järjestäjinä IF Gnistanin P2017- ja P2018-joukkueet. Ottelut Markku.fi- ja Pikkupekka-areenoilla. Sarjakohtaiset aikataulut alustavia."
+ },
+ {
+  "series_id": "gnistan-skidi-cup",
+  "name": "Skidi Cup",
+  "organizer": {
+   "name": "IF Gnistan",
+   "website": "https://gnistan.fi"
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [
+   "Markku.fi Areena, Oulunkylä",
+   "Pikkupekka-areena, Oulunkylä"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": null,
+   "end_date": null,
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [],
+   "categories_text": null,
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": null,
+   "results_text": null,
+   "terms_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": "https://gnistan.fi/en/gnistan-skidi-cup/",
+   "contacts": [],
+   "status": "unknown"
+  },
+  "past_editions_seen": [
+   {
+    "year": 2026,
+    "start_date": "2026-10-04",
+    "end_date": "2026-10-04",
+    "team_count_text": null
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://gnistan.fi/en/gnistan-skidi-cup/",
+    "accessed": "2026-12-20",
+    "supports": [
+     "dates"
+    ]
+   }
+  ],
+  "confidence": "low",
+  "notes": "2026: kolmas painos, P2018, P2019 ja P2020/21; turnaus täynnä. 2027 tietoja ei vielä julkaistu."
+ },
+ {
+  "series_id": "gnistan-kipinaturnaus",
+  "name": "Kipinäturnaus",
+  "organizer": {
+   "name": "IF Gnistan",
+   "website": "https://gnistan.fi"
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [
+   "Markku.fi Areena, Oulunkylä"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": null,
+   "end_date": null,
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [],
+   "categories_text": null,
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": null,
+   "results_text": null,
+   "terms_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": "https://gnistan.fi/kipinaturnaus/",
+   "contacts": [],
+   "status": "unknown"
+  },
+  "past_editions_seen": [
+   {
+    "year": 2026,
+    "start_date": "2026-09-05",
+    "end_date": "2026-09-06",
+    "team_count_text": "2025: 80 joukkuetta, 10 sarjaa"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://gnistan.fi/kipinaturnaus/",
+    "accessed": "2026-12-20",
+    "supports": [
+     "dates"
+    ]
+   }
+  ],
+  "confidence": "low",
+  "notes": "Tyttöjen turnaus (T2014–T2018/19), 2026 oli yhdeksäs painos. 2027 tietoja ei vielä julkaistu."
+ },
+ {
+  "series_id": "gnistan-kipinagames",
+  "name": "Gnistan KipinäGames",
+  "organizer": {
+   "name": "IF Gnistan",
+   "website": "https://gnistan.fi"
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [
+   "Markku.fi Areena, Oulunkylä"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": null,
+   "end_date": null,
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [],
+   "categories_text": null,
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": null,
+   "results_text": null,
+   "terms_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": "https://gnistan.fi/gnistan-kipinagames/",
+   "contacts": [],
+   "status": "unknown"
+  },
+  "past_editions_seen": [
+   {
+    "year": 2026,
+    "start_date": "2026-08-29",
+    "end_date": "2026-08-29",
+    "team_count_text": null
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://gnistan.fi/gnistan-kipinagames/",
+    "accessed": "2026-12-20",
+    "supports": [
+     "dates",
+     "fee"
+    ]
+   }
+  ],
+  "confidence": "low",
+  "notes": "Aikuisten sekajoukkueiden harrasteturnaus 5v5, 170 €/joukkue (2026). 2027 tietoja ei vielä julkaistu."
+ },
+ {
+  "series_id": "gnistan-5v5-cup",
+  "name": "5v5 Cup",
+  "organizer": {
+   "name": "IF Gnistan",
+   "website": "https://gnistan.fi"
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [
+   "Markku.fi Areena, Oulunkylä"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": null,
+   "end_date": null,
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [],
+   "categories_text": null,
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": null,
+   "results_text": null,
+   "terms_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": "https://gnistan.fi/5v5-cup/",
+   "contacts": [],
+   "status": "unknown"
+  },
+  "past_editions_seen": [
+   {
+    "year": 2026,
+    "start_date": "2026-09-20",
+    "end_date": "2026-09-20",
+    "team_count_text": null
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://gnistan.fi/5v5-cup/",
+    "accessed": "2026-12-20",
+    "supports": [
+     "dates",
+     "fee",
+     "categories"
+    ]
+   }
+  ],
+  "confidence": "low",
+  "notes": "Harrasteturnaus P/T 2008–2012, 5v5, 29 €/joukkue (2026); järjestetään yhdessä Palloliiton kanssa. 2027 tietoja ei vielä julkaistu."
+ },
+ {
+  "series_id": "jatkasaari-summer-cup",
+  "name": "Jätkäsaari Summer Cup",
+  "organizer": {
+   "name": "PPJ Jätkäsaari 2019",
+   "website": "https://ppj.fi"
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [
+   "Intersport Areena"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-08-22",
+   "end_date": "2027-08-22",
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": "Elite / Kilpa / Haaste / Harraste",
+     "format": "5v5"
+    }
+   ],
+   "categories_text": "P2019; tyttöjoukkueet tervetulleita; tasot Elite, Kilpa, Haaste, Harraste",
+   "fee_text": "139 €/joukkue; 129 €/joukkue ilmoittautuminen ennen 30.1.2027",
+   "packages_text": null,
+   "level_text": "Elite; Kilpa; Haaste; Harraste",
+   "games_text": "4 ottelua/joukkue; 1 × 20 min",
+   "results_text": null,
+   "terms_text": null,
+   "team_count_text": "32 joukkuetta; 8 joukkuetta/taso",
+   "registration_url": "https://ppjsummercup.torneopal.fi",
+   "official_url": "https://ppjsummercup.torneopal.fi",
+   "contacts": [],
+   "status": "announced"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://ppjsummercup.torneopal.fi",
+    "accessed": "2026-12-20",
+    "supports": [
+     "dates",
+     "fee",
+     "categories",
+     "games"
+    ]
+   },
+   {
+    "url": "https://ppj.fi/toiminta/ppjturnaukset/",
+    "accessed": "2026-12-20",
+    "supports": [
+     "dates",
+     "organizer"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Paikkoja rajoitetusti; otteluohjelma julkaistaan ilmoittautumisen päätyttyä."
+ },
+ {
+  "series_id": "kapa-paivakoticup",
+  "name": "Päiväkoti Cup",
+  "organizer": {
+   "name": "Käpylän Pallo",
+   "website": "https://kapylanpallo.fi"
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [
+   "KäPa Campus, Vallilanlaakso"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": null,
+   "end_date": null,
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [
+    {
+     "gender": "S",
+     "birth_year": null,
+     "level": null,
+     "format": "5v5"
+    }
+   ],
+   "categories_text": "Esikoulu- ja viskariryhmät, 5–7-vuotiaat, alueen päiväkodeista",
+   "fee_text": "Maksuton",
+   "packages_text": null,
+   "level_text": null,
+   "games_text": "2–4 ottelua/joukkue; 10 min",
+   "results_text": null,
+   "terms_text": "Ilmoittautuminen alkaa alkuvuodesta 2027",
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": "https://kapylanpallo.fi/turnaukset/paivakoticup",
+   "contacts": [],
+   "status": "announced"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://kapylanpallo.fi/turnaukset/paivakoticup",
+    "accessed": "2026-12-20",
+    "supports": [
+     "fee",
+     "categories",
+     "games",
+     "venue"
+    ]
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Turnaus keväällä 2027, tarkka päivä ei vielä tiedossa; Käpylän Pallon valmentajat toimivat tuomareina; kaikki pelaajat saavat mitalin ja kunniakirjan; pallo koko 3."
+ },
+ {
+  "series_id": "lps-syysturnaus",
+  "name": "LPS Syysturnaus",
+  "organizer": {
+   "name": "Laajasalon Palloseura LPS",
+   "website": "https://www.laajasalonpalloseura.fi"
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [
+   "Laajasalon Urheilupuisto"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": null,
+   "end_date": null,
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [],
+   "categories_text": null,
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": null,
+   "results_text": null,
+   "terms_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": "https://lpssyysturnaus.torneopal.fi/",
+   "contacts": [],
+   "status": "unknown"
+  },
+  "past_editions_seen": [
+   {
+    "year": 2026,
+    "start_date": "2026-09-12",
+    "end_date": "2026-09-13",
+    "team_count_text": "8 joukkuetta/sarja"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://laajasalonpalloseura.fi/toiminta/tapahtumat/",
+    "accessed": "2026-12-20",
+    "supports": [
+     "dates",
+     "fee",
+     "categories"
+    ]
+   },
+   {
+    "url": "https://lpssyysturnaus.torneopal.fi/",
+    "accessed": "2026-12-20",
+    "supports": [
+     "dates",
+     "fee",
+     "categories"
+    ]
+   }
+  ],
+  "confidence": "low",
+  "notes": "2026: P13 ja P12, kilpa/haaste/harraste; 189 €/joukkue; 8 joukkuetta/sarja"
+ },
+ {
+  "series_id": "lps-elocup",
+  "name": "LPS Elocup",
+  "organizer": {
+   "name": "Laajasalon Palloseura LPS",
+   "website": "https://www.laajasalonpalloseura.fi"
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [
+   "Laajasalon Urheilupuisto",
+   "Ilomäki"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": null,
+   "end_date": null,
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [],
+   "categories_text": null,
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": null,
+   "results_text": null,
+   "terms_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": "https://lpselocup26.torneopal.fi/",
+   "contacts": [],
+   "status": "unknown"
+  },
+  "past_editions_seen": [
+   {
+    "year": 2026,
+    "start_date": "2026-08-29",
+    "end_date": "2026-08-30",
+    "team_count_text": null
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://laajasalonpalloseura.fi/toiminta/tapahtumat/",
+    "accessed": "2026-12-20",
+    "supports": [
+     "dates",
+     "fee",
+     "categories"
+    ]
+   },
+   {
+    "url": "https://lpselocup26.torneopal.fi/",
+    "accessed": "2026-12-20",
+    "supports": [
+     "dates",
+     "fee",
+     "categories"
+    ]
+   }
+  ],
+  "confidence": "low",
+  "notes": "2026: 10- ja 11-vuotiaat tytöt ja pojat (2015–2016); 169 €/joukkue, 189 € 20.6. jälkeen. 2026-turnaus peruttiin vähäisten ilmoittautumisten vuoksi."
+ },
+ {
+  "series_id": "pk-35-junioriapu-turnaus",
+  "name": "PK-35 Junioriapu-turnaus",
+  "organizer": {
+   "name": "PK-35 Juniorit",
+   "website": "https://juniorit.pk-35.fi/"
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [
+   "Algeco Areena",
+   "Team Factory"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": null,
+   "end_date": null,
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [],
+   "categories_text": null,
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": null,
+   "results_text": null,
+   "terms_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": "https://juniorit.pk-35.fi/toiminta/turnaukset/",
+   "contacts": [],
+   "status": "unknown"
+  },
+  "past_editions_seen": [
+   {
+    "year": 2026,
+    "start_date": "2026-08-29",
+    "end_date": "2026-08-29",
+    "team_count_text": null
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://juniorit.pk-35.fi/toiminta/turnaukset/",
+    "accessed": "2026-12-20",
+    "supports": [
+     "dates",
+     "fee",
+     "categories"
+    ]
+   }
+  ],
+  "confidence": "low",
+  "notes": "2026: T2017–2019 ja P2017–2020; 90 €/joukkue; vähintään 3 ottelua 1 × 25 min; tuotto nuorten tukemiseen"
+ }
+]
