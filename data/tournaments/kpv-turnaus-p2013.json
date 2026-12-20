@@ -1,0 +1,96 @@
+{
+  "id": "kpv-turnaus-p2013",
+  "name": "KPV -turnaus (P2013 11v11)",
+  "organizer": {
+    "name": "Kokkolan Pallo-Veikot (KPV)",
+    "website": "https://www.kpv.fi/"
+  },
+  "city": "Kokkola",
+  "region": "Keski-Pohjanmaa",
+  "venues": [
+    "Santahaan urheilualue",
+    "Keskuskenttä"
+  ],
+  "surface": "outdoor",
+  "recurring": null,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-09-26",
+      "end_date": "2026-09-27",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": "9 joukkuetta",
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://fudisturnaus.com/tournaments/kpv-turnaus",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "venue",
+            "fee",
+            "categories",
+            "games",
+            "contacts"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://fudisturnaus.com/tournaments/kpv-turnaus",
+      "contacts": [],
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "2026: P2013 11v11, kilpa- ja haastetasot; 2 × 25 min; 300 €/joukkue tai 280 €/joukkue jos samasta seurasta useampi joukkue; Santahaan tekonurmi- ja nurmikentät sekä Keskuskentän tekonurmi; majoituksen ja ruokailun järjestämisessä autetaan; ilmoittautumiset KPV P13, Aki Lyyski 040-3154293, aki.lyyski@gmail.com. 2027 ei julkaistu",
+      "sources": [
+        {
+          "url": "https://fudisturnaus.com/tournaments/kpv-turnaus",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "venue",
+            "fee",
+            "categories",
+            "games",
+            "contacts"
+          ]
+        }
+      ]
+    }
+  ]
+}
