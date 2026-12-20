@@ -7,7 +7,10 @@ import { downloadIcs } from "@/lib/ics";
 import { deadlineList } from "@/lib/saved";
 import { Button } from "@/components/ui/Button";
 import { BackLink, Eyebrow, PageTitle } from "@/components/ui/Text";
+import { needsBackupReminder } from "@/lib/backup";
+import { BackupNotices, DataSafety } from "./DataSafety";
 import { SavedItem } from "./SavedItem";
+import { useBackup } from "./useBackup";
 import { Teams } from "./Teams";
 
 type Props = { rows: ClientRow[]; changes: Change[]; today: string };
@@ -19,6 +22,7 @@ export function MyList({ rows, changes, today }: Props) {
   const settings = useSettings().data;
   const teams = useTeams().data;
   const { saveSettings } = useSavedActions();
+  const backup = useBackup(today);
   // "Muuttunut" compares with the previous visit; remember it, then mark this visit as seen.
   const [prevSeen, setPrevSeen] = useState<string | null | undefined>(undefined);
   useEffect(() => {
@@ -48,6 +52,7 @@ export function MyList({ rows, changes, today }: Props) {
           Tallennetaan vain tähän selaimeen, ei puhelimen ja tietokoneen välillä. Testiversio.
         </p>
       </header>
+      <BackupNotices backup={backup} remind={needsBackupReminder(saved, settings, today)} />
       <Teams teams={teams} activeId={settings.active_team_id} />
       <section className="space-y-3">
         <Eyebrow as="h2">Tallennetut turnaukset · {entries.length}</Eyebrow>
@@ -65,6 +70,7 @@ export function MyList({ rows, changes, today }: Props) {
           </Button>
         )}
       </section>
+      <DataSafety backup={backup} hasData={saved.length + teams.length > 0} />
     </article>
   );
 }

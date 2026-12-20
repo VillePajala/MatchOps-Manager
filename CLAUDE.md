@@ -31,7 +31,8 @@ Next.js 16 (App Router) + React 19 + TypeScript + Tailwind 4 + Supabase + zod, J
   view can be bookmarked or shared. **Beta** (`?beta=1` on, `?beta=0` off, remembered in
   `turnauskalenteri:beta`): the JoJo's own list (teams, saved tournaments with status and note) in
   localStorage under `turnauskalenteri:v1:*`, through the `DataStore` interface (`lib/dataStore.ts`), page
-  `/oma`. Nothing leaves the browser; Supabase login comes later (`docs/VISION.md` "Saved user data").
+  `/oma`, with backup file and share link (`lib/backup.ts`). Nothing leaves the browser except a share
+  link the JoJo sends; Supabase login comes later (`docs/VISION.md` "Saved user data").
 
 ## Code structure (layers; imports only go downward, ESLint enforces it)
 ```
@@ -45,7 +46,7 @@ src/features/<name>/        one folder per feature: its components, hooks, local
 src/components/tournament/  tournament UI shared by features: TournamentCard, TournamentList, RegStamp
 src/components/saved/       the JoJo's list for all features: SavedProvider (store, React Query, beta), hooks
 src/components/ui/          generic building blocks (design system, see below): no tournament logic
-src/lib/                    pure logic, no React: schema.ts (zod) · saved.ts + dataStore.ts (the JoJo's list) · logic.ts (rows, registration state,
+src/lib/                    pure logic, no React: schema.ts (zod) · saved.ts + dataStore.ts + backup.ts (the JoJo's list) · logic.ts (rows, registration state,
                             age chips) · filters.ts (URL filters) · dates.ts (Helsinki dates, Finnish
                             formats) · changes.ts · ics.ts · geo.ts (areas, distances) · data.ts (server
                             loading) · clientRow.ts · textFormat.ts · places.json (GeoNames, CC BY 4.0)
