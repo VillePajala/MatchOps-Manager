@@ -1,0 +1,83 @@
+{
+  "id": "ekenas-santa-fe-cup",
+  "name": "Ekenäs Santa Fé Cup",
+  "organizer": {
+    "name": "Ekenäs IF (EIF)",
+    "website": "https://www.ekenasif.fi/"
+  },
+  "city": "Tammisaari",
+  "region": "Uusimaa",
+  "venues": [
+    "Ekenäs Sparbank Arena"
+  ],
+  "surface": "unknown",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-04-17",
+      "end_date": "2027-04-17",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "kilpa",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "haaste",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "harraste",
+          "format": null
+        }
+      ],
+      "categories_text": "P2016 kilpa; P2016 haaste; P2016 harraste",
+      "fee_text": "180 €/joukkue",
+      "fee_min_eur": 180,
+      "fee_max_eur": 180,
+      "packages_text": "Kahvio ja ruokailumahdollisuus turnausalueella",
+      "level_text": "Kilpa; Haaste; Harraste",
+      "games_text": "Vähintään 4 ottelua/joukkue; Kaikki ottelut saman päivän aikana",
+      "results_text": "Jokaisella tasolla loppusarja tai pudotuspelit",
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://fudisturnaus.com/api/v1/public/tournaments/9527",
+      "contacts": [
+        {
+          "name": null,
+          "role": "Ilmoittautuminen sähköpostitse",
+          "email": "the_patte@hotmail.com",
+          "phone": null
+        }
+      ],
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "Latokartanonkatu 12, Raasepori; Paikkoja rajallisesti",
+      "sources": [
+        {
+          "url": "https://fudisturnaus.com/api/v1/public/tournaments/9527",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "categories",
+            "fee",
+            "games",
+            "contacts",
+            "registration"
+          ]
+        }
+      ]
+    }
+  ]
+}

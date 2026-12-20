@@ -6,5 +6,21 @@
     "kind": "new",
     "year": 2027,
     "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "njs-minarit",
+    "name": "NJS Minarit",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "ekenas-santa-fe-cup",
+    "name": "Ekenäs Santa Fé Cup",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
   }
 ]
