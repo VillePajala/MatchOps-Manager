@@ -1,0 +1,107 @@
+{
+  "id": "kpv-pop-pankki-lakeus-turnaus",
+  "name": "POP Pankki Lakeus -turnaus",
+  "organizer": {
+    "name": "Kokkolan Pallo-Veikot (KPV)",
+    "website": "https://www.kpv.fi/"
+  },
+  "city": "Kokkola",
+  "region": "Keski-Pohjanmaa",
+  "venues": [
+    "Keskuskenttä",
+    "Santahaka",
+    "Kipparihalli"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-10-03",
+      "end_date": "2026-10-04",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": "T2013: 12 joukkuetta; P2016: 8 joukkuetta",
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.kpv.fi/uutiset/151130/pop-pankki-lakeus-turnaus-kaynnissa",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "venue",
+            "categories"
+          ]
+        },
+        {
+          "url": "https://www.kpv.fi/uutiset/151137/kannuksen-ura-mestariksi-pop-pankki-lakeus-turnauksessa",
+          "accessed": "2026-12-20",
+          "supports": [
+            "team_count",
+            "results"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.kpv.fi/",
+      "contacts": [],
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "KPV:n perinteinen syksyn junioriturnaus Kokkolan kentillä ja Kipparihallissa. Vuonna 2026 sarjoina mm. T2013 ja P2016; nuorimmat 2019–2020 syntyneet pelasivat Kipparihallissa. Nuoremmissa ikäluokissa sijoituksia ei lasketa.",
+      "sources": [
+        {
+          "url": "https://www.kpv.fi/uutiset/151130/pop-pankki-lakeus-turnaus-kaynnissa",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "venue",
+            "categories"
+          ]
+        },
+        {
+          "url": "https://www.kpv.fi/uutiset/151137/kannuksen-ura-mestariksi-pop-pankki-lakeus-turnauksessa",
+          "accessed": "2026-12-20",
+          "supports": [
+            "team_count",
+            "results"
+          ]
+        }
+      ]
+    }
+  ]
+}

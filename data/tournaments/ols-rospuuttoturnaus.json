@@ -1,0 +1,145 @@
+{
+  "id": "ols-rospuuttoturnaus",
+  "name": "Pohjolan OP Rospuuttoturnaus",
+  "organizer": {
+    "name": "Oulun Luistinseura ry (OLS)",
+    "website": "https://ols.fi"
+  },
+  "city": "Oulu",
+  "region": "Pohjois-Pohjanmaa",
+  "venues": [
+    "Heinäpään jalkapallokeskus"
+  ],
+  "surface": "unknown",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-04-18",
+      "end_date": "2026-04-19",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "finished",
+      "confidence": "medium",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://ols.fi/jalkapallo/rospuuttoturnaus/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "fee",
+            "categories",
+            "registration",
+            "contacts"
+          ]
+        },
+        {
+          "url": "https://ols.fi/ajankohtaista/jalkapallo/pohjolan-op-rospuuttoturnaus-18-19-4-2026-heinapaan-urheilukeskuksessa/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "past_edition"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": "2027-04-17",
+      "end_date": "2027-04-18",
+      "registration_opens": "2027-02-01",
+      "registration_deadline": "2027-04-08",
+      "categories": [
+        {
+          "gender": "S",
+          "birth_year": 2022,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "S",
+          "birth_year": 2021,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "S",
+          "birth_year": 2020,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "S",
+          "birth_year": 2019,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "S",
+          "birth_year": 2018,
+          "level": null,
+          "format": null
+        }
+      ],
+      "categories_text": "U5 (2022); U6 (2021); U7 (2020); U8 (2019); U9 (2018)",
+      "fee_text": "80 €/joukkue (OLS:n omat joukkueet maksutta)",
+      "fee_min_eur": 80,
+      "fee_max_eur": 80,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": "Ilmoittautuminen päättyy 8.4. tai kun sarjat täyttyvät; kaikki pelaajat palkitaan mitalilla",
+      "team_count_text": "Enintään 12 joukkuetta/sarja (EP ja VP)",
+      "registration_url": "https://ols.fi/jalkapallo/rospuuttoturnaus/",
+      "official_url": "https://ols.fi/jalkapallo/rospuuttoturnaus/",
+      "contacts": [
+        {
+          "name": "Janne Takkinen",
+          "role": "Lisätietoja",
+          "email": "janne.takkinen@ols.fi",
+          "phone": null
+        }
+      ],
+      "status": "announced",
+      "confidence": "medium",
+      "notes": "OLS Kaupunkisarjan kauden avausturnaus; ikäluokat pelataan ikäluokittain yksipäiväisinä. Ilmoittautuminen avataan 1.2.2027.",
+      "sources": [
+        {
+          "url": "https://ols.fi/jalkapallo/rospuuttoturnaus/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "fee",
+            "categories",
+            "registration",
+            "contacts"
+          ]
+        },
+        {
+          "url": "https://ols.fi/ajankohtaista/jalkapallo/pohjolan-op-rospuuttoturnaus-18-19-4-2026-heinapaan-urheilukeskuksessa/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "past_edition"
+          ]
+        }
+      ]
+    }
+  ]
+}

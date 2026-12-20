@@ -92,8 +92,11 @@ file and the batch after every ~10 clubs) so nothing is lost if the session ends
   `/api/v1/public/tournaments/<slug>` — finds Turku/Pori/Eura events missing elsewhere.
 - Torneopal tournament sites (`<name>.torneopal.fi`): the first request returns a cookie/redirect stub;
   `/taso/ilmoitajoukkue.php?turnaus=<code>` lists fees per series and which series are full.
-- Palloliitto register: render https://tulospalvelu.palloliitto.fi/tournaments in a headless browser
-  (Playwright) and save the text as `data/research/tulospalvelu-<date>.txt`; compare with the database.
+- Palloliitto register, every run: open https://tulospalvelu.palloliitto.fi/tournaments in a headless browser
+  (Playwright), save the JSON the page itself loads from `torneopal.net/taso/rest/getCompetitions` (wait for the
+  response; don't call that URL yourself) as `data/research/register-<date>.json`, then run
+  `npx tsx scripts/register-diff.ts data/research/register-<date>.json`. Every line it prints is an upcoming register
+  tournament missing from our data: find its own page and add it, or say in the PR body why not.
 
 ## Rules
 - `city` must be a municipality name found in `src/lib/places.json` and `region` a maakunta listed in

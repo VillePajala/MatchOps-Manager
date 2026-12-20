@@ -110,5 +110,67 @@
     "kind": "new",
     "year": 2027,
     "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "ruska-cup",
+    "name": "Ruska Cup 2027",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "registration_deadline",
+        "old": null,
+        "new": "2027-08-31"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "id": "kpv-pop-pankki-lakeus-turnaus",
+    "name": "POP Pankki Lakeus -turnaus",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "as-moon-beachfutis",
+    "name": "AS Moon Beachfutis",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "ols-rospuuttoturnaus",
+    "name": "Pohjolan OP Rospuuttoturnaus",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "ols-talviliiga",
+    "name": "OLS Talviliiga 2026–2027",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "kpv-turnaus-p2013",
+    "name": "KPV -turnaus (P2013 11v11)",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "love-futsalturnaus",
+    "name": "LoVe Futsalturnaus P2016/2017",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
   }
 ]

@@ -1,0 +1,489 @@
+[
+  {
+    "series_id": "ruska-cup",
+    "name": "Ruska Cup 2027",
+    "organizer": {
+      "name": "Kemin Palloseura ry (KePS)",
+      "website": "https://www.keps.fi/"
+    },
+    "city": "Kemi",
+    "region": "Lappi",
+    "venues": [
+      "Sauvosaaren urheilupuisto"
+    ],
+    "surface": "outdoor",
+    "recurring": true,
+    "first_held_year": null,
+    "edition": {
+      "year": 2027,
+      "start_date": "2027-09-18",
+      "end_date": "2027-09-19",
+      "registration_opens": null,
+      "registration_deadline": "2027-08-31",
+      "categories": [
+        {
+          "gender": "S",
+          "birth_year": 2020,
+          "level": null,
+          "format": "4v4"
+        },
+        {
+          "gender": "S",
+          "birth_year": 2021,
+          "level": null,
+          "format": "4v4"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2014,
+          "level": null,
+          "format": "8v8"
+        }
+      ],
+      "categories_text": "PT 6-7 (2020 & 2021) 4v4; P8 (2019), P9 (2018), T9 (2018) 5v5; P10 (2017), P11 (2016), T11 (2016), P12 (2015), P13 (2014), T13 (2014) 8v8. La 18.9. 4v4- ja 5v5-sarjat, su 19.9. 8v8-sarjat.",
+      "fee_text": "Super earlybird vuoden 2026 loppuun: 4v4 75 €, 5v5 100 €, 8v8 150 €; earlybird 1.1.–30.4.2027: 100 € / 150 € / 200 €; normaalihinnat 1.5.–31.8.2027: 125 € / 200 € / 250 €",
+      "fee_min_eur": 75,
+      "fee_max_eur": 250,
+      "packages_text": null,
+      "level_text": "P10–P13: kilpasarjat ja haastesarjat; P6–P9: ei tasojakoa",
+      "games_text": "4v4: 1 × 20 min; 5v5: 1 × 25 min; 8v8: 1 × 25 min",
+      "results_text": "P6–P9: ei sarjataulukoita; P10–P13: sarjataulukot",
+      "terms_text": "Ilmoittautuminen päättyy 31.8.2027; Perumisesta ilman hyväksyttyä syytä 31.8. jälkeen ei palauteta maksuja ja peritään kolminkertainen osallistumismaksu",
+      "team_count_text": null,
+      "registration_url": "https://tulospalvelu.sevenbeach.fi/ruska-cup-2027/",
+      "official_url": "https://www.keps.fi/ruskacup2027/",
+      "contacts": [
+        {
+          "name": "Tero-Antti Kuukasjärvi",
+          "role": "Yhteyshenkilö",
+          "email": "kepskehitys@outlook.com",
+          "phone": "041 310 8020"
+        },
+        {
+          "name": "Marko",
+          "role": "Yhteyshenkilö",
+          "email": "marko@sevenbeach.fi",
+          "phone": "0400 777 387"
+        }
+      ],
+      "status": "registration_open"
+    },
+    "past_editions_seen": [],
+    "sources": [
+      {
+        "url": "https://tulospalvelu.sevenbeach.fi/ruska-cup-2027/",
+        "accessed": "2026-12-20",
+        "supports": [
+          "dates",
+          "fee",
+          "categories",
+          "games",
+          "results",
+          "terms",
+          "registration_deadline",
+          "contacts"
+        ]
+      },
+      {
+        "url": "https://www.keps.fi/",
+        "accessed": "2026-12-20",
+        "supports": [
+          "dates",
+          "organizer"
+        ]
+      }
+    ],
+    "confidence": "high",
+    "notes": null
+  },
+  {
+    "series_id": "kpv-pop-pankki-lakeus-turnaus",
+    "name": "POP Pankki Lakeus -turnaus",
+    "organizer": {
+      "name": "Kokkolan Pallo-Veikot (KPV)",
+      "website": "https://www.kpv.fi/"
+    },
+    "city": "Kokkola",
+    "region": "Keski-Pohjanmaa",
+    "venues": [
+      "Keskuskenttä",
+      "Santahaka",
+      "Kipparihalli"
+    ],
+    "surface": "outdoor",
+    "recurring": true,
+    "first_held_year": null,
+    "edition": {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.kpv.fi/",
+      "contacts": [],
+      "status": "unknown"
+    },
+    "past_editions_seen": [
+      {
+        "year": 2026,
+        "start_date": "2026-10-03",
+        "end_date": "2026-10-04",
+        "team_count_text": "T2013: 12 joukkuetta; P2016: 8 joukkuetta"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.kpv.fi/uutiset/151130/pop-pankki-lakeus-turnaus-kaynnissa",
+        "accessed": "2026-12-20",
+        "supports": [
+          "dates",
+          "venue",
+          "categories"
+        ]
+      },
+      {
+        "url": "https://www.kpv.fi/uutiset/151137/kannuksen-ura-mestariksi-pop-pankki-lakeus-turnauksessa",
+        "accessed": "2026-12-20",
+        "supports": [
+          "team_count",
+          "results"
+        ]
+      }
+    ],
+    "confidence": "low",
+    "notes": "KPV:n perinteinen syksyn junioriturnaus Kokkolan kentillä ja Kipparihallissa. Vuonna 2026 sarjoina mm. T2013 ja P2016; nuorimmat 2019–2020 syntyneet pelasivat Kipparihallissa. Nuoremmissa ikäluokissa sijoituksia ei lasketa."
+  },
+  {
+    "series_id": "as-moon-beachfutis",
+    "name": "AS Moon Beachfutis",
+    "organizer": {
+      "name": "AS Moon ry",
+      "website": "https://www.asmoon.fi"
+    },
+    "city": "Raahe",
+    "region": "Pohjois-Pohjanmaa",
+    "venues": [
+      "Raahen Pikkulahden ranta"
+    ],
+    "surface": "outdoor",
+    "recurring": true,
+    "first_held_year": null,
+    "edition": {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": "Kilpasarja; Harrastesarja",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": "Kilpasarja; Harrastesarja",
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.asmoon.fi/beach-futis/",
+      "contacts": [],
+      "status": "unknown"
+    },
+    "past_editions_seen": [
+      {
+        "year": 2026,
+        "start_date": "2026-07-17",
+        "end_date": "2026-07-18",
+        "team_count_text": "Enintään 20 joukkuetta"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.asmoon.fi/2026/06/08/beachfutis-ilmoittautuminen-nyt-auki-turnaus-17-18-7-2026-raahen-pikkulahdella/",
+        "accessed": "2026-12-20",
+        "supports": [
+          "past_edition",
+          "fee",
+          "team_count"
+        ]
+      },
+      {
+        "url": "https://www.asmoon.fi/wp-sitemap-posts-post-1.xml",
+        "accessed": "2026-12-20",
+        "supports": [
+          "past_edition"
+        ]
+      }
+    ],
+    "confidence": "low",
+    "notes": "Beach football (rantajalkapallo), not clearly a junior event. 2026: turnausmaksu 150 €/joukkue; kilpa- ja harrastesarja; held in July in 2023-2026."
+  },
+  {
+    "series_id": "ols-rospuuttoturnaus",
+    "name": "Pohjolan OP Rospuuttoturnaus",
+    "organizer": {
+      "name": "Oulun Luistinseura ry (OLS)",
+      "website": "https://ols.fi"
+    },
+    "city": "Oulu",
+    "region": "Pohjois-Pohjanmaa",
+    "venues": [
+      "Heinäpään jalkapallokeskus"
+    ],
+    "surface": "unknown",
+    "recurring": true,
+    "first_held_year": null,
+    "edition": {
+      "year": 2027,
+      "start_date": "2027-04-17",
+      "end_date": "2027-04-18",
+      "registration_opens": "2027-02-01",
+      "registration_deadline": "2027-04-08",
+      "categories": [
+        {
+          "gender": "S",
+          "birth_year": 2022,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "S",
+          "birth_year": 2021,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "S",
+          "birth_year": 2020,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "S",
+          "birth_year": 2019,
+          "level": null,
+          "format": null
+        },
+        {
+          "gender": "S",
+          "birth_year": 2018,
+          "level": null,
+          "format": null
+        }
+      ],
+      "categories_text": "U5 (2022); U6 (2021); U7 (2020); U8 (2019); U9 (2018)",
+      "fee_text": "80 €/joukkue (OLS:n omat joukkueet maksutta)",
+      "fee_min_eur": 80,
+      "fee_max_eur": 80,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": "Ilmoittautuminen päättyy 8.4. tai kun sarjat täyttyvät; kaikki pelaajat palkitaan mitalilla",
+      "team_count_text": "Enintään 12 joukkuetta/sarja (EP ja VP)",
+      "registration_url": "https://ols.fi/jalkapallo/rospuuttoturnaus/",
+      "official_url": "https://ols.fi/jalkapallo/rospuuttoturnaus/",
+      "contacts": [
+        {
+          "name": "Janne Takkinen",
+          "role": "Lisätietoja",
+          "email": "janne.takkinen@ols.fi",
+          "phone": null
+        }
+      ],
+      "status": "announced"
+    },
+    "past_editions_seen": [
+      {
+        "year": 2026,
+        "start_date": "2026-04-18",
+        "end_date": "2026-04-19",
+        "team_count_text": null
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://ols.fi/jalkapallo/rospuuttoturnaus/",
+        "accessed": "2026-12-20",
+        "supports": [
+          "dates",
+          "fee",
+          "categories",
+          "registration",
+          "contacts"
+        ]
+      },
+      {
+        "url": "https://ols.fi/ajankohtaista/jalkapallo/pohjolan-op-rospuuttoturnaus-18-19-4-2026-heinapaan-urheilukeskuksessa/",
+        "accessed": "2026-12-20",
+        "supports": [
+          "past_edition"
+        ]
+      }
+    ],
+    "confidence": "medium",
+    "notes": "OLS Kaupunkisarjan kauden avausturnaus; ikäluokat pelataan ikäluokittain yksipäiväisinä. Ilmoittautuminen avataan 1.2.2027."
+  },
+  {
+    "series_id": "ols-talviliiga",
+    "name": "OLS Talviliiga 2026–2027",
+    "organizer": {
+      "name": "Oulun Luistinseura ry (OLS)",
+      "website": "https://ols.fi"
+    },
+    "city": "Oulu",
+    "region": "Pohjois-Pohjanmaa",
+    "venues": [
+      "Pörhö Areena"
+    ],
+    "surface": "indoor",
+    "recurring": null,
+    "first_held_year": null,
+    "edition": {
+      "year": 2027,
+      "start_date": "2026-11-21",
+      "end_date": "2027-03-20",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "S",
+          "birth_year": 2021,
+          "level": null,
+          "format": "3v3"
+        },
+        {
+          "gender": "S",
+          "birth_year": 2020,
+          "level": null,
+          "format": "3v3"
+        },
+        {
+          "gender": "S",
+          "birth_year": 2019,
+          "level": null,
+          "format": "4v4"
+        },
+        {
+          "gender": "S",
+          "birth_year": 2018,
+          "level": null,
+          "format": "4v4"
+        },
+        {
+          "gender": "S",
+          "birth_year": 2017,
+          "level": null,
+          "format": "4v4"
+        }
+      ],
+      "categories_text": "U6 (2021) 3v3; U7 (2020) 3v3; U8 (2019) 4v4; U9 (2018) 4v4; U10 (2017) 4v4",
+      "fee_text": "U6–U7: 340 €/joukkue, toinen peliryhmä 260 €; U8–U10: 360 €/joukkue, toinen peliryhmä 280 €",
+      "fee_min_eur": 260,
+      "fee_max_eur": 360,
+      "packages_text": null,
+      "level_text": "EP ja VP -sarjat",
+      "games_text": "Pelipäivät 21.11., 5.12., 16.1., 13.2. ja 20.3. lauantaisin klo 9–19; 3v3 / 4v4, kenttäkoko ja maalimäärä vaihtelevat",
+      "results_text": null,
+      "terms_text": "Ilmoittautumiset sitovia 22.10.2026 jälkeen; osallistumismaksun laskutus marraskuussa ennen ensimmäistä pelitapahtumaa",
+      "team_count_text": "Enintään 8–10 joukkuetta/sarja",
+      "registration_url": "https://ols.fi/jalkapallo/talviliiga/",
+      "official_url": "https://ols.fi/jalkapallo/talviliiga/",
+      "contacts": [
+        {
+          "name": "Janne Takkinen",
+          "role": "Lisätietoja",
+          "email": "janne.takkinen@ols.fi",
+          "phone": "044 491 6509"
+        }
+      ],
+      "status": "registration_open"
+    },
+    "past_editions_seen": [],
+    "sources": [
+      {
+        "url": "https://ols.fi/jalkapallo/talviliiga/",
+        "accessed": "2026-12-20",
+        "supports": [
+          "dates",
+          "fee",
+          "categories",
+          "games",
+          "registration",
+          "contacts"
+        ]
+      },
+      {
+        "url": "https://ols.fi/ajankohtaista/jalkapallo/ols-talviliiga-2026-27-ilmoittautuminen-avattu/",
+        "accessed": "2026-12-20",
+        "supports": [
+          "categories",
+          "format"
+        ]
+      }
+    ],
+    "confidence": "high",
+    "notes": "Pelitapahtumasarja viitenä lauantaina; kauden aikana pelataan 3v3- ja 4v4-pelejä."
+  }
+]

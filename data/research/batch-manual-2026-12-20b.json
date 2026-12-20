@@ -1,0 +1,135 @@
+[
+  {
+    "series_id": "njs-minarit",
+    "name": "NJS Minarit",
+    "organizer": {
+      "name": "Nurmijärven Jalkapalloseura (NJS)",
+      "website": "https://njs.fi/"
+    },
+    "city": "Nurmijärvi",
+    "region": "Uusimaa",
+    "venues": [],
+    "surface": "indoor",
+    "recurring": true,
+    "first_held_year": null,
+    "edition": {
+      "year": 2027,
+      "start_date": "2026-11-14",
+      "end_date": "2027-04-11",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": null,
+          "format": "4v4"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2021,
+          "level": null,
+          "format": "4v4"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2019,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2020,
+          "level": null,
+          "format": "4v4"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2021,
+          "level": null,
+          "format": "4v4"
+        }
+      ],
+      "categories_text": "Pojat ja tytöt 2016–2019 (P/T8–P/T11); Nappulaminarit 2020–2021: 9.1.–10.4.2027, neljä tapahtumaa",
+      "fee_text": "4v4: 90 €/joukkue; 5v5: 100 €/joukkue; 8v8: 120 €/joukkue",
+      "fee_min_eur": 90,
+      "fee_max_eur": 120,
+      "packages_text": null,
+      "level_text": "Pojat: kilpa, haaste, harraste; Tytöt: haaste, harraste",
+      "games_text": "3 ottelua/joukkue/päivä; 2020–2021 4v4; 2017–2019 5v5; 2016 8v8; Kaikki pelaa -säännöt",
+      "results_text": null,
+      "terms_text": "Maksuton peruutus 30 päivää ennen tapahtumaa",
+      "team_count_text": null,
+      "registration_url": "http://njsminarit.torneopal.fi",
+      "official_url": "https://njs.fi/seura/249/njs-minarit",
+      "contacts": [
+        {
+          "name": null,
+          "role": "Turnaukset",
+          "email": "turnaukset@njs.fi",
+          "phone": null
+        }
+      ],
+      "status": "announced"
+    },
+    "past_editions_seen": [],
+    "sources": [
+      {
+        "url": "https://njs.fi/seura/249/njs-minarit",
+        "accessed": "2026-12-20",
+        "supports": [
+          "dates",
+          "categories",
+          "fee",
+          "games",
+          "terms",
+          "contacts"
+        ]
+      }
+    ],
+    "confidence": "high",
+    "notes": "Talvikauden turnaussarja, pelipäiviä 14.11.2026–11.4.2027"
+  }
+]

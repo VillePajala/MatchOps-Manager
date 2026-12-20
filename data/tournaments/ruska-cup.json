@@ -81,7 +81,7 @@
       "start_date": "2027-09-18",
       "end_date": "2027-09-19",
       "registration_opens": null,
-      "registration_deadline": null,
+      "registration_deadline": "2027-08-31",
       "categories": [
         {
           "gender": "S",
@@ -155,25 +155,37 @@
       "fee_min_eur": 75,
       "fee_max_eur": 250,
       "packages_text": null,
-      "level_text": null,
-      "games_text": null,
-      "results_text": null,
-      "terms_text": null,
+      "level_text": "P10–P13: kilpasarjat ja haastesarjat; P6–P9: ei tasojakoa",
+      "games_text": "4v4: 1 × 20 min; 5v5: 1 × 25 min; 8v8: 1 × 25 min",
+      "results_text": "P6–P9: ei sarjataulukoita; P10–P13: sarjataulukot",
+      "terms_text": "Ilmoittautuminen päättyy 31.8.2027; Perumisesta ilman hyväksyttyä syytä 31.8. jälkeen ei palauteta maksuja ja peritään kolminkertainen osallistumismaksu",
       "team_count_text": null,
       "registration_url": "https://tulospalvelu.sevenbeach.fi/ruska-cup-2027/",
       "official_url": "https://www.keps.fi/ruskacup2027/",
-      "contacts": [],
+      "contacts": [
+        {
+          "name": "Tero-Antti Kuukasjärvi",
+          "role": "Yhteyshenkilö",
+          "email": "kepskehitys@outlook.com",
+          "phone": "041 310 8020"
+        },
+        {
+          "name": "Marko",
+          "role": "Yhteyshenkilö",
+          "email": "marko@sevenbeach.fi",
+          "phone": "0400 777 387"
+        }
+      ],
       "status": "registration_open",
       "confidence": "high",
       "notes": "Pohjoisen alueen suuri syysturnaus Sauvosaaren urheilupuistossa meren äärellä. Hinnat nousevat porrastetusti: halvin hinta 31.12.2026 asti, joten kannattaa ilmoittautua heti. Ilmoittautumisaika näyttää päättyvän 31.8.2027 (normaalihintakausi). Päivät nyt yhtäpitävät Palloliiton listauksen kanssa (18.–19.9.2027).",
       "sources": [
         {
           "url": "https://www.keps.fi/",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "supports": [
-            "organizer",
-            "venue",
-            "team_count"
+            "dates",
+            "organizer"
           ]
         },
         {
@@ -200,6 +212,20 @@
             "fee",
             "categories",
             "registration_url"
+          ]
+        },
+        {
+          "url": "https://tulospalvelu.sevenbeach.fi/ruska-cup-2027/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "fee",
+            "categories",
+            "games",
+            "results",
+            "terms",
+            "registration_deadline",
+            "contacts"
           ]
         }
       ]
