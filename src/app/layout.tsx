@@ -1,6 +1,8 @@
 import type { Metadata, Viewport } from "next";
 import Link from "next/link";
 import { DM_Mono, DM_Sans } from "next/font/google";
+import { OwnListLink } from "@/components/saved/OwnListLink";
+import { SavedProvider } from "@/components/saved/SavedProvider";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -24,10 +26,14 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="fi" className={`${sans.variable} ${mono.variable}`}>
       <body>
+        <SavedProvider>
         <header className="pt-safe">
           <div className="mx-auto flex max-w-5xl items-center justify-between px-4 pt-2">
             <Link href="/" className="flex h-11 items-center font-mono text-caption tracking-caps-lg text-accent">TURNAUSKALENTERI</Link>
-            <Link href="/muutokset" className="flex h-11 items-center text-small text-line underline-offset-4 hover:underline">Muutokset</Link>
+            <nav className="flex items-center gap-4">
+              <OwnListLink />
+              <Link href="/muutokset" className="flex h-11 items-center text-small text-line underline-offset-4 hover:underline">Muutokset</Link>
+            </nav>
           </div>
         </header>
         <main className="mx-auto max-w-5xl px-4 pb-28 pt-3 md:pb-10">{children}</main>
@@ -36,6 +42,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <br />
           Etäisyydet linnuntietä, paikkakuntien koordinaatit: <a href="https://www.geonames.org" className="underline">GeoNames</a> (CC BY 4.0).
         </footer>
+        </SavedProvider>
       </body>
     </html>
   );

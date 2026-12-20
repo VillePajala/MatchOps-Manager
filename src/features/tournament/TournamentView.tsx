@@ -12,6 +12,7 @@ import { sourceLabel } from "@/lib/textFormat";
 import { ActionBar } from "./ActionBar";
 import { Contacts } from "./Contacts";
 import { RegTimeline } from "./RegTimeline";
+import { SaveControls } from "./SaveControls";
 
 /** The tournament page: ticket with dates and registration, grouped details, past years and sources. */
 export function TournamentView({ tournament, today }: { tournament: Tournament; today: string }) {
@@ -62,6 +63,7 @@ export function TournamentView({ tournament, today }: { tournament: Tournament; 
               <Field label="Ilmoittautuminen päättyy" value={e.registration_deadline && formatDateRange(e.registration_deadline, null)} />
             </dl>
           )}
+          <SaveControls tournamentId={tournament.id} />
           <Group title="Pelit" show={e.categories_text || e.level_text || e.games_text || e.results_text || e.team_count_text}>
             <Field label="Ikäluokat ja sarjat" value={e.categories_text && <RichText text={e.categories_text} />} />
             <Field label="Taso" value={e.level_text && <RichText text={e.level_text} />} />

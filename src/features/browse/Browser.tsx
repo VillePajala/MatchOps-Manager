@@ -8,13 +8,14 @@ import { TournamentList } from "@/components/tournament/TournamentList";
 import { Button } from "@/components/ui/Button";
 import { Callout, Eyebrow } from "@/components/ui/Text";
 import { FilterSheet, KMS } from "./FilterSheet";
-import { loadHome } from "./homeTown";
+import { loadHome } from "@/lib/homeTown";
 import { SearchBar } from "./SearchBar";
+import { useTeamView } from "./useTeamView";
 
-type Props = { rows: ClientRow[]; today: string; regions: string[] };
+type Props = { rows: ClientRow[]; today: string; regions: string[]; latestChanges: Record<string, string> };
 
 /** Filters live in the URL (nothing is stored on the device), so a filtered view can be bookmarked or shared. */
-export function Browser({ rows, today, regions }: Props) {
+export function Browser({ rows, today, regions, latestChanges }: Props) {
   const filters = filtersFromParams(useSearchParams());
   const [sheet, setSheet] = useState(false);
   const [homeText, setHomeText] = useState<string | null>(null);
@@ -22,6 +23,7 @@ export function Browser({ rows, today, regions }: Props) {
     const qs = filtersToParams({ ...filters, ...patch }).toString();
     window.history.replaceState(null, "", qs ? `?${qs}` : window.location.pathname);
   };
+  const team = useTeamView(filters, set, latestChanges);
   const shown = useMemo(() => applyFilters(rows, filters, today), [rows, today, filters.q, filters.openOnly, filters.surface, filters.month, filters.birthYear, filters.gender, filters.region, filters.area, filters.home, filters.km]); // eslint-disable-line react-hooks/exhaustive-deps
   // How many more a wider distance limit would show (next step, or no limit after the last one).
   const nextKm = filters.km ? KMS.find((k) => k > filters.km!) : undefined;
@@ -50,7 +52,7 @@ export function Browser({ rows, today, regions }: Props) {
   return (
     <div>
       <div ref={barRef} className="sticky top-0 z-20 -mx-4 space-y-2 bg-ink px-4 pb-2 pt-3">
-        <SearchBar filters={filters} set={set} extra={extra} openSheet={() => setSheet(true)} />
+        <SearchBar filters={filters} set={set} extra={extra} openSheet={() => setSheet(true)} teams={team.chips} pickTeam={team.pick} />
       </div>
 
       <Eyebrow tone="line" className="mb-2 mt-1">
@@ -67,7 +69,7 @@ export function Browser({ rows, today, regions }: Props) {
           <span>+{hiddenByKm} turnausta, jos raja on {nextKm ? `${nextKm} km` : "pois"}</span>
         </Callout>
       )}
-      <TournamentList rows={shown} today={today} kmOf={(r) => kmBetween(filters.home, r.city)} stickyTop={barH} />
+      <TournamentList rows={shown} today={today} kmOf={(r) => kmBetween(filters.home, r.city)} markOf={team.markOf} stickyTop={barH} />
       {shown.length === 0 && <p className="py-10 text-center text-line">Ei turnauksia näillä ehdoilla.</p>}
 
       {sheet && (

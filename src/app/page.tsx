@@ -6,6 +6,7 @@ import { PageTitle } from "@/components/ui/Text";
 import { toClientRow } from "@/lib/clientRow";
 import { loadChanges, loadTournaments } from "@/lib/data";
 import { toRows } from "@/lib/logic";
+import { latestChangeDates } from "@/lib/saved";
 import { todayHelsinki } from "@/lib/dates";
 
 export const revalidate = 3600;
@@ -27,7 +28,7 @@ export default async function Home() {
           </div>
         }
       >
-        <Browser rows={rows} today={today} regions={regions} />
+        <Browser rows={rows} today={today} regions={regions} latestChanges={latestChangeDates(changes)} />
       </Suspense>
     </div>
   );

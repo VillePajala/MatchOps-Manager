@@ -3,7 +3,7 @@ import { useState } from "react";
 import { Button } from "@/components/ui/Button";
 import { Chip, ChipRow } from "@/components/ui/Chip";
 import { DetailGroup, DetailRow, FactTile } from "@/components/ui/Details";
-import { FormField, SearchInput, Select, TextInput } from "@/components/ui/Field";
+import { FormField, SearchInput, Select, TextArea, TextInput } from "@/components/ui/Field";
 import { PinIcon } from "@/components/ui/icons";
 import { SheetPanel } from "@/components/ui/Sheet";
 import { Stamp } from "@/components/ui/Stamp";
@@ -51,7 +51,7 @@ export function StyleGuide() {
         <div className="flex flex-wrap items-center gap-2 rounded-control bg-paper p-3">
           <Stamp tone="open">Ilmo auki</Stamp><Stamp tone="closing">Sulkeutuu 3 pv</Stamp><Stamp tone="pending">Ilmo alkaa 1.2.</Stamp>
           <Stamp tone="closed">Ilmo suljettu</Stamp><Stamp tone="cancelled">Peruttu</Stamp><Stamp tone="full">Täynnä</Stamp><Stamp tone="open" large>Ilmo auki</Stamp>
-          <Tag>P2015</Tag><Tag>T2014–2016</Tag>
+          <Tag>P2015</Tag><Tag>T2014–2016</Tag><Tag tone="saved">★ Ilmoitettu</Tag><Tag tone="alert">Muuttunut</Tag>
         </div>
       </Block>
 
@@ -81,6 +81,7 @@ export function StyleGuide() {
             <SectionTitle>Lomake</SectionTitle>
             <FormField label="Kotikaupunki"><TextInput aria-label="Kotikaupunki" placeholder="Esim. Jyväskylä" /></FormField>
             <FormField label="Maakunta"><Select aria-label="Maakunta" defaultValue=""><option value="">Koko Suomi</option><option>Uusimaa</option></Select></FormField>
+            <FormField label="Muistiinpano"><TextArea aria-label="Muistiinpano" placeholder="Esim. majoitus varattu" /></FormField>
             <FormField label="Joukkue">
               <div className="flex gap-2"><Chip active={on} onClick={() => setOn(!on)}>Pojat</Chip><Chip active={!on} onClick={() => setOn(!on)}>Tytöt</Chip></div>
             </FormField>
