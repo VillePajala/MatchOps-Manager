@@ -196,10 +196,12 @@
       "website": "https://fi-fi.facebook.com/pages/category/Community/FC-Kurenpojat-501670573295570/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "2923",
-      "note": "Facebook-only; not checked."
+      "note": "Facebook-only club; web search \"FC Kurenpojat Pudasjärvi turnaus 2027\" found nothing (only a municipal hall booking list mentioning an FCK P13 turnaus 2025-26). Not an organiser in tulospalvelu.",
+      "depth": "deep",
+      "manual_check": "Facebook-only club, FCK P13 turnaus mentioned in Pudasjärvi hall bookings 2025-26, no own page to verify: https://fi-fi.facebook.com/pages/category/Community/FC-Kurenpojat-501670573295570/"
     },
     {
       "name": "FC Santa Claus Juniorit",
@@ -236,10 +238,12 @@
       "website": "https://www.gbk.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "2992",
-      "note": "Front page, sitemap and text scan for turnaus/cup on 2026-12-20: no junior tournament found. Needs deep check (news, team pages, platforms)."
+      "note": "Front page and news rendered in headless browser, Tapahtumat page, Evenemangskalender, sitemap, web searches: only Kokkola Cup (kokkolacup.fi, in data) and a Dec 2026 invitational trip; no other tournament.",
+      "depth": "deep",
+      "manual_check": null
     },
     {
       "name": "Haukiputaan Pallo",
@@ -327,10 +331,12 @@
       "website": "https://kainuunarjy.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "5192",
-      "note": "Site is a JS single-page app; robots allows all; sitemap lists only generic pages (JalkapalloJuniorit, P10, P13, Ajankohtaista, NewsDetail...), no turnaus/cup URLs; page content not server-rendered so news not readable via curl. Web search 'Kainuun Ärjy turnaus 2027' found nothing. Not an organiser in tulospalvelu list."
+      "note": "Rendered the JS site in headless browser: front page, Ajankohtaista (news to Nov 2026), JalkapalloJuniorit (no events), sitemap (generic pages only); web search found no tournament. Only P14 and P11 junior teams.",
+      "depth": "deep",
+      "manual_check": null
     },
     {
       "name": "Kajaanin Haka",
@@ -401,10 +407,12 @@
       "website": "https://www.kkpjuniorit.fi",
       "tournaments_page": "https://www.kkpjuniorit.fi/jalkapallo/tapahtumat/",
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "3975",
-      "note": "robots.txt ok; wp-sitemap unreachable by curl. Football events page lists only camps, Futiskauden avaus, Kiiminkipaiva (page fetch timed out), Paattajaiset, adult rentofutis (not a tournament). Web searches found no KKP football cup; Kaleva reports football players moved to Kiimingin Urheilijat."
+      "note": "Football events page now 404 (myClub site); sitemap has 6 URLs, none about tournaments; earlier check found only camps and club events; web searches found no KKP football cup.",
+      "depth": "deep",
+      "manual_check": null
     },
     {
       "name": "Kittilän Palloseura",
@@ -428,10 +436,12 @@
       "website": "https://www.kokkolanpalloseura.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "3003",
-      "note": "Site does not resolve from the research environment; web search \"Kokkolan Palloseura KPS turnaus 2027 juniori\" found nothing. Left unchecked for the next run."
+      "note": "Site unreachable from the research environment (tunnel connection failed, also headless); web searches found no KPS tournament.",
+      "depth": "deep",
+      "manual_check": "Site www.kokkolanpalloseura.fi unreachable (tunnel connection failed in headless browser too); check by hand for a junior tournament: https://www.kokkolanpalloseura.fi"
     },
     {
       "name": "Kolarin Kontio",
@@ -515,10 +525,12 @@
       "website": "https://www.merilappiunited.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "193",
-      "note": "Site returns empty content; web search \"Merilappi United turnaus 2027\" found nothing. Left unchecked for the next run."
+      "note": "Rendered Yhdistysavain site in headless browser: front page, sitemap (26 URLs, none about tournaments), team pages; /tapahtumat requires login; web search found no tournament. Girls/women specialist club.",
+      "depth": "deep",
+      "manual_check": "Tapahtumat page is behind login, cannot verify whether it lists a tournament: https://www.merilappiunited.fi/tapahtumat"
     },
     {
       "name": "Oulun HarrasteFutis",
@@ -527,10 +539,12 @@
       "website": "https://www.oulunharrastefutis.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "3655",
-      "note": "Site does not resolve from the research environment; web search found only Kaleva Cup participation, no own tournament. Left unchecked for the next run."
+      "note": "Site unreachable from the research environment (tunnel connection failed, also headless); web searches found only Kaleva Cup participation, no own tournament.",
+      "depth": "deep",
+      "manual_check": "Site www.oulunharrastefutis.fi unreachable (also in headless browser); check by hand for a tournament: https://www.oulunharrastefutis.fi"
     },
     {
       "name": "Oulun Luistinseura",
@@ -541,13 +555,15 @@
       "platforms": [
         "myclub:ols.myclub.fi"
       ],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [
         "ols-rospuuttoturnaus",
         "ols-talviliiga"
       ],
       "palloliitto_id": "2935",
-      "note": "Read home, robots, wp-sitemap posts and pages, rospuuttoturnaus, talviliiga, op-oulu-cup (only 2024 content), news posts 2025-2026, tapahtumat pages (empty), web searches. Found OLS Rospuuttoturnaus (17-18.4.2027) and OLS Talviliiga 2026-27 (5 Saturdays, Pörhö Areena); both new. Pohjolan OP Cup (Sept) page shows only 2024 and a 2025 news item; no 2026/2027 edition found. Weekly Viikkopelit not a tournament."
+      "note": "Tapahtumat page lists Pohjolan OP Rospuuttoturnaus, Talviliiga (both in data) and Perhefutis (not a tournament); myClub site, sitemap and news checked earlier; no 2026/2027 Pohjolan OP Cup found.",
+      "depth": "deep",
+      "manual_check": null
     },
     {
       "name": "Oulun Naisfutis",
@@ -560,14 +576,16 @@
         "torneopal (OGC2027)",
         "gameresultsonline:ons"
       ],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [
         "kaleva-cup",
         "ons-5v5-cup",
         "oulu-girls-cup"
       ],
       "palloliitto_id": "2936",
-      "note": "onssi.fi readable via WebFetch (curl 403): Turnaukset menu lists Oulu Girls Cup (in data), Kaleva Cup (ONS organiser 2026-2027, in data), 5v5 Cup (adult, 19.9.2026, added as low-confidence record). Oulu Girls Cup page re-read; data matches. GameResultsOnline has old Laura Kalmari lopputurnaus 2014 only. tulospalvelu lists ONS as organiser of OGC 8-17.1.2027."
+      "note": "Turnaukset page rendered: Oulu Girls Cup, 5v5 Cup (adult), Kaleva Cup; all in data; tulospalvelu and GameResultsOnline checked.",
+      "depth": "deep",
+      "manual_check": null
     },
     {
       "name": "Oulun työväen palloilijat juniorit",
@@ -576,10 +594,12 @@
       "website": "https://www.otp.fi/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "5589",
-      "note": "No junior tournament found: Tapahtumat empty, web searches, not in tulospalvelu list."
+      "note": "Front page, Juniorit page, sitemap (5 URLs), news rendered in headless browser; no junior tournament; web searches found none.",
+      "depth": "deep",
+      "manual_check": null
     },
     {
       "name": "Oulunsalon Pallo",
