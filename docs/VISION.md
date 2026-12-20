@@ -97,9 +97,14 @@ a few dozen saved tournaments, not games and events.
   page; `/oma` lists saved tournaments open-deadline-first with a red warning at 14 days or less, and
   "Lisää kaikki kalenteriin" downloads one .ics with each tournament and its deadline. A shared link with
   its own filters is never overridden by the active team.
-- **C. Data safety.** `navigator.storage.persist()`; export to a file and import; a share link that carries
+- **C. Data safety (done 2026-12-20).** `navigator.storage.persist()`; export to a file and import; a share link that carries
   the list (backup, moving to another device, sending to the coach); add-to-home-screen hint (Safari
   7-day eviction); backup reminder.
+  As built (`lib/backup.ts`, `/oma` "Tietojen turvaus"): the backup file is JSON with `app` and `version`
+  (newer versions are refused); the share link is `/oma?beta=1#lista=<base64url>`, in the hash so the list
+  never reaches the server; both ask before importing and merge (newest `updated_at` wins, nothing is
+  deleted). The reminder shows when something saved is a week old and there was no backup or reminder in
+  30 days.
 - **D. Feedback gate.** Testers get the beta link. Go on to E only if they use the list and ask for
   phone-desktop sync.
 - **E. Supabase login and database.** New Supabase project on a separate account (decided 2026-12-19),

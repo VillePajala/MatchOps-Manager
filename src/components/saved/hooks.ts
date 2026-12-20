@@ -1,6 +1,7 @@
 "use client";
 import { use } from "react";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
+import type { ExportData } from "@/lib/dataStore";
 import type { SavedInput, Settings, TeamInput } from "@/lib/saved";
 import { SavedContext } from "./SavedProvider";
 
@@ -40,11 +41,14 @@ export function useSavedActions() {
   const saveSaved = useMutation({ mutationFn: (s: SavedInput) => store!.saveSaved(s), onSuccess: refresh("saved") });
   const deleteSaved = useMutation({ mutationFn: (id: string) => store!.deleteSaved(id), onSuccess: refresh("saved") });
   const saveSettings = useMutation({ mutationFn: (s: Partial<Settings>) => store!.saveSettings(s), onSuccess: refresh("settings") });
+  const importAll = useMutation({ mutationFn: (d: ExportData) => store!.importAll(d), onSuccess: refresh("teams", "saved", "settings") });
   return {
     saveTeam: saveTeam.mutateAsync,
     deleteTeam: deleteTeam.mutateAsync,
     saveSaved: saveSaved.mutateAsync,
     deleteSaved: deleteSaved.mutateAsync,
     saveSettings: saveSettings.mutateAsync,
+    importAll: importAll.mutateAsync,
+    exportAll: () => store!.exportAll(),
   };
 }
