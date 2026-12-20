@@ -1,0 +1,243 @@
+{
+  "id": "ruskaturnaus",
+  "name": "Ruskaturnaus",
+  "organizer": {
+    "name": "FC Ruskon Pallo",
+    "website": "https://fcruskonpallo.fi/"
+  },
+  "city": "Rusko",
+  "region": "Varsinais-Suomi",
+  "venues": [
+    "Ruskon KHT, Talkootie 3"
+  ],
+  "surface": "unknown",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2024,
+      "start_date": "2024-09-07",
+      "end_date": "2024-09-07",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://fudisturnaus.com/api/v1/public/tournaments/8471",
+          "accessed": "2026-12-20",
+          "supports": [
+            "past_dates",
+            "existence",
+            "categories"
+          ]
+        },
+        {
+          "url": "https://fudisturnaus.com/api/v1/public/tournaments/4743",
+          "accessed": "2026-12-20",
+          "supports": [
+            "past_dates"
+          ]
+        },
+        {
+          "url": "https://fudisturnaus.com/api/v1/public/tournaments/848",
+          "accessed": "2026-12-20",
+          "supports": [
+            "past_dates"
+          ]
+        },
+        {
+          "url": "https://fcruskonpallo.fi/uutiset/150894/pt19-ruskaturnauksessa",
+          "accessed": "2026-12-20",
+          "supports": [
+            "past_dates"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "start_date": "2025-09-06",
+      "end_date": "2025-09-06",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://fudisturnaus.com/api/v1/public/tournaments/8471",
+          "accessed": "2026-12-20",
+          "supports": [
+            "past_dates",
+            "existence",
+            "categories"
+          ]
+        },
+        {
+          "url": "https://fudisturnaus.com/api/v1/public/tournaments/4743",
+          "accessed": "2026-12-20",
+          "supports": [
+            "past_dates"
+          ]
+        },
+        {
+          "url": "https://fudisturnaus.com/api/v1/public/tournaments/848",
+          "accessed": "2026-12-20",
+          "supports": [
+            "past_dates"
+          ]
+        },
+        {
+          "url": "https://fcruskonpallo.fi/uutiset/150894/pt19-ruskaturnauksessa",
+          "accessed": "2026-12-20",
+          "supports": [
+            "past_dates"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2026,
+      "start_date": "2026-09-05",
+      "end_date": "2026-09-05",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://fudisturnaus.com/api/v1/public/tournaments/8471",
+          "accessed": "2026-12-20",
+          "supports": [
+            "past_dates",
+            "existence",
+            "categories"
+          ]
+        },
+        {
+          "url": "https://fudisturnaus.com/api/v1/public/tournaments/4743",
+          "accessed": "2026-12-20",
+          "supports": [
+            "past_dates"
+          ]
+        },
+        {
+          "url": "https://fudisturnaus.com/api/v1/public/tournaments/848",
+          "accessed": "2026-12-20",
+          "supports": [
+            "past_dates"
+          ]
+        },
+        {
+          "url": "https://fcruskonpallo.fi/uutiset/150894/pt19-ruskaturnauksessa",
+          "accessed": "2026-12-20",
+          "supports": [
+            "past_dates"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "Seuran oma syysturnaus Ruskon KHT:lla, pelattu syyskuun alussa lauantaina 2024–2026; 5.9.2026 sarjat P7 enemmän pelanneet, P7 vähemmän pelanneet ja P8; 6.9.2025 haastesarja, ei pistelaskua, kaikille mitali; 7.9.2024 P11 kilpa ja haaste. Vuoden 2027 päivämääriä ei ole julkaistu.",
+      "sources": [
+        {
+          "url": "https://fudisturnaus.com/api/v1/public/tournaments/8471",
+          "accessed": "2026-12-20",
+          "supports": [
+            "past_dates",
+            "existence",
+            "categories"
+          ]
+        },
+        {
+          "url": "https://fudisturnaus.com/api/v1/public/tournaments/4743",
+          "accessed": "2026-12-20",
+          "supports": [
+            "past_dates"
+          ]
+        },
+        {
+          "url": "https://fudisturnaus.com/api/v1/public/tournaments/848",
+          "accessed": "2026-12-20",
+          "supports": [
+            "past_dates"
+          ]
+        },
+        {
+          "url": "https://fcruskonpallo.fi/uutiset/150894/pt19-ruskaturnauksessa",
+          "accessed": "2026-12-20",
+          "supports": [
+            "past_dates"
+          ]
+        }
+      ]
+    }
+  ]
+}

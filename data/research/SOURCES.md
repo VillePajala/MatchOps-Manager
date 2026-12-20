@@ -168,3 +168,9 @@ last checked). The monthly club check in RESEARCH_RUN.md keeps them up to date.
 ## Club check findings (pohjoinen, 2026-12-20)
 - Jopox club sites (`/seura/<id>/<slug>` pages, e.g. haupa.fi is Google Sites, tp47.com, tervaritjuniorit.fi, kajaaninhaka.fi) list their tournaments in the "Turnaukset/Tapahtumat" menu; homepage HTML fetch with curl works and the menu links lead to the tournament pages.
 - `keminmaanpallo.fi` (listed domain) is now a spam site; kokkolanpalloseura.fi, oulunharrastefutis.fi, merilappiunited.fi returned no content; onssi.fi/seura blocks automated access (403).
+
+## Club check findings (lansi, 2026-12-20, second pass)
+- sporttisaitti.com club sites (fcfolk, fcloppi, fcnokia, apv.fi): content pages return an empty 202/403 bot challenge; only robots.txt and sitemap.xml read, so page contents could not be verified (not worked around).
+- fudisturnaus.com `/api/v1/public/tournaments` (use `curl -L`) lists club-run events with organiser names (e.g. "FC RP" = FC Ruskon Pallo); `/api/v1/public/tournaments/<id>` gives age groups and info text.
+- Any `<x>.torneopal.fi` answers 200 with a placeholder, so guessed subdomains prove nothing. gameresultsonline.com/<club> works only for exact slugs (fc-sport, fc-inter-turku, fcnokia, ff-jaro); a 404 proves nothing.
+- Jopox club sites are client-rendered with no sitemap; use WebFetch and open the menu and news pages. Floorball and senior futsal clubs in the club list host no junior football tournaments.

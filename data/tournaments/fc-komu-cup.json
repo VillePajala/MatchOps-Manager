@@ -1,0 +1,151 @@
+{
+  "id": "fc-komu-cup",
+  "name": "KoMu Cup",
+  "organizer": {
+    "name": "FC KoMu",
+    "website": "https://www.fckomu.fi"
+  },
+  "city": "Mustasaari",
+  "region": "Pohjanmaa",
+  "venues": [
+    "Smedsby Gräsplan"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2025,
+      "start_date": "2025-09-20",
+      "end_date": "2025-09-21",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://fudisturnaus.com/api/v1/public/tournaments/komu-cup-p12",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "games",
+            "venues"
+          ]
+        },
+        {
+          "url": "https://fudisturnaus.com/api/v1/public/tournaments/komu-cup-p10",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "games",
+            "venues"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2026,
+      "start_date": "2026-09-19",
+      "end_date": "2026-09-25",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://fudisturnaus.com/api/v1/public/tournaments/komu-cup-p12",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "games",
+            "venues"
+          ]
+        },
+        {
+          "url": "https://fudisturnaus.com/api/v1/public/tournaments/komu-cup-p10",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "games",
+            "venues"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": "P12: 8v8, 2 × 15 min; P10: 8v8, 1 × 25 min",
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://fudisturnaus.com/t/komu-cup-p12",
+      "contacts": [],
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "Syyskuun yksipäiväisiä ikäluokkaturnauksia Smedsby Gräsplanilla. 2026: 19.9. P12 haaste 8v8; 25.9. P10 haaste 8v8; P7 28.9. peruttu. 2025: 20.9. P11; 21.9. P8 ja P9 miniturnaus. Vuoden 2027 päivät eivät ole vielä julkaistu.",
+      "sources": [
+        {
+          "url": "https://fudisturnaus.com/api/v1/public/tournaments/komu-cup-p12",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "games",
+            "venues"
+          ]
+        },
+        {
+          "url": "https://fudisturnaus.com/api/v1/public/tournaments/komu-cup-p10",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "games",
+            "venues"
+          ]
+        }
+      ]
+    }
+  ]
+}

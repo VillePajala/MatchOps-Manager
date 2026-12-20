@@ -126,5 +126,69 @@
     "kind": "new",
     "year": 2027,
     "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "spring-cup-turku",
+    "name": "Spring Cup",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "status",
+        "old": "announced",
+        "new": "registration_open"
+      },
+      {
+        "field": "fee_text",
+        "old": "P12: 270 €/joukkue (early bird 250 €); P10, P11, T11/12: 250 €/joukkue (early bird 230 €). Early bird -hinta 25.1.2027 mennessä ilmoittautuville",
+        "new": "P12: 270 €/joukkue (early bird 250 €); P10, P11, T11/12: 250 €/joukkue (early bird 230 €); Early bird -hinta 25.1.2027 mennessä ilmoittautuville"
+      },
+      {
+        "field": "packages_text",
+        "old": "Turnauskiintiö Sokos Hotel Kupittaalla nimellä Spring Cup 2027; turnausalueella buffetti ja lounas molempina päivinä",
+        "new": "Turnauskiintiö Sokos Hotel Kupittaalla nimellä Spring Cup 2027"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "id": "ilves-viking-line-turnaus",
+    "name": "Viking Line -turnaus (Ilves Futis-Liiga)",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "fc-komu-cup",
+    "name": "KoMu Cup",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "ruskaturnaus",
+    "name": "Ruskaturnaus",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "ff-jaro-amada-cup",
+    "name": "FF Jaro AMADA Cup",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "ff-jaro-future-cup",
+    "name": "FF Jaro Future Cup",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
   }
 ]

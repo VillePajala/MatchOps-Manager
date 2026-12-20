@@ -1,0 +1,85 @@
+{
+  "id": "ilves-viking-line-turnaus",
+  "name": "Viking Line -turnaus (Ilves Futis-Liiga)",
+  "organizer": {
+    "name": "Ilves ry, Ilves Futis-Liiga",
+    "website": "https://ilvesfutisliiga.fi/"
+  },
+  "city": "Tampere",
+  "region": "Pirkanmaa",
+  "venues": [],
+  "surface": "unknown",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-08-01",
+      "end_date": "2026-08-02",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://ilvesfutisliiga.fi/peli-ja-kilpailutoiminta/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "categories"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://ilvesfutisliiga.fi/peli-ja-kilpailutoiminta/",
+      "contacts": [],
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "Ilves Futis-Liigan kauden huipennus. Osa 2 (P14, P16–P15, T14–T13, T16–T15, naisten harraste) 1.–2.8.2026 oli avoin kaikille tason 4 ja 5 joukkueille. Osa 1 (P5–P13, T6–T5–T12–T11) 25.–26.7.2026 on Futis-Liigan omille ikäluokille.",
+      "sources": [
+        {
+          "url": "https://ilvesfutisliiga.fi/peli-ja-kilpailutoiminta/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "categories"
+          ]
+        }
+      ]
+    }
+  ]
+}

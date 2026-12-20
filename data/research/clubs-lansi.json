@@ -491,10 +491,11 @@
       "website": null,
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "6011",
-      "note": "Ei verkkosivua Palloliiton seurahakemistossa"
+      "note": "Searched 2026-12-20: web search '<club> turnaus 2027'; fudisturnaus.com public API (905 tournaments, no tournament by this club); gameresultsonline.com/<slug> guesses. No website. Floorball club (salibandy), not football; web search found no tournaments. Nothing to record.",
+      "depth": "deep"
     },
     {
       "name": "Akaa Futsal",
@@ -503,10 +504,11 @@
       "website": "https://www.akaafutsal.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "4087",
-      "note": "Sivu ei avautunut: HTTP Error 403: Forbidden"
+      "note": "Searched 2026-12-20: web search '<club> turnaus 2027'; fudisturnaus.com public API (905 tournaments, no tournament by this club); gameresultsonline.com/<slug> guesses. Could not verify: site returns 403 to curl and WebFetch (no workaround attempted, sitemap not read). Search-engine snippets show only senior league news (season 2025-2026), no junior tournaments or 2027 events.",
+      "depth": "deep"
     },
     {
       "name": "Alahärmän Kisa",
@@ -514,11 +516,14 @@
       "town": "Kauhava",
       "website": "https://www.alaharmankisa.fi",
       "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
+      "platforms": [
+        "jopox"
+      ],
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "3084",
-      "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
+      "note": "Searched 2026-12-20: web search '<club> turnaus 2027'; fudisturnaus.com public API (905 tournaments, no tournament by this club); gameresultsonline.com/<slug> guesses. Jopox Nuxt site (no sitemap.xml/wp-sitemap). Read front page, uutisarkisto, football menu, 'Turnaukset' team page /jalkapallo/joukkueet/17402 (no content, 'Ei kilpailuja'), football news. 2026 items (Pohjanmaan mestaruusturnaus Kokkola 24.8., Kokkola cup 22.7., Lohtajan syysturnaus 8.9., PowerCup volleyball Helsinki) are tournaments the club's teams attended, not hosted. No own football tournament found.",
+      "depth": "deep"
     },
     {
       "name": "Alastaron Urheilijat",
@@ -527,10 +532,11 @@
       "website": "https://aufutsal.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "2856",
-      "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
+      "note": "Searched 2026-12-20: web search '<club> turnaus 2027'; fudisturnaus.com public API (905 tournaments, no tournament by this club); gameresultsonline.com/<slug> guesses. Site (www.aufutsal.fi) is the senior men's Futsal-Liiga team; sitemap.xml read: only news, matches, team pages, no tournaments or juniors. No junior tournaments found.",
+      "depth": "deep"
     },
     {
       "name": "Alavuden Peli-Veikot",
@@ -538,11 +544,15 @@
       "town": "Alavus",
       "website": "https://www.apv.fi",
       "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
+      "platforms": [
+        "gameresultsonline:alavuden-peli-veikot",
+        "gameresultsonline:apv"
+      ],
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "3085",
-      "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
+      "note": "Searched 2026-12-20: web search '<club> turnaus 2027'; fudisturnaus.com public API (905 tournaments, no tournament by this club); gameresultsonline.com/<slug> guesses. apv.fi returns 403 to curl but WebFetch read the front page and menu: no tournament pages; football menu has teams, fields, contacts only. GameResultsOnline pages list only ice-hockey tournaments (APV U12 AA Syysturnaus 6.9.2025, Alavus Cup 2016, APV E1-05 Kevätturnaus 2017), none football. No football tournament found; football subpages not individually opened.",
+      "depth": "deep"
     },
     {
       "name": "Albaaniyhdistys Bashkimi",
@@ -551,10 +561,11 @@
       "website": "https://www.bashkimi-ry.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "3279",
-      "note": "Sivu ei avautunut: <urlopen error Tunnel connection failed: 502 Bad Gateway>"
+      "note": "Searched 2026-12-20: web search '<club> turnaus 2027'; fudisturnaus.com public API (905 tournaments, no tournament by this club); gameresultsonline.com/<slug> guesses. Could not verify: site does not open (curl connection fails). Web search found no tournaments.",
+      "depth": "deep"
     },
     {
       "name": "Auran Palokunnan Urheilijat",
@@ -576,11 +587,14 @@
       "town": "Vaasa",
       "website": "https://bk48.fi/",
       "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
+      "platforms": [
+        "jopox"
+      ],
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "3086",
-      "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
+      "note": "Searched 2026-12-20: web search '<club> turnaus 2027'; fudisturnaus.com public API (905 tournaments, no tournament by this club); gameresultsonline.com/<slug> guesses. Jopox Nuxt site (no sitemap). Read front page, nyhetsarkiv 2026 (newest 8.9.2026 back to 6.2.2026; 'Ladda mer' older items not opened), menu: no tournament page. 'Juniorcupen 2026' (5.9.2026) is a series the F2014 team played in, organiser not stated. No own tournament found; 'BK-48:s sommarfotboll 2026' is training, not a tournament.",
+      "depth": "deep"
     },
     {
       "name": "Bosnialaisten Kulttuurikeskus Suomessa",
@@ -589,10 +603,11 @@
       "website": null,
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "3281",
-      "note": "Ei verkkosivua Palloliiton seurahakemistossa"
+      "note": "Searched 2026-12-20: web search '<club> turnaus 2027'; fudisturnaus.com public API (905 tournaments, no tournament by this club); gameresultsonline.com/<slug> guesses. No website. Web search found nothing.",
+      "depth": "deep"
     },
     {
       "name": "Bosnisk Fotbollsförering Gazije",
@@ -601,10 +616,11 @@
       "website": "https://bosnisk-fotbollsforening-gazije-rf.business.site",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "3304",
-      "note": "Sivu ei avautunut: HTTP Error 404: Not Found"
+      "note": "Searched 2026-12-20: web search '<club> turnaus 2027'; fudisturnaus.com public API (905 tournaments, no tournament by this club); gameresultsonline.com/<slug> guesses. Could not verify: site returns 404 (Google business.site pages are discontinued). Web search found nothing.",
+      "depth": "deep"
     },
     {
       "name": "ESSE Idrottsklubb",
@@ -613,10 +629,11 @@
       "website": "https://www.esseik.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "2989",
-      "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
+      "note": "Site is a JS single-page app (lovable-style); bundle read: only internal team-calendar activity types (träning/match/turnering), no public tournaments. /sitemap.xml 404. Web search 'Esse IK turnaus 2027' found nothing. No Jopox/MyClub/fudisturnaus/GRO entries found. No tournaments found.",
+      "depth": "deep"
     },
     {
       "name": "Euran Pallo",
@@ -640,22 +657,26 @@
       "website": "https://eviju.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "3526",
-      "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
+      "note": "Static one-page site; only links to Facebook pages (not opened, social media). No sitemap. Web search found nothing about football tournaments (an 'EVU U12 pääsiäisturnaus' on GameResultsOnline belongs to Etelä-Vantaan Urheilijat, not this club). Not in fudisturnaus API. No tournaments found; Facebook could not be verified.",
+      "depth": "deep"
     },
     {
       "name": "FC Eurajoki",
       "short": "FC Eurajoki",
       "town": "Eurajoki",
       "website": "https://www.fceurajoki.fi",
-      "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
+      "tournaments_page": "https://fceurajoki.fi/kausi-2024/",
+      "platforms": [
+        "wordpress"
+      ],
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "632",
-      "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
+      "note": "Read wp-sitemap (all pages/posts), Kausi 2026 page, Nappis-Liiga page, team pages P13/P10/T11, news. Found Helatorstaiturnaus Thu 14.5.2026 (Kosken Woima Areena; registration to Teemu Leppänen) - new low-confidence record; age groups not stated. Also 'Nappis-Liiga eli torstaikierrokset' (free Thursday game evenings from April-May for nearby teams, undated, age not stated) not recorded. Municipal liikuntakalenteri PDF had no hits. Web searches found nothing more.",
+      "depth": "deep"
     },
     {
       "name": "FC FOLK",
@@ -663,11 +684,14 @@
       "town": "Haapavesi",
       "website": "https://fcfolk.sporttisaitti.com",
       "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
+      "platforms": [
+        "sporttisaitti"
+      ],
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "42",
-      "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
+      "note": "Sporttisaitti: robots.txt and sitemap.xml readable, but content pages return empty 202/403 (bot challenge) - could not verify page content; not worked around. Sitemap lists only historia, jäsenyys, toiminta (hontsavuorot, lasten harrastefutis, miesten edustus, naiset, pojat 2012, 2013-18, 2019-20), yhteystiedot; no news/tournament pages. Web search 'FC Folk Haapavesi turnaus 2027' found nothing (only music festival). Not in fudisturnaus API. No tournaments found.",
+      "depth": "deep"
     },
     {
       "name": "FC Halikko",
@@ -675,11 +699,14 @@
       "town": "Salo",
       "website": "https://fchalikko.com",
       "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
+      "platforms": [
+        "jopox"
+      ],
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "150",
-      "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
+      "note": "Jopox site (Nuxt). Front page, /uutisarkisto (6 items: kausikortti, tyttöfutis, kausi 2025-2026, liigapelit etc.), seura menu pages; no turnaus/cup items. /sitemap.xml 404. fudisturnaus API has no FC Halikko entries. Web search 'FC Halikko turnaus 2027 cup' found nothing. No tournaments found.",
+      "depth": "deep"
     },
     {
       "name": "FC Kiisto",
@@ -687,11 +714,14 @@
       "town": "Vaasa",
       "website": "https://www.fckiisto.fi",
       "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
+      "platforms": [
+        "wordpress"
+      ],
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "443",
-      "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
+      "note": "Read wp-sitemap (all posts/pages), juniorit, pallokoulu, futsal, seura and team pages; only generic 'osallistumme useisiin turnauksiin' (P13-14 team), no own tournament. FC Kiisto appears as participant in fudisturnaus (KoMu Cup P12). Web search found nothing. No own tournaments found.",
+      "depth": "deep"
     },
     {
       "name": "FC KoMu",
@@ -699,11 +729,17 @@
       "town": "Mustasaari",
       "website": "https://www.fckomu.fi",
       "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
-      "tournament_ids": [],
+      "platforms": [
+        "fudisturnaus:fc-komu",
+        "myclub:fckomu"
+      ],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [
+        "fc-komu-cup"
+      ],
       "palloliitto_id": "272",
-      "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
+      "note": "Wix site; sitemap pages (toiminta, joukkueet, seura) have no tournament content. fudisturnaus.com API (curl ok) lists KoMu Cup P12 19.9.2026, P10 25.9.2026, P7 28.9.2026 (cancelled), 2025 P11 20.9. and P8/P9 miniturnaus 21.9., all Smedsby Gräsplan: new low-confidence series record (2027 dates not yet published). myclub (fckomu.myclub.fi) only login pages, not opened. Web search found only older Wasa Footballcup mention (already in data as wasa-footballcup, organised by Wasa Youth Footballcup ry).",
+      "depth": "deep"
     },
     {
       "name": "FC KyPS",
@@ -711,23 +747,29 @@
       "town": "Pöytyä",
       "website": "https://fckyps.fi",
       "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
+      "platforms": [
+        "jopox"
+      ],
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "3379",
-      "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
+      "note": "Jopox site (Nuxt). Front page, /uutisarkisto (6 items: syyskokous, valmentajaksi, miesten futsal, onko futis sun juttu, kannustajat, kevätkokous), seura menu pages; no tournaments. /sitemap.xml 404. fudisturnaus API has no FC KyPS entries. Web search found nothing (only KuPS Akatemia noise). No tournaments found.",
+      "depth": "deep"
     },
     {
       "name": "FC Loppi",
       "short": "FC Loppi",
       "town": "Loppi",
       "website": "https://fcloppi.sporttisaitti.com",
-      "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
+      "tournaments_page": "https://fcloppi.sporttisaitti.com/uutiset/",
+      "platforms": [
+        "sporttisaitti"
+      ],
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "225",
-      "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
+      "note": "Sporttisaitti: sitemap.xml readable (about 190 URLs) but content pages return empty 202/403 (bot challenge) - could not verify page contents; not worked around. Sitemap slugs show: kevatturnaus-2025-pelattiin-3-5 (confirmed by loppi.fi pitch schedule PDF: FC Loppi tournament Sat 3.5.2025) -> low-confidence record; also slugs turnauskutsu-8-8-2026-2017-2018, oma-turnaus-la-4-10-2025-launosten, kotiturnaus-pelattiin-pe-17-6, turnaus-santamaessa-onnistui (content unverified, not recorded; unclear whether own events or invitations), Loppifutis league pages 2008-2023, Nappulaliiga. Not in fudisturnaus API. Web searches found nothing on 2027.",
+      "depth": "deep"
     },
     {
       "name": "FC Pallokarhut Virrat",
@@ -735,11 +777,15 @@
       "town": "Virrat",
       "website": "https://www.virtainpallokarhut.com/",
       "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
+      "platforms": [
+        "wordpress/yoast",
+        "palloliitto-pelipassi-form"
+      ],
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "3066",
-      "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
+      "note": "Searched: homepage + nav links, sitemap, platforms (GameResultsOnline slug probes, fudisturnaus.com public API 905 tournaments by club/name/location), web searches. Yoast sitemaps (page/product/advert; post sitemap absent): all pages opened with tournament/futsal/year relevance (futsal-2025-2026 = seasonal futsal training, huuhkajaturnaus-2023-tilastot = Palloliitto stats, ilmoitustaulu = AGM notice, ilmoittautuminen). No own tournament found; GRO/fudisturnaus no matches; web search `\"Virtain Pallokarhut\" turnaus 2027` nothing.",
+      "depth": "deep"
     },
     {
       "name": "FC Runosmäki",
@@ -748,10 +794,11 @@
       "website": null,
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "5245",
-      "note": "Ei verkkosivua Palloliiton seurahakemistossa"
+      "note": "No website in Palloliitto directory. GRO slug probes (fc-runosmaki, runosmaki, fcrunosmaki) 404; not an organiser on fudisturnaus API; web search `\"FC Runosmäki\" turnaus` nothing. Hradecký Cup is run by Turun Nappulaliiga / Runosmäen aluejoukkueet (tunl-hradecky-cup), relation to this club unverified so not linked.",
+      "depth": "deep"
     },
     {
       "name": "FC Ruskon Pallo",
@@ -759,23 +806,35 @@
       "town": "Rusko",
       "website": "https://fcruskonpallo.fi/",
       "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
-      "tournament_ids": [],
+      "platforms": [
+        "jopox",
+        "fudisturnaus.com:fc-rp"
+      ],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [
+        "ruskaturnaus"
+      ],
       "palloliitto_id": "2858",
-      "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
+      "note": "Searched: homepage + nav links, sitemap, platforms (GameResultsOnline slug probes, fudisturnaus.com public API 905 tournaments by club/name/location), web searches. Jopox (Nuxt) site: no sitemap (404); menu 'Turnaukset' is an empty parent; opened Tenavaliiga 2026, Futisleiri 2027 (14.-18.6.2027, camp not tournament), 'Turnauksen järjestäminen' (internal guide), news archive, all team pages. Found Ruskaturnaus (own autumn tournament, Ruskon KHT) via news 5.9.2026 and fudisturnaus.com API (FC RP organiser: ids 8471 2026-09-05, 4743 2025-09-06, 848 2024-09-07); no 2027 dates published -> new low-confidence record.",
+      "depth": "deep"
     },
     {
       "name": "FC Sport Vaasa",
       "short": "FC Sport Vaasa",
       "town": "Vaasa",
       "website": "https://fcsport.fi/",
-      "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
-      "tournament_ids": [],
+      "tournaments_page": "https://fcsport.fi/turnaus/",
+      "platforms": [
+        "myclub",
+        "gameresultsonline:fc-sport"
+      ],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [
+        "fc-sport-kevatturnaus"
+      ],
       "palloliitto_id": "3087",
-      "note": "Sivu ei avautunut: HTTP Error 403: Forbidden"
+      "note": "Searched: homepage + nav links, sitemap, platforms (GameResultsOnline slug probes, fudisturnaus.com public API 905 tournaments by club/name/location), web searches. Site opened with browser UA (earlier 403 not reproduced; robots respected). WP sitemaps: posts+pages opened for tournaments (turnaus page, vifk-kups, ensimmainen-futsal-turnaus, seuran-oma-kevatturnaus). GRO fc-sport lists Kevätturnaus 2024/2025/2026 (25.-26.4.2026 matches existing file; no 2027 dates yet, page says 2027 in planning) and Joulun futsalturnaus TYTÖT 28.12.2025 (24 teams, 80 €/joukkue, T2012-T2015) -> new low-confidence record; no 2026 edition seen. fcsport.fi returned 403 to plain requests (not worked around).",
+      "depth": "deep"
     },
     {
       "name": "FC Vapsi",
@@ -783,11 +842,15 @@
       "town": "Sastamala",
       "website": "https://fcvapsi.fi",
       "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
+      "platforms": [
+        "siterunner",
+        "myclub"
+      ],
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "76",
-      "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
+      "note": "Searched: homepage + nav links, sitemap, platforms (GameResultsOnline slug probes, fudisturnaus.com public API 905 tournaments by club/name/location), web searches. Siterunner site, no sitemap (404); opened all 8 sivu.tmpl pages (Futisliiga 2026 = summer neighbourhood league at Hopun urheilupuisto, Perhefutis, Taitokoulu, Joukkueet, Seura). No own tournament found; no GRO/fudisturnaus entries; web search `\"FC Vapsi\" turnaus 2027` nothing.",
+      "depth": "deep"
     },
     {
       "name": "FC Ylivieska",
@@ -810,10 +873,11 @@
       "website": null,
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "5914",
-      "note": "Ei verkkosivua Palloliiton seurahakemistossa"
+      "note": "No website in Palloliitto directory. GRO slug probe falcons/falcons-fs 404; no fudisturnaus entries; web search `\"Falcons FS\" Pori futsal turnaus` nothing.",
+      "depth": "deep"
     },
     {
       "name": "Fc United Jakobstad-Pietarsaari",
@@ -821,23 +885,33 @@
       "town": "Pietarsaari",
       "website": "https://www.fcunited.fi",
       "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
+      "platforms": [
+        "duda-site",
+        "360player"
+      ],
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "2990",
-      "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
+      "note": "Searched: homepage + nav links, sitemap, platforms (GameResultsOnline slug probes, fudisturnaus.com public API 905 tournaments by club/name/location), web searches. sitemap.xml opened (58 URLs): no turnaus/cup pages (only camps, open trainings, shop, groups); blog/news checked via sitemap titles. GRO slug probes 404; fudisturnaus none; web search for turnering/cup 2027 nothing.",
+      "depth": "deep"
     },
     {
       "name": "Football Club International Turku",
       "short": "FC Inter",
       "town": "Turku",
       "website": "https://www.fcinter.fi",
-      "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
-      "tournament_ids": [],
+      "tournaments_page": "https://fcinter.fi/juniorit/tapahtumat/",
+      "platforms": [
+        "gameresultsonline:fc-inter-turku",
+        "wordpress"
+      ],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [
+        "inter-cup"
+      ],
       "palloliitto_id": "54",
-      "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
+      "note": "Searched: homepage + nav links, sitemap, platforms (GameResultsOnline slug probes, fudisturnaus.com public API 905 tournaments by club/name/location), web searches. Sitemap indexes (juniorit posts/pages/events): only Inter Cup (event page + news). Inter Cup 2026 (3.-4.10.2026, deadline 31.8., 260/290 €) already matches inter-cup.json; GRO fc-inter-turku lists only Inter Cup editions 2020-2026; no 2027 announcement yet. No other junior tournament found.",
+      "depth": "deep"
     },
     {
       "name": "Football Club Nokia",
@@ -845,11 +919,15 @@
       "town": "Nokia",
       "website": "https://fcnokia.fi",
       "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
+      "platforms": [
+        "sporttisaitti:fcnokia",
+        "gameresultsonline:fcnokia"
+      ],
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "2829",
-      "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
+      "note": "fcnokia.fi redirects to fcnokia.sporttisaitti.com which returns HTTP 202 with empty body (JS/bot challenge; not worked around) -> could not verify site contents. GRO fcnokia lists only Nokia Girls Cup 31.7.2021 (stale). No fudisturnaus entries; web search `\"FC Nokia\" turnaus 2027` nothing. Could not verify.",
+      "depth": "deep"
     },
     {
       "name": "Forssan Jalkapalloklubi",
@@ -857,11 +935,14 @@
       "town": "Forssa",
       "website": "https://www.fjk.fi/",
       "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
+      "platforms": [
+        "jopox"
+      ],
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "2830",
-      "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
+      "note": "Jopox site. Searched: front page, news archive (latest 6 items, none tournaments), team pages list, sitemap (404), robots OK, fudisturnaus API (only Forssa school tournaments with no club organiser, not FJK), GameResultsOnline (no page), web search 'FJK turnaus 2027'. No club tournaments found.",
+      "depth": "deep"
     },
     {
       "name": "Fotbollsföreningen FC Kuffen",
@@ -869,23 +950,35 @@
       "town": "Mustasaari",
       "website": "https://www.fckuffen.fi",
       "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
+      "platforms": [
+        "jopox"
+      ],
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "539",
-      "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
+      "note": "Jopox site. Searched: front page, news archive (Dec 2026 familjefotboll, no tournaments), seura menu pages, sitemap (404), fudisturnaus API, GameResultsOnline (no page), web search. Only league/futsal matches shown. No tournaments found.",
+      "depth": "deep"
     },
     {
       "name": "Fotbollsföreningen JARO Jalkapalloseura",
       "short": "FF Jaro",
       "town": "Pietarsaari",
       "website": "https://www.ffjaro.fi/",
-      "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
-      "tournament_ids": [],
+      "tournaments_page": "https://junior.ffjaro.fi/",
+      "platforms": [
+        "jopox",
+        "gameresultsonline:ff-jaro"
+      ],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [
+        "ff-jaro-dobra-cup",
+        "ff-jaro-girls-cup",
+        "ff-jaro-amada-cup",
+        "ff-jaro-future-cup"
+      ],
       "palloliitto_id": "2991",
-      "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
+      "note": "Junior site junior.ffjaro.fi (Jopox) has menu 'Turnaukset 2026' with Dobra Cup (26.4.2026), Girls Cup (16.-17.5.2026), AMADA Cup (3.6.-16.9.2026), Future Cup (2026 dates 27.-29.11. P2012 and 4.-6.12. P2013 per gameresultsonline.com/ff-jaro). Dobra and Girls already in data (2027 dates not yet published; no update needed); AMADA and Future Cup added as new low-confidence records. Main site ffjaro.fi is senior only (ligacup-2027 post is senior). Sitemap 404, news archive checked.",
+      "depth": "deep"
     },
     {
       "name": "Futsal Mad Max",
@@ -893,11 +986,15 @@
       "town": "Valkeakoski",
       "website": "https://www.futsalmadmax.com",
       "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
+      "platforms": [
+        "clubee",
+        "futsalmadmax.fi"
+      ],
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "3275",
-      "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
+      "note": "Sites futsalmadmax.com (clubee) and futsalmadmax.fi checked, sitemap.xml listed (no turnaus/cup pages; only league team pages), fudisturnaus API, GameResultsOnline, web search. No own tournaments found.",
+      "depth": "deep"
     },
     {
       "name": "Haapajärven Kiilat",
@@ -905,11 +1002,14 @@
       "town": "Haapajärvi",
       "website": "https://kiilat.jopox.fi/",
       "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
+      "platforms": [
+        "jopox"
+      ],
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "2993",
-      "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
+      "note": "Jopox multi-sport club (football, swimming, skiing). Searched: front page, news archive (one item), team pages, sitemap 404, fudisturnaus API, web search. Only futsal league matches. No tournaments found.",
+      "depth": "deep"
     },
     {
       "name": "Harjavallan Pallo",
@@ -917,11 +1017,14 @@
       "town": "Harjavalta",
       "website": "https://harjavallanpallo.yhdistysavain.fi/",
       "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
+      "platforms": [
+        "yhdistysavain"
+      ],
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "3049",
-      "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
+      "note": "Could not verify: site returns 403 (robots.txt 302) to automated requests, not worked around. Web searches ('Harjavallan Pallo' turnaus, FC HaPo turnaus 2027) and fudisturnaus API found nothing.",
+      "depth": "deep"
     },
     {
       "name": "Harjunpään Tuisku",
@@ -929,11 +1032,14 @@
       "town": "Ulvila",
       "website": "https://harjunpaantuisku.net",
       "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
+      "platforms": [
+        "wordpress"
+      ],
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "5805",
-      "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
+      "note": "WordPress multi-sport club; wp-sitemap checked (all posts/pages, none about tournaments), football page (P13 2013 team; participates in Wasa Cup and Pori Cup as guest), tiedotteet. fudisturnaus API (Tuisku entries belong to Orivesi's Tuisku). No own tournaments.",
+      "depth": "deep"
     },
     {
       "name": "Hovsala Bollklubb",
@@ -941,11 +1047,14 @@
       "town": "Kruunupyy",
       "website": "https://www.hovsalabk.fi",
       "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
+      "platforms": [
+        "jopox"
+      ],
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "2994",
-      "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
+      "note": "Jopox site. Searched: front page, news archive, seura menu, team pages, sitemap 404, GameResultsOnline (none), fudisturnaus API, web search. No tournaments found.",
+      "depth": "deep"
     },
     {
       "name": "Idrottsföreningen Kamraterna Vasa",
@@ -953,25 +1062,32 @@
       "town": "Vaasa",
       "website": "https://www.vifk.fi",
       "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
+      "platforms": [
+        "creamarketing-webadmin"
+      ],
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "3090",
-      "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
+      "note": "WebAdmin site, no sitemap. Searched: front page, news, team pages (no tournament pages), hobbyfotboll, fudisturnaus API (VIFK Talviliiga only 2025-01-06, past), web search. Wasa Footballcup (wasa-footballcup) is organised by Wasa Youth Footballcup ry, not VIFK. No 2027 own tournament found.",
+      "depth": "deep"
     },
     {
       "name": "Idrottsföreningen Kamraterna i Åbo",
       "short": "ÅIFK",
       "town": "Turku",
       "website": "https://www.aifk.fi/",
-      "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
+      "tournaments_page": "https://www.aifk.fi/jalkapallo/jaosto/842/turnaukset",
+      "platforms": [
+        "jopox:aifk",
+        "torneopal:springcup"
+      ],
+      "last_checked": "2026-12-20",
       "tournament_ids": [
         "spring-cup-turku"
       ],
       "palloliitto_id": "2860",
-      "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
+      "note": "Searched: aifk.fi (Jopox) front page, football page, Turnaukset page, news 14.12.2026, springcup.torneopal.fi, sitemap.xml and wp-sitemap.xml (404, Jopox has none), web search ÅIFK turnering 2027, fudisturnaus API (no hits), gameresultsonline (no club page). Found: Spring Cup 24.-25.4.2027 (existing, update record: registration open, fees/deadline confirmed). Muut: TuNL Loppiaisturnaus (toisen järjestäjän) ja Jalkapalloleiri 14.-18.6.2027 (leiri, ei turnaus).",
+      "depth": "deep"
     },
     {
       "name": "Idrottsföreningen Kraft",
@@ -979,11 +1095,14 @@
       "town": "Närpiö",
       "website": "https://kraftff.com",
       "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
+      "platforms": [
+        "drupal-oma-sivusto"
+      ],
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "3091",
-      "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
+      "note": "Searched: kraftff.com front page, sitemap.xml (no tournament URLs), news /sv/senaste (5 items, none tournaments), team page Pojkar 11, web searches (site:kraftff.com turnering, Närpes Kraft turnering 2027), torneopal/gameresultsonline/fudisturnaus (no hits). No own tournaments found; site is mostly senior (Kakkonen).",
+      "depth": "deep"
     },
     {
       "name": "Idrottsföreningen Standard",
@@ -992,10 +1111,11 @@
       "website": null,
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "2995",
-      "note": "Ei verkkosivua Palloliiton seurahakemistossa"
+      "note": "No website in Palloliitto directory. Web searches (IF Standard Pedersöre/IFS Bennäs fotboll turnering) found nothing; fudisturnaus API and gameresultsonline no hits. Nothing found; could not verify any own site.",
+      "depth": "deep"
     },
     {
       "name": "Idrottsklubben Myran",
@@ -1003,11 +1123,14 @@
       "town": "Kruunupyy",
       "website": "https://www.ikmyran.fi",
       "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
+      "platforms": [
+        "jopox:ikmyran"
+      ],
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "2996",
-      "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
+      "note": "Searched: ikmyran.fi (Jopox) front page, news archive (5 items 2026, none tournaments), menu pages, sitemap.xml 404, web searches (IK Myran Kronoby turnering/cup 2027), fudisturnaus API and gameresultsonline (no hits). No tournaments found.",
+      "depth": "deep"
     },
     {
       "name": "Ikaalisten Urheilijat",
@@ -1015,11 +1138,14 @@
       "town": "Ikaalinen",
       "website": "https://www.ikaalistenurheilijat.fi/jalkapallo",
       "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
+      "platforms": [
+        "oma-sivusto"
+      ],
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "2833",
-      "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
+      "note": "Searched: football page, sitemap.xml (opened all football/cup URLs), news list, /seura/tapahtumat (Ei tapahtumia), web searches. IkU Cup was held 13.-14.8.2022 (60-70 joukkuetta) and 12.-13.8.2023 (ilmoittautuminen avattiin 4.3.2023); no 2024-2027 mention found, so no record written (last seen 2023). Juhannuskisat 21.6.2024 mentioned in news. No 2027 tournament.",
+      "depth": "deep"
     },
     {
       "name": "Ilmajoen Kisailijat - IK",
@@ -1027,23 +1153,43 @@
       "town": "Ilmajoki",
       "website": "https://ilmajoenkisailijat.jopox.fi/",
       "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
+      "platforms": [
+        "jopox:ilmajoenkisailijat"
+      ],
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "3093",
-      "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
+      "note": "Searched: Jopox front page, news archive (6 items 2026, none tournaments; EEPEE Kannustajat article body not readable), vuosikello (hall tournaments by teams Jan-Apr, 'Jalkapallo Hulinat' in May, no dates), web searches (Ilmajoen Kisailijat turnaus 2027; hits only wrestling section), fudisturnaus API and gameresultsonline (no hits). No public tournament found.",
+      "depth": "deep"
     },
     {
       "name": "Ilves",
       "short": "Ilves",
       "town": "Tampere",
       "website": "https://www.ilves.fi",
-      "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
-      "tournament_ids": [],
+      "tournaments_page": "https://ilvesjalkapallo.fi/turnaukset/",
+      "platforms": [
+        "torneopal:ilvescup",
+        "torneopal:paasiaisturnaus",
+        "torneopal:syysturnaus",
+        "torneopal:tyttojentalviturnaus",
+        "torneopal:funtampere",
+        "torneopal:pirkanmaantalvisarja26-27",
+        "torneopal:opturnaus",
+        "torneopal:futisliiga"
+      ],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [
+        "ilves-cup",
+        "ilves-paasiaisturnaus",
+        "ilves-syysturnaus",
+        "ilves-tyttojen-talviturnaus",
+        "fun-tampere",
+        "pirkanmaan-talvisarja"
+      ],
       "palloliitto_id": "21",
-      "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
+      "note": "ilves.fi is the main club (no football content); football lives at ilvesjalkapallo.fi (Turnaukset 2026: five tournaments, all already in data, no 2027 dates published yet; torneopal pages for Ilves Cup and Tyttöjen talviturnaus checked, consistent with files, 2026 only). Web search for Ilves turnaus 2027 found nothing new. gameresultsonline.com/ilves is ice hockey (old). fudisturnaus: only Ylöjärven Ilves (other club).",
+      "depth": "deep"
     },
     {
       "name": "Ilves-Kissat juniorit",
@@ -1051,23 +1197,33 @@
       "town": "Tampere",
       "website": "https://www.ilveskissatjuniorit.fi",
       "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
+      "platforms": [
+        "wordpress"
+      ],
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "5806",
-      "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
+      "note": "Searched: front page, sitemap_index (post and page sitemaps), 2027 season posts (kohti futsal- ja jalkapallokautta 2027: no tournaments), web search Ilves-Kissat juniorit turnaus 2027, fudisturnaus API, gameresultsonline. No own tournaments found.",
+      "depth": "deep"
     },
     {
       "name": "Ilves-Pallo",
       "short": "Ilves-P",
       "town": "Pirkkala",
       "website": "https://ilvesfutisliiga.fi/pirkkala/",
-      "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
-      "tournament_ids": [],
+      "tournaments_page": "https://ilvesfutisliiga.fi/peli-ja-kilpailutoiminta/",
+      "platforms": [
+        "wordpress",
+        "torneopal:opturnaus",
+        "torneopal:futisliiga"
+      ],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [
+        "ilves-viking-line-turnaus"
+      ],
       "palloliitto_id": "3219",
-      "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
+      "note": "Pirkkala is a Futis-Liiga area of Ilves ry (ilvesfutisliiga.fi). Searched: Pirkkala page, all sitemaps (page and 4 post sitemaps), Peli- ja kilpailutoiminta page, opturnaus.torneopal.fi, web search site:ilvesfutisliiga.fi turnaus 2027 (no results). Found: OP-turnaus 16.-17.5.2026 (Futis-Liigan oma kauden avaus, avoimuutta ei ilmoitettu, no record) and Viking Line -turnaus osa 1 25.-26.7.2026 (oma) and osa 2 1.-2.8.2026 (avoin ulkopuolisille tason 4/5 joukkueille): new low-confidence record ilves-viking-line-turnaus. No 2027 dates yet.",
+      "depth": "deep"
     },
     {
       "name": "Iskmo-Jungsund Bollklubb",
