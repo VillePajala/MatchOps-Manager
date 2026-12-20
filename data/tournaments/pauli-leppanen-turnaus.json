@@ -1,0 +1,142 @@
+{
+  "id": "pauli-leppanen-turnaus",
+  "name": "Pauli Leppänen Turnaus",
+  "organizer": {
+    "name": "Raisio Futis (Raision Nappulaliiga)",
+    "website": "https://www.raifu.fi"
+  },
+  "city": "Raisio",
+  "region": "Varsinais-Suomi",
+  "venues": [
+    "Kerttulan tekonurmi"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2025,
+      "start_date": "2025-05-24",
+      "end_date": "2025-05-24",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": "19 joukkuetta",
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://fudisturnaus.com/api/v1/public/tournaments/7811",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "categories"
+          ]
+        },
+        {
+          "url": "https://fudisturnaus.com/api/v1/public/tournaments/4115",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2026,
+      "start_date": "2026-05-24",
+      "end_date": "2026-05-24",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": "20 joukkuetta",
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://fudisturnaus.com/api/v1/public/tournaments/7811",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "categories"
+          ]
+        },
+        {
+          "url": "https://fudisturnaus.com/api/v1/public/tournaments/4115",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "Raision Nappulaliigan perinteinen turnaus; vuonna 2026 sarjat 2017–2020, peliaika 1 × 25 min, tulokset fudisturnaus.com-sivustolla. Vuoden 2027 päivämääriä ei ole vielä julkaistu.",
+      "sources": [
+        {
+          "url": "https://fudisturnaus.com/api/v1/public/tournaments/7811",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "categories"
+          ]
+        },
+        {
+          "url": "https://fudisturnaus.com/api/v1/public/tournaments/4115",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates"
+          ]
+        }
+      ]
+    }
+  ]
+}

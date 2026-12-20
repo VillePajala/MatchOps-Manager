@@ -190,5 +190,53 @@
     "kind": "new",
     "year": 2027,
     "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "gp-cup-masku",
+    "name": "GP-Cup",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "kaluste-heinoset-turnaus-masku",
+    "name": "Kaluste Heinoset -turnaus",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "noormarkku-cup",
+    "name": "Noormarkku Cup",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "mainio-turnaus",
+    "name": "Mainio-turnaus",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "pomarkku-cup",
+    "name": "Pomarkku Cup",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "pauli-leppanen-turnaus",
+    "name": "Pauli Leppänen Turnaus",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
   }
 ]
