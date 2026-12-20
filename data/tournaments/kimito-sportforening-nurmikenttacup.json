@@ -1,0 +1,103 @@
+{
+  "id": "kimito-sportforening-nurmikenttacup",
+  "name": "Nurmikenttäcup / Gräsplanscup",
+  "organizer": {
+    "name": "Kimito Sportförening",
+    "website": "https://ksf.sporttisaitti.com/fotboll/"
+  },
+  "city": "Kemiö",
+  "region": "Varsinais-Suomi",
+  "venues": [],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-08-08",
+      "end_date": "2026-08-08",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": "Enintään 64 joukkuetta",
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://ksf.sporttisaitti.com/fotboll/grasplanscup-nurmikenttacup/kutsu-2025/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "fee",
+            "categories"
+          ]
+        },
+        {
+          "url": "https://ksf.sporttisaitti.com/fotboll/grasplanscup-nurmikenttacup/inbjudan-2025/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "fee"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://ksf.sporttisaitti.com/fotboll/grasplanscup-nurmikenttacup/",
+      "contacts": [],
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "2026: 8.8., T ja P 2013–2018 sekä P2019–2020; 5v5 ja 8v8; 130 €/joukkue; ilmoittautuminen ksf.torneopal.fi. Haaste- ja harrastejoukkueille.",
+      "sources": [
+        {
+          "url": "https://ksf.sporttisaitti.com/fotboll/grasplanscup-nurmikenttacup/kutsu-2025/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "fee",
+            "categories"
+          ]
+        },
+        {
+          "url": "https://ksf.sporttisaitti.com/fotboll/grasplanscup-nurmikenttacup/inbjudan-2025/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "fee"
+          ]
+        }
+      ]
+    }
+  ]
+}

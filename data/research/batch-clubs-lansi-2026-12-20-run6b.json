@@ -1,0 +1,78 @@
+[
+ {
+  "series_id": "kurikan-ryhti-kick-off",
+  "name": "Ryhti Kick Off",
+  "organizer": {
+   "name": "Kurikan Ryhti",
+   "website": "https://www.kurikanryhti.fi/jalkapallo"
+  },
+  "city": "Kurikka",
+  "region": "Etelä-Pohjanmaa",
+  "venues": [],
+  "surface": "unknown",
+  "recurring": null,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-05-06",
+   "end_date": "2027-05-08",
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [
+    {
+     "gender": "S",
+     "birth_year": 2016,
+     "level": null,
+     "format": null
+    },
+    {
+     "gender": "S",
+     "birth_year": 2017,
+     "level": null,
+     "format": null
+    },
+    {
+     "gender": "S",
+     "birth_year": 2018,
+     "level": null,
+     "format": null
+    }
+   ],
+   "categories_text": "6.5. U11 (2016) kilpa ja harraste; 8.5. U10 (2017) kilpa ja harraste; 8.5. U9 (2018) kilpa ja harraste",
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": null,
+   "results_text": null,
+   "terms_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": "https://www.kurikanryhti.fi/jalkapallo/jaosto/7713/ryhti-kick-off-2027-p11",
+   "contacts": [],
+   "status": "announced"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://www.kurikanryhti.fi/jalkapallo/jaosto/7713/ryhti-kick-off-2027-p11",
+    "accessed": "2026-12-20",
+    "supports": [
+     "dates",
+     "categories"
+    ]
+   },
+   {
+    "url": "https://www.kurikanryhti.fi/jalkapallo/jaosto/7714/ryhti-kick-off-2027-p9-p10",
+    "accessed": "2026-12-20",
+    "supports": [
+     "dates",
+     "categories"
+    ]
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Ilmoittautuminen avataan myöhemmin; lisätiedot julkaistaan myöhemmin."
+ }
+]

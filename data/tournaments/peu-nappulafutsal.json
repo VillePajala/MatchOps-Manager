@@ -1,0 +1,260 @@
+{
+  "id": "peu-nappulafutsal",
+  "name": "Nappulafutsal Perniö",
+  "organizer": {
+    "name": "Perniön Urheilijat (PeU)",
+    "website": "https://www.peu.fi/jalkapallo"
+  },
+  "city": "Salo",
+  "region": "Varsinais-Suomi",
+  "venues": [
+    "Perniön liikuntahalli",
+    "Perniön Kirkonkylän koulu"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2023,
+      "start_date": "2023-02-11",
+      "end_date": "2023-02-11",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.peu.fi/jalkapallo/tapahtumat/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates"
+          ]
+        },
+        {
+          "url": "https://www.peu.fi/jalkapallo/tapahtumat/nappulafutsal-2026/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "categories",
+            "venues"
+          ]
+        },
+        {
+          "url": "https://www.peu.fi/uutiset/nappulafutsalturnaus/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "team_count"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "start_date": "2024-02-10",
+      "end_date": "2024-02-10",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": "22 joukkuetta",
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.peu.fi/jalkapallo/tapahtumat/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates"
+          ]
+        },
+        {
+          "url": "https://www.peu.fi/jalkapallo/tapahtumat/nappulafutsal-2026/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "categories",
+            "venues"
+          ]
+        },
+        {
+          "url": "https://www.peu.fi/uutiset/nappulafutsalturnaus/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "team_count"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "start_date": "2025-02-08",
+      "end_date": "2025-02-08",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.peu.fi/jalkapallo/tapahtumat/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates"
+          ]
+        },
+        {
+          "url": "https://www.peu.fi/jalkapallo/tapahtumat/nappulafutsal-2026/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "categories",
+            "venues"
+          ]
+        },
+        {
+          "url": "https://www.peu.fi/uutiset/nappulafutsalturnaus/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "team_count"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2026,
+      "start_date": "2026-02-28",
+      "end_date": "2026-02-28",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": "19 joukkuetta",
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.peu.fi/jalkapallo/tapahtumat/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates"
+          ]
+        },
+        {
+          "url": "https://www.peu.fi/jalkapallo/tapahtumat/nappulafutsal-2026/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "categories",
+            "venues"
+          ]
+        },
+        {
+          "url": "https://www.peu.fi/uutiset/nappulafutsalturnaus/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "team_count"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.peu.fi/jalkapallo/tapahtumat/",
+      "contacts": [],
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "futsal. 2026: 28.2. mikrot TP 2019–2020 3v3, minit TP 2017–2018 5v5, nappulat TP 2015–2016 5v5. Salon seudun seurat järjestävät nappulafutsalturnauksia vuorotellen.",
+      "sources": [
+        {
+          "url": "https://www.peu.fi/jalkapallo/tapahtumat/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates"
+          ]
+        },
+        {
+          "url": "https://www.peu.fi/jalkapallo/tapahtumat/nappulafutsal-2026/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "categories",
+            "venues"
+          ]
+        },
+        {
+          "url": "https://www.peu.fi/uutiset/nappulafutsalturnaus/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "team_count"
+          ]
+        }
+      ]
+    }
+  ]
+}
