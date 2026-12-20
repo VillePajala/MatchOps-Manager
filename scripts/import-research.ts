@@ -15,7 +15,7 @@ import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 
 import path from "node:path";
 import { TournamentSchema, type Edition, type Tournament } from "../src/lib/schema";
 import { ChangeSchema, diffTournament, type Change } from "../src/lib/changes";
-import { todayHelsinki } from "../src/lib/logic";
+import { todayHelsinki } from "../src/lib/dates";
 import { normalizeText } from "../src/lib/textFormat";
 
 const TEXT_FIELDS = ["categories_text", "fee_text", "packages_text", "team_count_text", "level_text", "games_text", "results_text", "terms_text", "notes"];

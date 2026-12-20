@@ -1,8 +1,9 @@
 import Link from "next/link";
 import { ViewTransition } from "react";
 import type { ClientRow } from "@/lib/clientRow";
-import { ageChips, daysUntil, registrationState, ticketStub, weekdays } from "@/lib/logic";
-import { RegStamp } from "./Stamp";
+import { ageChips, registrationState } from "@/lib/logic";
+import { daysUntil, ticketStub, weekdays } from "@/lib/dates";
+import { RegStamp } from "./RegStamp";
 
 /** A tournament as a ticket: date stub on the left, perforation, details on the right. */
 export function TournamentCard({ row, today, km, index = 0 }: { row: ClientRow; today: string; km?: number | null; index?: number }) {

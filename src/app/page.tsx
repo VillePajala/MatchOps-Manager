@@ -1,10 +1,11 @@
 import { Suspense } from "react";
-import { TournamentBrowser } from "@/components/TournamentBrowser";
-import { TournamentList } from "@/components/TournamentList";
+import { Browser } from "@/features/browse/Browser";
+import { WeekSummary } from "@/features/changes/WeekSummary";
+import { TournamentList } from "@/components/tournament/TournamentList";
 import { toClientRow } from "@/lib/clientRow";
 import { loadChanges, loadTournaments } from "@/lib/data";
-import { WeekSummary } from "@/components/WeekSummary";
-import { todayHelsinki, toRows } from "@/lib/logic";
+import { toRows } from "@/lib/logic";
+import { todayHelsinki } from "@/lib/dates";
 
 export const revalidate = 3600;
 
@@ -25,7 +26,7 @@ export default async function Home() {
           </div>
         }
       >
-        <TournamentBrowser rows={rows} today={today} regions={regions} />
+        <Browser rows={rows} today={today} regions={regions} />
       </Suspense>
     </div>
   );
