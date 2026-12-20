@@ -84,14 +84,19 @@ Saved data serves the last three. Pattern taken from matchOps (MatchOps-Local re
 a few dozen saved tournaments, not games and events.
 
 ### Steps
-- **A. Foundation, behind a beta toggle.** Data model, `DataStore` interface, `LocalDataStore`, React Query
+- **A. Foundation, behind a beta toggle (done 2026-12-20).** Data model, `DataStore` interface, `LocalDataStore`, React Query
   hooks. `/?beta=1` turns the features on in that browser and `/?beta=0` off; ordinary visitors see
-  nothing new. Migrates the existing home town (`turnauskalenteri:koti`) into the new model.
-- **B. Local features.** (1) My team(s): the front page opens filtered for the active team; several teams
+  nothing new. The home town (`turnauskalenteri:koti`) is not moved: it stays the list's own setting, and
+  a new team's home town starts from it.
+- **B. Local features (done 2026-12-20).** (1) My team(s): the front page opens filtered for the active team; several teams
   per JoJo. (2) Shortlist (star) with status Kiinnostaa → Ilmoitettu → Maksettu → Pelattu, and a note.
   (3) Deadline list sorted by registration deadline with a "deadline in N days" warning and the deadline
   as a calendar (.ics) event. (4) "Muuttunut" badge on saved tournaments whose date, fee or status changed
   since the last visit (from `data/changes`).
+  As built: teams are chips on `/oma` and on the front page; saving, status and note are on the tournament
+  page; `/oma` lists saved tournaments open-deadline-first with a red warning at 14 days or less, and
+  "Lisää kaikki kalenteriin" downloads one .ics with each tournament and its deadline. A shared link with
+  its own filters is never overridden by the active team.
 - **C. Data safety.** `navigator.storage.persist()`; export to a file and import; a share link that carries
   the list (backup, moving to another device, sending to the coach); add-to-home-screen hint (Safari
   7-day eviction); backup reminder.
@@ -131,5 +136,5 @@ a few dozen saved tournaments, not games and events.
   counts, mark done per user, keep the local copy. Logging out returns to local mode.
 
 ### Decisions needed
-- Before step A ships: CLAUDE.md's "no user data is saved, except the home town" rule changes.
+- ~~Before step A ships: CLAUDE.md's saved-data rule changes~~ done 2026-12-20 (beta only).
 - Before step E: Supabase comes into use (CLAUDE.md), privacy description, account deletion.

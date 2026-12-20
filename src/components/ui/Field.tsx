@@ -28,6 +28,11 @@ export function Select(props: React.SelectHTMLAttributes<HTMLSelectElement> & { 
   return <select {...props} className={FIELD} />;
 }
 
+/** A multi-line text field on paper (notes). `aria-label` is required. */
+export function TextArea(props: React.TextareaHTMLAttributes<HTMLTextAreaElement> & { "aria-label": string }) {
+  return <textarea rows={3} {...props} className="w-full rounded-control border border-line bg-surface px-3 py-2 text-base text-ink" />;
+}
+
 /** The search field on the ink page, with a clear button while it has text. */
 export function SearchInput({
   value, onChange, onClear, label, placeholder,

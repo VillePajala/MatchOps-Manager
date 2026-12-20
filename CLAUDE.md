@@ -26,12 +26,12 @@ Next.js 16 (App Router) + React 19 + TypeScript + Tailwind 4 + Supabase + zod, J
 - **Tournament** = a recurring event (one cup); file `data/tournaments/<id>.json`; table `tournaments`.
 - **Edition** = one year of it (`editions[]`; table `tournament_editions`). Past editions are kept forever.
 - **Series** is reserved for **league series (sarjat)**, a planned later addition with its own tables.
-- **No user data is saved**, except the **home town in localStorage** (`turnauskalenteri:koti`; owner
-  2026-12-19: setting it once per device is fine). No follows/notes/team: without login they can't sync
-  between phone and desktop. Filters live in the URL (`/?v=2015&s=T&m=Uusimaa`,
-  keys in `filters.ts` `filtersFromParams`) so a team's view can be bookmarked or shared.
-  Planned (2026-12-20): team, shortlist and deadlines saved locally behind a beta toggle, later Supabase
-  login; see `docs/VISION.md` "Saved user data" before building any of it.
+- **Saved user data:** for everyone, only the **home town in localStorage** (`turnauskalenteri:koti`).
+  Filters live in the URL (`/?v=2015&s=T&m=Uusimaa`, keys in `filters.ts` `filtersFromParams`) so a team's
+  view can be bookmarked or shared. **Beta** (`?beta=1` on, `?beta=0` off, remembered in
+  `turnauskalenteri:beta`): the JoJo's own list (teams, saved tournaments with status and note) in
+  localStorage under `turnauskalenteri:v1:*`, through the `DataStore` interface (`lib/dataStore.ts`), page
+  `/oma`. Nothing leaves the browser; Supabase login comes later (`docs/VISION.md` "Saved user data").
 
 ## Code structure (layers; imports only go downward, ESLint enforces it)
 ```
@@ -41,14 +41,17 @@ src/features/<name>/        one folder per feature: its components, hooks, local
   tournament/               tournament page: TournamentView, DetailBlocks, ActionBar, Contacts, RegTimeline
   changes/                  ChangeLog (/muutokset), WeekSummary (front page)
   styleguide/               /tyyli: every token and building block
+  mylist/                   /oma (beta): teams, saved tournaments in deadline order
 src/components/tournament/  tournament UI shared by features: TournamentCard, TournamentList, RegStamp
+src/components/saved/       the JoJo's list for all features: SavedProvider (store, React Query, beta), hooks
 src/components/ui/          generic building blocks (design system, see below): no tournament logic
-src/lib/                    pure logic, no React: schema.ts (zod) · logic.ts (rows, registration state,
+src/lib/                    pure logic, no React: schema.ts (zod) · saved.ts + dataStore.ts (the JoJo's list) · logic.ts (rows, registration state,
                             age chips) · filters.ts (URL filters) · dates.ts (Helsinki dates, Finnish
                             formats) · changes.ts · ics.ts · geo.ts (areas, distances) · data.ts (server
                             loading) · clientRow.ts · textFormat.ts · places.json (GeoNames, CC BY 4.0)
 ```
-- app → features → components/tournament → components/ui → lib. Features never import each other: a part
+- app → features → components/tournament | components/saved → components/ui → lib (the two components
+  folders don't import each other: a card gets saved-list marks as props). Features never import each other: a part
   two features need moves down to `components/` or `lib/`.
 - Inside a folder import with `./`; across folders with `@/`. `../` is not allowed in `src/` (except tests).
 - Keep files under ~200 lines; split by job when a file grows past that or mixes concerns.

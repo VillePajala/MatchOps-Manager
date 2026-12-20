@@ -28,7 +28,7 @@ type AsLink = Common & { href: string; external?: boolean };
 export function Button(props: AsButton | AsLink) {
   const { variant = "secondary", size = "md", className, children } = props;
   const cls = cx(
-    "inline-flex min-w-0 items-center justify-center gap-1.5 whitespace-nowrap normal-case tracking-normal",
+    "inline-flex min-w-0 items-center justify-center gap-1.5 whitespace-nowrap normal-case tracking-normal disabled:opacity-50",
     VARIANT[variant],
     SIZE[size],
     className,
