@@ -21,10 +21,9 @@ share teams/rosters.
   Features: search and filters (bookmarkable in the URL), tournament pages, .ics export. Mobile-first.
   Only the home town is remembered on the device (2026-12-19); follows/notes are not saved, because a
   JoJo uses both phone and desktop and on-device saving without sync would split their list.
-- **Phase 1.5:** login (Supabase auth, separate Supabase account) + follow (★) with status and notes,
-  my team, followed view (deadlines, changes since last seen) synced across devices; email/push alerts
-  for deadlines, changes and new tournaments matching the saved team; organizer "claim/correct listing".
-  A first local-only version of follows/team existed before 2026-12-19 (see git history).
+- **Phase 1.5: the JoJo's own list** (planned 2026-12-20, owner): my team, shortlist with status,
+  deadlines, "changed since last visit". Local in the browser first (behind a beta toggle), then
+  Supabase login and sync. Roadmap and architecture: "Saved user data" below.
 - **Phase 2: the JoJo app** (matchOps for team managers): tournament planner with cost-per-player
   calculator, parent RSVP and payment tracking, carpools and room allocation, per-tournament
   checklists, season budget and fundraising, shared roster with matchOps.
@@ -52,7 +51,71 @@ In order of realism:
 Rule: **sponsors never affect what is listed or how it ranks; paid placement is clearly labelled.**
 
 ## Risks
-- Data accuracy is the whole product (sources + check dates everywhere, "report error" button planned).
+- Data accuracy is the whole product (sources + check dates everywhere; automatic runs publish without review,
+  so spot-check samples against the organisers' pages). A user "report a missing tournament" link was
+  discarded 2026-12-20: every report would need manual handling.
 - Scraping terms: link out and summarise; prefer official data access; respect robots.txt.
 - Seasonality: traffic peaks Jan–Apr and Aug–Oct (registration seasons).
-- GDPR: trivial in Phase 1 (only a home town in the browser, nothing on a server); Phase 2 handles player/parent data like matchOps does.
+- GDPR: trivial in Phase 1 and 1.5 A-C (data only in the browser, nothing on a server). From 1.5 D the
+  server holds an email address and the user's list: needs a privacy description, deletion of an account
+  with its rows, and EU hosting (eu-north-1). Phase 2 handles player/parent data like matchOps does.
+- Browser storage can vanish: Safari deletes a site's storage after 7 days without use unless it is on
+  the home screen (see Saved user data, step C).
+
+## Saved user data: roadmap and architecture (planned 2026-12-20)
+What a JoJo does with tournaments: find (the site does this today), shortlist and check with the coach
+and parents, register and pay before the deadline, follow dates, changes and costs over the season.
+Saved data serves the last three. Pattern taken from matchOps (MatchOps-Local repo,
+`docs/02-technical/architecture/dual-backend-architecture.md`), scaled down: we store a few teams and
+a few dozen saved tournaments, not games and events.
+
+### Steps
+- **A. Foundation, behind a beta toggle.** Data model, `DataStore` interface, `LocalDataStore`, React Query
+  hooks. `/?beta=1` turns the features on in that browser and `/?beta=0` off; ordinary visitors see
+  nothing new. Migrates the existing home town (`turnauskalenteri:koti`) into the new model.
+- **B. Local features.** (1) My team(s): the front page opens filtered for the active team; several teams
+  per JoJo. (2) Shortlist (star) with status Kiinnostaa → Ilmoitettu → Maksettu → Pelattu, and a note.
+  (3) Deadline list sorted by registration deadline with a "deadline in N days" warning and the deadline
+  as a calendar (.ics) event. (4) "Muuttunut" badge on saved tournaments whose date, fee or status changed
+  since the last visit (from `data/changes`).
+- **C. Data safety.** `navigator.storage.persist()`; export to a file and import; a share link that carries
+  the list (backup, moving to another device, sending to the coach); add-to-home-screen hint (Safari
+  7-day eviction); backup reminder.
+- **D. Feedback gate.** Testers get the beta link. Go on to E only if they use the list and ask for
+  phone-desktop sync.
+- **E. Supabase login and database.** New Supabase project on a separate account (decided 2026-12-19),
+  eu-north-1. Login by email link (no password). `SupabaseDataStore` behind the same interface; on login
+  the app switches to it. First login uploads the local data.
+- **F. Needs login.** Email reminders before registration deadlines and when a saved tournament changes
+  (scheduled server job); a list shared by the coach and the JoJo of one team.
+- Later, with feedback: season view with clash warnings, fee total per season, compare 2-3 tournaments.
+
+### Architecture
+- **Interface first.** UI and hooks talk only to `DataStore` (getTeams/saveTeam/deleteTeam,
+  getSaved/saveSaved/deleteSaved, getSettings/saveSettings, exportAll/importAll). Implementations:
+  `LocalDataStore` (step A) and `SupabaseDataStore` (step E). A factory picks one by login state, so step E
+  swaps the backend without touching the UI.
+- **Storage: localStorage behind an async adapter** (`getItem/setItem/removeItem` returning promises, as in
+  matchOps' `StorageAdapter`). Our data is small, so IndexedDB isn't needed; the adapter lets us switch if
+  it ever is.
+- **One record per item, not one blob per type.** Keys: `turnauskalenteri:v1:teams`,
+  `:saved`, `:settings`, each a map id → record; `turnauskalenteri:v1:version` holds the data version.
+  (matchOps keeps one blob per entity type and its code notes fields being lost when blobs are rebuilt.)
+- **Records** (same shape as the future tables, so step E uploads them unchanged):
+  - `Team` { id (uuid), name, birth_year, gender (P/T), level, home_town, created_at, updated_at }
+  - `SavedTournament` { id, tournament_id, team_id | null, status, note, created_at, updated_at }
+  - `Settings` { active_team_id, last_seen_at (for "Muuttunut"), backup_reminded_at }
+- **Versioning and migrations** run on load, are safe to re-run, and never delete the source
+  (the matchOps rule).
+- **React Query** hooks (`useTeams`, `useSaved`, `useSettings`) with the user id ("local" before login) in
+  the query key; writes are mutations that invalidate their key.
+- **No sync queue.** Unlike matchOps (`SyncedDataStore` + `SyncQueue`), in cloud mode each change writes
+  straight to Supabase; `updated_at` decides when two devices changed the same record (newest wins).
+- **Step E tables:** `teams`, `saved_tournaments`, `user_settings`, each with `user_id` = `auth.uid()` and
+  RLS so a user reads and writes only their own rows; tournament tables stay public-read.
+- **First-login upload** (matchOps `migrationService`): read local data without changing it, upsert, check
+  counts, mark done per user, keep the local copy. Logging out returns to local mode.
+
+### Decisions needed
+- Before step A ships: CLAUDE.md's "no user data is saved, except the home town" rule changes.
+- Before step E: Supabase comes into use (CLAUDE.md), privacy description, account deletion.

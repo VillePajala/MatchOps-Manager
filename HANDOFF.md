@@ -85,6 +85,9 @@ found by no search. Owner chose to build the base club by club:
 - 2026-12-19: **save nothing in the browser** (later the same day: except the home town, which is
   remembered per device). Without login, follows/notes/team can't sync between a
   manager's phone and desktop, so they were removed (in git history). They return with login in Phase 1.5.
+- 2026-12-20: **the JoJo's own list is planned** (my team, shortlist with status, deadlines, "changed"):
+  local in the browser behind a `?beta=1` toggle first, then Supabase login and sync after tester
+  feedback. Plan and architecture: `docs/VISION.md` "Saved user data". Not started yet.
 - Cloud environment **jojo-turnaukset** (owner's personal Claude Code cloud environment) has
   unrestricted network so research runs can open the 130+ club/tournament domains.
 
@@ -111,7 +114,8 @@ found by no search. Owner chose to build the base club by club:
 - When needed: Supabase on a separate account (create project in eu-north-1, apply the migration,
   GitHub secrets `SUPABASE_URL` + `SUPABASE_SERVICE_ROLE_KEY`, re-enable the push trigger in `sync.yml`,
   Vercel env `NEXT_PUBLIC_SUPABASE_URL` + `NEXT_PUBLIC_SUPABASE_ANON_KEY`).
-- Login + follows/notes/team synced across devices; deadline/change/new-match alerts (email, later push).
+- Login + follows/notes/team synced across devices; alerts: planned as steps A-F in `docs/VISION.md`
+  "Saved user data".
 - 2026-12-19 SHIPPED from the visual mock: full dates on the stub, stamps, sticky month headers,
   registration timeline, card→page morph + cascade. Owner keeps the current colours. Not built (optional):
   hole punch, stadium font, barcode/serial, paper grain. Mock canvas: claude.ai/artifact/ATURJnPuSfsPCuwofJkqr6

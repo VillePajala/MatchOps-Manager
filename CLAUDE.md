@@ -30,6 +30,8 @@ Next.js 16 (App Router) + React 19 + TypeScript + Tailwind 4 + Supabase + zod, J
   2026-12-19: setting it once per device is fine). No follows/notes/team: without login they can't sync
   between phone and desktop. Filters live in the URL (`/?v=2015&s=T&m=Uusimaa`,
   keys in `logic.ts` `filtersFromParams`) so a team's view can be bookmarked or shared.
+  Planned (2026-12-20): team, shortlist and deadlines saved locally behind a beta toggle, later Supabase
+  login; see `docs/VISION.md` "Saved user data" before building any of it.
 
 ## Code map
 - `src/lib/schema.ts` zod schemas · `logic.ts` filters (incl. URL params)/registration state/dates ·
