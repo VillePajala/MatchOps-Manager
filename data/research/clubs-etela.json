@@ -275,9 +275,9 @@
     "kapa-kevatturnaus",
     "pingviini-cup"
    ],
-   "note": "Sivusto Cloudflare-haasteen takana myös selaimella; verkkohaku ei löytänyt uusia turnauksia",
+   "note": "Sivusto Cloudflare-haasteen takana myös selaimella; verkkohaku ei löytänyt uusia turnauksia | 2026-12-20: Checked from a normal connection: Kevätturnaus 29.–30.5.2027 and Pingviini Cup 14.–15.8.2027 match our data; Winterliiga is with HJK (hjk-winterliiga).",
    "depth": "deep",
-   "manual_check": "Käpylän Pallon sivusto (Cloudflare-haaste selaimellakin): turnaukset 2027 tarkistamatta, https://kapylanpallo.fi/"
+   "manual_check": null
   },
   {
    "name": "Nastolan Nopsa",
@@ -476,9 +476,9 @@
     "one-day-challenge-cup",
     "tikkurila-cup"
    ],
-   "note": "Tikkurila Cup 30.7.–1.8.2027 jo datassa (one-day-challenge-cup / tikkurila-cup); tikkurilacup.fi ja tikkurilanpalloseura.fi Cloudflare-haasteen takana; verkkohaku: ei uutta",
+   "note": "Tikkurila Cup 30.7.–1.8.2027 jo datassa (one-day-challenge-cup / tikkurila-cup); tikkurilacup.fi ja tikkurilanpalloseura.fi Cloudflare-haasteen takana; verkkohaku: ei uutta | 2026-12-20: Checked from a normal connection: only Tikkurila Cup on /toiminta/turnaukset; team-run cups (T16-18 Cup 2025, RMK-Auto Cup 2024) have no newer edition. Watch https://tikkurilanpalloseura.fi/uutiset",
    "depth": "deep",
-   "manual_check": "TiPS: tikkurilacup.fi ja tikkurilanpalloseura.fi Cloudflare-haasteen takana, muut TiPS-turnaukset 2027 tarkistamatta"
+   "manual_check": null
   },
   {
    "name": "Union Plaani",
@@ -622,15 +622,15 @@
    "name": "Elimäen Vauhti",
    "short": "FC Villisiat",
    "town": "Kouvola",
-   "website": "https://www.fcvillisiat.net",
+   "website": "http://fcvillisiat.net/",
    "tournaments_page": null,
    "platforms": [],
    "last_checked": "2026-12-20",
    "tournament_ids": [],
    "palloliitto_id": "3202",
-   "note": "Sivusto ei aukea (502 myös selaimella); verkkohaku ei löytänyt turnauksia",
-   "depth": "deep",
-   "manual_check": "Elimäen Vauhti / Villisiat: sivusto ei aukea (502), turnaukset tarkistamatta, https://www.fcvillisiat.net"
+   "note": "Sivusto ei aukea (502 myös selaimella); verkkohaku ei löytänyt turnauksia | 2026-12-20: site works at http://fcvillisiat.net/ (wrong address or HTTPS certificate before); requeued.",
+   "manual_check": "Site has only 2011-2022 articles; news is on Facebook. Check Facebook for tournaments",
+   "depth": "deep"
   },
   {
    "name": "Esbo Bollklubb",
@@ -664,15 +664,14 @@
    "name": "Espoon Tikka",
    "short": "Tikka",
    "town": "Espoo",
-   "website": "https://espoontikka.fi",
+   "website": "https://www.espoontikka.fi",
    "tournaments_page": null,
    "platforms": [],
-   "last_checked": "2026-12-20",
+   "last_checked": null,
    "tournament_ids": [],
    "palloliitto_id": "204",
-   "note": "Sivusto ei aukea (502 myös selaimella); verkkohaku ei löytänyt turnauksia",
-   "depth": "deep",
-   "manual_check": "Espoon Tikka: sivusto ei aukea (502), turnaukset tarkistamatta, https://espoontikka.fi"
+   "note": "Sivusto ei aukea (502 myös selaimella); verkkohaku ei löytänyt turnauksia | 2026-12-20: site works at https://www.espoontikka.fi (wrong address or HTTPS certificate before); requeued.",
+   "manual_check": null
   },
   {
    "name": "Etelä-Espoon Pallo",
@@ -754,7 +753,7 @@
    "palloliitto_id": "20",
    "note": "Sivusto ei aukea (yhteys estetty); verkkohaku ei löytänyt turnauksia",
    "depth": "deep",
-   "manual_check": "FC Espoo: sivusto ei aukea, turnaukset tarkistamatta, https://www.fcespoo.fi"
+   "manual_check": "FC Espoo: sivusto ei aukea, turnaukset tarkistamatta, https://www.fcespoo.fi | 2026-12-20: domain fcespoo.fi does not resolve from a normal connection either (site gone, not blocked); look for a new site or social media"
   },
   {
    "name": "FC Fortuna Helsinki",
@@ -1084,11 +1083,15 @@
    "tournaments_page": null,
    "platforms": [],
    "last_checked": "2026-12-20",
-   "tournament_ids": [],
+   "tournament_ids": [
+    "grifk-mcdonalds-talviliiga",
+    "kurre-cup",
+    "lansi-uudenmaan-liiga"
+   ],
    "palloliitto_id": "86",
-   "note": "Sivusto ei avautunut tästä ympäristöstä (yhteys estetty/palvelin ei vastannut), ei kierretty. Haettu: '<seura> turnaus 2027' ja seuran nimi + junioriturnaus; Palloliiton rekisteri ja fudisturnaus.com -rajapinta (ei seuran turnauksia). Ei voitu varmistaa sivulta. Palloliiton rekisterissä seuralta Intersport Talvisarja 2026–2027 (GrIFK Areena, 19.10.2026–9.4.2027) ja McDonalds Talviliiga 2026–2027 (24.10.2026–4.4.2027); omaa sivua ei saatu auki, joten ei lisätty.",
+   "note": "Sivusto ei avautunut tästä ympäristöstä (yhteys estetty/palvelin ei vastannut), ei kierretty. Haettu: '<seura> turnaus 2027' ja seuran nimi + junioriturnaus; Palloliiton rekisteri ja fudisturnaus.com -rajapinta (ei seuran turnauksia). Ei voitu varmistaa sivulta. Palloliiton rekisterissä seuralta Intersport Talvisarja 2026–2027 (GrIFK Areena, 19.10.2026–9.4.2027) ja McDonalds Talviliiga 2026–2027 (24.10.2026–4.4.2027); omaa sivua ei saatu auki, joten ei lisätty. | 2026-12-20: Checked from a normal connection: Talviliiga, Kurre Cup, Länsi-Uudenmaan Liiga added; Intersport Talvisarja is adult only.",
    "depth": "deep",
-   "manual_check": "Intersport Talvisarja 2026–2027 (19.10.2026–9.4.2027) and McDonalds Talviliiga 2026–2027 (24.10.2026–4.4.2027) at GrIFK Areena are in Palloliitto's register; grifkfotboll.fi not reachable from the research environment"
+   "manual_check": null
   },
   {
    "name": "HIFK Soccer",
@@ -1374,9 +1377,9 @@
    "last_checked": "2026-12-20",
    "tournament_ids": [],
    "palloliitto_id": "2832",
-   "note": "Iittala Cup vain Menneet tapahtumat -osiossa (2020 peruttu, muistio 2026); ei ilmoitettua 2027-turnausta",
+   "note": "Iittala Cup vain Menneet tapahtumat -osiossa (2020 peruttu, muistio 2026); ei ilmoitettua 2027-turnausta | 2026-12-20: Iittala Cup last mentioned 2020 (cancelled); subpages broken. Treated as discontinued.",
    "depth": "deep",
-   "manual_check": "Iittalan Pallo: Iittala Cup 2027 -jatkosta ei tietoa, vain vanhaa sisältöä, https://iittalanpallo.fi/menneet-tapahtumat"
+   "manual_check": null
   },
   {
    "name": "Inter Nuuksio",
@@ -1528,15 +1531,15 @@
    "name": "Karkkilan Jalkapalloseura",
    "short": "KJS",
    "town": "Karkkila",
-   "website": "https://karkkilanjalkapalloseura.fi",
+   "website": "https://www.karkkilanjalkapalloseura.fi",
    "tournaments_page": null,
    "platforms": [],
    "last_checked": "2026-12-20",
    "tournament_ids": [],
    "palloliitto_id": "281",
-   "note": "Sivusto ei aukea (502 myös selaimella); verkkohaku ei löytänyt turnauksia",
-   "depth": "deep",
-   "manual_check": "Karkkilan Jalkapalloseura: sivusto ei aukea (502), turnaukset tarkistamatta, https://karkkilanjalkapalloseura.fi"
+   "note": "Sivusto ei aukea (502 myös selaimella); verkkohaku ei löytänyt turnauksia | 2026-12-20: site works at https://www.karkkilanjalkapalloseura.fi (wrong address or HTTPS certificate before); requeued.",
+   "manual_check": "KJS 17-18 Kevät cup (Ascension Day, 24 teams, at Harju) seen only on a 2025 page; check Facebook for a 2026/2027 edition https://www.karkkilanjalkapalloseura.fi/tiedotteet/kevaet-cup",
+   "depth": "deep"
   },
   {
    "name": "Kauklahden Pyrintö",
@@ -1691,13 +1694,14 @@
    "platforms": [],
    "last_checked": "2026-12-20",
    "tournament_ids": [
+    "hjk-winterliiga",
     "kapa-kevatturnaus",
-    "pingviini-cup",
-    "hjk-winterliiga"
+    "pingviini-cup"
    ],
    "palloliitto_id": "13",
-   "note": "Turnaussivut luettu: Kevätturnaus, Pingviini Cup, Winterliiga 2026-27 (alk. 31.10.2026) ovat datassa. Päiväkoti Cup 2027 puuttui, lisätty batchiin (pvm ei vielä tiedossa).",
-   "depth": "deep"
+   "note": "Turnaussivut luettu: Kevätturnaus, Pingviini Cup, Winterliiga 2026-27 (alk. 31.10.2026) ovat datassa. Päiväkoti Cup 2027 puuttui, lisätty batchiin (pvm ei vielä tiedossa). | 2026-12-20: Checked from a normal connection: Kevätturnaus 29.–30.5.2027 and Pingviini Cup 14.–15.8.2027 match our data; Winterliiga is with HJK (hjk-winterliiga).",
+   "depth": "deep",
+   "manual_check": null
   },
   {
    "name": "LAUTP",
@@ -2011,15 +2015,20 @@
    "name": "Pohjois-Haagan Urheilijat FC POHU",
    "short": "FC POHU",
    "town": "Helsinki",
-   "website": "https://fcpohu.fi",
+   "website": "https://www.fcpohu.fi",
    "tournaments_page": null,
    "platforms": [],
    "last_checked": "2026-12-20",
-   "tournament_ids": [],
+   "tournament_ids": [
+    "fc-pohu-cup",
+    "fc-pohu-vappu-cup",
+    "hantta-cup",
+    "loistava-cup"
+   ],
    "palloliitto_id": "2",
-   "note": "Sivusto ei aukea (502 myös selaimella); verkkohaku ei löytänyt turnauksia",
-   "depth": "deep",
-   "manual_check": "FC POHU: sivusto ei aukea (502), turnaukset tarkistamatta, https://fcpohu.fi"
+   "note": "Sivusto ei aukea (502 myös selaimella); verkkohaku ei löytänyt turnauksia | 2026-12-20: site works at https://www.fcpohu.fi (wrong address or HTTPS certificate before); requeued. | 2026-12-20: Lassila Trophy (P2013, first held 9/2026) has no 2027 date yet.",
+   "manual_check": null,
+   "depth": "deep"
   },
   {
    "name": "Puistolan Urheilijat",
@@ -2136,8 +2145,9 @@
     "tikkurila-cup"
    ],
    "palloliitto_id": "59",
-   "note": "Tikkurila Cup 2027 -ilmoittautuminen auki 7.12.2026 (tikkurilacup.fi); jo datassa. www.tips.fi ei avautunut (503).",
-   "depth": "deep"
+   "note": "Tikkurila Cup 2027 -ilmoittautuminen auki 7.12.2026 (tikkurilacup.fi); jo datassa. www.tips.fi ei avautunut (503). | 2026-12-20: Checked from a normal connection: only Tikkurila Cup on /toiminta/turnaukset; team-run cups (T16-18 Cup 2025, RMK-Auto Cup 2024) have no newer edition. Watch https://tikkurilanpalloseura.fi/uutiset",
+   "depth": "deep",
+   "manual_check": null
   },
   {
    "name": "Tolkis Bollklubb",
@@ -2231,7 +2241,7 @@
    "palloliitto_id": "2916",
    "note": "Sivusto palauttaa 429/abortti; verkkohaku ei löytänyt turnauksia",
    "depth": "deep",
-   "manual_check": "Virolahden Sampo: sivusto ei avaudu (429), turnaukset tarkistamatta, https://www.visafutis.net"
+   "manual_check": "visafutis.net now redirects to an unrelated site; no club web presence found. Check Facebook or the municipality for tournaments"
   },
   {
    "name": "Ylästön Urheilijat -59",

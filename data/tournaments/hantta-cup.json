@@ -1,0 +1,88 @@
+{
+  "id": "hantta-cup",
+  "name": "Hantta Cup",
+  "organizer": {
+    "name": "Pohjois-Haagan Urheilijat FC POHU",
+    "website": "https://www.fcpohu.fi"
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [
+    "POHU Areena (Lassilan liikuntapuisto, Laurinniitynpolku 2)"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-04-24",
+      "end_date": "2027-04-24",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "M",
+          "birth_year": null,
+          "level": "MH5",
+          "format": "7v7"
+        },
+        {
+          "gender": "N",
+          "birth_year": null,
+          "level": "NH3-4",
+          "format": "7v7"
+        },
+        {
+          "gender": "N",
+          "birth_year": null,
+          "level": "NH5",
+          "format": "7v7"
+        }
+      ],
+      "categories_text": "Miehet MH5; Naiset NH3-4; Naiset NH5",
+      "fee_text": "120 €/joukkue",
+      "fee_min_eur": 120,
+      "fee_max_eur": 120,
+      "packages_text": null,
+      "level_text": "Aikuisten harraste",
+      "games_text": "3 ottelua/joukkue; 7v7; 1 × 25 min",
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": "https://www.fcpohu.fi/turnaukset/hanttacup2027/",
+      "official_url": "https://www.fcpohu.fi/turnaukset/hanttacup2027/",
+      "contacts": [
+        {
+          "name": "Hantta Tulla",
+          "role": "Turnausvastaava",
+          "email": "hantta.tulla@fcpohu.fi",
+          "phone": "044 979 0771"
+        },
+        {
+          "name": "Juha-Pekka Partanen",
+          "role": "Toiminnanjohtaja",
+          "email": null,
+          "phone": "044 977 7815"
+        }
+      ],
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "Aikuisten harrasteturnaus",
+      "sources": [
+        {
+          "url": "https://www.fcpohu.fi/turnaukset/hanttacup2027/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "categories",
+            "fee",
+            "games",
+            "contacts"
+          ]
+        }
+      ]
+    }
+  ]
+}

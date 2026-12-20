@@ -1,0 +1,1103 @@
+[
+  {
+    "organizer": {
+      "name": "Pohjois-Haagan Urheilijat FC POHU",
+      "website": "https://www.fcpohu.fi"
+    },
+    "city": "Helsinki",
+    "region": "Uusimaa",
+    "venues": [
+      "POHU Areena (Lassilan liikuntapuisto, Laurinniitynpolku 2)"
+    ],
+    "surface": "outdoor",
+    "recurring": true,
+    "first_held_year": null,
+    "past_editions_seen": [],
+    "confidence": "high",
+    "series_id": "fc-pohu-cup",
+    "name": "FC POHU Cup",
+    "edition": {
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": "harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": "harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2021,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2021,
+          "level": "harraste",
+          "format": "5v5"
+        }
+      ],
+      "categories_text": "P12 (2015) ja P11 (2016) 8v8; P9 (2018), P8 (2019), P7 (2020) ja P6 (2021) 5v5",
+      "fee_text": "5v5: 70 €/joukkue 31.1.2027 asti, sen jälkeen 90 €; 8v8: 120 €/joukkue 31.1.2027 asti, sen jälkeen 130 €",
+      "fee_min_eur": 70,
+      "fee_max_eur": 130,
+      "packages_text": null,
+      "level_text": "Haaste; Harraste",
+      "games_text": "8v8: 4 ottelua (3 alkulohko + 1 sijoitus), 1 × 25 min; 5v5: 3 ottelua, 1 × 25 min; Jokainen ikäluokka pelaa yhden päivän",
+      "results_text": "8v8: mitalit kolmelle parhaalle; 5v5: mitalit kaikille",
+      "terms_text": "Maksuton peruutus 28.2.2027 asti; Kaikki pelaa -säännöt",
+      "team_count_text": "8v8: 8 joukkuetta/taso; 5v5: 4 joukkuetta/taso",
+      "registration_url": "https://www.fcpohu.fi/turnaukset/pohucup2027/",
+      "official_url": "https://www.fcpohu.fi/turnaukset/pohucup2027/",
+      "contacts": [
+        {
+          "name": "Emma Saarinen",
+          "role": "Turnausvastaava",
+          "email": "emma.s.saarinen@gmail.com",
+          "phone": "+358 50 341 6178"
+        }
+      ],
+      "status": "registration_open",
+      "year": 2027,
+      "start_date": "2027-04-17",
+      "end_date": "2027-04-18"
+    },
+    "sources": [
+      {
+        "url": "https://www.fcpohu.fi/turnaukset/pohucup2027/",
+        "accessed": "2026-12-20",
+        "supports": [
+          "dates",
+          "categories",
+          "fee",
+          "games",
+          "contacts",
+          "registration"
+        ]
+      }
+    ],
+    "notes": "Pojat; Otteluohjelma ilmoitetaan keväällä 2027 fudisturnaus.comissa"
+  },
+  {
+    "organizer": {
+      "name": "Pohjois-Haagan Urheilijat FC POHU",
+      "website": "https://www.fcpohu.fi"
+    },
+    "city": "Helsinki",
+    "region": "Uusimaa",
+    "venues": [
+      "POHU Areena (Lassilan liikuntapuisto, Laurinniitynpolku 2)"
+    ],
+    "surface": "outdoor",
+    "recurring": true,
+    "first_held_year": null,
+    "past_editions_seen": [],
+    "confidence": "high",
+    "series_id": "fc-pohu-vappu-cup",
+    "name": "FC POHU Vappu Cup",
+    "edition": {
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "T",
+          "birth_year": 2020,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2020,
+          "level": "harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2021,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2021,
+          "level": "harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": "harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2019,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2019,
+          "level": "harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": "kilpa",
+          "format": "7v7"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": "harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2015,
+          "level": "haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2015,
+          "level": "harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": "haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": "harraste",
+          "format": "8v8"
+        }
+      ],
+      "categories_text": "T6-7 (2020–2021) 5v5 klo 9–12; T8-9 (2018–2019) 5v5 klo 9–12; T10 (2017) kilpa 7v7, haaste ja harraste 5v5 klo 13–16; T11-12 (2015–2016) 8v8 klo 16–19",
+      "fee_text": "5v5: 105 €/joukkue (80 € 15.1.2027 asti); 7v7 ja 8v8: 115 €/joukkue (90 € 15.1.2027 asti)",
+      "fee_min_eur": 80,
+      "fee_max_eur": 115,
+      "packages_text": null,
+      "level_text": "Kilpa (T10 7v7); Haaste; Harraste",
+      "games_text": "3 ottelua/joukkue; 1 × 25 min; 4 joukkueen lohkot",
+      "results_text": "Pokaali lohkon voittajalle",
+      "terms_text": "Kaikki pelaa -säännöt",
+      "team_count_text": null,
+      "registration_url": "https://www.fcpohu.fi/turnaukset/vappucup2027/",
+      "official_url": "https://www.fcpohu.fi/turnaukset/vappucup2027/",
+      "contacts": [
+        {
+          "name": "Vappu Ylinen",
+          "role": "Turnausvastaava",
+          "email": "vappu.ylinen@fcpohu.fi",
+          "phone": "+358 40 702 1179"
+        },
+        {
+          "name": "Juha-Pekka Partanen",
+          "role": "Toiminnanjohtaja",
+          "email": "juha-pekka.partanen@fcpohu.fi",
+          "phone": null
+        }
+      ],
+      "status": "registration_open",
+      "year": 2027,
+      "start_date": "2027-04-25",
+      "end_date": "2027-04-25"
+    },
+    "sources": [
+      {
+        "url": "https://www.fcpohu.fi/turnaukset/vappucup2027/",
+        "accessed": "2026-12-20",
+        "supports": [
+          "dates",
+          "categories",
+          "fee",
+          "games",
+          "contacts",
+          "registration"
+        ]
+      }
+    ],
+    "notes": "Tytöt; Paitsioalue rangaistusalueen rajasta 2015 ja 2016 8v8- sekä 2017 7v7 kilpa-sarjoissa"
+  },
+  {
+    "organizer": {
+      "name": "Pohjois-Haagan Urheilijat FC POHU",
+      "website": "https://www.fcpohu.fi"
+    },
+    "city": "Helsinki",
+    "region": "Uusimaa",
+    "venues": [
+      "POHU Areena (Lassilan liikuntapuisto, Laurinniitynpolku 2)"
+    ],
+    "surface": "outdoor",
+    "recurring": true,
+    "first_held_year": null,
+    "past_editions_seen": [],
+    "confidence": "high",
+    "series_id": "loistava-cup",
+    "name": "Loistava Cup",
+    "edition": {
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": "harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2019,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2019,
+          "level": "harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2020,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2020,
+          "level": "harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2021,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2021,
+          "level": "harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": "harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2021,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2021,
+          "level": "harraste",
+          "format": "5v5"
+        }
+      ],
+      "categories_text": "T8-9 (2018–2019), vähemmän ja enemmän pelanneet; T6-7 (2020–2021); P7 (2020), vähemmän ja enemmän pelanneet; P6 (2021)",
+      "fee_text": "80 €/joukkue 31.1.2027 asti, sen jälkeen 100 €",
+      "fee_min_eur": 80,
+      "fee_max_eur": 100,
+      "packages_text": null,
+      "level_text": "Haaste; Harraste",
+      "games_text": "3 ottelua/joukkue; 5v5; 1 × 25 min",
+      "results_text": "Mitalit kaikille (enintään 10/joukkue)",
+      "terms_text": "Maksuton peruutus 31.3.2027 asti; Kaikki pelaa -säännöt",
+      "team_count_text": "4–8 joukkuetta/taso",
+      "registration_url": "https://www.fcpohu.fi/turnaukset/loistavacup2027/",
+      "official_url": "https://www.fcpohu.fi/turnaukset/loistavacup2027/",
+      "contacts": [
+        {
+          "name": "Aino Wuolijoki",
+          "role": "Turnausvastaava",
+          "email": "aino.wuolijoki@gmail.com",
+          "phone": "050 564 7684"
+        }
+      ],
+      "status": "registration_open",
+      "year": 2027,
+      "start_date": "2027-05-30",
+      "end_date": "2027-05-30"
+    },
+    "sources": [
+      {
+        "url": "https://www.fcpohu.fi/turnaukset/loistavacup2027/",
+        "accessed": "2026-12-20",
+        "supports": [
+          "dates",
+          "categories",
+          "fee",
+          "games",
+          "contacts",
+          "registration"
+        ]
+      }
+    ],
+    "notes": null
+  },
+  {
+    "organizer": {
+      "name": "Pohjois-Haagan Urheilijat FC POHU",
+      "website": "https://www.fcpohu.fi"
+    },
+    "city": "Helsinki",
+    "region": "Uusimaa",
+    "venues": [
+      "POHU Areena (Lassilan liikuntapuisto, Laurinniitynpolku 2)"
+    ],
+    "surface": "outdoor",
+    "recurring": true,
+    "first_held_year": null,
+    "past_editions_seen": [],
+    "confidence": "high",
+    "series_id": "hantta-cup",
+    "name": "Hantta Cup",
+    "edition": {
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "M",
+          "birth_year": null,
+          "level": "MH5",
+          "format": "7v7"
+        },
+        {
+          "gender": "N",
+          "birth_year": null,
+          "level": "NH3-4",
+          "format": "7v7"
+        },
+        {
+          "gender": "N",
+          "birth_year": null,
+          "level": "NH5",
+          "format": "7v7"
+        }
+      ],
+      "categories_text": "Miehet MH5; Naiset NH3-4; Naiset NH5",
+      "fee_text": "120 €/joukkue",
+      "fee_min_eur": 120,
+      "fee_max_eur": 120,
+      "packages_text": null,
+      "level_text": "Aikuisten harraste",
+      "games_text": "3 ottelua/joukkue; 7v7; 1 × 25 min",
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": "https://www.fcpohu.fi/turnaukset/hanttacup2027/",
+      "official_url": "https://www.fcpohu.fi/turnaukset/hanttacup2027/",
+      "contacts": [
+        {
+          "name": "Hantta Tulla",
+          "role": "Turnausvastaava",
+          "email": "hantta.tulla@fcpohu.fi",
+          "phone": "044 979 0771"
+        },
+        {
+          "name": "Juha-Pekka Partanen",
+          "role": "Toiminnanjohtaja",
+          "email": null,
+          "phone": "044 977 7815"
+        }
+      ],
+      "status": "registration_open",
+      "year": 2027,
+      "start_date": "2027-04-24",
+      "end_date": "2027-04-24"
+    },
+    "sources": [
+      {
+        "url": "https://www.fcpohu.fi/turnaukset/hanttacup2027/",
+        "accessed": "2026-12-20",
+        "supports": [
+          "dates",
+          "categories",
+          "fee",
+          "games",
+          "contacts"
+        ]
+      }
+    ],
+    "notes": "Aikuisten harrasteturnaus"
+  },
+  {
+    "series_id": "grifk-mcdonalds-talviliiga",
+    "name": "GrIFK McDonald’s Talviliiga",
+    "organizer": {
+      "name": "GrIFK Fotboll",
+      "website": "https://grifkfotboll.fi"
+    },
+    "city": "Kauniainen",
+    "region": "Uusimaa",
+    "venues": [
+      "GrIFK Areena (Vanha Turuntie 42)"
+    ],
+    "surface": "unknown",
+    "recurring": true,
+    "first_held_year": null,
+    "edition": {
+      "registration_opens": null,
+      "registration_deadline": "2026-09-15",
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2012,
+          "level": "kilpa",
+          "format": "11v11"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2013,
+          "level": "kilpa",
+          "format": "11v11"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": "kilpa",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": "haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": "harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "kilpa",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "kilpa",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "kilpa",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "kilpa",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": "kilpa",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": "harraste",
+          "format": "5v5"
+        }
+      ],
+      "categories_text": "P2012 ja P2013 kilpa 11v11; P2014, P2015 ja P2016 8v8; P2017, P2018 ja P2019 5v5",
+      "fee_text": "11v11: 945 €/joukkue; 8v8: 670 €/joukkue; 5v5: 349 €/joukkue",
+      "fee_min_eur": 349,
+      "fee_max_eur": 945,
+      "packages_text": null,
+      "level_text": "Kilpa; Haaste; Harraste",
+      "games_text": "11v11: 8 ottelua, 2 × 20 min; 8v8: vähintään 10 ottelua, lauantaisin 3 × 25 min pelipäivässä; 5v5: 18 ottelua 6 pelipäivänä, sunnuntaiaamuisin klo 8–13, 18 min",
+      "results_text": null,
+      "terms_text": "Ei pelejä 21.12.2026–5.1.2027, viikolla 8 eikä pääsiäisenä",
+      "team_count_text": null,
+      "registration_url": "https://grifktalviliiga.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=%C2%A786_0010",
+      "official_url": "https://grifkfotboll.fi/toiminta/talviliiga/",
+      "contacts": [
+        {
+          "name": "Jukka Aakko",
+          "role": "Harrastepäällikkö",
+          "email": "jukka.aakko@grifkfotboll.fi",
+          "phone": "+358 50 557 0012"
+        }
+      ],
+      "status": "registration_closed",
+      "year": 2026,
+      "start_date": "2026-10-24",
+      "end_date": "2027-04-04"
+    },
+    "past_editions_seen": [],
+    "sources": [
+      {
+        "url": "https://grifkfotboll.fi/toiminta/talviliiga/",
+        "accessed": "2026-12-20",
+        "supports": [
+          "dates",
+          "categories",
+          "fee",
+          "games",
+          "contacts"
+        ]
+      },
+      {
+        "url": "https://grifktalviliiga.torneopal.fi/taso/uutiset.php?uutinen=7457",
+        "accessed": "2026-12-20",
+        "supports": [
+          "dates"
+        ]
+      }
+    ],
+    "confidence": "high",
+    "notes": "Pojat; Pelipäivät sarjoittain: grifktalviliiga.torneopal.fi"
+  },
+  {
+    "series_id": "kurre-cup",
+    "name": "Kurre Cup",
+    "organizer": {
+      "name": "GrIFK Fotboll",
+      "website": "https://grifkfotboll.fi"
+    },
+    "city": "Kauniainen",
+    "region": "Uusimaa",
+    "venues": [
+      "GrIFK Areena"
+    ],
+    "surface": "unknown",
+    "recurring": true,
+    "first_held_year": null,
+    "edition": {
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://grifkfotboll.fi/toiminta/turnaukset/",
+      "contacts": [
+        {
+          "name": "Jukka Aakko",
+          "role": "Harrastepäällikkö",
+          "email": "jukka.aakko@grifkfotboll.fi",
+          "phone": "+358 50 557 0012"
+        }
+      ],
+      "status": "unknown",
+      "year": 2027,
+      "start_date": null,
+      "end_date": null
+    },
+    "past_editions_seen": [
+      {
+        "year": 2026,
+        "start_date": "2026-12-06",
+        "end_date": "2026-12-06",
+        "team_count_text": null
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://grifkfotboll.fi/toiminta/turnaukset/",
+        "accessed": "2026-12-20",
+        "supports": [
+          "past_edition",
+          "categories"
+        ]
+      }
+    ],
+    "confidence": "low",
+    "notes": "2026: itsenäisyyspäivänä, pojat 2018–2021 (EP/VP-tasot), 5v5, 4 ottelua × 17 min; tytöt saivat pelata poikien sarjoissa"
+  },
+  {
+    "series_id": "lansi-uudenmaan-liiga",
+    "name": "Länsi-Uudenmaan Liiga",
+    "organizer": {
+      "name": "GrIFK Fotboll",
+      "website": "https://grifkfotboll.fi"
+    },
+    "city": "Kauniainen",
+    "region": "Uusimaa",
+    "venues": [
+      "GrIFK Areena",
+      "Kirkkonummi",
+      "Lohja",
+      "Nummela"
+    ],
+    "surface": "outdoor",
+    "recurring": true,
+    "first_held_year": 2027,
+    "edition": {
+      "registration_opens": null,
+      "registration_deadline": "2027-01-31",
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "kilpa",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "kilpa",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": "kilpa",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": "harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": "kilpa",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": "harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": "Taso 1",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": "Taso 2",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": "Taso 1",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": "Taso 2",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2019,
+          "level": "Taso 1",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2019,
+          "level": "Taso 2",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2020,
+          "level": "Taso 1",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2020,
+          "level": "Taso 2",
+          "format": "5v5"
+        }
+      ],
+      "categories_text": "Pojat 2017–2020 kilpa, haaste ja harraste (P2017 kilpa 7v7); Tytöt 2017–2020 tasot 1 ja 2",
+      "fee_text": "90 €/joukkue (6 tapahtumaa, 18 ottelua; torneopal-sivu); 150 € (10 pelipäivää; GrIFK:n talviliigasivu)",
+      "fee_min_eur": 90,
+      "fee_max_eur": 150,
+      "packages_text": null,
+      "level_text": "Pojat: kilpa, haaste, harraste; Tytöt: taso 1, taso 2",
+      "games_text": "Noin yksi tapahtuma kuukaudessa huhti–lokakuussa, heinäkuu tauolla; 3–4 ottelua/tapahtuma; 25 min (P2017–2018, T2017), muut 18 min",
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": "https://lansiuudenmaanliiga.torneopal.fi",
+      "official_url": "https://lansiuudenmaanliiga.torneopal.fi",
+      "contacts": [
+        {
+          "name": "Jukka Aakko",
+          "role": "Harrastepäällikkö",
+          "email": "jukka.aakko@grifkfotboll.fi",
+          "phone": "+358 50 557 0012"
+        }
+      ],
+      "status": "announced",
+      "year": 2027,
+      "start_date": null,
+      "end_date": null
+    },
+    "past_editions_seen": [],
+    "sources": [
+      {
+        "url": "https://lansiuudenmaanliiga.torneopal.fi",
+        "accessed": "2026-12-20",
+        "supports": [
+          "categories",
+          "fee",
+          "games",
+          "registration"
+        ]
+      },
+      {
+        "url": "https://grifkfotboll.fi/ajankohtaista/lansi-uudenmaan-liiga-kaynnistyy-kesalla-2027/",
+        "accessed": "2026-12-20",
+        "supports": [
+          "dates",
+          "categories"
+        ]
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Kesäliiga, ensimmäinen kausi 2027; Maksu ilmoitettu kahdella sivulla eri tavoin"
+  },
+  {
+    "series_id": "revontuli-cup-kolari",
+    "name": "Revontuli Cup Kolari",
+    "organizer": {
+      "name": "Kolarin Kontio",
+      "website": "https://www.kolarinkontio.com"
+    },
+    "city": "Kolari",
+    "region": "Lappi",
+    "venues": [
+      "Kolarin keskuskenttä"
+    ],
+    "surface": "outdoor",
+    "recurring": true,
+    "first_held_year": null,
+    "edition": {
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.kolarinkontio.com/uutiset.html?a100=255474",
+      "contacts": [],
+      "status": "unknown",
+      "year": 2027,
+      "start_date": null,
+      "end_date": null
+    },
+    "past_editions_seen": [
+      {
+        "year": 2026,
+        "start_date": "2026-07-18",
+        "end_date": "2026-07-19",
+        "team_count_text": "22 joukkuetta, 35 ottelua"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.kolarinkontio.com/uutiset.html?a100=255379",
+        "accessed": "2026-12-20",
+        "supports": [
+          "past_edition"
+        ]
+      },
+      {
+        "url": "https://www.kolarinkontio.com/uutiset.html?a100=255474",
+        "accessed": "2026-12-20",
+        "supports": [
+          "past_edition"
+        ]
+      }
+    ],
+    "confidence": "low",
+    "notes": "Osa Lapin seurojen yhteistä Revontuli Cup -sarjaa, jonka osaturnauksia järjestetään vuorotellen eri paikkakunnilla (mm. Kittilä, Sodankylä, Rovaniemi)"
+  },
+  {
+    "series_id": "nappulaliiga-mikkeli",
+    "name": "Nappulaliiga (Mikkelin alue)",
+    "organizer": {
+      "name": "Mikkelin Palloilijat",
+      "website": "https://mikkelinpalloilijat.fi"
+    },
+    "city": "Mikkeli",
+    "region": "Etelä-Savo",
+    "venues": [
+      "Mikkeli",
+      "Mäntyharju",
+      "Juva",
+      "Pieksämäki"
+    ],
+    "surface": "outdoor",
+    "recurring": true,
+    "first_held_year": 2015,
+    "edition": {
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://mikkelinpalloilijat.fi/toiminnot/lummeliiga-2023/",
+      "contacts": [
+        {
+          "name": null,
+          "role": "Toimisto",
+          "email": "toimisto@mikkelinpalloilijat.fi",
+          "phone": "041 3175715"
+        }
+      ],
+      "status": "unknown",
+      "year": 2027,
+      "start_date": null,
+      "end_date": null
+    },
+    "past_editions_seen": [
+      {
+        "year": 2026,
+        "start_date": "2026-05-09",
+        "end_date": "2026-09-13",
+        "team_count_text": null
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://mikkelinpalloilijat.fi/toiminnot/lummeliiga-2023/",
+        "accessed": "2026-12-20",
+        "supports": [
+          "past_edition",
+          "contacts"
+        ]
+      },
+      {
+        "url": "https://mikkelinpalloilijat.fi/juniorit-lumme-liiga-jatkuu-taas-toukokuussa/",
+        "accessed": "2026-12-20",
+        "supports": [
+          "categories",
+          "games"
+        ]
+      }
+    ],
+    "confidence": "low",
+    "notes": "Aiemmin Lumme-Liiga; 7–11-vuotiaiden kesäsarja, 5v5, 1 × 25 min; 2026 osaturnaukset: 9.5. ja 7.6. Mikkeli, 27.6. Mäntyharju, 16.8. Juva (JiiKoo), 23.8. Pieksämäki, 13.9. Mikkeli"
+  }
+]

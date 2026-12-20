@@ -199,9 +199,9 @@
       "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "2923",
-      "note": "Facebook-only club; web search \"FC Kurenpojat Pudasjärvi turnaus 2027\" found nothing (only a municipal hall booking list mentioning an FCK P13 turnaus 2025-26). Not an organiser in tulospalvelu.",
+      "note": "Facebook-only club; web search \"FC Kurenpojat Pudasjärvi turnaus 2027\" found nothing (only a municipal hall booking list mentioning an FCK P13 turnaus 2025-26). Not an organiser in tulospalvelu. | 2026-12-20: fckurenpojat.fi has no tournament pages; the P13 hall booking was most likely a series home game.",
       "depth": "deep",
-      "manual_check": "Facebook-only club, FCK P13 turnaus mentioned in Pudasjärvi hall bookings 2025-26, no own page to verify: https://fi-fi.facebook.com/pages/category/Community/FC-Kurenpojat-501670573295570/"
+      "manual_check": null
     },
     {
       "name": "FC Santa Claus Juniorit",
@@ -441,7 +441,7 @@
       "palloliitto_id": "3003",
       "note": "Site unreachable from the research environment (tunnel connection failed, also headless); web searches found no KPS tournament.",
       "depth": "deep",
-      "manual_check": "Site www.kokkolanpalloseura.fi unreachable (tunnel connection failed in headless browser too); check by hand for a junior tournament: https://www.kokkolanpalloseura.fi"
+      "manual_check": "Site www.kokkolanpalloseura.fi unreachable (tunnel connection failed in headless browser too); check by hand for a junior tournament: https://www.kokkolanpalloseura.fi | 2026-12-20: domain kokkolanpalloseura.fi does not resolve from a normal connection either (site gone, not blocked); look for a new site or social media"
     },
     {
       "name": "Kolarin Kontio",
@@ -453,11 +453,13 @@
         "kotisivukone"
       ],
       "last_checked": "2026-12-20",
-      "tournament_ids": [],
+      "tournament_ids": [
+        "revontuli-cup-kolari"
+      ],
       "palloliitto_id": "2931",
-      "note": "Site 403 to curl but readable via WebFetch: full menu (no turnaus/cup page), 2026 news headlines list no club-hosted tournament (only participation in futsal leagues, Kontio naamiaiset, joulumyyjaiset). Municipal 2024 brochure lists Revontuli Cup (20-21.7.2024, Kolari sports field) with no organiser or 2026/2027 evidence, so not added. Sitemap blocked (403).",
+      "note": "Site 403 to curl but readable via WebFetch: full menu (no turnaus/cup page), 2026 news headlines list no club-hosted tournament (only participation in futsal leagues, Kontio naamiaiset, joulumyyjaiset). Municipal 2024 brochure lists Revontuli Cup (20-21.7.2024, Kolari sports field) with no organiser or 2026/2027 evidence, so not added. Sitemap blocked (403). | 2026-12-20: Revontuli Cup Kolari 18.–19.7.2026 confirmed from club news; added.",
       "depth": "deep",
-      "manual_check": "Revontuli Cup (Kolari, 20-21.7.2024 in a municipal brochure): organiser and 2026/2027 editions unknown"
+      "manual_check": null
     },
     {
       "name": "Kuusamon Pallo-Karhut Jalkapallo",
@@ -544,7 +546,7 @@
       "palloliitto_id": "3655",
       "note": "Site unreachable from the research environment (tunnel connection failed, also headless); web searches found only Kaleva Cup participation, no own tournament.",
       "depth": "deep",
-      "manual_check": "Site www.oulunharrastefutis.fi unreachable (also in headless browser); check by hand for a tournament: https://www.oulunharrastefutis.fi"
+      "manual_check": "Site www.oulunharrastefutis.fi unreachable (also in headless browser); check by hand for a tournament: https://www.oulunharrastefutis.fi | 2026-12-20: domain oulunharrastefutis.fi does not resolve from a normal connection either (site gone, not blocked); look for a new site or social media"
     },
     {
       "name": "Oulun Luistinseura",
@@ -629,9 +631,9 @@
       "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "4229",
-      "note": "Misssite builder site, sitemap (last modified 2022) has no tournament pages; football section links out to Facebook/pelpo.net only. Web search found no Pellon Ponsi tournament 2027; pello.fi lists a 2026 T13 match only (Revontuli Cup Pello is mentioned by Kolarin Kontio's calendar without dates). Searched: homepage, sitemap(s), news/feed, team pages, web searches (club + turnaus/cup 2027), platform lists, tulospalvelu-2026-12-19.txt organiser.",
+      "note": "Misssite builder site, sitemap (last modified 2022) has no tournament pages; football section links out to Facebook/pelpo.net only. Web search found no Pellon Ponsi tournament 2027; pello.fi lists a 2026 T13 match only (Revontuli Cup Pello is mentioned by Kolarin Kontio's calendar without dates). Searched: homepage, sitemap(s), news/feed, team pages, web searches (club + turnaus/cup 2027), platform lists, tulospalvelu-2026-12-19.txt organiser. | 2026-12-20: No source for a Pello Revontuli Cup round found (municipal PDF 404).",
       "depth": "deep",
-      "manual_check": "Revontuli Cup Pello is mentioned in Kolarin Kontio's calendar without dates"
+      "manual_check": null
     },
     {
       "name": "Pohjoisen Pallo",

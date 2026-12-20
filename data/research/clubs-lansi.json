@@ -130,7 +130,7 @@
    ],
    "note": "Sivusto 502 myös headlessillä; verkkohaku ja GameResultsOnline: ei jalkapalloturnausta (Eagles Cup on jääkiekkoa)",
    "depth": "deep",
-   "manual_check": "Sivusto fcsport.fi vastasi 502 (sporttisaitti ei auennut headlessillä): https://fcsport.fi/"
+   "manual_check": "FC Sport plans a 2027 Kevätturnaus (end of April) and maybe a futsal tournament; dates not published. Check https://fcsport.fi/turnaus/ and the newsletters"
   },
   {
    "name": "FC TPS Juniorit",
@@ -514,7 +514,7 @@
    "palloliitto_id": "4087",
    "note": "Sivusto 403 headlessillä; verkkohaku: ei turnausta",
    "depth": "deep",
-   "manual_check": "akaafutsal.fi 403 headlessillä, turnauksia ei varmistettu: https://www.akaafutsal.fi"
+   "manual_check": "Junior futsal tournament (2014–15) cancelled 12/2025; club aims to hold one 'next year'. Check https://akaafutsal.fi/turnaus/"
   },
   {
    "name": "Alahärmän Kisa",
@@ -572,7 +572,7 @@
    "palloliitto_id": "3279",
    "note": "Sivusto ei vastaa (proxy 502); verkkohaku ei löytänyt yhdistystä",
    "depth": "deep",
-   "manual_check": "bashkimi-ry.fi ei vastaa; yhdistyksen turnauksia ei varmistettu: https://www.bashkimi-ry.fi"
+   "manual_check": "bashkimi-ry.fi ei vastaa; yhdistyksen turnauksia ei varmistettu: https://www.bashkimi-ry.fi | 2026-12-20: domain bashkimi-ry.fi does not resolve from a normal connection either (site gone, not blocked); look for a new site or social media"
   },
   {
    "name": "Auran Palokunnan Urheilijat",
@@ -776,10 +776,13 @@
     "sporttisaitti"
    ],
    "last_checked": "2026-12-20",
-   "tournament_ids": [],
+   "tournament_ids": [
+    "fc-loppi-eloturnaus"
+   ],
    "palloliitto_id": "225",
    "note": "Haettu: sivusto (headless), sitemap, uutiset, tulospalvelu-lista, fudisturnaus-lista, verkkohaku; Eloturnaus 8.8.2026 on kutsuturnaus (2017–2018), ei lisätty",
-   "depth": "deep"
+   "depth": "deep",
+   "manual_check": null
   },
   {
    "name": "FC Pallokarhut Virrat",
@@ -846,7 +849,7 @@
    "palloliitto_id": "3087",
    "note": "Sivusto 502 myös headlessillä; verkkohaku ja GameResultsOnline: ei jalkapalloturnausta (Eagles Cup on jääkiekkoa)",
    "depth": "deep",
-   "manual_check": "Sivusto fcsport.fi vastasi 502 (sporttisaitti ei auennut headlessillä): https://fcsport.fi/"
+   "manual_check": "FC Sport plans a 2027 Kevätturnaus (end of April) and maybe a futsal tournament; dates not published. Check https://fcsport.fi/turnaus/ and the newsletters"
   },
   {
    "name": "FC Vapsi",
@@ -1475,7 +1478,7 @@
    ],
    "palloliitto_id": "2863",
    "note": "Luettu headlessillä; Nurmikenttäcup lisätty",
-   "manual_check": "Nurmikenttäcup / Grasplanscup (2025 invitation): sporttisaitti 403 to plain fetch https://ksf.sporttisaitti.com/fotboll/grasplanscup-nurmikenttacup/",
+   "manual_check": null,
    "depth": "deep"
   },
   {
@@ -1577,7 +1580,7 @@
    "palloliitto_id": "2864",
    "note": "Sitemap luettu (ei jalkapalloturnauksia), verkkohaku: ei turnausta; etusivu aikakatkaisu",
    "depth": "deep",
-   "manual_check": "laitilanjyske.sporttisaitti.com etusivu aikakatkaisu headlessillä; jalkapalloturnauksia ei varmistettu: https://www.laitilanjyske.fi"
+   "manual_check": null
   },
   {
    "name": "Lappajärven Veikot",
@@ -1795,7 +1798,8 @@
    "tournament_ids": [],
    "palloliitto_id": "3068",
    "note": "Haettu: sivusto (headless), sitemap, uutiset, tulospalvelu-lista, fudisturnaus-lista, verkkohaku; ei turnauksia",
-   "depth": "deep"
+   "depth": "deep",
+   "manual_check": "T11 page mentions a tournament on 20.12.2026; organiser unknown https://mouhijarvenmalli.sporttisaitti.com/joukkueet/tytot/"
   },
   {
    "name": "Mynämäen Pallo -53",
@@ -2062,7 +2066,7 @@
    ],
    "palloliitto_id": "2874",
    "note": "Luettu headlessillä; Nappulafutsal Perniö lisätty (OP-Pikkujättiturnaus on koripalloa)",
-   "manual_check": "Nappulafutsal (2023-2026) and OP Pikkujättiturnaus in sitemap: sporttisaitti 403 to plain fetch https://www.peu.fi/jalkapallo",
+   "manual_check": null,
    "depth": "deep"
   },
   {
@@ -2180,7 +2184,7 @@
    ],
    "palloliitto_id": "2876",
    "note": "Haettu: sivusto (headless), sitemap, uutiset, tulospalvelu-lista, fudisturnaus-lista, verkkohaku; MyClub: Futisloma, Nappulaliiga ja Perhefutis eivät ole turnauksia; ei turnauksia",
-   "manual_check": "club events page JS-rendered, not read https://www.raifu.fi",
+   "manual_check": null,
    "depth": "deep"
   },
   {
@@ -2314,7 +2318,7 @@
    "palloliitto_id": "3112",
    "note": "Sivusto 502; verkkohaku: ei turnausta",
    "depth": "deep",
-   "manual_check": "seinajoensisu.fi vastasi 502: https://www.seinajoensisu.fi"
+   "manual_check": null
   },
   {
    "name": "Sievin Sisu",
@@ -2329,7 +2333,8 @@
    "tournament_ids": [],
    "palloliitto_id": "3243",
    "note": "Haettu: sivusto (headless), sitemap, uutiset, tulospalvelu-lista, fudisturnaus-lista, verkkohaku; ei jalkapalloturnauksia (hiihto, juoksu)",
-   "depth": "deep"
+   "depth": "deep",
+   "manual_check": "Football news only on Facebook (embed doesn't load); check Facebook for tournaments"
   },
   {
    "name": "Soinin Palloseura",
@@ -2372,7 +2377,7 @@
    ],
    "palloliitto_id": "2880",
    "note": "Luettu headlessillä; Suviheinäturnaus 2027 lisätty",
-   "manual_check": "Suviheinäturnaus (sitemap: 2026 schedule, registration, rules pages): sporttisaitti 403 to plain fetch https://someronvoima.sporttisaitti.com/jalkapallo/joukkueet",
+   "manual_check": null,
    "depth": "deep"
   },
   {
@@ -2530,7 +2535,7 @@
    "tournament_ids": [],
    "palloliitto_id": "3014",
    "note": "Haettu: sivusto (headless), sitemap, uutiset, tulospalvelu-lista, fudisturnaus-lista, verkkohaku; Jopox, ei turnauksia",
-   "manual_check": "Lampin Cup 2025: page JS-rendered, not read https://www.toholamminurheilijat.com",
+   "manual_check": null,
    "depth": "deep"
   },
   {
@@ -2691,7 +2696,7 @@
    ],
    "palloliitto_id": "3071",
    "note": "Luettu headlessillä; Kurkiturnaus lisätty",
-   "manual_check": "Kurkiturnaus 2026 in sitemap: sporttisaitti 403 to plain fetch https://vesvi.sporttisaitti.com",
+   "manual_check": null,
    "depth": "deep"
   },
   {

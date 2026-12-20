@@ -70,6 +70,8 @@ file and the batch after every ~10 clubs) so nothing is lost if the session ends
    - if a page comes back empty, 403 or as a bot challenge, open it again in a headless browser (Playwright,
      `chromium.launch()`, `waitUntil: "networkidle"`) before calling it unreadable: that renders sporttisaitti.com,
      Yhdistysavain, MyClub and Jopox sites, which a plain fetch can't read;
+   - if a site doesn't answer at all, try the other address forms before giving up: with and without `www.`, and
+     `http://` when HTTPS fails with a certificate error (several club sites work only one way);
    - its sitemap (`/sitemap.xml`, `/wp-sitemap.xml`, `/sitemap_index.xml`): open every URL containing turnaus, cup,
      tapahtum, kisa, liiga or a year;
    - search `site:<domain> turnaus` and `site:<domain> cup`, and open the hits from the last 18 months;

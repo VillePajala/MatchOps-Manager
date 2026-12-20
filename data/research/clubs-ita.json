@@ -510,7 +510,7 @@
       "tournament_ids": [],
       "palloliitto_id": "3021",
       "note": "hpp-suoja.fi ei aukea (HTTP 502 curlilla, tunneliyhteys epäonnistui Playwrightilla); web-haku 'HPP Keuruu turnaus 2027' ei löytänyt mitään; ei omaa turnausta datassamme.",
-      "manual_check": "HPP: hpp-suoja.fi ei aukea (502 / tunnelivirhe myös headless-selaimella), turnauksia ei voitu tarkistaa, https://hpp-suoja.fi",
+      "manual_check": "HPP: hpp-suoja.fi ei aukea (502 / tunnelivirhe myös headless-selaimella), turnauksia ei voitu tarkistaa, https://hpp-suoja.fi | 2026-12-20: domain hpp-suoja.fi does not resolve from a normal connection either (site gone, not blocked); look for a new site or social media",
       "depth": "deep"
     },
     {
@@ -703,8 +703,8 @@
       "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "2897",
-      "note": "juvankisa.fi on kaapattu: etusivu näyttää turkkilaista vedonlyöntispämmiä (myös headless), ei seuran sisältöä. Web-haut: Juvan kunnan urheilun superviikonlopun ohjelmassa 'Lumme-Liiga -junnuturnaus' (jalkapallo) su 20.8.2023 ja su 4.8.2024 Juvan urheilukentällä; järjestäjää ei mainita, 2025-27 ei tietoa.",
-      "manual_check": "Juvan Kisa: juvankisa.fi kaapattu spämmisivuksi; mahdollinen Lumme-Liiga junnuturnaus (Juva, elokuu, 2023-2024) järjestäjä ja 2027 vahvistamatta, https://www.juva.fi/resources/public//Vapaa_aika/Liikunta/urheilukentn-ksiohjelma-2023final.pdf",
+      "note": "juvankisa.fi on kaapattu: etusivu näyttää turkkilaista vedonlyöntispämmiä (myös headless), ei seuran sisältöä. Web-haut: Juvan kunnan urheilun superviikonlopun ohjelmassa 'Lumme-Liiga -junnuturnaus' (jalkapallo) su 20.8.2023 ja su 4.8.2024 Juvan urheilukentällä; järjestäjää ei mainita, 2025-27 ei tietoa. | 2026-12-20: Lumme-Liiga is Mikkelin Palloilijat's regional series (nappulaliiga-mikkeli); the Juva round is hosted by JiiKoo.",
+      "manual_check": null,
       "depth": "deep"
     },
     {
@@ -961,7 +961,7 @@
       "tournament_ids": [],
       "palloliitto_id": "2966",
       "note": "lehpa.com unreachable (proxy tunnel failed, plain and headless); web searches found no club tournament.",
-      "manual_check": "lehpa.com ei avautunut (ERR_TUNNEL_CONNECTION_FAILED): https://lehpa.com/"
+      "manual_check": "lehpa.com ei avautunut (ERR_TUNNEL_CONNECTION_FAILED): https://lehpa.com/ | 2026-12-20: domain lehpa.com does not resolve from a normal connection either (site gone, not blocked); look for a new site or social media"
     },
     {
       "name": "Leppäveden Leppä",
@@ -1051,11 +1051,12 @@
       "website": "https://www.janteva.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "2986",
-      "note": "janteva.fi returns 403 nginx also in headless Playwright (incl. sitemap); web search found no tournament.",
-      "manual_check": "janteva.fi 403 myös headless, turnaukset tarkistamatta: https://www.janteva.fi"
+      "note": "janteva.fi returns 403 nginx also in headless Playwright (incl. sitemap); web search found no tournament. | 2026-12-20: Only MäntyFutis (adult 7v7, 8.8.2026); juniors play Nappulaliiga rounds (nappulaliiga-mikkeli).",
+      "manual_check": null,
+      "depth": "deep"
     },
     {
       "name": "Nilsiän Pallo-Haukat",
@@ -1256,14 +1257,15 @@
       "name": "Suonenjoen Pallo 52",
       "short": "SuPa",
       "town": "Suonenjoki",
-      "website": "https://www.supa-52.fi",
+      "website": "http://www.supa-52.fi/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "2978",
-      "note": "Site https://www.supa-52.fi returned 502 (upstream failed) in plain fetch and headless Playwright, repeated; sitemap unreachable. Web searches (club name turnaus 2027, supa-52 Suonenjoki) found no tournament and no platform page.",
-      "manual_check": "SuPa-52 site supa-52.fi 502 in plain and headless fetch, tournaments unverified: https://www.supa-52.fi"
+      "note": "Site https://www.supa-52.fi returned 502 (upstream failed) in plain fetch and headless Playwright, repeated; sitemap unreachable. Web searches (club name turnaus 2027, supa-52 Suonenjoki) found no tournament and no platform page. | 2026-12-20: site works at http://www.supa-52.fi/ (wrong address or HTTPS certificate before); requeued.",
+      "manual_check": "Static site with no tournaments; news is on Facebook. Check Facebook for tournaments",
+      "depth": "deep"
     },
     {
       "name": "Säynätsalon Riento",
