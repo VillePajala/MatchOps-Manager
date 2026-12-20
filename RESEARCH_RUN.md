@@ -87,6 +87,11 @@ file and the batch after every ~10 clubs) so nothing is lost if the session ends
    never checked (counts), new tournaments with the club where each was found, and platform findings.
    Change only files under `data/` (auto-merge rule).
 
+## Before opening a PR (all runs)
+Other runs may have merged while you worked. Right before pushing: `git fetch origin main`, start your branch again
+from `origin/main`, re-run the import of your batch (it skips what is already there), then validate and test. Never
+push a branch that conflicts with main: a conflicting PR cannot merge itself and the update never goes live.
+
 ## Useful source tips (learned in the first research session)
 - fudisturnaus.com has a public tournament list: `/api/v1/public/tournaments` and
   `/api/v1/public/tournaments/<slug>` — finds Turku/Pori/Eura events missing elsewhere.
