@@ -437,7 +437,8 @@
       "tournament_ids": [],
       "palloliitto_id": "787",
       "note": "Haettu: seuran verkkosivu, hakukoneet (nimi + turnaus 2027), alustat (GameResultsOnline/Torneopal/Jopox) hakukoneen kautta. Vain Facebook-sivu (ei luettavissa); hakukone ei löytänyt turnauksia 2026–27.",
-      "depth": "deep"
+      "depth": "deep",
+      "manual_check": "No readable website (Facebook only or none): check the club's own channels for tournaments https://www.facebook.com/people/Fc-Nurmes/100041939186287/"
     },
     {
       "name": "FC POGOSTA",
@@ -450,7 +451,8 @@
       "tournament_ids": [],
       "palloliitto_id": "847",
       "note": "Haettu: seuran verkkosivu, hakukoneet (nimi + turnaus 2027), alustat (GameResultsOnline/Torneopal/Jopox) hakukoneen kautta. Vain Facebook-sivu (salibandy-niminen, ei luettavissa); hakukone ei löytänyt jalkapalloturnauksia.",
-      "depth": "deep"
+      "depth": "deep",
+      "manual_check": "No readable website (Facebook only or none): check the club's own channels for tournaments https://fi-fi.facebook.com/FcPogostaSalibandy/"
     },
     {
       "name": "FC Siili",
@@ -461,11 +463,10 @@
       "platforms": [
         "jopox"
       ],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "2951",
-      "note": "Jopox-sivu fcsiili.fi: etusivu, joukkuesivut, uutisarkisto (tyhjä), otteluluettelo; vain futsal-sarjaotteluita ja harjoitusotteluita, ei omia turnauksia. Sitemap ei auennut. Haku site/nimi + turnaus 2027 ei tuottanut mitään.",
-      "depth": "deep"
+      "note": "Jopox-sivu fcsiili.fi: etusivu, joukkuesivut, uutisarkisto (tyhjä), otteluluettelo; vain futsal-sarjaotteluita ja harjoitusotteluita, ei omia turnauksia. Sitemap ei auennut. Haku site/nimi + turnaus 2027 ei tuottanut mitään."
     },
     {
       "name": "Football Club Blackbird Jyväskylä",
@@ -487,11 +488,10 @@
       "website": "https://www.fsfeeniks.com",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "297",
-      "note": "Haettu: seuran verkkosivu, hakukoneet (nimi + turnaus 2027), alustat (GameResultsOnline/Torneopal/Jopox) hakukoneen kautta. Sivusto antoi selaintarkistuksen (bottisuojaus), ei kierretty; ei voitu tarkistaa. Hakukone ei löytänyt Feeniksin turnauksia 2027.",
-      "depth": "deep"
+      "note": "Haettu: seuran verkkosivu, hakukoneet (nimi + turnaus 2027), alustat (GameResultsOnline/Torneopal/Jopox) hakukoneen kautta. Sivusto antoi selaintarkistuksen (bottisuojaus), ei kierretty; ei voitu tarkistaa. Hakukone ei löytänyt Feeniksin turnauksia 2027."
     },
     {
       "name": "Haapamäen Pallo-Pojat",
@@ -500,11 +500,10 @@
       "website": "https://hpp-suoja.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3021",
-      "note": "Haettu: seuran verkkosivu, hakukoneet (nimi + turnaus 2027), alustat (GameResultsOnline/Torneopal/Jopox) hakukoneen kautta. Sivusto hpp-suoja.fi ei auennut (DNS ei ratkea); ei voitu tarkistaa. Hakukone ei löytänyt turnauksia 2027.",
-      "depth": "deep"
+      "note": "Haettu: seuran verkkosivu, hakukoneet (nimi + turnaus 2027), alustat (GameResultsOnline/Torneopal/Jopox) hakukoneen kautta. Sivusto hpp-suoja.fi ei auennut (DNS ei ratkea); ei voitu tarkistaa. Hakukone ei löytänyt turnauksia 2027."
     },
     {
       "name": "Heinäveden Palloseura",
@@ -526,11 +525,10 @@
       "website": "https://holstindynamo.fi/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "5348",
-      "note": "Haettu: seuran verkkosivu, hakukoneet (nimi + turnaus 2027), alustat (GameResultsOnline/Torneopal/Jopox) hakukoneen kautta. Sivusto antoi selaintarkistuksen (bottisuojaus), ei kierretty; ei voitu tarkistaa. Hakukone ei löytänyt turnauksia 2027.",
-      "depth": "deep"
+      "note": "Haettu: seuran verkkosivu, hakukoneet (nimi + turnaus 2027), alustat (GameResultsOnline/Torneopal/Jopox) hakukoneen kautta. Sivusto antoi selaintarkistuksen (bottisuojaus), ei kierretty; ei voitu tarkistaa. Hakukone ei löytänyt turnauksia 2027."
     },
     {
       "name": "IPS",
@@ -646,7 +644,8 @@
       "tournament_ids": [],
       "palloliitto_id": "2956",
       "note": "Vain Facebook-sivu (ei haettavissa); web-haut ('Juankosken Pyrkivä jalkapallo turnaus') eivät tuottaneet mitään. Ei voitu tarkistaa.",
-      "depth": "deep"
+      "depth": "deep",
+      "manual_check": "No readable website (Facebook only or none): check the club's own channels for tournaments https://fi-fi.facebook.com/pages/category/Interest/Juankosken-Pyrkivä-Ry-443718079073432"
     },
     {
       "name": "Juniori STPS",
@@ -655,7 +654,7 @@
       "website": "https://www.juniori-stps.fi",
       "tournaments_page": "https://www.juniori-stps.fi",
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [
         "helmiturnaus-stps",
         "loska-cup-stps",
@@ -665,8 +664,7 @@
         "stps-tammi-elite-cup"
       ],
       "palloliitto_id": "3438",
-      "note": "Sivusto palauttaa 403/tyhjää; ei kierretty. Sitemapista nähtiin vain linnajalis-hontsafutisturnaus (sivu tyhjä), nappulaliiga-2026. Datassa jo kuusi STPS-turnausta; web-haku ei löytänyt lisää.",
-      "depth": "deep"
+      "note": "Sivusto palauttaa 403/tyhjää; ei kierretty. Sitemapista nähtiin vain linnajalis-hontsafutisturnaus (sivu tyhjä), nappulaliiga-2026. Datassa jo kuusi STPS-turnausta; web-haku ei löytänyt lisää."
     },
     {
       "name": "Juniori-Hurtat",
@@ -688,11 +686,10 @@
       "website": "https://www.juvankisa.fi",
       "tournaments_page": "https://www.juvankisa.fi",
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "2897",
-      "note": "Osoite juvankisa.fi näyttää nyt vedonlyöntisivua (ei seuran sivusto, mahdollisesti kaapattu); web-haku ei löytänyt seuran turnauksia. Ei voitu tarkistaa.",
-      "depth": "deep"
+      "note": "Osoite juvankisa.fi näyttää nyt vedonlyöntisivua (ei seuran sivusto, mahdollisesti kaapattu); web-haku ei löytänyt seuran turnauksia. Ei voitu tarkistaa."
     },
     {
       "name": "JyPK-JJK juniorit",
@@ -788,11 +785,10 @@
       "website": "https://www.jamsankoskenilves.fi/jalkapallo",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3022",
-      "note": "Sivusto palautti virheen 500; verkkohaku seuran nimellä ja turnaus 2027 ei tuottanut turnauksia. Ei voitu tarkistaa.",
-      "depth": "deep"
+      "note": "Sivusto palautti virheen 500; verkkohaku seuran nimellä ja turnaus 2027 ei tuottanut turnauksia. Ei voitu tarkistaa."
     },
     {
       "name": "Kangasniemen Palloilijat",
@@ -828,11 +824,10 @@
       "website": "https://kiupa.sporttisaitti.com",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "2961",
-      "note": "Sivusto (sporttisaitti) palautti 403; ei kierretty. Verkkohaku seuran nimellä ja turnaus 2027 ei tuottanut mitään. Ei voitu tarkistaa.",
-      "depth": "deep"
+      "note": "Sivusto (sporttisaitti) palautti 403; ei kierretty. Verkkohaku seuran nimellä ja turnaus 2027 ei tuottanut mitään. Ei voitu tarkistaa."
     },
     {
       "name": "Korpilahden Martti",
@@ -860,7 +855,8 @@
       "tournament_ids": [],
       "palloliitto_id": "3204",
       "note": "Vain Facebook-sivu, ei avattu; verkkohaut seuran nimellä ja Lemi turnaus ei tuottaneet turnauksia (vain ottelutietoja). Ei voitu tarkistaa.",
-      "depth": "deep"
+      "depth": "deep",
+      "manual_check": "No readable website (Facebook only or none): check the club's own channels for tournaments https://fi-fi.facebook.com/kotajarvenpallo/"
     },
     {
       "name": "Kulennoisten Pallo",
@@ -940,11 +936,10 @@
       "website": "https://lehpa.com/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "2966",
-      "note": "Sivusto lehpa.com ei auennut (nimeä ei saatu ratkaistua / 502), ei voitu tarkistaa. Verkkohaut 'Lehmon Pallo-77 turnaus 2027' ja 'LehPa juniorit turnaus' eivät tuottaneet seuran turnauksia; Torneopal/GRO-haut ilman osumia.",
-      "depth": "deep"
+      "note": "Sivusto lehpa.com ei auennut (nimeä ei saatu ratkaistua / 502), ei voitu tarkistaa. Verkkohaut 'Lehmon Pallo-77 turnaus 2027' ja 'LehPa juniorit turnaus' eivät tuottaneet seuran turnauksia; Torneopal/GRO-haut ilman osumia."
     },
     {
       "name": "Leppäveden Leppä",
@@ -955,11 +950,10 @@
       "platforms": [
         "sporttisaitti"
       ],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3035",
-      "note": "Sivusto palauttaa tyhjän/403-vastauksen, ei voitu tarkistaa. Verkkohaut: Laukaan harrastemessut 2026 mainitsee seuran kävelyfutisturnauksen (ei päivämäärää eikä juniorituraus); muita turnauksia ei löytynyt.",
-      "depth": "deep"
+      "note": "Sivusto palauttaa tyhjän/403-vastauksen, ei voitu tarkistaa. Verkkohaut: Laukaan harrastemessut 2026 mainitsee seuran kävelyfutisturnauksen (ei päivämäärää eikä juniorituraus); muita turnauksia ei löytynyt."
     },
     {
       "name": "Lievestuoreen Kisa",
@@ -968,11 +962,10 @@
       "website": "https://www.lievestuoreenkisa.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3036",
-      "note": "Sivusto palauttaa 403 (tyhjä), ei voitu tarkistaa. Verkkohaut 'Lievestuoreen Kisa turnaus juniorit' ilman osumia.",
-      "depth": "deep"
+      "note": "Sivusto palauttaa 403 (tyhjä), ei voitu tarkistaa. Verkkohaut 'Lievestuoreen Kisa turnaus juniorit' ilman osumia."
     },
     {
       "name": "Mikkelin Pallo-Kissat",
@@ -1030,11 +1023,10 @@
       "website": "https://www.janteva.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "2986",
-      "note": "Sivusto janteva.fi palauttaa 403 (nginx), ei voitu tarkistaa. Verkkohaku 'Mäntyharjun Jäntevä jalkapallo turnaus 2027' ilman osumia.",
-      "depth": "deep"
+      "note": "Sivusto janteva.fi palauttaa 403 (nginx), ei voitu tarkistaa. Verkkohaku 'Mäntyharjun Jäntevä jalkapallo turnaus 2027' ilman osumia."
     },
     {
       "name": "Nilsiän Pallo-Haukat",
@@ -1043,11 +1035,10 @@
       "website": "https://www.np-h.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "2968",
-      "note": "Sivusto np-h.fi palauttaa 403 (tyhjä), ei voitu tarkistaa. Verkkohaku 'NP-H turnaus 2027 juniorit' ilman osumia.",
-      "depth": "deep"
+      "note": "Sivusto np-h.fi palauttaa 403 (tyhjä), ei voitu tarkistaa. Verkkohaku 'NP-H turnaus 2027 juniorit' ilman osumia."
     },
     {
       "name": "Outokummun Pallo -84",
@@ -1058,11 +1049,10 @@
       "platforms": [
         "webnode"
       ],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "2969",
-      "note": "Luettu etusivu, Tapahtumat-sivu (tyhjä), Jalkapallo ja Aikuiset-sivut, sitemap. Ei omia turnauksia; verkkohaku löysi vain Tornion Pallo -47:n Outokumpu Tornio Cupin (jo datassa).",
-      "depth": "deep"
+      "note": "Luettu etusivu, Tapahtumat-sivu (tyhjä), Jalkapallo ja Aikuiset-sivut, sitemap. Ei omia turnauksia; verkkohaku löysi vain Tornion Pallo -47:n Outokumpu Tornio Cupin (jo datassa)."
     },
     {
       "name": "Pallo-Kerho 37",
@@ -1073,13 +1063,12 @@
       "platforms": [
         "gameresultsonline"
       ],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [
         "pk-37-peeassa-kevatturnaukset"
       ],
       "palloliitto_id": "2970",
-      "note": "Luettu etusivu, tapahtumakalenteri ja PeeÄssä Kevätturnaukset -kutsu (2026, ilmoittautuminen GameResultsOnlinessa); tietokannassa jo. 2027-kutsua ei vielä julkaistu. Sivuston sitemap ei auennut (proxy). Haettu GRO/web-haulla, ei muita turnauksia.",
-      "depth": "deep"
+      "note": "Luettu etusivu, tapahtumakalenteri ja PeeÄssä Kevätturnaukset -kutsu (2026, ilmoittautuminen GameResultsOnlinessa); tietokannassa jo. 2027-kutsua ei vielä julkaistu. Sivuston sitemap ei auennut (proxy). Haettu GRO/web-haulla, ei muita turnauksia."
     },
     {
       "name": "Parikkalan Urheilijat",
@@ -1088,11 +1077,10 @@
       "website": "https://www.parikkalanurheilijat.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "4192",
-      "note": "Sivusto estetty/tyhjä (proxy esti), ei voitu tarkistaa. Web-haut (Parikkalan Urheilijat jalkapallo turnaus/cup) eivät löytäneet turnauksia.",
-      "depth": "deep"
+      "note": "Sivusto estetty/tyhjä (proxy esti), ei voitu tarkistaa. Web-haut (Parikkalan Urheilijat jalkapallo turnaus/cup) eivät löytäneet turnauksia."
     },
     {
       "name": "Peto United",
@@ -1142,11 +1130,10 @@
       "website": "https://rautalamminurheilijat.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "2972",
-      "note": "Sivusto ei avautunut (503/ei yhteyttä), ei voitu tarkistaa. Web-haku ei löytänyt turnauksia.",
-      "depth": "deep"
+      "note": "Sivusto ei avautunut (503/ei yhteyttä), ei voitu tarkistaa. Web-haku ei löytänyt turnauksia."
     },
     {
       "name": "Savitaipaleen Urheilijat",
@@ -1198,11 +1185,10 @@
       "website": "https://www.simpeleenurheilijat.fi/jalkapallo/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "2914",
-      "note": "Sivusto estetty (proxy), ei voitu tarkistaa. Web-haku ei löytänyt turnauksia.",
-      "depth": "deep"
+      "note": "Sivusto estetty (proxy), ei voitu tarkistaa. Web-haku ei löytänyt turnauksia."
     },
     {
       "name": "Sorsakosken Urheilijat",
@@ -1224,11 +1210,10 @@
       "website": "https://www.supa-52.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "2978",
-      "note": "Sivusto ei avautunut (ei yhteyttä), ei voitu tarkistaa. Web-haku ei löytänyt turnauksia.",
-      "depth": "deep"
+      "note": "Sivusto ei avautunut (ei yhteyttä), ei voitu tarkistaa. Web-haku ei löytänyt turnauksia."
     },
     {
       "name": "Säynätsalon Riento",
@@ -1250,11 +1235,10 @@
       "website": "https://www.taipalsaarenkisa.fi/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "2988",
-      "note": "Etusivu ja jalkapallosivu palauttivat 403 (CloudFront estää); sivukartta avautui: ei turnaussivuja jalkapallossa tai futsalissa (vain joukkue-/kouluasivuja). Web-haku ei tuottanut turnauksia. Osittain tarkistettu.",
-      "depth": "deep"
+      "note": "Etusivu ja jalkapallosivu palauttivat 403 (CloudFront estää); sivukartta avautui: ei turnaussivuja jalkapallossa tai futsalissa (vain joukkue-/kouluasivuja). Web-haku ei tuottanut turnauksia. Osittain tarkistettu."
     },
     {
       "name": "Team LKP",
@@ -1276,11 +1260,10 @@
       "website": "https://www.tikkakoskentikka.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3043",
-      "note": "Etusivu ja jalkapallosivu palauttivat 403; sivukartta avautui: jalkapallolla vain yksi sivu (/jalkapallo/, päivitetty 2025), ei turnaussivuja. Web-haku ei tuottanut turnauksia. Osittain tarkistettu.",
-      "depth": "deep"
+      "note": "Etusivu ja jalkapallosivu palauttivat 403; sivukartta avautui: jalkapallolla vain yksi sivu (/jalkapallo/, päivitetty 2025), ei turnaussivuja. Web-haku ei tuottanut turnauksia. Osittain tarkistettu."
     },
     {
       "name": "Toivalan Urheilijat",
@@ -1289,11 +1272,10 @@
       "website": null,
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "2979",
-      "note": "Ei verkkosivua. Web-haut (seura + turnaus, 2026) eivät tuottaneet omia turnauksia; ToU osallistuu muiden turnauksiin (Huima Timantti T2017–2018 30.1.). Ei voitu tarkistaa seuran omia kanavia.",
-      "depth": "deep"
+      "note": "Ei verkkosivua. Web-haut (seura + turnaus, 2026) eivät tuottaneet omia turnauksia; ToU osallistuu muiden turnauksiin (Huima Timantti T2017–2018 30.1.). Ei voitu tarkistaa seuran omia kanavia."
     },
     {
       "name": "Uuraisten Raiku",
@@ -1345,11 +1327,10 @@
       "website": "https://www.yly.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "2981",
-      "note": "Etusivu palautti 403 (CloudFront); sivukartta (387 riviä) avautui: ei omia turnaussivuja 2026–27, vain vanhoja uutisia (halliturnaus, Comets Cup -vierailu, leirit, jalkapallokoulu). Web-haku ei tuottanut turnauksia. Osittain tarkistettu.",
-      "depth": "deep"
+      "note": "Etusivu palautti 403 (CloudFront); sivukartta (387 riviä) avautui: ei omia turnaussivuja 2026–27, vain vanhoja uutisia (halliturnaus, Comets Cup -vierailu, leirit, jalkapallokoulu). Web-haku ei tuottanut turnauksia. Osittain tarkistettu."
     },
     {
       "name": "Äänekosken Huima",

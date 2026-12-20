@@ -27,6 +27,8 @@ Each run starts in a fresh session on this repository.
       `<name>.torneopal.fi` subdomain is a candidate.
    d. **Clubs**: open the tournaments page of at least five clubs from `data/research/clubs-<area>.json`,
       oldest `last_checked` first, and update their entries. (The monthly club check below covers all of them.)
+     A tournament hint you can't verify in any part of this run goes into its club's `manual_check` (see the club
+     check, step 2); add the club to the list if it is missing.
    e. Other lists in SOURCES.md (fudisturnaus.com API, Palloliitto register).
    For each candidate, check by name, city and month that it isn't already in `data/tournaments/` before
    adding it. A new tournament needs its own page or registration page as a source. A search result
@@ -80,6 +82,11 @@ file and the batch after every ~10 clubs) so nothing is lost if the session ends
    platform and web searches. Only then set `last_checked`, so the rotation moves on.
    **Depth beats breadth.** Deep-check the next 40 clubs in order (more if time allows, each one deep). Never set
    `depth` "quick" and never set `last_checked` on a club you only glanced at: leave it null for the next run.
+   **Leave a manual-check note when you can't verify something.** If a page still can't be read after the headless
+   retry, or you see a hint of a tournament you can't confirm (a sitemap URL, a register entry, a news item, a
+   Facebook-only club, a PDF you can't open), set the club's `manual_check` to one short line: what is unverified and
+   its URL, e.g. "Suviheinäturnaus 2027: sporttisaitti 403 even in headless browser, https://…". A person reads these
+   with `npm run data:manual` and checks them by hand. When a later run resolves it, set `manual_check` back to null.
 3. **Add what is missing.** Every tournament a club shows for this or the next year that is not in `data/tournaments/`
    (check name, city and month) goes into the batch in SCHEMA format, from the club's or tournament's own page. Also
    update known tournaments whose details on the page differ from our data.
@@ -87,7 +94,8 @@ file and the batch after every ~10 clubs) so nothing is lost if the session ends
    area and write what works, and what doesn't, into SOURCES.md.
 5. Import with `CHANGE_TAG=clubs-<area>`, validate and test as in the task above, then open a PR from branch
    `research/<date>-clubs-<area>` titled "Seurakierros <area> <date>". Its body lists: clubs checked this run, clubs
-   never checked (counts), new tournaments with the club where each was found, and platform findings.
+   never checked (counts), new tournaments with the club where each was found, platform findings, and under the
+   heading "Tarkistettava käsin" every `manual_check` you set or cleared.
    Change only files under `data/` (auto-merge rule).
 
 ## Before opening a PR (all runs)

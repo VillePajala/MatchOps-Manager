@@ -65,6 +65,8 @@ found by no search. Owner chose to build the base club by club:
   no-minutes-limit rule and the 40-club minimum. Clubs where a first look finds nothing get a deep check
   (sitemap, site search, news, team pages, platforms, web search; `depth: "deep"`), owner request 2026-12-20.
 - Platforms: each run records in SOURCES.md which platforms can list their tournaments.
+- Manual checks (owner 2026-12-20): runs set `manual_check` on a club when a page can't be read or a tournament
+  hint can't be verified. `npm run data:manual` lists them all; the owner works through them now and then.
 - The weekly run does a required search sweep (season names, towns, Torneopal, 5 clubs).
 - Discarded (owner 2026-12-20): a "Puuttuuko turnaus?" report link for users. Every report would need manual
   handling or a database, which doesn't fit the automatic setup. Don't propose it again.
