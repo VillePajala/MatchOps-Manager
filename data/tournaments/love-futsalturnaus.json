@@ -1,0 +1,89 @@
+{
+  "id": "love-futsalturnaus",
+  "name": "LoVe Futsalturnaus P2016/2017",
+  "organizer": {
+    "name": "Lohtajan Veikot (LoVe)",
+    "website": null
+  },
+  "city": "Lohtaja",
+  "region": "Keski-Pohjanmaa",
+  "venues": [
+    "Lohtajan Maininki"
+  ],
+  "surface": "indoor",
+  "recurring": null,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-01-17",
+      "end_date": "2026-01-18",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": "8 joukkuetta",
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://fudisturnaus.com/tournaments/love-futsalturnaus-p2016-2017",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "venue",
+            "categories"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://fudisturnaus.com/tournaments/love-futsalturnaus-p2016-2017",
+      "contacts": [],
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "futsal; 2026: P2016 ja P2017, Lohtajan Maininki, Karhintie 5, Lohtaja. 2027 ei julkaistu",
+      "sources": [
+        {
+          "url": "https://fudisturnaus.com/tournaments/love-futsalturnaus-p2016-2017",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "venue",
+            "categories"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -156,5 +156,21 @@
     "kind": "new",
     "year": 2027,
     "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "kpv-turnaus-p2013",
+    "name": "KPV -turnaus (P2013 11v11)",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "love-futsalturnaus",
+    "name": "LoVe Futsalturnaus P2016/2017",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
   }
 ]

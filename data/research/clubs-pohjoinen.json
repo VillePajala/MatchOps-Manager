@@ -311,7 +311,8 @@
       ],
       "last_checked": "2026-12-20",
       "tournament_ids": [
-        "kpv-pop-pankki-lakeus-turnaus"
+        "kpv-pop-pankki-lakeus-turnaus",
+        "kpv-turnaus-p2013"
       ],
       "palloliitto_id": "3004",
       "note": "Jopox site; Turnaukset menu item has no link (404). News Oct-Nov 2026 shows annual POP Pankki Lakeus junior tournament (3-4.10.2026), added with 2026 data only. Site searches, name searches for 2027 and tulospalvelu grep found nothing else. Kokkola Cup belongs to GBK, not KPV. News archive older than Oct 2026 not loadable.",
@@ -498,7 +499,9 @@
       "tournaments_page": null,
       "platforms": [],
       "last_checked": "2026-12-20",
-      "tournament_ids": [],
+      "tournament_ids": [
+        "love-futsalturnaus"
+      ],
       "palloliitto_id": "3006",
       "depth": "deep",
       "note": "No website found. Web searches, gameresultsonline/fudisturnaus name search, tulospalvelu grep: nothing."
