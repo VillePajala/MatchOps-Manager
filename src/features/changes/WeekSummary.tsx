@@ -1,6 +1,6 @@
-import Link from "next/link";
 import { summarize, type Change } from "@/lib/changes";
 import { daysBetween, formatDateRange } from "@/lib/dates";
+import { Callout, Eyebrow } from "@/components/ui/Text";
 
 /** Front-page strip: what changed in the last 7 days; opens /muutokset. */
 export function WeekSummary({ changes, today }: { changes: Change[]; today: string }) {
@@ -8,14 +8,11 @@ export function WeekSummary({ changes, today }: { changes: Change[]; today: stri
   const week = changes.filter((c) => daysBetween(c.date, today) < 7);
   const parts = summarize(week);
   return (
-    <Link href="/muutokset" className="mt-4 flex min-h-11 items-center justify-between gap-3 rounded-lg border border-dashed border-accent px-3 py-2.5 text-sm">
+    <Callout href="/muutokset" className="mt-4">
       <span className="min-w-0">
-        <span className="block font-mono text-[11px] uppercase tracking-widest text-accent">
-          Päivitetty {formatDateRange(changes[0].date, null)}
-        </span>
+        <Eyebrow as="span" size="micro" className="block">Päivitetty {formatDateRange(changes[0].date, null)}</Eyebrow>
         <span className="block text-paper">{week.length ? `Viikon aikana: ${parts.map((p) => p.label).join(" · ")}` : "Ei muutoksia viimeisen viikon aikana"}</span>
       </span>
-      <span aria-hidden="true" className="shrink-0 text-accent">→</span>
-    </Link>
+    </Callout>
   );
 }

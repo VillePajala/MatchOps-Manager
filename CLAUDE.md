@@ -40,8 +40,9 @@ src/features/<name>/        one folder per feature: its components, hooks, local
   browse/                   list page: Browser, SearchBar, FilterSheet, homeTown (localStorage)
   tournament/               tournament page: TournamentView, DetailBlocks, ActionBar, Contacts, RegTimeline
   changes/                  ChangeLog (/muutokset), WeekSummary (front page)
+  styleguide/               /tyyli: every token and building block
 src/components/tournament/  tournament UI shared by features: TournamentCard, TournamentList, RegStamp
-src/components/ui/          generic building blocks (design system): no tournament logic
+src/components/ui/          generic building blocks (design system, see below): no tournament logic
 src/lib/                    pure logic, no React: schema.ts (zod) · logic.ts (rows, registration state,
                             age chips) · filters.ts (URL filters) · dates.ts (Helsinki dates, Finnish
                             formats) · changes.ts · ics.ts · geo.ts (areas, distances) · data.ts (server
@@ -77,13 +78,28 @@ src/lib/                    pure logic, no React: schema.ts (zod) · logic.ts (r
 - Where things are written down: this file = map, rules, way of working. `docs/VISION.md` = what and why,
   roadmap, architecture. `HANDOFF.md` = current status and dated decisions.
 
+## Design system
+- **Tokens** (`src/app/globals.css` `@theme`) are the only place the look is defined: colours, type scale by
+  role (`text-micro` … `text-display-lg`), caps letter spacing (`tracking-caps-*`), radii (`rounded-stamp`,
+  `-control`, `-card`, `-sheet`), shadows (`shadow-ticket`), safe-area utilities (`pt-safe`, `pb-safe-3/4`).
+  Token names must not repeat a colour name (`text-stub` would be read as the stub colour).
+- **Building blocks** (`src/components/ui/`): Button (variants accent/dark/dark-2/secondary/outline-accent,
+  sizes sm/md/lg, `href` makes it a link), Chip + ChipRow, Tag, Stamp, Ticket (TicketLink, TicketStub,
+  Paper), Sheet, Field (FormField, TextInput, Select, SearchInput), Details (DetailRow, DetailGroup,
+  FactTile), Text (Eyebrow, PageTitle, SectionTitle, BackLink, Callout), icons, RichText, `cx`.
+  `className` on a block is for layout only (margins, `flex-1`), never colours or sizes.
+- **`/tyyli`** (hidden, noindex) shows every token and block; screenshot- and axe-tested. Change the look in
+  a token or block, check `/tyyli`, and the views follow.
+- ESLint rule `tokens/only-tokens` fails the build on one-off values (`w-[92px]`), raw palette colours
+  (`bg-white`) or Tailwind's default type/radius/tracking scales outside `components/ui`. A new need gets a
+  token or a block variant, added to `/tyyli` in the same PR.
+
 ## Rules
 - Data accuracy is the product: never invent values; null over guesses; every edition needs sources.
   Organizer's own page beats Palloliitto's list (its dates are often one day off).
 - UI text is Finnish; code, comments and docs in English.
 - Mobile-first: most use is on phones (≥44px tap targets, bottom sheets).
 - Look = **"Pääsylippu"** (owner's pick of 10 directions, 2026-12-19): dark ink page, tournaments as paper
-  tickets with a date stub, orange accent, DM Sans + DM Mono. Colours are tokens in `src/app/globals.css`;
-  use them, not raw Tailwind palette colours.
+  tickets with a date stub, orange accent, DM Sans + DM Mono. Built from the design system above.
 - The Supabase service-role key exists only as a GitHub Actions secret, never in the app or Vercel public env.
 - Never touch matchOps' Supabase production project from this repo.

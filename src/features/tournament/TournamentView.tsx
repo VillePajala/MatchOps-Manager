@@ -1,14 +1,16 @@
-import Link from "next/link";
 import { ViewTransition } from "react";
 import type { Tournament } from "@/lib/schema";
 import { ageChips, registrationState, toRows } from "@/lib/logic";
 import { daysUntil, formatDateRange, ticketStub, weekdays } from "@/lib/dates";
 import { toClientRow } from "@/lib/clientRow";
 import { RegStamp } from "@/components/tournament/RegStamp";
+import { DetailGroup as Group, DetailRow as Field, FactTile as Fact } from "@/components/ui/Details";
 import { RichText } from "@/components/ui/RichText";
+import { BackLink, Eyebrow, PageTitle, SectionTitle } from "@/components/ui/Text";
+import { Paper, TicketStub } from "@/components/ui/Ticket";
+import { sourceLabel } from "@/lib/textFormat";
 import { ActionBar } from "./ActionBar";
 import { Contacts } from "./Contacts";
-import { Fact, Field, Group, host } from "./DetailBlocks";
 import { RegTimeline } from "./RegTimeline";
 
 /** The tournament page: ticket with dates and registration, grouped details, past years and sources. */
@@ -25,20 +27,17 @@ export function TournamentView({ tournament, today }: { tournament: Tournament; 
 
   return (
     <article className="space-y-6">
-      <Link href="/" className="inline-flex h-11 items-center text-sm text-accent">← Kaikki turnaukset</Link>
+      <BackLink />
       <header>
-        <h1 className="text-3xl font-bold leading-tight md:text-4xl">{tournament.name}</h1>
+        <PageTitle>{tournament.name}</PageTitle>
         <p className="mt-1 text-line">{[tournament.city, tournament.region].filter(Boolean).join(", ")}</p>
       </header>
 
       {e && row && (
         <ViewTransition name={`ticket-${row.id}`} share="ticket" default="none">
-        <section className="overflow-hidden rounded-xl bg-paper text-ink">
+        <Paper className="overflow-hidden">
           <div className="flex items-stretch border-b-2 border-dashed border-line">
-            <div className="flex w-[92px] shrink-0 flex-col items-center justify-center border-r-2 border-dashed border-stub-line bg-stub py-3 text-center">
-              <p className={`whitespace-nowrap font-bold leading-tight ${stub?.long ? "text-[15px]" : "text-[22px]"}`}>{stub?.day}</p>
-              <p className="mt-0.5 text-[13px] text-stub-ink">{stub?.month}</p>
-            </div>
+            {stub && <TicketStub day={stub.day} month={stub.month} long={stub.long} />}
             <div className="min-w-0 flex-1 px-4 py-3">
               <h2 className="font-bold">{[weekdays(e.start_date, e.end_date), formatDateRange(e.start_date, e.end_date)].filter(Boolean).join(" ")}</h2>
               <div className="mt-1.5">
@@ -82,25 +81,22 @@ export function TournamentView({ tournament, today }: { tournament: Tournament; 
           </Group>
           {e.notes && (
             <section className="pt-5">
-              <h3 className="flex items-center gap-2 text-[17px] font-bold">
-                <span aria-hidden="true" className="h-4 w-1 rounded-full bg-accent" />
-                Lisätietoja
-              </h3>
-              <div className="mt-2 text-[15px]"><RichText text={e.notes} /></div>
+              <SectionTitle>Lisätietoja</SectionTitle>
+              <div className="mt-2 text-body"><RichText text={e.notes} /></div>
             </section>
           )}
           <div className="mt-5">
             <ActionBar row={toClientRow(row)} sourceUrl={e.sources[0]?.url} />
           </div>
           </div>
-        </section>
+        </Paper>
         </ViewTransition>
       )}
 
       {past.length > 0 && (
         <section>
-          <h2 className="mb-2 font-mono text-xs uppercase tracking-widest text-accent">Aiemmat vuodet</h2>
-          <ul className="text-sm text-line">
+          <Eyebrow as="h2" className="mb-2">Aiemmat vuodet</Eyebrow>
+          <ul className="text-small text-line">
             {past.map((p) => (
               <li key={p.year}>{p.year}: {formatDateRange(p.start_date, p.end_date)}{p.team_count_text ? ` · ${p.team_count_text}` : ""}</li>
             ))}
@@ -109,12 +105,12 @@ export function TournamentView({ tournament, today }: { tournament: Tournament; 
       )}
 
       {e && (
-        <section className="text-xs text-line">
-          <h2 className="mb-1 font-mono uppercase tracking-widest text-accent">Lähteet</h2>
+        <section className="text-caption text-line">
+          <Eyebrow as="h2" size="inherit" className="mb-1">Lähteet</Eyebrow>
           <ul className="space-y-1.5">
             {e.sources.map((s) => (
               <li key={s.url} className="flex min-w-0 items-baseline gap-2">
-                <a href={s.url} target="_blank" rel="noopener noreferrer" className="min-w-0 truncate text-sm text-paper underline decoration-line/50 underline-offset-2">{host(s.url)}</a>
+                <a href={s.url} target="_blank" rel="noopener noreferrer" className="min-w-0 truncate text-small text-paper underline decoration-line/50 underline-offset-2">{sourceLabel(s.url)}</a>
                 <span className="shrink-0">tarkistettu {formatDateRange(s.accessed, null)}</span>
               </li>
             ))}

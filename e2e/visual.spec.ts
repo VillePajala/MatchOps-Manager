@@ -9,6 +9,7 @@ const views = [
   { name: "home", path: "/" },
   { name: "tournament", path: "/turnaus/helsingin-kevatturnaus" },
   { name: "changes", path: "/muutokset" },
+  { name: "style-guide", path: "/tyyli" },
 ];
 
 for (const v of views) {

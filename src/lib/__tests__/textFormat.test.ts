@@ -1,4 +1,4 @@
-import { formatText, normalizeText } from "../textFormat";
+import { formatText, normalizeText, sourceLabel } from "../textFormat";
 
 describe("formatText", () => {
   it("splits a dated list with heading and closing sentence (Huima example)", () => {
@@ -41,5 +41,16 @@ describe("dates are not sentence ends", () => {
     const f = formatText("Pojat ja tytöt: 30.1. Töölö 5v5; 31.1. Pajamäen kuplahalli 2020–2021 syntyneet 4v4");
     expect(f.items.at(-1)).toEqual({ date: "31.1.", label: null, text: "Pajamäen kuplahalli 2020–2021 syntyneet 4v4" });
     expect(f.footer).toBeNull();
+  });
+});
+
+describe("sourceLabel", () => {
+  it("shows the host without www and the last path segment", () => {
+    expect(sourceLabel("https://www.example.fi/turnaukset/kevat-cup/")).toBe("example.fi › kevat-cup");
+    expect(sourceLabel("https://example.fi/")).toBe("example.fi");
+    expect(sourceLabel("https://example.fi/t%C3%A4hti")).toBe("example.fi › tähti");
+  });
+  it("returns anything that isn't a URL as it is", () => {
+    expect(sourceLabel("not a url")).toBe("not a url");
   });
 });

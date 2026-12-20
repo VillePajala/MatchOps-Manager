@@ -91,6 +91,8 @@ found by no search. Owner chose to build the base club by club:
 - 2026-12-20: **build order and way of working** (owner): foundation, then a design system, then the
   saved-list steps; code changes go through a PR with a Vercel preview link, research data keeps
   auto-merging. Details: `docs/VISION.md` "Build order", CLAUDE.md "How code changes are made".
+- 2026-12-20: **step 0 (foundation) merged** (PR #29). **Design system** built (tokens, `components/ui`
+  blocks, `/tyyli`, lint rule; CLAUDE.md "Design system"); next: saved-list steps A and B.
 - Cloud environment **jojo-turnaukset** (owner's personal Claude Code cloud environment) has
   unrestricted network so research runs can open the 130+ club/tournament domains.
 
