@@ -1,4 +1,4 @@
-import { daysBetween } from "@/lib/logic";
+import { daysBetween } from "@/lib/dates";
 
 const short = (d: string) => `${Number(d.slice(8))}.${Number(d.slice(5, 7))}.`;
 

@@ -88,6 +88,9 @@ found by no search. Owner chose to build the base club by club:
 - 2026-12-20: **the JoJo's own list is planned** (my team, shortlist with status, deadlines, "changed"):
   local in the browser behind a `?beta=1` toggle first, then Supabase login and sync after tester
   feedback. Plan and architecture: `docs/VISION.md` "Saved user data". Not started yet.
+- 2026-12-20: **build order and way of working** (owner): foundation, then a design system, then the
+  saved-list steps; code changes go through a PR with a Vercel preview link, research data keeps
+  auto-merging. Details: `docs/VISION.md` "Build order", CLAUDE.md "How code changes are made".
 - Cloud environment **jojo-turnaukset** (owner's personal Claude Code cloud environment) has
   unrestricted network so research runs can open the 130+ club/tournament domains.
 

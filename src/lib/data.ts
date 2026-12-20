@@ -18,8 +18,13 @@ export async function loadTournaments(): Promise<Tournament[]> {
   return loadFromFiles();
 }
 
+/** Data root: the repo's data/ folder, or a frozen fixture set for end-to-end tests (TOURNAMENT_DATA_DIR). */
+function dataDir(sub: string): string {
+  return path.join(process.env.TOURNAMENT_DATA_DIR ?? path.join(process.cwd(), "data"), sub);
+}
+
 async function loadFromFiles(): Promise<Tournament[]> {
-  const dir = path.join(process.cwd(), "data", "tournaments");
+  const dir = dataDir("tournaments");
   let files: string[] = [];
   try {
     files = (await readdir(dir)).filter((f) => f.endsWith(".json"));
@@ -43,7 +48,7 @@ async function loadFromSupabase(url: string, key: string): Promise<Tournament[]>
 
 /** Change log (data/changes/*.json, written by scripts/import-research.ts), newest first. */
 export async function loadChanges(): Promise<Change[]> {
-  const dir = path.join(process.cwd(), "data", "changes");
+  const dir = dataDir("changes");
   let files: string[] = [];
   try {
     files = (await readdir(dir)).filter((f) => f.endsWith(".json"));

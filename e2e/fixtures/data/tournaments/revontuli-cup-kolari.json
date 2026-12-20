@@ -1,0 +1,99 @@
+{
+  "id": "revontuli-cup-kolari",
+  "name": "Revontuli Cup Kolari",
+  "organizer": {
+    "name": "Kolarin Kontio",
+    "website": "https://www.kolarinkontio.com"
+  },
+  "city": "Kolari",
+  "region": "Lappi",
+  "venues": [
+    "Kolarin keskuskenttä"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-07-18",
+      "end_date": "2026-07-19",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": "22 joukkuetta, 35 ottelua",
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.kolarinkontio.com/uutiset.html?a100=255379",
+          "accessed": "2026-12-20",
+          "supports": [
+            "past_edition"
+          ]
+        },
+        {
+          "url": "https://www.kolarinkontio.com/uutiset.html?a100=255474",
+          "accessed": "2026-12-20",
+          "supports": [
+            "past_edition"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.kolarinkontio.com/uutiset.html?a100=255474",
+      "contacts": [],
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "Osa Lapin seurojen yhteistä Revontuli Cup -sarjaa, jonka osaturnauksia järjestetään vuorotellen eri paikkakunnilla (mm. Kittilä, Sodankylä, Rovaniemi)",
+      "sources": [
+        {
+          "url": "https://www.kolarinkontio.com/uutiset.html?a100=255379",
+          "accessed": "2026-12-20",
+          "supports": [
+            "past_edition"
+          ]
+        },
+        {
+          "url": "https://www.kolarinkontio.com/uutiset.html?a100=255474",
+          "accessed": "2026-12-20",
+          "supports": [
+            "past_edition"
+          ]
+        }
+      ]
+    }
+  ]
+}

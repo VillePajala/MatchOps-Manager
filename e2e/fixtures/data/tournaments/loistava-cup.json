@@ -1,0 +1,137 @@
+{
+  "id": "loistava-cup",
+  "name": "Loistava Cup",
+  "organizer": {
+    "name": "Pohjois-Haagan Urheilijat FC POHU",
+    "website": "https://www.fcpohu.fi"
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [
+    "POHU Areena (Lassilan liikuntapuisto, Laurinniitynpolku 2)"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-05-30",
+      "end_date": "2027-05-30",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": "harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2019,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2019,
+          "level": "harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2020,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2020,
+          "level": "harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2021,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2021,
+          "level": "harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": "harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2021,
+          "level": "haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2021,
+          "level": "harraste",
+          "format": "5v5"
+        }
+      ],
+      "categories_text": "T8-9 (2018–2019), vähemmän ja enemmän pelanneet; T6-7 (2020–2021); P7 (2020), vähemmän ja enemmän pelanneet; P6 (2021)",
+      "fee_text": "80 €/joukkue 31.1.2027 asti, sen jälkeen 100 €",
+      "fee_min_eur": 80,
+      "fee_max_eur": 100,
+      "packages_text": null,
+      "level_text": "Haaste; Harraste",
+      "games_text": "3 ottelua/joukkue; 5v5; 1 × 25 min",
+      "results_text": "Mitalit kaikille (enintään 10/joukkue)",
+      "terms_text": "Maksuton peruutus 31.3.2027 asti; Kaikki pelaa -säännöt",
+      "team_count_text": "4–8 joukkuetta/taso",
+      "registration_url": "https://www.fcpohu.fi/turnaukset/loistavacup2027/",
+      "official_url": "https://www.fcpohu.fi/turnaukset/loistavacup2027/",
+      "contacts": [
+        {
+          "name": "Aino Wuolijoki",
+          "role": "Turnausvastaava",
+          "email": "aino.wuolijoki@gmail.com",
+          "phone": "050 564 7684"
+        }
+      ],
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.fcpohu.fi/turnaukset/loistavacup2027/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "categories",
+            "fee",
+            "games",
+            "contacts",
+            "registration"
+          ]
+        }
+      ]
+    }
+  ]
+}

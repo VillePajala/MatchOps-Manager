@@ -1,0 +1,74 @@
+[
+  {
+    "date": "2026-12-20",
+    "id": "fc-pohu-cup",
+    "name": "FC POHU Cup",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "fc-pohu-vappu-cup",
+    "name": "FC POHU Vappu Cup",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "loistava-cup",
+    "name": "Loistava Cup",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "hantta-cup",
+    "name": "Hantta Cup",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "grifk-mcdonalds-talviliiga",
+    "name": "GrIFK McDonald’s Talviliiga",
+    "kind": "new",
+    "year": 2026,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "kurre-cup",
+    "name": "Kurre Cup",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "lansi-uudenmaan-liiga",
+    "name": "Länsi-Uudenmaan Liiga",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "revontuli-cup-kolari",
+    "name": "Revontuli Cup Kolari",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "nappulaliiga-mikkeli",
+    "name": "Nappulaliiga (Mikkelin alue)",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  }
+]

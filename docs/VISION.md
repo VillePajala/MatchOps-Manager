@@ -62,6 +62,22 @@ Rule: **sponsors never affect what is listed or how it ranks; paid placement is 
 - Browser storage can vanish: Safari deletes a site's storage after 7 days without use unless it is on
   the home screen (see Saved user data, step C).
 
+## Build order (owner decision 2026-12-20)
+Build the whole project with forethought so no work is wasted: foundation first, then the building
+blocks, then features made from them. Each step is one PR with a Vercel preview link for the owner.
+1. **Foundation (step 0, done 2026-12-20).** Layered code structure with ESLint import rules; Playwright
+   end-to-end, screenshot (phone + desktop) and accessibility tests on frozen fixture data; PR + preview
+   workflow and a definition of done (CLAUDE.md).
+2. **Design system.** So the look is changed in one place, not view by view:
+   - Tokens in `src/app/globals.css` `@theme`: colours (already), a named type scale (replacing the ten
+     sizes and pixel values in use), radii, spacing, shadows, motion.
+   - Building blocks in `src/components/ui/`: Button (primary/secondary/ghost, sizes, ≥44px), Chip/Toggle,
+     Stamp/Badge, Ticket card, BottomSheet/Dialog, Field (input/select/label), FactTile, Section/Group.
+   - A hidden style-guide page `/tyyli` showing every token and building block in all variants.
+   - Move the current views onto them; the screenshot tests prove the look stays the same (or show the
+     owner exactly what changed).
+3. **Saved user data steps A-F** (below), built from the design-system blocks.
+
 ## Saved user data: roadmap and architecture (planned 2026-12-20)
 What a JoJo does with tournaments: find (the site does this today), shortlist and check with the coach
 and parents, register and pay before the deadline, follow dates, changes and costs over the season.

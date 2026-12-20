@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { summarize, type Change } from "@/lib/changes";
-import { daysBetween, formatDateRange } from "@/lib/logic";
+import { daysBetween, formatDateRange } from "@/lib/dates";
 
 /** Front-page strip: what changed in the last 7 days; opens /muutokset. */
 export function WeekSummary({ changes, today }: { changes: Change[]; today: string }) {

@@ -12,7 +12,9 @@
     "data:validate": "tsx scripts/validate-data.ts",
     "data:sync": "tsx scripts/sync-to-supabase.ts",
     "data:manual": "tsx scripts/manual-checks.ts",
-    "ci": "npm run data:validate && npm run lint && npm run type-check && npm test && npm run build"
+    "ci": "npm run data:validate && npm run lint && npm run type-check && npm test && npm run build",
+    "test:e2e": "scripts/e2e-docker.sh",
+    "test:e2e:update": "scripts/e2e-docker.sh --update-snapshots=all"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.120.1",
@@ -24,6 +26,8 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "1.66.1",
     "@tailwindcss/postcss": "^4.3.5",
     "@types/jest": "^30.0.0",
     "@types/node": "^20.19.43",

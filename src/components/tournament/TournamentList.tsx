@@ -1,5 +1,5 @@
 import type { ClientRow } from "@/lib/clientRow";
-import { groupByMonth } from "@/lib/logic";
+import { groupByMonth } from "@/lib/dates";
 import { TournamentCard } from "./TournamentCard";
 
 /** Cards grouped under month headers that stay at the top while scrolling (below `stickyTop`). */
