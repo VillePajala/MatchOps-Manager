@@ -65,6 +65,9 @@ file and the batch after every ~10 clubs) so nothing is lost if the session ends
    `last_checked` = today.
    **Dig deeper when the first look finds nothing.** A front page without tournament links is not "no tournaments":
    many clubs post them only in news, on a single team's page or on a platform. Before marking such a club, do all of:
+   - if a page comes back empty, 403 or as a bot challenge, open it again in a headless browser (Playwright,
+     `chromium.launch()`, `waitUntil: "networkidle"`) before calling it unreadable: that renders sporttisaitti.com,
+     Yhdistysavain, MyClub and Jopox sites, which a plain fetch can't read;
    - its sitemap (`/sitemap.xml`, `/wp-sitemap.xml`, `/sitemap_index.xml`): open every URL containing turnaus, cup,
      tapahtum, kisa, liiga or a year;
    - search `site:<domain> turnaus` and `site:<domain> cup`, and open the hits from the last 18 months;
