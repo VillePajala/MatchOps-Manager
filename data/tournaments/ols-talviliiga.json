@@ -1,0 +1,103 @@
+{
+  "id": "ols-talviliiga",
+  "name": "OLS Talviliiga 2026–2027",
+  "organizer": {
+    "name": "Oulun Luistinseura ry (OLS)",
+    "website": "https://ols.fi"
+  },
+  "city": "Oulu",
+  "region": "Pohjois-Pohjanmaa",
+  "venues": [
+    "Pörhö Areena"
+  ],
+  "surface": "indoor",
+  "recurring": null,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2026-11-21",
+      "end_date": "2027-03-20",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "S",
+          "birth_year": 2021,
+          "level": null,
+          "format": "3v3"
+        },
+        {
+          "gender": "S",
+          "birth_year": 2020,
+          "level": null,
+          "format": "3v3"
+        },
+        {
+          "gender": "S",
+          "birth_year": 2019,
+          "level": null,
+          "format": "4v4"
+        },
+        {
+          "gender": "S",
+          "birth_year": 2018,
+          "level": null,
+          "format": "4v4"
+        },
+        {
+          "gender": "S",
+          "birth_year": 2017,
+          "level": null,
+          "format": "4v4"
+        }
+      ],
+      "categories_text": "U6 (2021) 3v3; U7 (2020) 3v3; U8 (2019) 4v4; U9 (2018) 4v4; U10 (2017) 4v4",
+      "fee_text": "U6–U7: 340 €/joukkue, toinen peliryhmä 260 €; U8–U10: 360 €/joukkue, toinen peliryhmä 280 €",
+      "fee_min_eur": 260,
+      "fee_max_eur": 360,
+      "packages_text": null,
+      "level_text": "EP ja VP -sarjat",
+      "games_text": "Pelipäivät 21.11., 5.12., 16.1., 13.2. ja 20.3. lauantaisin klo 9–19; 3v3 / 4v4, kenttäkoko ja maalimäärä vaihtelevat",
+      "results_text": null,
+      "terms_text": "Ilmoittautumiset sitovia 22.10.2026 jälkeen; osallistumismaksun laskutus marraskuussa ennen ensimmäistä pelitapahtumaa",
+      "team_count_text": "Enintään 8–10 joukkuetta/sarja",
+      "registration_url": "https://ols.fi/jalkapallo/talviliiga/",
+      "official_url": "https://ols.fi/jalkapallo/talviliiga/",
+      "contacts": [
+        {
+          "name": "Janne Takkinen",
+          "role": "Lisätietoja",
+          "email": "janne.takkinen@ols.fi",
+          "phone": "044 491 6509"
+        }
+      ],
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "Pelitapahtumasarja viitenä lauantaina; kauden aikana pelataan 3v3- ja 4v4-pelejä.",
+      "sources": [
+        {
+          "url": "https://ols.fi/jalkapallo/talviliiga/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "fee",
+            "categories",
+            "games",
+            "registration",
+            "contacts"
+          ]
+        },
+        {
+          "url": "https://ols.fi/ajankohtaista/jalkapallo/ols-talviliiga-2026-27-ilmoittautuminen-avattu/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "categories",
+            "format"
+          ]
+        }
+      ]
+    }
+  ]
+}

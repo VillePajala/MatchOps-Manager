@@ -41,14 +41,20 @@
     {
       "name": "Gamlakarleby Bollklubb (GBK)",
       "town": "Kokkola",
-      "website": "https://www.gbk.fi/",
+      "website": "https://www.gbk.fi",
       "tournaments_page": "https://www.gbk.fi/seura/206/tapahtumat",
-      "platforms": [],
+      "platforms": [
+        "jopox",
+        "kokkolacup.jopox.fi"
+      ],
       "last_checked": "2026-12-20",
       "tournament_ids": [
-        "jussin-cup"
+        "jussin-cup",
+        "kokkola-cup",
+        "mini-kokkola-cup"
       ],
-      "note": "Runs Kokkola Cup (kokkolacup.fi)."
+      "note": "Front page, Tapahtumat page (only Kokkola Cup + club meetings), sitemap 404, web searches for 2027 turnaus; tulospalvelu list shows only Jussin Cup and Kokkola Cup for GBK. Only a Dec 2026 invitational trip and matches found, no new tournament.",
+      "depth": "deep"
     },
     {
       "name": "Gamlakarleby Bollklubb (GBK) / Kokkola Cup",
@@ -152,12 +158,17 @@
       "short": "AS Moon",
       "town": "Raahe",
       "website": "https://www.asmoon.fi",
-      "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
-      "tournament_ids": [],
+      "tournaments_page": "https://www.asmoon.fi/beach-futis/",
+      "platforms": [
+        "cupdom"
+      ],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [
+        "as-moon-beachfutis"
+      ],
       "palloliitto_id": "350",
-      "note": "Front page, sitemap and text scan for turnaus/cup on 2026-12-20: no junior tournament found. Needs deep check (news, team pages, platforms)."
+      "note": "WP sitemap + posts 2022-2026 read; only recurring event is the Beachfutis (beach football) weekend in Raahe in July (2023-2026), 2026 post read; no 2027 info yet. Junior teams listed (P9, P13-14, P15, T11-12) but no junior tournaments. Searched: homepage, sitemap(s), news/feed, team pages, web searches (club + turnaus/cup 2027), platform lists, tulospalvelu-2026-12-19.txt organiser.",
+      "depth": "deep"
     },
     {
       "name": "Ajax-Sarkkiranta",
@@ -194,13 +205,16 @@
       "name": "FC Santa Claus Juniorit",
       "short": "FC Santa Claus",
       "town": "Rovaniemi",
-      "website": "https://www.fcsantaclausjuniorit.fi",
+      "website": "https://www.fcsantaclausjuniorit.fi (redirects to https://www.fcsantaclaus.fi)",
       "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
+      "platforms": [
+        "myclub"
+      ],
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "2943",
-      "note": "Front page, sitemap and text scan for turnaus/cup on 2026-12-20: no junior tournament found. Needs deep check (news, team pages, platforms)."
+      "note": "Read home, robots, wp-sitemap (posts and pages), news, calendar (MyClub), Santa Claus Liiga pages, team page links; web searches for club + turnaus 2026/2027. Not in tulospalvelu-2026-12-19.txt. Only own activity is Santa Claus Liiga, a club-internal low-threshold league with 6 game events at Napsu (not an open tournament), plus a camp 4-5.1.2027 (not a tournament). No open tournament found.",
+      "depth": "deep"
     },
     {
       "name": "FC Wimma Kajaani",
@@ -209,10 +223,11 @@
       "website": "https://fcwimma.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "2924",
-      "note": "Front page, sitemap and text scan for turnaus/cup on 2026-12-20: no junior tournament found. Needs deep check (news, team pages, platforms)."
+      "note": "Front page, sitemap (all URLs; only old posts from past years mention turnaus), news (latest 2024), name searches for 2027, gameresultsonline/fudisturnaus name search, tulospalvelu-2026-12-19.txt: nothing current. Team pages not scanned individually.",
+      "depth": "deep"
     },
     {
       "name": "Gamlakarleby Bollklubb",
@@ -266,9 +281,11 @@
       "website": null,
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
-      "palloliitto_id": "5932"
+      "palloliitto_id": "5932",
+      "depth": "deep",
+      "note": "No website. Web searches (club name + jalkapallo turnaus, Kaleva topic page): only pesapallo activity found; no football tournament."
     },
     {
       "name": "KEMINMAAN PALLO",
@@ -277,10 +294,11 @@
       "website": null,
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "2929",
-      "note": "Listed domain now hosts an unrelated casino-spam site; real site unknown."
+      "note": "No website. Web searches and tulospalvelu list found no tournament organised by the club (Kemin Palloseura's Ruska Cup is already in data and is a different club). Searched: homepage, sitemap(s), news/feed, team pages, web searches (club + turnaus/cup 2027), platform lists, tulospalvelu-2026-12-19.txt organiser.",
+      "depth": "deep"
     },
     {
       "name": "KPV Juniorit",
@@ -288,11 +306,16 @@
       "town": "Kokkola",
       "website": "https://www.kpv.fi/",
       "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
-      "tournament_ids": [],
+      "platforms": [
+        "jopox"
+      ],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [
+        "kpv-pop-pankki-lakeus-turnaus"
+      ],
       "palloliitto_id": "3004",
-      "note": "Front page, sitemap and text scan for turnaus/cup on 2026-12-20: no junior tournament found. Needs deep check (news, team pages, platforms)."
+      "note": "Jopox site; Turnaukset menu item has no link (404). News Oct-Nov 2026 shows annual POP Pankki Lakeus junior tournament (3-4.10.2026), added with 2026 data only. Site searches, name searches for 2027 and tulospalvelu grep found nothing else. Kokkola Cup belongs to GBK, not KPV. News archive older than Oct 2026 not loadable.",
+      "depth": "deep"
     },
     {
       "name": "Kainuun Ärjy",
@@ -301,10 +324,11 @@
       "website": "https://kainuunarjy.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "5192",
-      "note": "Front page, sitemap and text scan for turnaus/cup on 2026-12-20: no junior tournament found. Needs deep check (news, team pages, platforms)."
+      "note": "Site is a JS single-page app; robots allows all; sitemap lists only generic pages (JalkapalloJuniorit, P10, P13, Ajankohtaista, NewsDetail...), no turnaus/cup URLs; page content not server-rendered so news not readable via curl. Web search 'Kainuun Ärjy turnaus 2027' found nothing. Not an organiser in tulospalvelu list.",
+      "depth": "deep"
     },
     {
       "name": "Kajaanin Haka",
@@ -331,10 +355,11 @@
       "website": "https://kajaaninpalloilijat.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "3530",
-      "note": "Front page, sitemap and text scan for turnaus/cup on 2026-12-20: no junior tournament found. Needs deep check (news, team pages, platforms)."
+      "note": "Read home, robots, sitemap_index (page, team, news-release, product), juniorit page, 2026 notice, 2023 P9/P10 aluesarjaturnaus pages (league-series rounds, not cups); searched web and news for KaPa turnaus 2026/2027. No own tournament for 2026/2027 found. Note: Kajaanin Haka (not KaPa) runs the existing Kajaani cups.",
+      "depth": "deep"
     },
     {
       "name": "Kemijärven Pallo-55",
@@ -354,25 +379,30 @@
       "town": "Kemi",
       "website": "https://www.keps.fi",
       "tournaments_page": "https://www.keps.fi/ruskacup2027/",
-      "platforms": [],
-      "last_checked": null,
+      "platforms": [
+        "myclub",
+        "sevenbeach:ruska-cup-2027"
+      ],
+      "last_checked": "2026-12-20",
       "tournament_ids": [
         "ruska-cup"
       ],
       "palloliitto_id": "2928",
-      "note": "Front page, sitemap and text scan for turnaus/cup on 2026-12-20: no junior tournament found. Needs deep check (news, team pages, platforms)."
+      "note": "Ruska Cup 2027 already in data and matches. Menu lists Monacon Mestaruus-Puulaaki (adult-style 5v5; fetched page text showed 4.7.2026 Kemi, 200 EUR; another read reported 26.12.2026 Tornio; inconsistent, not junior, not added). Liikuntahetki-kiertue and Lasten BeachFutis are events, not tournaments. Site very slow; Ruska page not re-read by curl today.",
+      "depth": "deep"
     },
     {
       "name": "Kiimingin Kiekko-Pojat",
       "short": "KKP",
       "town": "Oulu",
       "website": "https://www.kkpjuniorit.fi",
-      "tournaments_page": null,
+      "tournaments_page": "https://www.kkpjuniorit.fi/jalkapallo/tapahtumat/",
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "3975",
-      "note": "Front page, sitemap and text scan for turnaus/cup on 2026-12-20: no junior tournament found. Needs deep check (news, team pages, platforms)."
+      "note": "robots.txt ok; wp-sitemap unreachable by curl. Football events page lists only camps, Futiskauden avaus, Kiiminkipaiva (page fetch timed out), Paattajaiset, adult rentofutis (not a tournament). Web searches found no KKP football cup; Kaleva reports football players moved to Kiimingin Urheilijat.",
+      "depth": "deep"
     },
     {
       "name": "Kittilän Palloseura",
@@ -380,11 +410,14 @@
       "town": "Kittilä",
       "website": "https://www.kips.fi",
       "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
+      "platforms": [
+        "myclub:kips.myclub.fi"
+      ],
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "2930",
-      "note": "Front page, sitemap and text scan for turnaus/cup on 2026-12-20: no junior tournament found. Needs deep check (news, team pages, platforms)."
+      "note": "WP sitemaps, football pages, P9/PT8 pages, news feed checked; no own tournament. Teams play in Palloliitto P9 series and Revontuli Cup (Lapland series of tournaments hosted by clubs e.g. Sodankylä, Kittilä, Pello) - no Revontuli Cup 2027 dates found. Searched: homepage, sitemap(s), news/feed, team pages, web searches (club + turnaus/cup 2027), platform lists, tulospalvelu-2026-12-19.txt organiser.",
+      "depth": "deep"
     },
     {
       "name": "Kokkolan Palloseura 1962",
@@ -404,11 +437,14 @@
       "town": "Kolari",
       "website": "https://www.kolarinkontio.com/",
       "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
+      "platforms": [
+        "kotisivukone"
+      ],
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "2931",
-      "note": "Front page, sitemap and text scan for turnaus/cup on 2026-12-20: no junior tournament found. Needs deep check (news, team pages, platforms)."
+      "note": "Site 403 to curl but readable via WebFetch: full menu (no turnaus/cup page), 2026 news headlines list no club-hosted tournament (only participation in futsal leagues, Kontio naamiaiset, joulumyyjaiset). Municipal 2024 brochure lists Revontuli Cup (20-21.7.2024, Kolari sports field) with no organiser or 2026/2027 evidence, so not added. Sitemap blocked (403).",
+      "depth": "deep"
     },
     {
       "name": "Kuusamon Pallo-Karhut Jalkapallo",
@@ -416,11 +452,14 @@
       "town": "Kuusamo",
       "website": "https://www.fcpaka.fi",
       "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
+      "platforms": [
+        "myclub"
+      ],
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "3492",
-      "note": "Front page, sitemap and text scan for turnaus/cup on 2026-12-20: no junior tournament found. Needs deep check (news, team pages, platforms)."
+      "note": "Read home, Tapahtumat (lists only Prisma-jalkapallokoulu, Taitokisat), Juniorit, Taitokisat pages; sitemap/robots 404 (Kotisivukone site, no sitemap); web searches for Pallo-Karhut/FC PaKa turnaus 2027 found only volleyball/ice hockey of the parent club. No football tournament found.",
+      "depth": "deep"
     },
     {
       "name": "Kälviän Tarmo",
@@ -428,11 +467,14 @@
       "town": "Kokkola",
       "website": "https://www.kalviantarmo.fi/",
       "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
+      "platforms": [
+        "jopox"
+      ],
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "3000",
-      "note": "Front page, sitemap and text scan for turnaus/cup on 2026-12-20: no junior tournament found. Needs deep check (news, team pages, platforms)."
+      "note": "Front page and news (only athletics/cycling/futsal matches), sitemaps 404, web search found no football tournament.",
+      "depth": "deep"
     },
     {
       "name": "Limingan Pallokarhut",
@@ -441,10 +483,11 @@
       "website": "https://www.limingankiekko.net/jalkapallo",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "3534",
-      "note": "Front page, sitemap and text scan for turnaus/cup on 2026-12-20: no junior tournament found. Needs deep check (news, team pages, platforms)."
+      "note": "wp-sitemap read: only team pages, jalkapallokoulu 2026, nallepallo; no tournament/cup pages. Searches found no own tournament; team plays Kaleva Cup (existing kaleva-cup).",
+      "depth": "deep"
     },
     {
       "name": "Lohtajan Veikot",
@@ -453,9 +496,11 @@
       "website": null,
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
-      "palloliitto_id": "3006"
+      "palloliitto_id": "3006",
+      "depth": "deep",
+      "note": "No website found. Web searches, gameresultsonline/fudisturnaus name search, tulospalvelu grep: nothing."
     },
     {
       "name": "Merilappi United",
@@ -486,12 +531,18 @@
       "short": "OLS",
       "town": "Oulu",
       "website": "https://ols.fi",
-      "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
-      "tournament_ids": [],
+      "tournaments_page": "https://ols.fi/joukkueet/jalkapallo/tapahtumat/",
+      "platforms": [
+        "myclub:ols.myclub.fi"
+      ],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [
+        "ols-rospuuttoturnaus",
+        "ols-talviliiga"
+      ],
       "palloliitto_id": "2935",
-      "note": "Front page, sitemap and text scan for turnaus/cup on 2026-12-20: no junior tournament found. Needs deep check (news, team pages, platforms)."
+      "note": "Read home, robots, wp-sitemap posts and pages, rospuuttoturnaus, talviliiga, op-oulu-cup (only 2024 content), news posts 2025-2026, tapahtumat pages (empty), web searches. Found OLS Rospuuttoturnaus (17-18.4.2027) and OLS Talviliiga 2026-27 (5 Saturdays, Pörhö Areena); both new. Pohjolan OP Cup (Sept) page shows only 2024 and a 2025 news item; no 2026/2027 edition found. Weekly Viikkopelit not a tournament.",
+      "depth": "deep"
     },
     {
       "name": "Oulun Naisfutis",
@@ -499,11 +550,20 @@
       "town": "Oulu",
       "website": "https://www.onssi.fi/seura",
       "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
-      "tournament_ids": [],
+      "platforms": [
+        "myclub (onssi.myclub.fi)",
+        "torneopal (OGC2027)",
+        "gameresultsonline:ons"
+      ],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [
+        "kaleva-cup",
+        "ons-5v5-cup",
+        "oulu-girls-cup"
+      ],
       "palloliitto_id": "2936",
-      "note": "Site blocks automated access (403); club covered via onssi.fi turnaukset pages."
+      "note": "onssi.fi readable via WebFetch (curl 403): Turnaukset menu lists Oulu Girls Cup (in data), Kaleva Cup (ONS organiser 2026-2027, in data), 5v5 Cup (adult, 19.9.2026, added as low-confidence record). Oulu Girls Cup page re-read; data matches. GameResultsOnline has old Laura Kalmari lopputurnaus 2014 only. tulospalvelu lists ONS as organiser of OGC 8-17.1.2027.",
+      "depth": "deep"
     },
     {
       "name": "Oulun työväen palloilijat juniorit",
@@ -512,10 +572,11 @@
       "website": "https://www.otp.fi/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "5589",
-      "note": "Front page, sitemap and text scan for turnaus/cup on 2026-12-20: no junior tournament found. Needs deep check (news, team pages, platforms)."
+      "note": "No junior tournament found: Tapahtumat empty, web searches, not in tulospalvelu list.",
+      "depth": "deep"
     },
     {
       "name": "Oulunsalon Pallo",
@@ -524,12 +585,13 @@
       "website": "https://www.oulunsalonpallo.fi",
       "tournaments_page": "https://www.oulunsalonpallo.fi/seura/2636/tapahtumat",
       "platforms": [
-        "jopox"
+        "nuxt club site (seura)"
       ],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "2939",
-      "note": "Front page, sitemap and text scan for turnaus/cup on 2026-12-20: no junior tournament found. Needs deep check (news, team pages, platforms)."
+      "note": "No sitemap (404). Events page only has Kausi Gaala 2026 (not a tournament). Calendar shows Talviliiga league matches 20.12.2026, 2-3.1.2027 at Ojan Rauta Areena (league games, not own tournament). Search found no own tournament; plays Kaleva Cup.",
+      "depth": "deep"
     },
     {
       "name": "Pellon Ponsi",
@@ -537,11 +599,15 @@
       "town": "Pello",
       "website": "https://pellonponsi.fi",
       "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
+      "platforms": [
+        "pelpo.net (linked)",
+        "facebook"
+      ],
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "4229",
-      "note": "Front page, sitemap and text scan for turnaus/cup on 2026-12-20: no junior tournament found. Needs deep check (news, team pages, platforms)."
+      "note": "Misssite builder site, sitemap (last modified 2022) has no tournament pages; football section links out to Facebook/pelpo.net only. Web search found no Pellon Ponsi tournament 2027; pello.fi lists a 2026 T13 match only (Revontuli Cup Pello is mentioned by Kolarin Kontio's calendar without dates). Searched: homepage, sitemap(s), news/feed, team pages, web searches (club + turnaus/cup 2027), platform lists, tulospalvelu-2026-12-19.txt organiser.",
+      "depth": "deep"
     },
     {
       "name": "Pohjoisen Pallo",
@@ -550,9 +616,11 @@
       "website": null,
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
-      "palloliitto_id": "7634"
+      "palloliitto_id": "7634",
+      "depth": "deep",
+      "note": "No website found. Web and platform name searches, tulospalvelu grep: no results for this club name."
     },
     {
       "name": "Ponkilan Pantterit",
@@ -561,22 +629,26 @@
       "website": "https://www.ponkilanpantterit.com",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "3442",
-      "note": "Front page, sitemap and text scan for turnaus/cup on 2026-12-20: no junior tournament found. Needs deep check (news, team pages, platforms)."
+      "note": "Read home page, wp-sitemap (page + seurauutinen sitemaps, all URLs), /uutiset/ and all 7 news items (jalkapallokoulu 2026, p15 futsal home games, meetings, season-end party) and team pages list; no club-run tournament. Web search found none. Not an organiser in tulospalvelu list.",
+      "depth": "deep"
     },
     {
       "name": "Rovaniemen Palloseura",
       "short": "RoPS",
       "town": "Rovaniemi",
       "website": "https://rops.fi/",
-      "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
+      "tournaments_page": "https://rops.fi/katsojille/tapahtumat/",
+      "platforms": [
+        "myclub"
+      ],
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "2942",
-      "note": "Front page, sitemap and text scan for turnaus/cup on 2026-12-20: no junior tournament found. Needs deep check (news, team pages, platforms)."
+      "note": "Read home, robots, sitemap_index (posts, pages), Tapahtumat page, news; web searches. Only junior-relevant item is the adult/harraste Tapsan turnaus (Tapaninpäivä, Ounashalli, 12 teams, 26.12.2025; no 2026 announcement seen), so not recorded. Other events are not tournaments (Lisää liikettä -leiri, Yöttömän yön ottelut, joulupuuro).",
+      "depth": "deep"
     },
     {
       "name": "Sodankylän Pallo",
@@ -584,11 +656,14 @@
       "town": "Sodankylä",
       "website": "https://sodankylanpallo.fi",
       "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
+      "platforms": [
+        "jopox"
+      ],
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "2944",
-      "note": "Front page, sitemap and text scan for turnaus/cup on 2026-12-20: no junior tournament found. Needs deep check (news, team pages, platforms)."
+      "note": "Front page: only ice hockey SoPa harrastekiekkoturnaus 2.1.2027 (not football) and Luleå invitational trip news; sitemaps 404; web search found no football tournament.",
+      "depth": "deep"
     },
     {
       "name": "Suomussalmen Palloseura",
@@ -596,11 +671,14 @@
       "town": "Suomussalmi",
       "website": "https://sups-nappulat.blogspot.com",
       "tournaments_page": null,
-      "platforms": [],
-      "last_checked": null,
+      "platforms": [
+        "blogspot"
+      ],
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "3904",
-      "note": "Front page, sitemap and text scan for turnaus/cup on 2026-12-20: no junior tournament found. Needs deep check (news, team pages, platforms)."
+      "note": "Blog sitemap and Blogger feed read; latest posts are Jalkapallokoulu 2024-2026; tournament posts (Maaliscup futsal, Nappulaliiga) only from 2020. Name searches for 2027 and platforms found nothing.",
+      "depth": "deep"
     },
     {
       "name": "Tervarit Juniorit",
@@ -648,22 +726,24 @@
       "website": "https://www.tojk.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "2947",
-      "note": "Front page, sitemap and text scan for turnaus/cup on 2026-12-20: no junior tournament found. Needs deep check (news, team pages, platforms)."
+      "note": "No sitemap (404). Front page shows only league/friendly/futsal Kakkonen matches; no own tournament. Searches found only TP-47's Outokumpu Tornio Cup (already in data as outokumpu-tornio-cup, organiser TP-47).",
+      "depth": "deep"
     },
     {
       "name": "Vuokatti Team Sport",
       "short": "VTS",
       "town": "Sotkamo",
       "website": "https://www.vuokattiteamsport.fi",
-      "tournaments_page": null,
+      "tournaments_page": "https://www.vuokattiteamsport.fi/leirit",
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "5390",
-      "note": "Front page, sitemap and text scan for turnaus/cup on 2026-12-20: no junior tournament found. Needs deep check (news, team pages, platforms)."
+      "note": "Wix sitemap, football and team pages, Leirit & turnaukset page ('no active camps/tournaments'), vierasjoukkueille page read. No own football tournament found. vuokatticup.fi is an ice hockey tournament (not football). Searched: homepage, sitemap(s), news/feed, team pages, web searches (club + turnaus/cup 2027), platform lists, tulospalvelu-2026-12-19.txt organiser.",
+      "depth": "deep"
     }
   ]
 }
