@@ -66,8 +66,11 @@ found by no search. Owner chose to build the base club by club:
   (sitemap, site search, news, team pages, platforms, web search; `depth: "deep"`), owner request 2026-12-20.
 - Platforms: each run records in SOURCES.md which platforms can list their tournaments.
 - The weekly run does a required search sweep (season names, towns, Torneopal, 5 clubs).
-- Not built yet (owner may want later): a "Puuttuuko turnaus?" link for users, and recording how each tournament
-  was found, which would let us estimate how many are still missing.
+- Discarded (owner 2026-12-20): a "Puuttuuko turnaus?" report link for users. Every report would need manual
+  handling or a database, which doesn't fit the automatic setup. Don't propose it again.
+- Coverage check 2026-12-20: we had 91% of Palloliitto's register (upcoming, open tournaments) and 96% of
+  fudisturnaus.com, but 73% of our tournaments are on neither list, so club checks are the main source.
+- Not built yet: recording how each tournament was found, which would let us estimate how many are still missing.
 
 ## Decisions made (with the owner)
 - Same stack as matchOps; product name **MatchOps-Manager**; site UI in Finnish.
