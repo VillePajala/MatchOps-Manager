@@ -368,10 +368,11 @@
       "website": "https://kp55.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-20",
       "tournament_ids": [],
       "palloliitto_id": "2927",
-      "note": "Front page, sitemap and text scan for turnaus/cup on 2026-12-20: no junior tournament found. Needs deep check (news, team pages, platforms)."
+      "note": "Front page, team page (P2012-2013), sitemap (404), web searches (site:kp55.fi turnaus, club name + turnaus 2027): no tournament found; only a 2020 trip to Sodankylä.",
+      "depth": "deep"
     },
     {
       "name": "Kemin Palloseura",
@@ -429,7 +430,7 @@
       "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3003",
-      "note": "Site did not open (no response)."
+      "note": "Site does not resolve from the research environment; web search \"Kokkolan Palloseura KPS turnaus 2027 juniori\" found nothing. Left unchecked for the next run."
     },
     {
       "name": "Kolarin Kontio",
@@ -512,7 +513,7 @@
       "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "193",
-      "note": "Site did not respond with content."
+      "note": "Site returns empty content; web search \"Merilappi United turnaus 2027\" found nothing. Left unchecked for the next run."
     },
     {
       "name": "Oulun HarrasteFutis",
@@ -524,7 +525,7 @@
       "last_checked": null,
       "tournament_ids": [],
       "palloliitto_id": "3655",
-      "note": "Site did not open."
+      "note": "Site does not resolve from the research environment; web search found only Kaleva Cup participation, no own tournament. Left unchecked for the next run."
     },
     {
       "name": "Oulun Luistinseura",
