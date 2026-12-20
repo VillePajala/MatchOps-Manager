@@ -1,0 +1,52 @@
+{
+  "id": "kajaanin-joulupukkiturnaus",
+  "name": "Kajaanin Joulupukkiturnaus",
+  "organizer": {
+    "name": "Kajaanin Haka ry",
+    "website": "https://www.kajaaninhaka.fi/"
+  },
+  "city": "Kajaani",
+  "region": "Kainuu",
+  "venues": [],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.kajaaninhaka.fi/seura/5015/joulupukkiturnaus-28-29112026",
+      "contacts": [],
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "Vuoden 2026 turnausta ei järjestetty, koska Kajaanin pallohalli asetettiin käyttökieltoon maaliskuussa 2026. Turnaus palaa ohjelmaan kaudelle 2027 uudessa hallissa.",
+      "sources": [
+        {
+          "url": "https://www.kajaaninhaka.fi/seura/5015/joulupukkiturnaus-28-29112026",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "fee",
+            "categories"
+          ]
+        }
+      ]
+    }
+  ]
+}

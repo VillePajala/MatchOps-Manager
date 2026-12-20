@@ -1,0 +1,89 @@
+{
+  "id": "tp-47-marrasturnaus",
+  "name": "TP-47 Marrasturnaus",
+  "organizer": {
+    "name": "Tornion Pallo -47 ry",
+    "website": "https://www.tp47.com/"
+  },
+  "city": "Tornio",
+  "region": "Lappi",
+  "venues": [
+    "Lappiahalli"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-11-21",
+      "end_date": "2026-11-21",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.tp47.com/uutiset/151453/kutsu-tp-47-marrasturnaus-2026-u9-nuoremmat",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "fee",
+            "categories"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": "P9 (2017) 5v5; P8 (2018) 5v5; T8/T7 (2018–2019) 5v5; P7 (2019) 5v5; PT6 (2020) 3v3; PT5 (2021) 3v3",
+      "fee_text": "5v5: 85 €/joukkue; 3v3: 30 €/joukkue",
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": "Vähintään 3 ottelua/joukkue",
+      "results_text": "Tuloksia ei julkaista",
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.tp47.com/uutiset/151453/kutsu-tp-47-marrasturnaus-2026-u9-nuoremmat",
+      "contacts": [],
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "Hallikauden avaus U9 ja nuoremmille.",
+      "sources": [
+        {
+          "url": "https://www.tp47.com/uutiset/151453/kutsu-tp-47-marrasturnaus-2026-u9-nuoremmat",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "fee",
+            "categories"
+          ]
+        }
+      ]
+    }
+  ]
+}
