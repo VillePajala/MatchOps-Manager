@@ -238,5 +238,45 @@
     "kind": "new",
     "year": 2027,
     "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "someron-voima-suviheinaturnaus",
+    "name": "Suviheinäturnaus",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "vesilahden-visa-kurkiturnaus",
+    "name": "Kurkiturnaus",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "peu-nappulafutsal",
+    "name": "Nappulafutsal Perniö",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "kimito-sportforening-nurmikenttacup",
+    "name": "Nurmikenttäcup / Gräsplanscup",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "kurikan-ryhti-kick-off",
+    "name": "Ryhti Kick Off",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
   }
 ]

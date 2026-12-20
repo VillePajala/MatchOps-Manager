@@ -1,0 +1,132 @@
+{
+  "id": "someron-voima-suviheinaturnaus",
+  "name": "Suviheinäturnaus",
+  "organizer": {
+    "name": "Someron Voima / jalkapallojaosto",
+    "website": "https://someronvoima.sporttisaitti.com/jalkapallo/"
+  },
+  "city": "Somero",
+  "region": "Varsinais-Suomi",
+  "venues": [
+    "Someron urheilukenttä"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": 1994,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": "44 joukkuetta; turnaus täynnä",
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "finished",
+      "confidence": "high",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://someronvoima.sporttisaitti.com/jalkapallo/suviheinaturnaus/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "fee"
+          ]
+        },
+        {
+          "url": "https://someronvoima.sporttisaitti.com/jalkapallo/suviheinaturnaus/saannot/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "rules",
+            "deadline",
+            "fee"
+          ]
+        },
+        {
+          "url": "https://someronvoima.sporttisaitti.com/jalkapallo/suviheinaturnaus/ilmoittautuneet/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "team_count"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": "2027-07-09",
+      "end_date": "2027-07-10",
+      "registration_opens": null,
+      "registration_deadline": "2027-06-27",
+      "categories": [
+        {
+          "gender": "M",
+          "birth_year": null,
+          "level": null,
+          "format": "7v7"
+        },
+        {
+          "gender": "N",
+          "birth_year": null,
+          "level": null,
+          "format": "7v7"
+        }
+      ],
+      "categories_text": "Miehet (seka); Naiset",
+      "fee_text": "180 €/joukkue",
+      "fee_min_eur": 180,
+      "fee_max_eur": 180,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": "7v7; 20 min suoraa aikaa",
+      "results_text": null,
+      "terms_text": "Maksu 27.6.2027 mennessä",
+      "team_count_text": "Enintään 44 joukkuetta, 11 neljän joukkueen lohkoa",
+      "registration_url": null,
+      "official_url": "https://someronvoima.sporttisaitti.com/jalkapallo/suviheinaturnaus/",
+      "contacts": [],
+      "status": "announced",
+      "confidence": "high",
+      "notes": "Aikuisten turnaus (miehet ja naiset), ei juniorien turnaus. Ilmoittautuminen avataan lähiaikoina. Turnaus pelataan 32. kerran 2027.",
+      "sources": [
+        {
+          "url": "https://someronvoima.sporttisaitti.com/jalkapallo/suviheinaturnaus/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "fee"
+          ]
+        },
+        {
+          "url": "https://someronvoima.sporttisaitti.com/jalkapallo/suviheinaturnaus/saannot/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "rules",
+            "deadline",
+            "fee"
+          ]
+        },
+        {
+          "url": "https://someronvoima.sporttisaitti.com/jalkapallo/suviheinaturnaus/ilmoittautuneet/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "team_count"
+          ]
+        }
+      ]
+    }
+  ]
+}

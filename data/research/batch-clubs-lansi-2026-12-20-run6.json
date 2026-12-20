@@ -1,0 +1,324 @@
+[
+ {
+  "series_id": "someron-voima-suviheinaturnaus",
+  "name": "Suviheinäturnaus",
+  "organizer": {
+   "name": "Someron Voima / jalkapallojaosto",
+   "website": "https://someronvoima.sporttisaitti.com/jalkapallo/"
+  },
+  "city": "Somero",
+  "region": "Varsinais-Suomi",
+  "venues": [
+   "Someron urheilukenttä"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": 1994,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-07-09",
+   "end_date": "2027-07-10",
+   "registration_opens": null,
+   "registration_deadline": "2027-06-27",
+   "categories": [
+    {
+     "gender": "M",
+     "birth_year": null,
+     "level": null,
+     "format": "7v7"
+    },
+    {
+     "gender": "N",
+     "birth_year": null,
+     "level": null,
+     "format": "7v7"
+    }
+   ],
+   "categories_text": "Miehet (seka); Naiset",
+   "fee_text": "180 €/joukkue",
+   "fee_min_eur": 180,
+   "fee_max_eur": 180,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": "7v7; 20 min suoraa aikaa",
+   "results_text": null,
+   "terms_text": "Maksu 27.6.2027 mennessä",
+   "team_count_text": "Enintään 44 joukkuetta, 11 neljän joukkueen lohkoa",
+   "registration_url": null,
+   "official_url": "https://someronvoima.sporttisaitti.com/jalkapallo/suviheinaturnaus/",
+   "contacts": [],
+   "status": "announced"
+  },
+  "past_editions_seen": [
+   {
+    "year": 2026,
+    "start_date": null,
+    "end_date": null,
+    "team_count_text": "44 joukkuetta; turnaus täynnä"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://someronvoima.sporttisaitti.com/jalkapallo/suviheinaturnaus/",
+    "accessed": "2026-12-20",
+    "supports": [
+     "dates",
+     "fee"
+    ]
+   },
+   {
+    "url": "https://someronvoima.sporttisaitti.com/jalkapallo/suviheinaturnaus/saannot/",
+    "accessed": "2026-12-20",
+    "supports": [
+     "rules",
+     "deadline",
+     "fee"
+    ]
+   },
+   {
+    "url": "https://someronvoima.sporttisaitti.com/jalkapallo/suviheinaturnaus/ilmoittautuneet/",
+    "accessed": "2026-12-20",
+    "supports": [
+     "team_count"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Aikuisten turnaus (miehet ja naiset), ei juniorien turnaus. Ilmoittautuminen avataan lähiaikoina. Turnaus pelataan 32. kerran 2027."
+ },
+ {
+  "series_id": "vesilahden-visa-kurkiturnaus",
+  "name": "Kurkiturnaus",
+  "organizer": {
+   "name": "Vesilahden Visa",
+   "website": "https://vesvi.sporttisaitti.com"
+  },
+  "city": "Vesilahti",
+  "region": "Pirkanmaa",
+  "venues": [
+   "Vesilahden yhtenäiskoulun tekonurmi"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": 2026,
+  "edition": {
+   "year": 2027,
+   "start_date": null,
+   "end_date": null,
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [],
+   "categories_text": null,
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": null,
+   "results_text": null,
+   "terms_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": "https://vesvi.sporttisaitti.com/jalkapallo/kurkiturnaus-2026/",
+   "contacts": [],
+   "status": "unknown"
+  },
+  "past_editions_seen": [
+   {
+    "year": 2026,
+    "start_date": "2026-05-02",
+    "end_date": "2026-05-03",
+    "team_count_text": "La 16 joukkuetta, su 18 joukkuetta"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://vesvi.sporttisaitti.com/jalkapallo/kurkiturnaus-2026/",
+    "accessed": "2026-12-20",
+    "supports": [
+     "dates",
+     "venue"
+    ]
+   },
+   {
+    "url": "https://vesvi.sporttisaitti.com/jalkapallo/kurkiturnaus-2026/ilmoittautuminen/",
+    "accessed": "2026-12-20",
+    "supports": [
+     "fee"
+    ]
+   },
+   {
+    "url": "https://vesvi.sporttisaitti.com/jalkapallo/kurkiturnaus-2026/info-saannot/",
+    "accessed": "2026-12-20",
+    "supports": [
+     "schedule"
+    ]
+   },
+   {
+    "url": "https://vesvi.sporttisaitti.com/uutiset/jalkapallon-kurkiturnaus/",
+    "accessed": "2026-12-20",
+    "supports": [
+     "team_count"
+    ]
+   }
+  ],
+  "confidence": "low",
+  "notes": "2026: 2.5. P11 ja 3.5. P8–P9, P13 2.5.; P8 ja P9 80 €/joukkue, P11 ja P13 100 €/joukkue. Seuran ensimmäinen oma turnaus, tarkoitettu toistuvaksi kevään tapahtumaksi."
+ },
+ {
+  "series_id": "peu-nappulafutsal",
+  "name": "Nappulafutsal Perniö",
+  "organizer": {
+   "name": "Perniön Urheilijat (PeU)",
+   "website": "https://www.peu.fi/jalkapallo"
+  },
+  "city": "Salo",
+  "region": "Varsinais-Suomi",
+  "venues": [
+   "Perniön liikuntahalli",
+   "Perniön Kirkonkylän koulu"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": null,
+   "end_date": null,
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [],
+   "categories_text": null,
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": null,
+   "results_text": null,
+   "terms_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": "https://www.peu.fi/jalkapallo/tapahtumat/",
+   "contacts": [],
+   "status": "unknown"
+  },
+  "past_editions_seen": [
+   {
+    "year": 2023,
+    "start_date": "2023-02-11",
+    "end_date": "2023-02-11",
+    "team_count_text": null
+   },
+   {
+    "year": 2024,
+    "start_date": "2024-02-10",
+    "end_date": "2024-02-10",
+    "team_count_text": "22 joukkuetta"
+   },
+   {
+    "year": 2025,
+    "start_date": "2025-02-08",
+    "end_date": "2025-02-08",
+    "team_count_text": null
+   },
+   {
+    "year": 2026,
+    "start_date": "2026-02-28",
+    "end_date": "2026-02-28",
+    "team_count_text": "19 joukkuetta"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.peu.fi/jalkapallo/tapahtumat/",
+    "accessed": "2026-12-20",
+    "supports": [
+     "dates"
+    ]
+   },
+   {
+    "url": "https://www.peu.fi/jalkapallo/tapahtumat/nappulafutsal-2026/",
+    "accessed": "2026-12-20",
+    "supports": [
+     "categories",
+     "venues"
+    ]
+   },
+   {
+    "url": "https://www.peu.fi/uutiset/nappulafutsalturnaus/",
+    "accessed": "2026-12-20",
+    "supports": [
+     "team_count"
+    ]
+   }
+  ],
+  "confidence": "low",
+  "notes": "futsal. 2026: 28.2. mikrot TP 2019–2020 3v3, minit TP 2017–2018 5v5, nappulat TP 2015–2016 5v5. Salon seudun seurat järjestävät nappulafutsalturnauksia vuorotellen."
+ },
+ {
+  "series_id": "kimito-sportforening-nurmikenttacup",
+  "name": "Nurmikenttäcup / Gräsplanscup",
+  "organizer": {
+   "name": "Kimito Sportförening",
+   "website": "https://ksf.sporttisaitti.com/fotboll/"
+  },
+  "city": "Kemiö",
+  "region": "Varsinais-Suomi",
+  "venues": [],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": null,
+   "end_date": null,
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [],
+   "categories_text": null,
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": null,
+   "results_text": null,
+   "terms_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": "https://ksf.sporttisaitti.com/fotboll/grasplanscup-nurmikenttacup/",
+   "contacts": [],
+   "status": "unknown"
+  },
+  "past_editions_seen": [
+   {
+    "year": 2026,
+    "start_date": "2026-08-08",
+    "end_date": "2026-08-08",
+    "team_count_text": "Enintään 64 joukkuetta"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ksf.sporttisaitti.com/fotboll/grasplanscup-nurmikenttacup/kutsu-2025/",
+    "accessed": "2026-12-20",
+    "supports": [
+     "dates",
+     "fee",
+     "categories"
+    ]
+   },
+   {
+    "url": "https://ksf.sporttisaitti.com/fotboll/grasplanscup-nurmikenttacup/inbjudan-2025/",
+    "accessed": "2026-12-20",
+    "supports": [
+     "dates",
+     "fee"
+    ]
+   }
+  ],
+  "confidence": "low",
+  "notes": "2026: 8.8., T ja P 2013–2018 sekä P2019–2020; 5v5 ja 8v8; 130 €/joukkue; ilmoittautuminen ksf.torneopal.fi. Haaste- ja harrastejoukkueille."
+ }
+]

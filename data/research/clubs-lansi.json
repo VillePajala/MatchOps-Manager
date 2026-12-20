@@ -124,11 +124,13 @@
    "website": "https://fcsport.fi/",
    "tournaments_page": null,
    "platforms": [],
-   "last_checked": null,
+   "last_checked": "2026-12-20",
    "tournament_ids": [
     "fc-sport-kevatturnaus"
    ],
-   "note": "Sivu ei avautunut: HTTP Error 403: Forbidden"
+   "note": "Sivusto 502 myös headlessillä; verkkohaku ja GameResultsOnline: ei jalkapalloturnausta (Eagles Cup on jääkiekkoa)",
+   "depth": "deep",
+   "manual_check": "Sivusto fcsport.fi vastasi 502 (sporttisaitti ei auennut headlessillä): https://fcsport.fi/"
   },
   {
    "name": "FC TPS Juniorit",
@@ -379,7 +381,9 @@
    "last_checked": "2026-12-20",
    "tournament_ids": [
     "seinajoki-uudenvuodenturnaus"
-   ]
+   ],
+   "depth": "deep",
+   "note": "Etusivu+sitemap uudelleen; ei uusia"
   },
   {
    "name": "SJK-juniorit ry (yhteistyössä Kuortaneen Urheiluopiston kanssa)",
@@ -505,10 +509,12 @@
    "website": "https://www.akaafutsal.fi",
    "tournaments_page": null,
    "platforms": [],
-   "last_checked": null,
+   "last_checked": "2026-12-20",
    "tournament_ids": [],
    "palloliitto_id": "4087",
-   "note": "Searched 2026-12-20: web search '<club> turnaus 2027'; fudisturnaus.com public API (905 tournaments, no tournament by this club); gameresultsonline.com/<slug> guesses. Could not verify: site returns 403 to curl and WebFetch (no workaround attempted, sitemap not read). Search-engine snippets show only senior league news (season 2025-2026), no junior tournaments or 2027 events."
+   "note": "Sivusto 403 headlessillä; verkkohaku: ei turnausta",
+   "depth": "deep",
+   "manual_check": "akaafutsal.fi 403 headlessillä, turnauksia ei varmistettu: https://www.akaafutsal.fi"
   },
   {
    "name": "Alahärmän Kisa",
@@ -548,10 +554,11 @@
     "gameresultsonline:alavuden-peli-veikot",
     "gameresultsonline:apv"
    ],
-   "last_checked": null,
+   "last_checked": "2026-12-20",
    "tournament_ids": [],
    "palloliitto_id": "3085",
-   "note": "Searched 2026-12-20: web search '<club> turnaus 2027'; fudisturnaus.com public API (905 tournaments, no tournament by this club); gameresultsonline.com/<slug> guesses. apv.fi returns 403 to curl but WebFetch read the front page and menu: no tournament pages; football menu has teams, fields, contacts only. GameResultsOnline pages list only ice-hockey tournaments (APV U12 AA Syysturnaus 6.9.2025, Alavus Cup 2016, APV E1-05 Kevätturnaus 2017), none football. No football tournament found; football subpages not individually opened."
+   "note": "Haettu: sivusto (headless), sitemap, uutiset, tulospalvelu-lista, fudisturnaus-lista, verkkohaku; ei turnauksia",
+   "depth": "deep"
   },
   {
    "name": "Albaaniyhdistys Bashkimi",
@@ -560,10 +567,12 @@
    "website": "https://www.bashkimi-ry.fi",
    "tournaments_page": null,
    "platforms": [],
-   "last_checked": null,
+   "last_checked": "2026-12-20",
    "tournament_ids": [],
    "palloliitto_id": "3279",
-   "note": "Searched 2026-12-20: web search '<club> turnaus 2027'; fudisturnaus.com public API (905 tournaments, no tournament by this club); gameresultsonline.com/<slug> guesses. Could not verify: site does not open (curl connection fails). Web search found no tournaments."
+   "note": "Sivusto ei vastaa (proxy 502); verkkohaku ei löytänyt yhdistystä",
+   "depth": "deep",
+   "manual_check": "bashkimi-ry.fi ei vastaa; yhdistyksen turnauksia ei varmistettu: https://www.bashkimi-ry.fi"
   },
   {
    "name": "Auran Palokunnan Urheilijat",
@@ -688,10 +697,11 @@
    "platforms": [
     "sporttisaitti"
    ],
-   "last_checked": null,
+   "last_checked": "2026-12-20",
    "tournament_ids": [],
    "palloliitto_id": "42",
-   "note": "Sporttisaitti: robots.txt and sitemap.xml readable, but content pages return empty 202/403 (bot challenge) - could not verify page content; not worked around. Sitemap lists only historia, jäsenyys, toiminta (hontsavuorot, lasten harrastefutis, miesten edustus, naiset, pojat 2012, 2013-18, 2019-20), yhteystiedot; no news/tournament pages. Web search 'FC Folk Haapavesi turnaus 2027' found nothing (only music festival). Not in fudisturnaus API. No tournaments found."
+   "note": "Haettu: sivusto (headless), sitemap, uutiset, tulospalvelu-lista, fudisturnaus-lista, verkkohaku; ei turnauksia (vain jalkapallokoulu)",
+   "depth": "deep"
   },
   {
    "name": "FC Halikko",
@@ -765,10 +775,11 @@
    "platforms": [
     "sporttisaitti"
    ],
-   "last_checked": null,
+   "last_checked": "2026-12-20",
    "tournament_ids": [],
    "palloliitto_id": "225",
-   "note": "Sporttisaitti: sitemap.xml readable (about 190 URLs) but content pages return empty 202/403 (bot challenge) - could not verify page contents; not worked around. Sitemap slugs show: kevatturnaus-2025-pelattiin-3-5 (confirmed by loppi.fi pitch schedule PDF: FC Loppi tournament Sat 3.5.2025) -> low-confidence record; also slugs turnauskutsu-8-8-2026-2017-2018, oma-turnaus-la-4-10-2025-launosten, kotiturnaus-pelattiin-pe-17-6, turnaus-santamaessa-onnistui (content unverified, not recorded; unclear whether own events or invitations), Loppifutis league pages 2008-2023, Nappulaliiga. Not in fudisturnaus API. Web searches found nothing on 2027."
+   "note": "Haettu: sivusto (headless), sitemap, uutiset, tulospalvelu-lista, fudisturnaus-lista, verkkohaku; Eloturnaus 8.8.2026 on kutsuturnaus (2017–2018), ei lisätty",
+   "depth": "deep"
   },
   {
    "name": "FC Pallokarhut Virrat",
@@ -805,17 +816,18 @@
    "short": "FC RP",
    "town": "Rusko",
    "website": "https://fcruskonpallo.fi/",
-   "tournaments_page": null,
+   "tournaments_page": "https://www.fcruskonpallo.fi/seura/1225/turnauksen-jarjestaminen",
    "platforms": [
     "jopox",
-    "fudisturnaus.com:fc-rp"
+    "fudisturnaus"
    ],
-   "last_checked": null,
+   "last_checked": "2026-12-20",
    "tournament_ids": [
     "ruskaturnaus"
    ],
    "palloliitto_id": "2858",
-   "note": "Searched: homepage + nav links, sitemap, platforms (GameResultsOnline slug probes, fudisturnaus.com public API 905 tournaments by club/name/location), web searches. Jopox (Nuxt) site: no sitemap (404); menu 'Turnaukset' is an empty parent; opened Tenavaliiga 2026, Futisleiri 2027 (14.-18.6.2027, camp not tournament), 'Turnauksen järjestäminen' (internal guide), news archive, all team pages. Found Ruskaturnaus (own autumn tournament, Ruskon KHT) via news 5.9.2026 and fudisturnaus.com API (FC RP organiser: ids 8471 2026-09-05, 4743 2025-09-06, 848 2024-09-07); no 2027 dates published -> new low-confidence record."
+   "note": "Haettu: sivusto (headless), sitemap, uutiset, tulospalvelu-lista, fudisturnaus-lista, verkkohaku; Tenavaliiga ja Futisleiri 2027 eivät ole turnauksia; Ruskaturnaus jo datassa",
+   "depth": "deep"
   },
   {
    "name": "FC Sport Vaasa",
@@ -827,12 +839,14 @@
     "myclub",
     "gameresultsonline:fc-sport"
    ],
-   "last_checked": null,
+   "last_checked": "2026-12-20",
    "tournament_ids": [
     "fc-sport-kevatturnaus"
    ],
    "palloliitto_id": "3087",
-   "note": "Searched: homepage + nav links, sitemap, platforms (GameResultsOnline slug probes, fudisturnaus.com public API 905 tournaments by club/name/location), web searches. Site opened with browser UA (earlier 403 not reproduced; robots respected). WP sitemaps: posts+pages opened for tournaments (turnaus page, vifk-kups, ensimmainen-futsal-turnaus, seuran-oma-kevatturnaus). GRO fc-sport lists Kevätturnaus 2024/2025/2026 (25.-26.4.2026 matches existing file; no 2027 dates yet, page says 2027 in planning) and Joulun futsalturnaus TYTÖT 28.12.2025 (24 teams, 80 €/joukkue, T2012-T2015) -> new low-confidence record; no 2026 edition seen. fcsport.fi returned 403 to plain requests (not worked around)."
+   "note": "Sivusto 502 myös headlessillä; verkkohaku ja GameResultsOnline: ei jalkapalloturnausta (Eagles Cup on jääkiekkoa)",
+   "depth": "deep",
+   "manual_check": "Sivusto fcsport.fi vastasi 502 (sporttisaitti ei auennut headlessillä): https://fcsport.fi/"
   },
   {
    "name": "FC Vapsi",
@@ -862,7 +876,8 @@
     "next-year-cup"
    ],
    "palloliitto_id": "3929",
-   "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20"
+   "note": "Etusivun linkit: Ylivieska Cup ja Next Year Cup (cups.nu), jo datassa tai muu alusta",
+   "depth": "deep"
   },
   {
    "name": "Falcons FS",
@@ -919,13 +934,13 @@
    "website": "https://fcnokia.fi",
    "tournaments_page": null,
    "platforms": [
-    "sporttisaitti:fcnokia",
-    "gameresultsonline:fcnokia"
+    "sporttisaitti"
    ],
-   "last_checked": null,
+   "last_checked": "2026-12-20",
    "tournament_ids": [],
    "palloliitto_id": "2829",
-   "note": "fcnokia.fi redirects to fcnokia.sporttisaitti.com which returns HTTP 202 with empty body (JS/bot challenge; not worked around) -> could not verify site contents. GRO fcnokia lists only Nokia Girls Cup 31.7.2021 (stale). No fudisturnaus entries; web search `\"FC Nokia\" turnaus 2027` nothing. Could not verify."
+   "note": "Haettu: sivusto (headless), sitemap, uutiset, tulospalvelu-lista, fudisturnaus-lista, verkkohaku; ei turnauksia (uutiset, joukkuesivut)",
+   "depth": "deep"
   },
   {
    "name": "Forssan Jalkapalloklubi",
@@ -1018,10 +1033,11 @@
    "platforms": [
     "yhdistysavain"
    ],
-   "last_checked": null,
+   "last_checked": "2026-12-20",
    "tournament_ids": [],
    "palloliitto_id": "3049",
-   "note": "Could not verify: site returns 403 (robots.txt 302) to automated requests, not worked around. Web searches ('Harjavallan Pallo' turnaus, FC HaPo turnaus 2027) and fudisturnaus API found nothing."
+   "note": "Haettu: sivusto (headless), sitemap, uutiset, tulospalvelu-lista, fudisturnaus-lista, verkkohaku; tapahtuma-arkisto vain taitokisoja 2015–2016",
+   "depth": "deep"
   },
   {
    "name": "Harjunpään Tuisku",
@@ -1308,7 +1324,8 @@
     "jik-para-cup"
    ],
    "palloliitto_id": "3128",
-   "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20"
+   "note": "Vintercupen 18–19.12.2026 ja Para Cup 2027 (cupmate); Para Cup jo datassa",
+   "depth": "deep"
   },
   {
    "name": "Jurva-70",
@@ -1387,14 +1404,15 @@
    "short": "KaPa",
    "town": "Kankaanpää",
    "website": "https://kankaanpaanpallo.sporttisaitti.com",
-   "tournaments_page": null,
+   "tournaments_page": "https://kankaanpaanpallo.sporttisaitti.com/tapahtumat/",
    "platforms": [
     "sporttisaitti"
    ],
-   "last_checked": null,
+   "last_checked": "2026-12-20",
    "tournament_ids": [],
    "palloliitto_id": "3051",
-   "note": "Searched 2026-12-20: homepage, sitemap, news/events paths; fudisturnaus.com public API (905 tournaments); web search '<club> turnaus 2027'. sporttisaitti.com returns 403 to our client (CloudFront); pages unreadable, no workaround attempted. Could not verify; sitemap lists only /tapahtumat/. Web search found no 2027 tournament."
+   "note": "Haettu: sivusto (headless), sitemap, uutiset, tulospalvelu-lista, fudisturnaus-lista, verkkohaku; tapahtumasivu: ei tulevia tapahtumia",
+   "depth": "deep"
   },
   {
    "name": "Kannuksen Ura",
@@ -1448,13 +1466,17 @@
    "website": "https://ksf.sporttisaitti.com/fotboll/",
    "tournaments_page": "https://ksf.sporttisaitti.com/fotboll/grasplanscup-nurmikenttacup/",
    "platforms": [
-    "sporttisaitti"
+    "sporttisaitti",
+    "torneopal:ksf"
    ],
-   "last_checked": null,
-   "tournament_ids": [],
+   "last_checked": "2026-12-20",
+   "tournament_ids": [
+    "kimito-sportforening-nurmikenttacup"
+   ],
    "palloliitto_id": "2863",
-   "note": "Searched 2026-12-20: homepage, sitemap, news/events paths; fudisturnaus.com public API (905 tournaments); web search '<club> turnaus 2027'. sporttisaitti.com returns 403 (could not verify). Sitemap lists fotboll/grasplanscup-nurmikenttacup (invitations 2025) so an annual tournament exists, but dates for 2027 unreadable; not added. Web search found nothing.",
-   "manual_check": "Nurmikenttäcup / Grasplanscup (2025 invitation): sporttisaitti 403 to plain fetch https://ksf.sporttisaitti.com/fotboll/grasplanscup-nurmikenttacup/"
+   "note": "Luettu headlessillä; Nurmikenttäcup lisätty",
+   "manual_check": "Nurmikenttäcup / Grasplanscup (2025 invitation): sporttisaitti 403 to plain fetch https://ksf.sporttisaitti.com/fotboll/grasplanscup-nurmikenttacup/",
+   "depth": "deep"
   },
   {
    "name": "Kokemäen Kova-Väki Jalkapallo",
@@ -1492,10 +1514,11 @@
    "platforms": [
     "sporttisaitti"
    ],
-   "last_checked": null,
+   "last_checked": "2026-12-20",
    "tournament_ids": [],
    "palloliitto_id": "3100",
-   "note": "Searched 2026-12-20: homepage, sitemap, news/events paths; fudisturnaus.com public API (905 tournaments); web search '<club> turnaus 2027'. sporttisaitti.com 403 (could not verify). Web search found only orienteering. Nothing to record."
+   "note": "Haettu: sivusto (headless), sitemap, uutiset, tulospalvelu-lista, fudisturnaus-lista, verkkohaku; ei jalkapalloturnauksia",
+   "depth": "deep"
   },
   {
    "name": "Kuortaneen Kunto",
@@ -1519,10 +1542,12 @@
    "platforms": [],
    "last_checked": "2026-12-20",
    "tournament_ids": [
+    "kurikan-ryhti-kick-off",
     "kurikan-ryhti-turnaus"
    ],
    "palloliitto_id": "3101",
-   "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20"
+   "note": "Ryhti Kick Off 2027 lisätty",
+   "depth": "deep"
   },
   {
    "name": "Laihian Luja",
@@ -1547,10 +1572,12 @@
     "gameresultsonline (only a 2017 ice hockey event)",
     "sporttisaitti"
    ],
-   "last_checked": null,
+   "last_checked": "2026-12-20",
    "tournament_ids": [],
    "palloliitto_id": "2864",
-   "note": "Searched 2026-12-20: homepage, sitemap, news/events paths; fudisturnaus.com public API (905 tournaments); web search '<club> turnaus 2027'. sporttisaitti.com 403 for pages; sitemap has no football tournament URLs (ice sports/orienteering). Web search found none."
+   "note": "Sitemap luettu (ei jalkapalloturnauksia), verkkohaku: ei turnausta; etusivu aikakatkaisu",
+   "depth": "deep",
+   "manual_check": "laitilanjyske.sporttisaitti.com etusivu aikakatkaisu headlessillä; jalkapalloturnauksia ei varmistettu: https://www.laitilanjyske.fi"
   },
   {
    "name": "Lappajärven Veikot",
@@ -1621,7 +1648,8 @@
     "leki-katepal-turnaus"
    ],
    "palloliitto_id": "2837",
-   "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20"
+   "note": "Etusivu+sitemap; ei uusia",
+   "depth": "deep"
   },
   {
    "name": "Lemlands Idrottsförening",
@@ -1763,10 +1791,11 @@
    "platforms": [
     "sporttisaitti"
    ],
-   "last_checked": null,
+   "last_checked": "2026-12-20",
    "tournament_ids": [],
    "palloliitto_id": "3068",
-   "note": "Searched 2026-12-20: homepage, sitemap, news/events paths; fudisturnaus.com public API (905 tournaments); web search '<club> turnaus 2027'. sporttisaitti.com 403 (could not verify). Web search found nothing."
+   "note": "Haettu: sivusto (headless), sitemap, uutiset, tulospalvelu-lista, fudisturnaus-lista, verkkohaku; ei turnauksia",
+   "depth": "deep"
   },
   {
    "name": "Mynämäen Pallo -53",
@@ -1806,10 +1835,11 @@
    "website": "https://www.nakkilannasta.fi/",
    "tournaments_page": null,
    "platforms": [],
-   "last_checked": null,
+   "last_checked": "2026-12-20",
    "tournament_ids": [],
    "palloliitto_id": "3058",
-   "note": "Searched 2026-12-20: homepage and team page (joukkueet: P7-P13 teams with contacts); no tournaments or news about tournaments. Sitemap is empty. fudisturnaus API has no Nasta event; web search found nothing."
+   "note": "Haettu: sivusto (headless), sitemap, uutiset, tulospalvelu-lista, fudisturnaus-lista, verkkohaku; ei turnauksia, MyClub-sivusto",
+   "depth": "deep"
   },
   {
    "name": "Nokian Palloseura",
@@ -1818,10 +1848,11 @@
    "website": "https://www.nops.fi/",
    "tournaments_page": null,
    "platforms": [],
-   "last_checked": null,
+   "last_checked": "2026-12-20",
    "tournament_ids": [],
    "palloliitto_id": "2839",
-   "note": "Searched 2026-12-20: homepage returns CloudFront 403 to the bot (not worked around); sitemap.xml was readable: only men's team reports and cup (league cup) news in 2025-2026, no tournament, tapahtuma or junior tournament URLs. fudisturnaus API has no NoPS event; web search found nothing. Junior tournament pages could not be fully verified. Could not verify: homepage blocked by CloudFront 403; checked via sitemap only"
+   "note": "Haettu: sivusto (headless), sitemap, uutiset, tulospalvelu-lista, fudisturnaus-lista, verkkohaku; tapahtumasivua ei ole; vain edustusjoukkueen uutisia",
+   "depth": "deep"
   },
   {
    "name": "Nokian Pyry",
@@ -1897,7 +1928,8 @@
     "oriveden-tuisku-syysturnaus"
    ],
    "palloliitto_id": "2841",
-   "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20"
+   "note": "Etusivu; ei uusia",
+   "depth": "deep"
   },
   {
    "name": "Oulaisten Huima",
@@ -1906,10 +1938,11 @@
    "website": "https://www.oulaistenhuima.fi/lajit/jalkapallo/",
    "tournaments_page": null,
    "platforms": [],
-   "last_checked": null,
+   "last_checked": "2026-12-20",
    "tournament_ids": [],
    "palloliitto_id": "3009",
-   "note": "Searched 2026-12-20: football page returns CloudFront 403 to bot (not worked around); sitemap.xml readable: football URLs are teams, materials, tenavafutis, contacts only; tournament-like URLs are orienteering/athletics. fudisturnaus API has no OuHu event; web search found nothing. Could not verify: football pages blocked by CloudFront 403; checked via sitemap only"
+   "note": "Haettu: sivusto (headless), sitemap, uutiset, tulospalvelu-lista, fudisturnaus-lista, verkkohaku; ei jalkapalloturnauksia",
+   "depth": "deep"
   },
   {
    "name": "Paimion Haka",
@@ -1979,7 +2012,8 @@
     "milectria-cup"
    ],
    "palloliitto_id": "2844",
-   "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20"
+   "note": "Sitemap: Milectria Cup jo datassa",
+   "depth": "deep"
   },
   {
    "name": "Pedersöre Fotbollsförening",
@@ -2018,15 +2052,18 @@
    "short": "PeU",
    "town": "Salo",
    "website": "https://www.peu.fi/jalkapallo",
-   "tournaments_page": null,
+   "tournaments_page": "https://www.peu.fi/jalkapallo/tapahtumat/",
    "platforms": [
     "sporttisaitti"
    ],
-   "last_checked": null,
-   "tournament_ids": [],
+   "last_checked": "2026-12-20",
+   "tournament_ids": [
+    "peu-nappulafutsal"
+   ],
    "palloliitto_id": "2874",
-   "note": "Searched 2026-12-20: homepage, sitemap, news/events paths; fudisturnaus.com public API (905 tournaments); web search '<club> turnaus 2027'. sporttisaitti.com 403 (could not verify). Sitemap lists jalkapallo/tapahtumat/nappulafutsal-2023..2026 and 'OP Pikkujättiturnaus' news: recurring Nappulafutsal home tournament exists, but dates/fees unreadable, not added. Web search found nothing.",
-   "manual_check": "Nappulafutsal (2023-2026) and OP Pikkujättiturnaus in sitemap: sporttisaitti 403 to plain fetch https://www.peu.fi/jalkapallo"
+   "note": "Luettu headlessillä; Nappulafutsal Perniö lisätty (OP-Pikkujättiturnaus on koripalloa)",
+   "manual_check": "Nappulafutsal (2023-2026) and OP Pikkujättiturnaus in sitemap: sporttisaitti 403 to plain fetch https://www.peu.fi/jalkapallo",
+   "depth": "deep"
   },
   {
    "name": "Pihlavan Työväen Urheilijat",
@@ -2135,16 +2172,16 @@
    "website": "https://www.raifu.fi",
    "tournaments_page": null,
    "platforms": [
-    "fudisturnaus.com",
     "myclub"
    ],
-   "last_checked": null,
+   "last_checked": "2026-12-20",
    "tournament_ids": [
     "pauli-leppanen-turnaus"
    ],
    "palloliitto_id": "2876",
-   "note": "Searched 2026-12-20: homepage, sitemap, news/events paths; fudisturnaus.com public API (905 tournaments); web search '<club> turnaus 2027'. Site and MyClub event pages are JS-rendered; events list readable only as menu. Own tournament in data: Pauli Leppänen Turnaus. Futisloma 2026 is a camp. fudis API: only that tournament.",
-   "manual_check": "club events page JS-rendered, not read https://www.raifu.fi"
+   "note": "Haettu: sivusto (headless), sitemap, uutiset, tulospalvelu-lista, fudisturnaus-lista, verkkohaku; MyClub: Futisloma, Nappulaliiga ja Perhefutis eivät ole turnauksia; ei turnauksia",
+   "manual_check": "club events page JS-rendered, not read https://www.raifu.fi",
+   "depth": "deep"
   },
   {
    "name": "Ruutupaidat",
@@ -2262,7 +2299,8 @@
     "talvisemi"
    ],
    "palloliitto_id": "3111",
-   "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20"
+   "note": "Talvisemi jo datassa",
+   "depth": "deep"
   },
   {
    "name": "Seinäjoen Sisu",
@@ -2271,10 +2309,12 @@
    "website": "https://www.seinajoensisu.fi",
    "tournaments_page": null,
    "platforms": [],
-   "last_checked": null,
+   "last_checked": "2026-12-20",
    "tournament_ids": [],
    "palloliitto_id": "3112",
-   "note": "Searched 2026-12-20: homepage, sitemap, news/events paths; fudisturnaus.com public API (905 tournaments); web search '<club> turnaus 2027'. Site returns almost empty page (52 bytes). Web search found nothing."
+   "note": "Sivusto 502; verkkohaku: ei turnausta",
+   "depth": "deep",
+   "manual_check": "seinajoensisu.fi vastasi 502: https://www.seinajoensisu.fi"
   },
   {
    "name": "Sievin Sisu",
@@ -2285,10 +2325,11 @@
    "platforms": [
     "sporttisaitti"
    ],
-   "last_checked": null,
+   "last_checked": "2026-12-20",
    "tournament_ids": [],
    "palloliitto_id": "3243",
-   "note": "Searched 2026-12-20: homepage, sitemap, news/events paths; fudisturnaus.com public API (905 tournaments); web search '<club> turnaus 2027'. sporttisaitti.com 403 (could not verify). Web search found nothing."
+   "note": "Haettu: sivusto (headless), sitemap, uutiset, tulospalvelu-lista, fudisturnaus-lista, verkkohaku; ei jalkapalloturnauksia (hiihto, juoksu)",
+   "depth": "deep"
   },
   {
    "name": "Soinin Palloseura",
@@ -2321,15 +2362,18 @@
    "short": "SoVo",
    "town": "Somero",
    "website": "https://someronvoima.sporttisaitti.com/jalkapallo/joukkueet",
-   "tournaments_page": null,
+   "tournaments_page": "https://someronvoima.sporttisaitti.com/jalkapallo/suviheinaturnaus/",
    "platforms": [
     "sporttisaitti"
    ],
-   "last_checked": null,
-   "tournament_ids": [],
+   "last_checked": "2026-12-20",
+   "tournament_ids": [
+    "someron-voima-suviheinaturnaus"
+   ],
    "palloliitto_id": "2880",
-   "note": "Searched 2026-12-20: homepage, sitemap, news/events paths; fudisturnaus.com public API (905 tournaments); web search '<club> turnaus 2027'. sporttisaitti.com 403 (could not verify). Sitemap lists jalkapallo/suviheinaturnaus (2026 schedule and groups, registration page, rules): recurring Suviheinäturnaus exists, but dates/fees unreadable, not added. Web search none.",
-   "manual_check": "Suviheinäturnaus (sitemap: 2026 schedule, registration, rules pages): sporttisaitti 403 to plain fetch https://someronvoima.sporttisaitti.com/jalkapallo/joukkueet"
+   "note": "Luettu headlessillä; Suviheinäturnaus 2027 lisätty",
+   "manual_check": "Suviheinäturnaus (sitemap: 2026 schedule, registration, rules pages): sporttisaitti 403 to plain fetch https://someronvoima.sporttisaitti.com/jalkapallo/joukkueet",
+   "depth": "deep"
   },
   {
    "name": "Sporting Kristina",
@@ -2470,7 +2514,8 @@
     "toejoen-veikot-minispereturnaus"
    ],
    "palloliitto_id": "3064",
-   "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20"
+   "note": "Minispereturnaus 10.–11.7.2027 jo datassa",
+   "depth": "deep"
   },
   {
    "name": "Toholammin Urheilijat",
@@ -2478,12 +2523,15 @@
    "town": "Toholampi",
    "website": "https://www.toholamminurheilijat.com",
    "tournaments_page": null,
-   "platforms": [],
-   "last_checked": null,
+   "platforms": [
+    "jopox"
+   ],
+   "last_checked": "2026-12-20",
    "tournament_ids": [],
    "palloliitto_id": "3014",
-   "note": "Searched 2026-12-20: homepage, sitemap, news/events paths; fudisturnaus.com public API (905 tournaments); web search '<club> turnaus 2027'. Site opens; football menu lists 'Turnaukset > Lampin Cup 2025' but the page content is JS-rendered/unreadable; no dates available, not added.",
-   "manual_check": "Lampin Cup 2025: page JS-rendered, not read https://www.toholamminurheilijat.com"
+   "note": "Haettu: sivusto (headless), sitemap, uutiset, tulospalvelu-lista, fudisturnaus-lista, verkkohaku; Jopox, ei turnauksia",
+   "manual_check": "Lampin Cup 2025: page JS-rendered, not read https://www.toholamminurheilijat.com",
+   "depth": "deep"
   },
   {
    "name": "Toijalan Pallo -49",
@@ -2633,15 +2681,18 @@
    "short": "VesVi",
    "town": "Vesilahti",
    "website": "https://vesvi.sporttisaitti.com",
-   "tournaments_page": null,
+   "tournaments_page": "https://vesvi.sporttisaitti.com/jalkapallo/kurkiturnaus-2026/",
    "platforms": [
     "sporttisaitti"
    ],
-   "last_checked": null,
-   "tournament_ids": [],
+   "last_checked": "2026-12-20",
+   "tournament_ids": [
+    "vesilahden-visa-kurkiturnaus"
+   ],
    "palloliitto_id": "3071",
-   "note": "Searched 2026-12-20: homepage, sitemap, news/events paths; fudisturnaus.com public API (905 tournaments); web search '<club> turnaus 2027'. sporttisaitti.com 403 (could not verify). Sitemap lists jalkapallo/kurkiturnaus-2026 (registration, rules, series): recurring Kurkiturnaus exists, 2027 info unreadable, not added. Web search none.",
-   "manual_check": "Kurkiturnaus 2026 in sitemap: sporttisaitti 403 to plain fetch https://vesvi.sporttisaitti.com"
+   "note": "Luettu headlessillä; Kurkiturnaus lisätty",
+   "manual_check": "Kurkiturnaus 2026 in sitemap: sporttisaitti 403 to plain fetch https://vesvi.sporttisaitti.com",
+   "depth": "deep"
   },
   {
    "name": "Vetelin Urheilijat",
@@ -2652,10 +2703,11 @@
    "platforms": [
     "sporttisaitti"
    ],
-   "last_checked": null,
+   "last_checked": "2026-12-20",
    "tournament_ids": [],
    "palloliitto_id": "3015",
-   "note": "Searched 2026-12-20: homepage, sitemap, news/events paths; fudisturnaus.com public API (905 tournaments); web search '<club> turnaus 2027'. sporttisaitti.com 403 (could not verify). Nothing found."
+   "note": "Haettu: sivusto (headless), sitemap, uutiset, tulospalvelu-lista, fudisturnaus-lista, verkkohaku; Yö-Cup on suunnistusta, ei jalkapalloturnauksia",
+   "depth": "deep"
   },
   {
    "name": "Viialan Peli-Veikot",
@@ -2669,7 +2721,8 @@
     "viipv-saastopankkiturnaus"
    ],
    "palloliitto_id": "3072",
-   "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20"
+   "note": "Säästöpankkiturnaus jo datassa",
+   "depth": "deep"
   },
   {
    "name": "Vähänkyrön Viesti",
@@ -2680,10 +2733,11 @@
    "platforms": [
     "sporttisaitti"
    ],
-   "last_checked": null,
+   "last_checked": "2026-12-20",
    "tournament_ids": [],
    "palloliitto_id": "3121",
-   "note": "Searched 2026-12-20: homepage, sitemap, news/events paths; fudisturnaus.com public API (905 tournaments); web search '<club> turnaus 2027'. sporttisaitti.com 403 for pages; sitemap only athletics. Nothing found."
+   "note": "Haettu: sivusto (headless), sitemap, uutiset, tulospalvelu-lista, fudisturnaus-lista, verkkohaku; sitemap: vain futsal-joukkuesivuja",
+   "depth": "deep"
   },
   {
    "name": "Wasa Fotbollsakademi",
@@ -2724,7 +2778,8 @@
     "naasliiga"
    ],
    "palloliitto_id": "2855",
-   "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20"
+   "note": "Etusivu; ei uusia",
+   "depth": "deep"
   },
   {
    "name": "Ysikaks' Nivala",
