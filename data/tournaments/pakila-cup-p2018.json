@@ -1,0 +1,89 @@
+{
+  "id": "pakila-cup-p2018",
+  "name": "Pakila Cup P2018",
+  "organizer": {
+    "name": "Helsingin Palloseura (HPS)",
+    "website": "https://www.hps.fi/turnaukset/"
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [
+    "Briotech Arena, Paloheinä"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-06-07",
+      "end_date": "2026-06-07",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": "Kilpa, haaste ja harraste täynnä",
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.hps.fi/turnaukset/pakila-cup-p2018/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "fee",
+            "categories"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.hps.fi/turnaukset/pakila-cup-p2018/",
+      "contacts": [],
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "2026: 7.6. P2018 5v5, kilpa/haaste/harraste, 3 ottelua, 1 × 20 min, 80–95 €/peliryhmä. Kauden 2027 turnausta ei ole vielä julkaistu.",
+      "sources": [
+        {
+          "url": "https://www.hps.fi/turnaukset/pakila-cup-p2018/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "fee",
+            "categories"
+          ]
+        }
+      ]
+    }
+  ]
+}

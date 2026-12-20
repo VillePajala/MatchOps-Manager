@@ -1,0 +1,60 @@
+{
+  "id": "one-day-challenge-cup",
+  "name": "One Day Challenge Cup",
+  "organizer": {
+    "name": "Tikkurilan Palloseura (TiPS)",
+    "website": "https://tikkurilanpalloseura.fi"
+  },
+  "city": "Vantaa",
+  "region": "Uusimaa",
+  "venues": [
+    "Tikkurilan urheilupuisto"
+  ],
+  "surface": "unknown",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-04-03",
+      "end_date": "2027-04-03",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": null,
+          "format": null
+        }
+      ],
+      "categories_text": "2018 syntyneet",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": "Elite; Yleissarja (kilpa/haaste)",
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.fudisturnaus.com/t/one-day-challenge-cup-2027",
+      "contacts": [],
+      "status": "announced",
+      "confidence": "medium",
+      "notes": "Kevään aloitusturnaus 2018 syntyneille. Pelipaikka Läntinen Valkoisenlähteentie 56, Vantaa.",
+      "sources": [
+        {
+          "url": "https://www.fudisturnaus.com/t/one-day-challenge-cup-2027",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "categories"
+          ]
+        }
+      ]
+    }
+  ]
+}

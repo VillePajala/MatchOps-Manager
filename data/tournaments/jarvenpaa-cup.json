@@ -1,0 +1,122 @@
+{
+  "id": "jarvenpaa-cup",
+  "name": "Järvenpää Cup",
+  "organizer": {
+    "name": "Järvenpään Palloseura (JäPS)",
+    "website": "https://www.japs.fi/jarvenpaa-cup/"
+  },
+  "city": "Järvenpää",
+  "region": "Uusimaa",
+  "venues": [],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-08-21",
+      "end_date": "2027-08-22",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "harraste",
+          "format": "11v11"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": "harraste",
+          "format": "11v11"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2013,
+          "level": "harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2012,
+          "level": "harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2011,
+          "level": "harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": "harraste",
+          "format": "11v11"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2012,
+          "level": "harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2011,
+          "level": "harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2015,
+          "level": "harraste",
+          "format": "11v11"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2014,
+          "level": "harraste",
+          "format": "11v11"
+        }
+      ],
+      "categories_text": "P11, P12, P13, T12–11 harraste 8v8; P14, P15, P16, T15–14 harraste 11v11",
+      "fee_text": "8v8 150 €; 11v11 160 €. Early Bird −20 € helmikuun loppuun",
+      "fee_min_eur": 150,
+      "fee_max_eur": 160,
+      "packages_text": null,
+      "level_text": "Harraste (Palloliiton 5. ja 4. sarjatasoilla pelaavat joukkueet)",
+      "games_text": "2 × 15 min; 3–4 ottelua (sisältää sijoitusottelun)",
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": "Vuonna 2026 81 joukkuetta",
+      "registration_url": "https://jarvenpaacup.torneopal.fi/",
+      "official_url": "https://www.japs.fi/jarvenpaa-cup/",
+      "contacts": [],
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "Yksipäiväinen jokaiselle joukkueelle: lauantaina P11, T12–11, P14, T15–14; sunnuntaina P12, P13, P15, P16. Viides järjestämiskerta.",
+      "sources": [
+        {
+          "url": "https://www.japs.fi/jarvenpaa-cup/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "fee",
+            "categories"
+          ]
+        },
+        {
+          "url": "https://jarvenpaacup.torneopal.fi/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "fee",
+            "categories",
+            "registration"
+          ]
+        }
+      ]
+    }
+  ]
+}

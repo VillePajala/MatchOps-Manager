@@ -1,0 +1,67 @@
+{
+  "id": "kartsi-cup-t2013-2014",
+  "name": "Kartsi Cup T2013–T2014",
+  "organizer": {
+    "name": "Pakkalan Palloseura",
+    "website": "https://pakkalanpalloseura.fi"
+  },
+  "city": "Vantaa",
+  "region": "Uusimaa",
+  "venues": [
+    "Kartanonkosken urheilupuisto"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-05-15",
+      "end_date": "2027-05-15",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "T",
+          "birth_year": 2013,
+          "level": "harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2014,
+          "level": "haaste",
+          "format": "8v8"
+        }
+      ],
+      "categories_text": "T2013–2014 harraste 8v8; T2013 harraste 11v11; T2014 haaste 8v8",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.fudisturnaus.com/t/kartsi-cup-2027-t2013-t2014",
+      "contacts": [],
+      "status": "announced",
+      "confidence": "low",
+      "notes": "Vain päivämäärä ja sarjat julkaistu.",
+      "sources": [
+        {
+          "url": "https://www.fudisturnaus.com/t/kartsi-cup-2027-t2013-t2014",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "categories",
+            "fee"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "i-hk-spring-rush",
+  "name": "I-HK Spring Rush",
+  "organizer": {
+    "name": "Itä-Hakkilan Kilpa",
+    "website": "https://ita-hakkilankilpa.fi"
+  },
+  "city": "Vantaa",
+  "region": "Uusimaa",
+  "venues": [
+    "Itä-Hakkilan tekonurmi"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-04-17",
+      "end_date": "2027-04-17",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": null,
+          "format": null
+        }
+      ],
+      "categories_text": "P16 kilpa; P16 haaste; P16 harraste",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": "Kilpa; Haaste; Harraste",
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.fudisturnaus.com/t/i-hk-spring-rush-2027",
+      "contacts": [],
+      "status": "announced",
+      "confidence": "low",
+      "notes": "Pelipaikka Kehruukuja 14, Vantaa.",
+      "sources": [
+        {
+          "url": "https://www.fudisturnaus.com/t/i-hk-spring-rush-2027",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "categories"
+          ]
+        }
+      ]
+    }
+  ]
+}

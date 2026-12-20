@@ -1,0 +1,75 @@
+{
+  "id": "iif-minicup-talvi",
+  "name": "IIF Minicup talvi",
+  "organizer": {
+    "name": "Inkoo IF (IIF)",
+    "website": null
+  },
+  "city": "Inkoo",
+  "region": "Uusimaa",
+  "venues": [
+    "Nylund Arena"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-02-06",
+      "end_date": "2027-02-06",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": null,
+          "format": "5v5"
+        }
+      ],
+      "categories_text": "P2017 ja P2018 5v5",
+      "fee_text": "100 €/joukkue",
+      "fee_min_eur": 100,
+      "fee_max_eur": 100,
+      "packages_text": null,
+      "level_text": "Ei tasoja (harraste/haaste-väliltä)",
+      "games_text": "4 ottelua/joukkue; 1 × 25 min",
+      "results_text": "Kolme parasta joukkuetta palkitaan mitalilla",
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.fudisturnaus.com/t/iif-minicup-talvi-2027",
+      "contacts": [
+        {
+          "name": null,
+          "role": "Ilmoittautuminen",
+          "email": "sebastian.hallen@hotmail.com",
+          "phone": "0400 710089"
+        }
+      ],
+      "status": "announced",
+      "confidence": "medium",
+      "notes": "Ilmoittautuminen sähköpostilla tai WhatsAppilla. Osoite Tykkitie 3, 10210 Inkoo; pelit hallin tekonurmella.",
+      "sources": [
+        {
+          "url": "https://www.fudisturnaus.com/t/iif-minicup-talvi-2027",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "fee",
+            "categories",
+            "contacts"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "valtti-p2019-kevatturnaus",
+  "name": "Valtti P2019 Kevätturnaus",
+  "organizer": {
+    "name": "Puotinkylän Valtti",
+    "website": null
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [
+    "Hartwall Sport Areena"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-05-23",
+      "end_date": "2027-05-23",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": null,
+          "format": null
+        }
+      ],
+      "categories_text": "P2019",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.fudisturnaus.com/t/valtti-p2019-kevatturnaus-72d53a5d-1e8d-4352-ab1d-f812de6cb338",
+      "contacts": [],
+      "status": "announced",
+      "confidence": "low",
+      "notes": "Pelipaikka Rantakartanontie 14, Helsinki.",
+      "sources": [
+        {
+          "url": "https://www.fudisturnaus.com/t/valtti-p2019-kevatturnaus-72d53a5d-1e8d-4352-ab1d-f812de6cb338",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates"
+          ]
+        }
+      ]
+    }
+  ]
+}

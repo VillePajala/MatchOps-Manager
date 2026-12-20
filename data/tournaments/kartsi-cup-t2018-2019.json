@@ -1,0 +1,67 @@
+{
+  "id": "kartsi-cup-t2018-2019",
+  "name": "Kartsi Cup T2018–T2019",
+  "organizer": {
+    "name": "Pakkalan Palloseura",
+    "website": "https://pakkalanpalloseura.fi"
+  },
+  "city": "Vantaa",
+  "region": "Uusimaa",
+  "venues": [
+    "Kartanonkosken urheilupuisto"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-05-22",
+      "end_date": "2027-05-22",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2019,
+          "level": null,
+          "format": "5v5"
+        }
+      ],
+      "categories_text": "T2018: kilpa, haaste, harraste; T2019: haaste, harraste; 5v5",
+      "fee_text": "100 €/joukkue; Early Bird 31.12.2026 asti 90 €",
+      "fee_min_eur": 90,
+      "fee_max_eur": 100,
+      "packages_text": null,
+      "level_text": "T2018: kilpa (taso 1–2), haaste (taso 3–4), harraste (taso 5 ja uudet pelaajat); T2019: haaste (taso 2–3), harraste (taso 5 ja uudet pelaajat)",
+      "games_text": "3–4 ottelua/joukkue; 1 × 25 min",
+      "results_text": null,
+      "terms_text": "Maksuton peruutus 7.2.2027 asti",
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.fudisturnaus.com/t/kartsi-cup-a0cbcd6a-2ad2-412e-b728-9600e75153da",
+      "contacts": [],
+      "status": "announced",
+      "confidence": "medium",
+      "notes": "Kaikille pelaajille mitalit.",
+      "sources": [
+        {
+          "url": "https://www.fudisturnaus.com/t/kartsi-cup-a0cbcd6a-2ad2-412e-b728-9600e75153da",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "categories",
+            "fee"
+          ]
+        }
+      ]
+    }
+  ]
+}

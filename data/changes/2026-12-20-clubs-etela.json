@@ -270,5 +270,165 @@
     "kind": "new",
     "year": 2027,
     "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "rips-kesaturnaus",
+    "name": "RiPS Kesäturnaus",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "rips-syysturnaus",
+    "name": "RiPS Syysturnaus",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "jarvenpaa-cup",
+    "name": "Järvenpää Cup",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "japs-talviturnaukset",
+    "name": "JäPS Talviturnaukset",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "pakila-cup-p2019",
+    "name": "Pakila Cup P2019",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "pakila-cup-t2015",
+    "name": "Pakila Cup T2015",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "pakila-cup-p2018",
+    "name": "Pakila Cup P2018",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "halkian-alku-ohipotkut",
+    "name": "Ohipotkut",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "halkian-alku-nykanen-turnaus",
+    "name": "Kuljetus T&J Nykänen turnaus",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "one-day-challenge-cup",
+    "name": "One Day Challenge Cup",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "iif-minicup-talvi",
+    "name": "IIF Minicup talvi",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "ekenas-santa-fe-cup",
+    "name": "Ekenäs Santa Fé Cup",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "i-hk-cup",
+    "name": "I-HK Cup",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "i-hk-spring-rush",
+    "name": "I-HK Spring Rush",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "valtti-p17-kevatturnaus",
+    "name": "Valtin P17 kevätturnaus",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "valtti-p2019-kevatturnaus",
+    "name": "Valtti P2019 Kevätturnaus",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "japs-kevatturnaus-lahti",
+    "name": "JaPS Kevätturnaus",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "kartsi-cup-t2017",
+    "name": "Kartsi Cup T2017",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "kartsi-cup-t2018-2019",
+    "name": "Kartsi Cup T2018–T2019",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-20",
+    "id": "kartsi-cup-t2013-2014",
+    "name": "Kartsi Cup T2013–T2014",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
   }
 ]

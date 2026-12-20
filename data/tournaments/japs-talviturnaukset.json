@@ -1,0 +1,127 @@
+{
+  "id": "japs-talviturnaukset",
+  "name": "JäPS Talviturnaukset",
+  "organizer": {
+    "name": "Järvenpään Palloseura (JäPS)",
+    "website": "https://www.japs.fi/japs-talviturnaukset/"
+  },
+  "city": "Järvenpää",
+  "region": "Uusimaa",
+  "venues": [
+    "Logisnext Areena"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2026-11-28",
+      "end_date": "2027-03-20",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": null,
+          "format": "4v4"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2019,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2020,
+          "level": null,
+          "format": "5v5"
+        }
+      ],
+      "categories_text": "5v5: P8 (2019); P9 (2018); P10 (2017); T8–7 (2019–2020); T10–9 (2017–2018). 4v4: P7 (2020)",
+      "fee_text": "5v5 120 €/joukkue/turnaus (2 turnausta 220 €; 3 turnausta 320 €); 4v4 90 €/joukkue/turnaus (2 turnausta 160 €)",
+      "fee_min_eur": 90,
+      "fee_max_eur": 120,
+      "packages_text": null,
+      "level_text": "P9, P10, T9–10: kilpa, haaste, harraste; P7, P8, T7–8: enemmän pelanneet, vähemmän pelanneet",
+      "games_text": "3 ottelua/joukkue; turnauksen kesto yhdelle joukkueelle noin 2 tuntia",
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": "https://japstalviturnaukset.torneopal.fi/",
+      "official_url": "https://www.japs.fi/japs-talviturnaukset/",
+      "contacts": [
+        {
+          "name": "Sara Siponmaa",
+          "role": "Tapahtumakoordinaattori",
+          "email": "sara.siponmaa@japs.fi",
+          "phone": "050 3567 636"
+        }
+      ],
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "Pelipäivät lauantaisin: P2017 28.11. ja 6.2.; P2018 5.12., 9.1. ja 20.3.; P2019 ja P2020 23.1. ja 6.3.; T2017–2018 30.1.; T2019–2020 13.2. Turnausten päivämäärät ovat sarjakohtaisia.",
+      "sources": [
+        {
+          "url": "https://www.japs.fi/japs-talviturnaukset/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "fee",
+            "categories"
+          ]
+        },
+        {
+          "url": "https://japstalviturnaukset.torneopal.fi/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "fee",
+            "categories",
+            "registration"
+          ]
+        },
+        {
+          "url": "https://www.japs.fi/japs-talviturnaukset/yhteystiedot/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "contacts"
+          ]
+        }
+      ]
+    }
+  ]
+}
