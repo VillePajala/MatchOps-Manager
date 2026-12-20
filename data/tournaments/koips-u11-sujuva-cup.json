@@ -1,0 +1,89 @@
+{
+  "id": "koips-u11-sujuva-cup",
+  "name": "U11 Boys Sujuva Cup",
+  "organizer": {
+    "name": "Koivukylän Palloseura",
+    "website": "https://www.koips.fi"
+  },
+  "city": "Vantaa",
+  "region": "Uusimaa",
+  "venues": [
+    "Sinelli Areena"
+  ],
+  "surface": "unknown",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-08-30",
+      "end_date": "2026-08-30",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": "Kilpa, Haaste ja Harraste 8 joukkuetta/taso",
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://koips.fi/tapahtumat/turnaukset",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "categories",
+            "fee"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://sujuvacup.torneopal.fi/",
+      "contacts": [],
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "2026: 30.8. P2015 ja nuoremmat 8v8, 4 ottelua à 25 min, 150 €/joukkue.",
+      "sources": [
+        {
+          "url": "https://koips.fi/tapahtumat/turnaukset",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "categories",
+            "fee"
+          ]
+        }
+      ]
+    }
+  ]
+}

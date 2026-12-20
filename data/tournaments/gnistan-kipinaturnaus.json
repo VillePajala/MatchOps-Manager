@@ -1,0 +1,85 @@
+{
+  "id": "gnistan-kipinaturnaus",
+  "name": "Kipinäturnaus",
+  "organizer": {
+    "name": "IF Gnistan",
+    "website": "https://gnistan.fi"
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [
+    "Markku.fi Areena, Oulunkylä"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-09-05",
+      "end_date": "2026-09-06",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": "2025: 80 joukkuetta, 10 sarjaa",
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://gnistan.fi/kipinaturnaus/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://gnistan.fi/kipinaturnaus/",
+      "contacts": [],
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "Tyttöjen turnaus (T2014–T2018/19), 2026 oli yhdeksäs painos. 2027 tietoja ei vielä julkaistu.",
+      "sources": [
+        {
+          "url": "https://gnistan.fi/kipinaturnaus/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates"
+          ]
+        }
+      ]
+    }
+  ]
+}
