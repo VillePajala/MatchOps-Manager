@@ -1,6 +1,10 @@
 import { useMemo } from "react";
 import { AREAS, PLACE_NAMES, coordsOf, type AreaId } from "@/lib/geo";
 import type { Filters } from "@/lib/filters";
+import { Button } from "@/components/ui/Button";
+import { Chip } from "@/components/ui/Chip";
+import { FormField, Select, TextInput } from "@/components/ui/Field";
+import { Sheet } from "@/components/ui/Sheet";
 import { saveHome } from "./homeTown";
 
 type Props = {
@@ -18,9 +22,6 @@ type Props = {
 export const KMS = [50, 100, 200, 300];
 const MONTHS = ["tammi", "helmi", "maalis", "huhti", "touko", "kesä", "heinä", "elo", "syys", "loka", "marras", "joulu"];
 
-// opt: an option inside the paper-coloured filter sheet.
-const opt = (active: boolean) =>
-  `h-10 shrink-0 rounded-lg border px-3 text-sm ${active ? "border-ink bg-ink font-bold text-paper" : "border-line bg-white text-ink"}`;
 
 /** The filter bottom sheet (a centred dialog on desktop). */
 export function FilterSheet({ filters, set, today, regions, shownCount, homeText, setHomeText, close }: Props) {
@@ -48,84 +49,72 @@ export function FilterSheet({ filters, set, today, regions, shownCount, homeText
     }
   };
 
-  return (
-    <div className="fixed inset-0 z-40 flex items-end justify-center bg-black/40 md:items-center" onClick={close}>
-      <div
-        role="dialog"
-        aria-label="Suodattimet"
-        onClick={(e) => e.stopPropagation()}
-        className="max-h-[85vh] w-full space-y-4 overflow-y-auto rounded-t-2xl bg-paper p-4 text-ink pb-[calc(1rem+env(safe-area-inset-bottom))] md:max-w-md md:rounded-2xl"
-      >
-        <div className="mx-auto h-1 w-10 rounded-full bg-line md:hidden" />
-        <h2 className="text-lg font-bold">Suodata</h2>
-        <Field label="Ikäluokka (syntymävuosi)">
-          <div className="flex flex-wrap gap-2">
-            {birthYears.map((y) => (
-              <button key={y} className={opt(filters.birthYear === y)} onClick={() => set({ birthYear: filters.birthYear === y ? undefined : y })}>{y}</button>
-            ))}
-          </div>
-        </Field>
-        <Field label="Joukkue">
-          <div className="flex gap-2">
-            {(["P", "T"] as const).map((g) => (
-              <button key={g} className={opt(filters.gender === g)} onClick={() => set({ gender: filters.gender === g ? undefined : g })}>{g === "P" ? "Pojat" : "Tytöt"}</button>
-            ))}
-          </div>
-        </Field>
-        <Field label="Kotikaupunki ja etäisyys (linnuntietä)">
-          <input
-            list="places"
-            value={homeText ?? filters.home ?? ""}
-            onChange={(e) => onHome(e.target.value)}
-            placeholder="Esim. Jyväskylä"
-            autoComplete="off"
-            className="h-11 w-full rounded-lg border border-line bg-white px-3 text-base text-ink"
-          />
-          <datalist id="places">{PLACE_NAMES.map((n) => <option key={n} value={n} />)}</datalist>
-          {homeText && !filters.home && <p className="mt-1 text-xs text-flag">Valitse paikkakunta listasta.</p>}
-          {filters.home && <p className="mt-1 text-xs text-muted">Kotikaupunki muistetaan tällä laitteella.</p>}
-          {filters.home && (
-            <div className="mt-2 flex flex-wrap gap-2">
-              {KMS.map((k) => <button key={k} className={opt(filters.km === k)} onClick={() => set({ km: k })}>≤ {k} km</button>)}
-              <button className={opt(!filters.km)} onClick={() => set({ km: undefined })}>Ei rajaa</button>
-            </div>
-          )}
-        </Field>
-        <Field label="Alue">
-          <div className="flex flex-wrap gap-2">
-            <button className={opt(!filters.area)} onClick={() => setArea(undefined)}>Koko Suomi</button>
-            {(Object.keys(AREAS) as AreaId[]).map((a) => (
-              <button key={a} className={opt(filters.area === a)} onClick={() => setArea(filters.area === a ? undefined : a)}>{AREAS[a].label}</button>
-            ))}
-          </div>
-        </Field>
-        <Field label="Maakunta">
-          <select value={filters.region ?? ""} onChange={(e) => set({ region: e.target.value || undefined })} className="h-11 w-full rounded-lg border border-line bg-white px-3 text-base text-ink">
-            <option value="">{filters.area ? `Koko ${AREAS[filters.area].label}` : "Koko Suomi"}</option>
-            {areaRegions.map((r) => <option key={r}>{r}</option>)}
-          </select>
-        </Field>
-        <Field label="Kuukausi">
-          <div className="flex flex-wrap gap-2">
-            {months.map((m) => (
-              <button key={m.value} className={opt(filters.month === m.value)} onClick={() => set({ month: filters.month === m.value ? undefined : m.value })}>{m.label}</button>
-            ))}
-          </div>
-        </Field>
-        <div className="flex gap-2 pt-2">
-          <button onClick={() => { setHomeText(""); saveHome(undefined); set({ q: undefined, openOnly: undefined, surface: undefined, birthYear: undefined, gender: undefined, area: undefined, region: undefined, home: undefined, km: undefined, month: undefined }); }} className="h-12 flex-1 rounded-lg border border-line bg-white font-medium">Tyhjennä</button>
-          <button onClick={close} className="h-12 flex-1 rounded-lg bg-ink font-bold text-paper">Näytä {shownCount}</button>
-        </div>
-      </div>
-    </div>
-  );
-}
+  const clearAll = () => {
+    setHomeText("");
+    saveHome(undefined);
+    set({ q: undefined, openOnly: undefined, surface: undefined, birthYear: undefined, gender: undefined, area: undefined, region: undefined, home: undefined, km: undefined, month: undefined });
+  };
 
-function Field({ label, children }: { label: string; children: React.ReactNode }) {
   return (
-    <div>
-      <p className="mb-1.5 font-mono text-xs uppercase tracking-wider text-muted">{label}</p>
-      {children}
-    </div>
+    <Sheet label="Suodattimet" title="Suodata" onClose={close}>
+      <FormField label="Ikäluokka (syntymävuosi)">
+        <div className="flex flex-wrap gap-2">
+          {birthYears.map((y) => (
+            <Chip key={y} active={filters.birthYear === y} onClick={() => set({ birthYear: filters.birthYear === y ? undefined : y })}>{y}</Chip>
+          ))}
+        </div>
+      </FormField>
+      <FormField label="Joukkue">
+        <div className="flex gap-2">
+          {(["P", "T"] as const).map((g) => (
+            <Chip key={g} active={filters.gender === g} onClick={() => set({ gender: filters.gender === g ? undefined : g })}>{g === "P" ? "Pojat" : "Tytöt"}</Chip>
+          ))}
+        </div>
+      </FormField>
+      <FormField label="Kotikaupunki ja etäisyys (linnuntietä)">
+        <TextInput
+          aria-label="Kotikaupunki"
+          list="places"
+          value={homeText ?? filters.home ?? ""}
+          onChange={(e) => onHome(e.target.value)}
+          placeholder="Esim. Jyväskylä"
+          autoComplete="off"
+        />
+        <datalist id="places">{PLACE_NAMES.map((n) => <option key={n} value={n} />)}</datalist>
+        {homeText && !filters.home && <p className="mt-1 text-caption text-flag">Valitse paikkakunta listasta.</p>}
+        {filters.home && <p className="mt-1 text-caption text-muted">Kotikaupunki muistetaan tällä laitteella.</p>}
+        {filters.home && (
+          <div className="mt-2 flex flex-wrap gap-2">
+            {KMS.map((k) => <Chip key={k} active={filters.km === k} onClick={() => set({ km: k })}>≤ {k} km</Chip>)}
+            <Chip active={!filters.km} onClick={() => set({ km: undefined })}>Ei rajaa</Chip>
+          </div>
+        )}
+      </FormField>
+      <FormField label="Alue">
+        <div className="flex flex-wrap gap-2">
+          <Chip active={!filters.area} onClick={() => setArea(undefined)}>Koko Suomi</Chip>
+          {(Object.keys(AREAS) as AreaId[]).map((a) => (
+            <Chip key={a} active={filters.area === a} onClick={() => setArea(filters.area === a ? undefined : a)}>{AREAS[a].label}</Chip>
+          ))}
+        </div>
+      </FormField>
+      <FormField label="Maakunta">
+        <Select aria-label="Maakunta" value={filters.region ?? ""} onChange={(e) => set({ region: e.target.value || undefined })}>
+          <option value="">{filters.area ? `Koko ${AREAS[filters.area].label}` : "Koko Suomi"}</option>
+          {areaRegions.map((r) => <option key={r}>{r}</option>)}
+        </Select>
+      </FormField>
+      <FormField label="Kuukausi">
+        <div className="flex flex-wrap gap-2">
+          {months.map((m) => (
+            <Chip key={m.value} active={filters.month === m.value} onClick={() => set({ month: filters.month === m.value ? undefined : m.value })}>{m.label}</Chip>
+          ))}
+        </div>
+      </FormField>
+      <div className="flex gap-2 pt-2">
+        <Button size="lg" className="flex-1" onClick={clearAll}>Tyhjennä</Button>
+        <Button size="lg" variant="dark" className="flex-1" onClick={close}>Näytä {shownCount}</Button>
+      </div>
+    </Sheet>
   );
 }

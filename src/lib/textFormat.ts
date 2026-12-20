@@ -56,3 +56,14 @@ export function normalizeText(text: string): string {
     .replace(/^[;\s]+|[;\s]+$/g, "")
     .trim();
 }
+
+/** A source link as "example.fi › page": host without www, plus the last path segment. */
+export function sourceLabel(url: string): string {
+  try {
+    const u = new URL(url);
+    const path = u.pathname.replace(/\/$/, "");
+    return u.hostname.replace(/^www\./, "") + (path && path !== "/" ? ` › ${decodeURIComponent(path.split("/").filter(Boolean).at(-1) ?? "")}` : "");
+  } catch {
+    return url;
+  }
+}

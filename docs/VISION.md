@@ -68,14 +68,12 @@ blocks, then features made from them. Each step is one PR with a Vercel preview 
 1. **Foundation (step 0, done 2026-12-20).** Layered code structure with ESLint import rules; Playwright
    end-to-end, screenshot (phone + desktop) and accessibility tests on frozen fixture data; PR + preview
    workflow and a definition of done (CLAUDE.md).
-2. **Design system.** So the look is changed in one place, not view by view:
-   - Tokens in `src/app/globals.css` `@theme`: colours (already), a named type scale (replacing the ten
-     sizes and pixel values in use), radii, spacing, shadows, motion.
-   - Building blocks in `src/components/ui/`: Button (primary/secondary/ghost, sizes, ≥44px), Chip/Toggle,
-     Stamp/Badge, Ticket card, BottomSheet/Dialog, Field (input/select/label), FactTile, Section/Group.
-   - A hidden style-guide page `/tyyli` showing every token and building block in all variants.
-   - Move the current views onto them; the screenshot tests prove the look stays the same (or show the
-     owner exactly what changed).
+2. **Design system (done 2026-12-20).** So the look is changed in one place, not view by view: tokens in
+   `globals.css`, building blocks in `src/components/ui/`, the `/tyyli` style guide, every view moved onto
+   them with identical screenshots, and a lint rule that keeps raw values out of feature code. Details in
+   CLAUDE.md "Design system". Open for the owner: the tokens marked "consolidate?" in `globals.css` are
+   near-duplicates kept so the look didn't change (e.g. 13 and 12 px text, seven letter spacings, 36 and
+   40 px chips under the 44 px tap rule); merging them is a small visible change, best done in one go.
 3. **Saved user data steps A-F** (below), built from the design-system blocks.
 
 ## Saved user data: roadmap and architecture (planned 2026-12-20)

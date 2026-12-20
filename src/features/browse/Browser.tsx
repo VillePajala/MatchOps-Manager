@@ -5,6 +5,8 @@ import type { ClientRow } from "@/lib/clientRow";
 import { coordsOf, kmBetween } from "@/lib/geo";
 import { applyFilters, filtersFromParams, filtersToParams, type Filters } from "@/lib/filters";
 import { TournamentList } from "@/components/tournament/TournamentList";
+import { Button } from "@/components/ui/Button";
+import { Callout, Eyebrow } from "@/components/ui/Text";
 import { FilterSheet, KMS } from "./FilterSheet";
 import { loadHome } from "./homeTown";
 import { SearchBar } from "./SearchBar";
@@ -51,20 +53,19 @@ export function Browser({ rows, today, regions }: Props) {
         <SearchBar filters={filters} set={set} extra={extra} openSheet={() => setSheet(true)} />
       </div>
 
-      <p className="mb-2 mt-1 font-mono text-xs uppercase tracking-widest text-line">
+      <Eyebrow tone="line" className="mb-2 mt-1">
         {shown.length} turnausta{filters.home && filters.km ? ` · ${filters.home} ≤ ${filters.km} km` : ""}
         {filters.q && (
           <>
             {" · "}haku &quot;{filters.q}&quot;{" "}
-            <button onClick={() => set({ q: undefined })} className="ml-1 inline-flex min-h-8 items-center rounded border border-accent px-2 normal-case tracking-normal text-accent">Poista haku</button>
+            <Button size="sm" variant="outline-accent" className="ml-1" onClick={() => set({ q: undefined })}>Poista haku</Button>
           </>
         )}
-      </p>
+      </Eyebrow>
       {hiddenByKm > 0 && (
-        <button onClick={() => set({ km: nextKm })} className="mb-3 flex min-h-11 w-full items-center justify-between rounded-lg border border-dashed border-accent px-3 text-left text-sm text-accent">
+        <Callout className="mb-3" onClick={() => set({ km: nextKm })}>
           <span>+{hiddenByKm} turnausta, jos raja on {nextKm ? `${nextKm} km` : "pois"}</span>
-          <span aria-hidden="true">→</span>
-        </button>
+        </Callout>
       )}
       <TournamentList rows={shown} today={today} kmOf={(r) => kmBetween(filters.home, r.city)} stickyTop={barH} />
       {shown.length === 0 && <p className="py-10 text-center text-line">Ei turnauksia näillä ehdoilla.</p>}
