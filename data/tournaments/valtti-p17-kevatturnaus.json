@@ -1,0 +1,68 @@
+{
+  "id": "valtti-p17-kevatturnaus",
+  "name": "Valtin P17 kevätturnaus",
+  "organizer": {
+    "name": "Puotinkylän Valtti",
+    "website": null
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [
+    "Hartwall Sport Areena"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-04-24",
+      "end_date": "2027-04-24",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": null,
+          "format": "5v5"
+        }
+      ],
+      "categories_text": "P2017 5v5",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": "Kilpa; haaste; harraste",
+      "games_text": "4 ottelua/joukkue; 1 × 25 min",
+      "results_text": "10 mitalia/joukkue",
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.fudisturnaus.com/t/valtin-p17-kevatturnaus",
+      "contacts": [
+        {
+          "name": null,
+          "role": "Turnauksen sähköposti",
+          "email": "valttip17@gmail.com",
+          "phone": null
+        }
+      ],
+      "status": "announced",
+      "confidence": "medium",
+      "notes": "Yksipäiväinen; pelataan Puotinkylän Valtin tekonurmella Hartwall Sport Areenalla (Rantakartanontie 14). Kahvio paikalla.",
+      "sources": [
+        {
+          "url": "https://www.fudisturnaus.com/t/valtin-p17-kevatturnaus",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "categories",
+            "contacts"
+          ]
+        }
+      ]
+    }
+  ]
+}

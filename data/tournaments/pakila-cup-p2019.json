@@ -1,0 +1,69 @@
+{
+  "id": "pakila-cup-p2019",
+  "name": "Pakila Cup P2019",
+  "organizer": {
+    "name": "Helsingin Palloseura (HPS)",
+    "website": "https://www.hps.fi/turnaukset/"
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [
+    "Briotech Arena, Paloheinä"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-05-23",
+      "end_date": "2027-05-23",
+      "registration_opens": null,
+      "registration_deadline": "2027-03-15",
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": null,
+          "format": "5v5"
+        }
+      ],
+      "categories_text": "P2019 5v5",
+      "fee_text": "Early Bird 31.1.2027 asti 80 €/peliryhmä; 1.2.–15.3.2027 95 €/peliryhmä",
+      "fee_min_eur": 80,
+      "fee_max_eur": 95,
+      "packages_text": null,
+      "level_text": "Elite, kilpa, haaste, harraste",
+      "games_text": "3 ottelua/peliryhmä; 1 × 25 min",
+      "results_text": null,
+      "terms_text": "Maksuton peruutus 15.3.2027 asti",
+      "team_count_text": null,
+      "registration_url": "https://www.hps.fi/turnaukset/pakila-cup-p2019/pakila-cup-p2019-ilmoittautuminen/",
+      "official_url": "https://www.hps.fi/turnaukset/pakila-cup-p2019/",
+      "contacts": [],
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "Kaikki pelaajat palkitaan mitaleilla (enintään 10 pelaajaa/peliryhmä). Ilmoittautuminen täyttöjärjestyksessä.",
+      "sources": [
+        {
+          "url": "https://www.hps.fi/turnaukset/pakila-cup-p2019/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "fee",
+            "categories",
+            "registration"
+          ]
+        },
+        {
+          "url": "https://www.hps.fi/turnaukset/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "ekenas-santa-fe-cup",
+  "name": "Ekenäs Santa Fé Cup",
+  "organizer": {
+    "name": "Ekenäs IF (EIF)",
+    "website": null
+  },
+  "city": "Tammisaari",
+  "region": "Uusimaa",
+  "venues": [
+    "Ekenäs Sparbank Arena"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-04-17",
+      "end_date": "2027-04-17",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": null,
+          "format": null
+        }
+      ],
+      "categories_text": "P2016",
+      "fee_text": "180 €/joukkue",
+      "fee_min_eur": 180,
+      "fee_max_eur": 180,
+      "packages_text": null,
+      "level_text": "Kilpa; Haaste; Harraste",
+      "games_text": "Vähintään 4 ottelua/joukkue; loppusarja/pudotuspelit jokaisessa tasossa",
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.fudisturnaus.com/t/ekenas-santa-fe-cup-2027-p2016",
+      "contacts": [],
+      "status": "registration_open",
+      "confidence": "medium",
+      "notes": "Kauden avausturnaus; ilmoittautuminen avattu. Pelataan Ekenäsissä, Latokartanonkatu 12 (Raasepori).",
+      "sources": [
+        {
+          "url": "https://www.fudisturnaus.com/t/ekenas-santa-fe-cup-2027-p2016",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "fee",
+            "categories"
+          ]
+        }
+      ]
+    }
+  ]
+}

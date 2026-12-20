@@ -1,0 +1,55 @@
+{
+  "id": "rips-syysturnaus",
+  "name": "RiPS Syysturnaus",
+  "organizer": {
+    "name": "Riihimäen Palloseura (RiPS)",
+    "website": "https://www.riihimaenpalloseura.fi/turnaukset-ja-leirit/kesaturnaukset/"
+  },
+  "city": "Riihimäki",
+  "region": "Kanta-Häme",
+  "venues": [
+    "Riihimäen keskusurheilupuisto"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-09-11",
+      "end_date": "2027-09-11",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": "2017–2021 syntyneet (P7–P10, T7–T10, PT6)",
+      "fee_text": "90 €/peliryhmä",
+      "fee_min_eur": 90,
+      "fee_max_eur": 90,
+      "packages_text": null,
+      "level_text": "PT6: ei tasoja; P7–P10: tasot 1–3; T7–T10: taso 2",
+      "games_text": "3 ottelua/peliryhmä",
+      "results_text": null,
+      "terms_text": "Maksuton peruutus 21 vrk ennen pelipäivää",
+      "team_count_text": null,
+      "registration_url": "https://ripssyys.torneopal.fi/",
+      "official_url": "https://ripssyys.torneopal.fi/",
+      "contacts": [],
+      "status": "announced",
+      "confidence": "medium",
+      "notes": "Turnaus on tarkoitettu 2017–2021 syntyneille joukkueille.",
+      "sources": [
+        {
+          "url": "https://www.riihimaenpalloseura.fi/turnaukset-ja-leirit/kesaturnaukset/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "fee",
+            "categories",
+            "registration"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "pakila-cup-t2015",
+  "name": "Pakila Cup T2015",
+  "organizer": {
+    "name": "Helsingin Palloseura (HPS)",
+    "website": "https://www.hps.fi/turnaukset/"
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [
+    "Briotech Arena, Paloheinä"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-05-15",
+      "end_date": "2027-05-15",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "T",
+          "birth_year": 2015,
+          "level": null,
+          "format": "8v8"
+        }
+      ],
+      "categories_text": "T2015 8v8",
+      "fee_text": "160 €/peliryhmä; Early Bird 31.1.2027 asti 140 €",
+      "fee_min_eur": 140,
+      "fee_max_eur": 160,
+      "packages_text": null,
+      "level_text": "Kilpa, haaste, harraste",
+      "games_text": "Vähintään 3 ottelua/joukkue; 25 min/ottelu",
+      "results_text": "Alkulohkot, sijoitusottelut, finaali ja pronssiottelu",
+      "terms_text": null,
+      "team_count_text": "Kilpa ja haaste 8 paikkaa/sarja; harraste 12 paikkaa",
+      "registration_url": null,
+      "official_url": "https://www.hps.fi/turnaukset/pakila-cup-t2015/",
+      "contacts": [],
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "Pelataan HPS:n Briotech Arenalla Paloheinässä (Pakilantie 86). Palkitaan kolme parasta joukkuetta mitaleilla.",
+      "sources": [
+        {
+          "url": "https://www.hps.fi/turnaukset/pakila-cup-t2015/",
+          "accessed": "2026-12-20",
+          "supports": [
+            "dates",
+            "fee",
+            "categories"
+          ]
+        }
+      ]
+    }
+  ]
+}
