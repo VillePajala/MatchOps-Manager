@@ -1,0 +1,48 @@
+[
+  {
+    "series_id": "neste-kaarina-turnaus",
+    "name": "Neste Kaarina-turnaus",
+    "organizer": { "name": "Kaarinan Pojat - KaaPo", "website": "https://www.kaapo.fi/" },
+    "city": "Kaarina",
+    "region": "Varsinais-Suomi",
+    "venues": ["Olavi Kuikka -jalkapallopuisto"],
+    "surface": "outdoor",
+    "recurring": false,
+    "first_held_year": 2027,
+    "edition": {
+      "year": 2027,
+      "start_date": "2027-05-06",
+      "end_date": "2027-05-06",
+      "registration_opens": "2026-12-05",
+      "registration_deadline": "2027-04-15",
+      "categories": [
+        { "gender": "P", "birth_year": 2017, "level": null, "format": null },
+        { "gender": "P", "birth_year": 2018, "level": null, "format": null },
+        { "gender": "P", "birth_year": 2019, "level": null, "format": null },
+        { "gender": "P", "birth_year": 2020, "level": null, "format": null },
+        { "gender": "P", "birth_year": 2021, "level": null, "format": null }
+      ],
+      "categories_text": "Pojat: P2017–P2021; sarjat enemmän pelanneet ja vähemmän pelanneet",
+      "fee_text": "159 €/joukkue; Early Bird 135 €/joukkue 31.12.2026 asti",
+      "fee_min_eur": 135,
+      "fee_max_eur": 159,
+      "packages_text": null,
+      "level_text": "Enemmän pelanneet; Vähemmän pelanneet",
+      "games_text": null,
+      "results_text": null,
+      "terms_text": "Paikat täytetään ilmoittautumisjärjestyksessä",
+      "team_count_text": null,
+      "registration_url": "https://nestekaarinaturnaus.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=kaapo_0011",
+      "official_url": "https://nestekaarinaturnaus.torneopal.fi/",
+      "contacts": [],
+      "status": "registration_open"
+    },
+    "past_editions_seen": [],
+    "sources": [
+      { "url": "https://nestekaarinaturnaus.torneopal.fi/", "accessed": "2026-12-21", "supports": ["dates", "categories", "fee", "registration_deadline", "registration_opens"] },
+      { "url": "https://tulospalvelu.palloliitto.fi/tournaments", "accessed": "2026-12-21", "supports": ["dates"] }
+    ],
+    "confidence": "high",
+    "notes": "Poikien 1. Neste Kaarina-turnaus. Tyttöjen Kaarina-turnaus on erillinen turnaus 28.–30.5.2027."
+  }
+]
