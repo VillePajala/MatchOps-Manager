@@ -76,16 +76,16 @@
       "start_date": "2027-10-09",
       "end_date": "2027-10-10",
       "registration_opens": null,
-      "registration_deadline": null,
+      "registration_deadline": "2027-08-31",
       "categories": [],
-      "categories_text": null,
-      "fee_text": null,
-      "fee_min_eur": null,
-      "fee_max_eur": null,
+      "categories_text": "9.–10.10. P16–P10 ja T18; 9.10. P9, T13 ja T11; 10.10. P8, T15 ja T9. Turnaus pelataan järjestämisvuotta seuraavan vuoden ikärajoilla (2027: vuoden 2028 ikärajat)",
+      "fee_text": "280 €/joukkue kaksipäiväiset (T18, P16–P10); 120 €/joukkue yksipäiväiset (P9–P8, T15–T9)",
+      "fee_min_eur": 120,
+      "fee_max_eur": 280,
       "packages_text": null,
-      "level_text": null,
+      "level_text": "Pojat 10–16-vuotiaat: A- ja B-taso",
       "games_text": null,
-      "results_text": null,
+      "results_text": "Tytöt 11–18-vuotiaat ja pojat 10–16-vuotiaat pelaavat sijoituksista; sarjojen kolme parasta joukkuetta palkitaan",
       "terms_text": null,
       "team_count_text": "Noin 120–140 joukkuetta vuosittain",
       "registration_url": null,
@@ -104,9 +104,9 @@
           "phone": "+358400846280"
         }
       ],
-      "status": "announced",
-      "confidence": "medium",
-      "notes": "52. Saimaa Turnaus 9.–10.10.2027 Palloliiton tulospalvelun turnauslistan mukaan; turnaussivulla on vielä vuoden 2026 (51.) tiedot, joten 2027 sarjoja, maksuja, ottelumääriä ja ilmoittautumisaikaa ei voitu vahvistaa. 2026: P16–P10 ja T18 kaksipäiväisinä, P8–P9 ja T9–T15 yksipäiväisinä; osallistumismaksut 2026: kaksipäiväiset 280 €/joukkue, yksipäiväiset 120 €/joukkue; ilmoittautuminen Tasossa 31.8. mennessä; ainoastaan hotellimajoitus. Turnaus pelataan aina seuraavan vuoden ikärajoilla. Yhteystiedot turnaussivulta (Lisätietoja Saimaa turnauksesta).",
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "52. Saimaa Turnaus. Pelipaikat Imatra ja Lappeenranta (mm. Ukonniemi Areena, Linnala, Sammonlahti, Lauritsala, Joutseno, PEPO Areena).",
       "sources": [
         {
           "url": "https://www.palloliitto.fi/ajankohtaista/saimaa-turnaus-jarjestetaan-3-4102026-suojelijana-toimii-eveliina-summanen",
@@ -118,9 +118,12 @@
         },
         {
           "url": "https://www.palloliitto.fi/juniorijalkapallon-saimaa-turnaus",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-22",
           "supports": [
-            "organizer"
+            "dates",
+            "fee",
+            "categories",
+            "registration_deadline"
           ]
         },
         {

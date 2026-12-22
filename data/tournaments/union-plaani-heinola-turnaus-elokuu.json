@@ -3,14 +3,14 @@
   "name": "Heinola Turnaus (elokuu)",
   "organizer": {
     "name": "Union Plaani",
-    "website": null
+    "website": "https://unionplaani.com/"
   },
   "city": "Heinola",
   "region": "Päijät-Häme",
   "venues": [
     "Heinolan urheilupuisto"
   ],
-  "surface": "outdoor",
+  "surface": "mixed",
   "recurring": true,
   "first_held_year": null,
   "notes": null,
@@ -20,25 +20,77 @@
       "start_date": "2027-08-21",
       "end_date": "2027-08-22",
       "registration_opens": null,
-      "registration_deadline": null,
-      "categories": [],
-      "categories_text": null,
-      "fee_text": null,
-      "fee_min_eur": null,
-      "fee_max_eur": null,
+      "registration_deadline": "2027-06-30",
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2013,
+          "level": "haaste/harraste",
+          "format": "11v11"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": "haaste/harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "haaste/harraste",
+          "format": "8v8"
+        }
+      ],
+      "categories_text": "21.8. P2013 11v11; 22.8. P2014 ja P2015 8v8; haaste- ja harrastejoukkueet",
+      "fee_text": "210 €/joukkue P2013; 180 €/joukkue P2014 ja P2015",
+      "fee_min_eur": 180,
+      "fee_max_eur": 210,
       "packages_text": null,
-      "team_count_text": null,
-      "registration_url": null,
-      "official_url": null,
-      "status": "announced",
-      "confidence": "low",
-      "notes": "Löytyi vain Palloliiton tulospalvelun turnauslistalta (21.–22.8.2027).",
+      "level_text": "Haaste; Harraste",
+      "games_text": "4 ottelua/joukkue; 2 × 15 min; 21.8. klo 9–15; 22.8. klo 9–15",
+      "results_text": "Kolme parasta joukkuetta palkitaan mitaleilla ja sarjan voittaja pokaalilla; jokaiselle joukkueelle tsempparipalkinto",
+      "terms_text": "Sitova ilmoittautuminen; maksua ei palauteta jos joukkue peruu; lasku yhteyshenkilön sähköpostiin",
+      "team_count_text": "8 joukkuetta/sarja",
+      "registration_url": "https://unionplaani.com/heinola-turnaus-21-22-8-2027/",
+      "official_url": "https://unionplaani.com/heinola-turnaus-21-22-8-2027/",
+      "contacts": [
+        {
+          "name": "Sami Karvonen",
+          "role": "Lisätiedot",
+          "email": "sami.karvonen@unionplaani.com",
+          "phone": "0405294569"
+        }
+      ],
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "Poikajoukkueiden turnaus. Otteluohjelma julkaistaan elokuun alussa.",
       "sources": [
         {
           "url": "https://tulospalvelu.palloliitto.fi/tournaments",
           "accessed": "2026-12-19",
           "supports": [
             "dates"
+          ]
+        },
+        {
+          "url": "https://unionplaani.com/heinola-turnaus-21-22-8-2027/",
+          "accessed": "2026-12-22",
+          "supports": [
+            "dates",
+            "fee",
+            "categories",
+            "games",
+            "registration_deadline",
+            "contacts",
+            "registration_url"
+          ]
+        },
+        {
+          "url": "https://unionplaani.com/turnaukset/",
+          "accessed": "2026-12-22",
+          "supports": [
+            "dates",
+            "categories"
           ]
         }
       ]

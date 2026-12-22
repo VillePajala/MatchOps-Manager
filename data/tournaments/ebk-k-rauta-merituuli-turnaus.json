@@ -1,0 +1,87 @@
+{
+  "id": "ebk-k-rauta-merituuli-turnaus",
+  "name": "K-Rauta Merituuli -turnaus",
+  "organizer": {
+    "name": "Esbo Bollklubb (EBK)",
+    "website": "https://www.ebk.fi/"
+  },
+  "city": "Espoo",
+  "region": "Uusimaa",
+  "venues": [
+    "Keski-Espoon urheilupuisto"
+  ],
+  "surface": "unknown",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-10-10",
+      "end_date": "2026-10-10",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": "26 joukkuetta: Elite 5, Kilpa 5, Haaste 8, Harraste 8; kaikki sarjat täynnä",
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.ebk.fi/k-rauta-merituuli-turnaus-jarjestetaan-10-10-2026/",
+          "accessed": "2026-12-22",
+          "supports": [
+            "past_edition",
+            "venues"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.ebk.fi/k-rauta-merituuli-turnaus-jarjestetaan-10-10-2026/",
+      "contacts": [],
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "EBK P14 ja EBK P14 Akatemia järjestivät vuonna 2026 syysloman kynnyksellä; sarjat Elite, Kilpa, Haaste ja Harraste; 170 €/joukkue; 4 peliä/joukkue.",
+      "sources": [
+        {
+          "url": "https://www.ebk.fi/k-rauta-merituuli-turnaus-jarjestetaan-10-10-2026/",
+          "accessed": "2026-12-22",
+          "supports": [
+            "past_edition",
+            "venues"
+          ]
+        }
+      ]
+    }
+  ]
+}
