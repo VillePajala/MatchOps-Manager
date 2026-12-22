@@ -3,14 +3,14 @@
   "name": "Heinola Turnaus (kesäkuu)",
   "organizer": {
     "name": "Union Plaani",
-    "website": null
+    "website": "https://unionplaani.com/"
   },
   "city": "Heinola",
   "region": "Päijät-Häme",
   "venues": [
     "Heinolan urheilupuisto"
   ],
-  "surface": "outdoor",
+  "surface": "mixed",
   "recurring": true,
   "first_held_year": null,
   "notes": null,
@@ -21,24 +21,69 @@
       "end_date": "2027-06-20",
       "registration_opens": null,
       "registration_deadline": null,
-      "categories": [],
-      "categories_text": null,
-      "fee_text": null,
-      "fee_min_eur": null,
-      "fee_max_eur": null,
+      "categories": [
+        {
+          "gender": "T",
+          "birth_year": 2013,
+          "level": "haaste/harraste",
+          "format": "11v11"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2015,
+          "level": "haaste/harraste",
+          "format": "8v8"
+        }
+      ],
+      "categories_text": "19.6. T2013 haaste ja harraste 11v11; 20.6. T2015 haaste ja harraste 8v8",
+      "fee_text": "180 €/joukkue 8v8; 210 €/joukkue 11v11",
+      "fee_min_eur": 180,
+      "fee_max_eur": 210,
       "packages_text": null,
-      "team_count_text": null,
-      "registration_url": null,
-      "official_url": null,
-      "status": "announced",
-      "confidence": "low",
-      "notes": "Löytyi vain Palloliiton tulospalvelun turnauslistalta (19.–20.6.2027). Union Plaani järjestää myös elokuun Heinola-turnauksen 21.–22.8.2027.",
+      "level_text": "Haaste; Harraste",
+      "games_text": "4 ottelua/joukkue; 2 × 15 min",
+      "results_text": null,
+      "terms_text": "Lasku yhteyshenkilön sähköpostiin; ilmoittautumismaksua ei palauteta jos joukkue peruu",
+      "team_count_text": "8 joukkuetta/sarja",
+      "registration_url": "https://unionplaani.com/heinola-turnaus-19-20-6-2027/",
+      "official_url": "https://unionplaani.com/heinola-turnaus-19-20-6-2027/",
+      "contacts": [
+        {
+          "name": "Sami Karvonen",
+          "role": "Lisätiedot",
+          "email": "sami.karvonen@unionplaani.com",
+          "phone": "0405294569"
+        }
+      ],
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "Tyttöjoukkueiden turnaus. Pelataan tekonurmella ja nurmella. Otteluohjelma julkaistaan toukokuun lopussa.",
       "sources": [
         {
           "url": "https://tulospalvelu.palloliitto.fi/tournaments",
           "accessed": "2026-12-19",
           "supports": [
             "dates"
+          ]
+        },
+        {
+          "url": "https://unionplaani.com/heinola-turnaus-19-20-6-2027/",
+          "accessed": "2026-12-22",
+          "supports": [
+            "dates",
+            "fee",
+            "categories",
+            "games",
+            "contacts",
+            "registration_url"
+          ]
+        },
+        {
+          "url": "https://unionplaani.com/turnaukset/",
+          "accessed": "2026-12-22",
+          "supports": [
+            "dates",
+            "categories"
           ]
         }
       ]

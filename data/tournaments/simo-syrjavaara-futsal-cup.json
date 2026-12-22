@@ -3,12 +3,12 @@
   "name": "Simo Syrjävaara Futsal Cup",
   "organizer": {
     "name": "Suomen Palloliitto",
-    "website": "https://www.palloliitto.fi/kilpailut/turnaukset-ja-lopputurnaukset/simo-syrjavaara-futsal-cup"
+    "website": "https://www.palloliitto.fi/simo-syrjavaara-futsal-cup"
   },
   "city": "Espoo",
   "region": "Uusimaa",
   "venues": [
-    "Esport Arena, Koivu-Mankkaan tie 5"
+    "Esport Arena, Tapiolan urheilupuisto"
   ],
   "surface": "indoor",
   "recurring": true,
@@ -72,9 +72,9 @@
         }
       ],
       "categories_text": "Miehet: kilpa (avoin), harraste, Fair Play; Naiset: kilpa (avoin), harraste, Fair Play; Universal: kilpa ja harraste (kentällä 2 miestä ja 2 naista, maalivahtia ei lasketa kiintiöön); Soveltava: tasot A–E. Kuluvan vuoden aikana 18 vuotta täyttävät saavat osallistua.",
-      "fee_text": "258 €; jälki-ilmoittautuminen 295 €",
+      "fee_text": "258 €/joukkue; jälki-ilmoittautuminen 280 €",
       "fee_min_eur": 258,
-      "fee_max_eur": 295,
+      "fee_max_eur": 280,
       "packages_text": null,
       "level_text": "Kilpa (avoin); Harraste; Fair Play; Universal kilpa ja harraste; Soveltava A–E",
       "games_text": null,
@@ -82,11 +82,11 @@
       "terms_text": "Osallistumismaksu laskutetaan ilmoittautumisajan päättymisen jälkeen; Jälki-ilmoittautuminen 295 €",
       "team_count_text": null,
       "registration_url": "https://taso.palloliitto.fi/taso/ilmoitajoukkue.php?turnaus=SiSy27",
-      "official_url": "https://www.palloliitto.fi/tapahtumat/harrastejoukkueiden-sm-turnaus-simo-syrjavaara-futsal-cup-2027",
+      "official_url": "https://www.palloliitto.fi/simo-syrjavaara-futsal-cup",
       "contacts": [],
       "status": "registration_open",
       "confidence": "high",
-      "notes": "Futsal. Futsalin harrastejoukkueiden SM-turnaus aikuisille. Ilmoittautumisaika päättyy 11.3.2027 turnaussivun mukaan, mutta Tason ilmoittautumissivu sanoo 14.3.2027; päivämäärä pidetty ennallaan (11.3.), tarkista ennen ilmoittautumista.",
+      "notes": "Futsal. Aikuisten harrastejoukkueiden futsalin SM-turnaus, 16. kerta. Soveltavan sarjan ottelut pelataan yksipäiväisenä 11.4.",
       "sources": [
         {
           "url": "https://www.palloliitto.fi/tapahtumat/harrastejoukkueiden-sm-turnaus-simo-syrjavaara-futsal-cup-2027",
@@ -106,6 +106,15 @@
             "fee",
             "terms",
             "registration_deadline"
+          ]
+        },
+        {
+          "url": "https://www.palloliitto.fi/simo-syrjavaara-futsal-cup",
+          "accessed": "2026-12-22",
+          "supports": [
+            "dates",
+            "fee",
+            "venue"
           ]
         }
       ]

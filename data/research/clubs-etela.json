@@ -1,2293 +1,2486 @@
 {
- "area": "etela",
- "regions": [
-  "Uusimaa",
-  "Kymenlaakso",
-  "Etelä-Karjala",
-  "Päijät-Häme",
-  "Kanta-Häme"
- ],
- "note": "Clubs with junior teams in this area: Palloliitto's club directory (getClubs, clubs with Pojat/Tytöt teams, 2026-12-20) plus every organiser in our data. Kept by the monthly club check (RESEARCH_RUN.md).",
- "clubs": [
-  {
-   "name": "Eerikkilä Sport & Outdoor Resort",
-   "town": "Tammela",
-   "website": "https://eerikkila.fi/tuote/eerikkila-challenger-jalkapalloturnaus/",
-   "tournaments_page": null,
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "eerikkila-challenger-cup-pojat",
-    "eerikkila-challenger-cup-tytot"
-   ],
-   "note": "Vain Challenger Cup -tuotesivu; ei uusia turnauksia"
-  },
-  {
-   "name": "Espoon Palloseura (EPS)",
-   "town": "Espoo",
-   "website": "https://www.espoonpalloseura.fi/tapahtumat/turnaukset/",
-   "tournaments_page": "https://www.espoonpalloseura.fi/tapahtumat/turnaukset/",
-   "platforms": [
-    "torneopal"
-   ],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "eps-aikuisten-harrasteturnaus",
-    "eps-aikuisten-loppiaisturnaus",
-    "espoon-talvisarja",
-    "espoonlahti-cup-u10-u13",
-    "espoonlahti-cup-u6-u9",
-    "kivenlahti-cup"
-   ]
-  },
-  {
-   "name": "Etelä-Espoon Pallo (EsPa)",
-   "town": "Espoo",
-   "website": "https://www.etelaespoonpallo.fi/",
-   "tournaments_page": "https://www.etelaespoonpallo.fi/espa-turnaus",
-   "platforms": [
-    "myclub"
-   ],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "espa-iso-omena-turnaus"
-   ],
-   "note": "EsPa-turnaus pelattu elokuussa 2026, seuraava elokuussa 2027 (ei päivämääriä)"
-  },
-  {
-   "name": "FC Futura Juniorit",
-   "town": "Porvoo",
-   "website": "https://www.fcfj.fi/",
-   "tournaments_page": "https://www.fcfj.fi/turnaukset-ja-leirit/",
-   "platforms": [
-    "torneopal:porvoocup",
-    "torneopal:porvoocuptytot",
-    "myclub"
-   ],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "porvoo-cup",
-    "porvoo-cup-tytot"
-   ],
-   "palloliitto_id": "110",
-   "note": "Porvoo Cup 2027 tytöt 22.–23.5., pojat 12.–13.6."
-  },
-  {
-   "name": "FC HIK",
-   "town": "Hanko",
-   "website": "https://fchik.fi/",
-   "tournaments_page": "https://fchik.yhdistysavain.fi/itameri-cup-ostersjo-cup/",
-   "platforms": [
-    "torneopal:itamericup"
-   ],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "itameri-cup"
-   ],
-   "palloliitto_id": "235",
-   "note": "Itämeri Cup 31.7.–1.8.2027 jo datassa; sivusto (Yhdistysavain) luettu selaimella; verkkohaut: ei muita turnauksia",
-   "depth": "deep",
-   "manual_check": null
-  },
-  {
-   "name": "FC KTP Juniorit",
-   "town": "Kotka",
-   "website": "https://fcktpjuniorit.fi/",
-   "tournaments_page": "https://fcktpjuniorit.fi/turnaukset/ktp-cup/",
-   "platforms": [
-    "myclub",
-    "turnauspolku"
-   ],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "ktp-cup",
-    "ktp-tyttoturnaus"
-   ],
-   "palloliitto_id": "2900",
-   "note": "KTP Cup 2027 ja Tyttöturnaus 2027 sivuilla"
-  },
-  {
-   "name": "FC Lahti ry (juniorit)",
-   "town": "Lahti",
-   "website": "https://www.fclahtijuniorit.fi/",
-   "tournaments_page": "https://www.fclahtijuniorit.fi/",
-   "platforms": [
-    "jopox"
-   ],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "fc-lahti-tytto-soccer",
-    "lahti-soccer",
-    "masto-cup",
-    "masto-cup-talvi-soveltava",
-    "masto-cup-talvi-t12",
-    "masto-cup-talvi-t13"
-   ]
-  },
-  {
-   "name": "FC Viikingit",
-   "town": "Helsinki",
-   "website": "https://www.fcviikingit.com/",
-   "tournaments_page": null,
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "fc-viikingit-kevatfestivaalit",
-    "fc-viikingit-syysfestivaalit"
-   ],
-   "palloliitto_id": "12",
-   "note": "Sivusto ei avautunut (yhteysvirhe)"
-  },
-  {
-   "name": "Flamingo United",
-   "town": "Lahti",
-   "website": null,
-   "tournaments_page": null,
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "flambo-futsal-cup"
-   ],
-   "palloliitto_id": "5536",
-   "note": "Ei verkkosivua"
-  },
-  {
-   "name": "Haukilahden Pallo HooGee",
-   "town": "Espoo",
-   "website": "https://www.hoogee.fi/",
-   "tournaments_page": "https://pandacup.fi/",
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "hoogee-panda-cup"
-   ],
-   "note": "Panda Cup 2027 tytöt 16.–18.4., pojat 24.–25.4."
-  },
-  {
-   "name": "Helsingin Jalkapalloklubi (HJK)",
-   "town": "Kerava",
-   "website": "https://www.hjk-j.fi/",
-   "tournaments_page": "https://www.hjk-j.fi/palvelut/turnaukset-ja-sarjat/",
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "hjk-loppiaisturnaus-kerava",
-    "hjk-talviturnaus"
-   ],
-   "note": "Sama sivusto kuin HJK Juniorit"
-  },
-  {
-   "name": "Helsinki Cup",
-   "town": "Helsinki",
-   "website": "https://helsinkicup.fi/",
-   "tournaments_page": "https://helsinkicup.fi/turnausinfo/",
-   "platforms": [
-    "torneopal:helsinkicup"
-   ],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "helsinki-cup"
-   ]
-  },
-  {
-   "name": "HJK Juniorit",
-   "town": "Helsinki",
-   "website": "https://www.hjk-j.fi/palvelut/turnaukset-ja-sarjat/7v7-turnaukset/",
-   "tournaments_page": "https://www.hjk-j.fi/palvelut/turnaukset-ja-sarjat/",
-   "platforms": [
-    "torneopal:hjksyysturnaus",
-    "torneopal:winterliiga"
-   ],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "hjk-7v7-kevatturnaus",
-    "hjk-play-like-a-girl",
-    "hjk-talviturnaus"
-   ],
-   "note": "Syysturnaus (19.–20.9.2026, 4v4/5v5) ja HJK Cup -sivu (hjkcup.fi ei avautunut) tarkistamatta tarkemmin; Winterliiga on sarja"
-  },
-  {
-   "name": "Hyvinkään Palloseura (HyPS)",
-   "town": "Hyvinkää",
-   "website": "https://www.hyps.fi/",
-   "tournaments_page": "https://www.hyps.fi/turnaukset-ja-tapahtumat/",
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "hyvinkaan-5v5-eloturnaus",
-    "hyvinkaan-eloturnaus",
-    "intersport-hyvinkaa-kevatturnaus"
-   ]
-  },
-  {
-   "name": "Hämeenlinnan Jalkapalloseura (HJS)",
-   "town": "Hämeenlinna",
-   "website": "https://www.hjs.fi/",
-   "tournaments_page": "https://www.hjs.fi/",
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "hjs-saastopankki-turnaus",
-    "hjs-stadium-turnaus"
-   ]
-  },
-  {
-   "name": "Kouvolan Jalkapallo (KJP)",
-   "town": "Kouvola",
-   "website": "https://www.kouvolanjalkapallo.fi/",
-   "tournaments_page": "https://www.kouvolanjalkapallo.fi/blog/categories/turnaukset",
-   "platforms": [
-    "torneopal:kevatcup",
-    "torneopal:vappupallocup",
-    "torneopal:tykkimakiturnaus",
-    "torneopal:joulupallocup"
-   ],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "kjp-joulupallo-cup",
-    "kjp-kevat-cup",
-    "kjp-tykkimaki-turnaus",
-    "kjp-vappupallo-cup"
-   ]
-  },
-  {
-   "name": "Käpylä United ja Helsingin Talviliiga",
-   "town": "Helsinki",
-   "website": "https://kevatturnaus.fi/",
-   "tournaments_page": "https://kevatturnaus.fi/",
-   "platforms": [
-    "torneopal:unitedkevatturnaus"
-   ],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "helsingin-kevatturnaus"
-   ],
-   "note": "Syysturnaus 2026 (5.–6.9. ja 12.–13.9.) syysturnaus.fi"
-  },
-  {
-   "name": "Käpylän Pallo (KäPa)",
-   "town": "Helsinki",
-   "website": "https://kapylanpallo.fi/",
-   "tournaments_page": null,
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "kapa-kevatturnaus",
-    "pingviini-cup"
-   ],
-   "note": "Sivusto Cloudflare-haasteen takana myös selaimella; verkkohaku ei löytänyt uusia turnauksia | 2026-12-20: Checked from a normal connection: Kevätturnaus 29.–30.5.2027 and Pingviini Cup 14.–15.8.2027 match our data; Winterliiga is with HJK (hjk-winterliiga).",
-   "depth": "deep",
-   "manual_check": null
-  },
-  {
-   "name": "Nastolan Nopsa",
-   "town": "Lahti",
-   "website": null,
-   "tournaments_page": null,
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "nopsa-cup"
-   ],
-   "palloliitto_id": "310",
-   "note": "Ei verkkosivua"
-  },
-  {
-   "name": "Nummelan Palloseura (NuPS)",
-   "town": "Vihti",
-   "website": "https://www.nups.fi/",
-   "tournaments_page": "https://www.nups.fi/seura/tapahtumat",
-   "platforms": [
-    "myclub",
-    "torneopal:talviliiga"
-   ],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "lapin-kumi-cup"
-   ],
-   "note": "Tapahtumasivulla ei omia turnauksia 2027"
-  },
-  {
-   "name": "Nurmijärven Jalkapalloseura (NJS)",
-   "town": "Nurmijärvi",
-   "website": "https://www.njs.fi/",
-   "tournaments_page": "https://www.njs.fi/",
-   "platforms": [
-    "jopox"
-   ],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "njs-winter-cup",
-    "nurmijarvi-cup"
-   ]
-  },
-  {
-   "name": "Orimattilan Pedot",
-   "town": "Orimattila",
-   "website": "https://www.orimattilanpedot.fi/",
-   "tournaments_page": "https://www.orimattilanpedot.fi/petocup/",
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "orimattilan-pedot-peto-cup"
-   ],
-   "palloliitto_id": "117",
-   "note": "Peto Cup -sivu (60-vuotisjuhlaturnaus 22.–23.5.2027) jo datassa; uutiset ja sivusto luettu selaimella",
-   "depth": "deep",
-   "manual_check": null
-  },
-  {
-   "name": "Pallo-Pojat Juniorit (PPJ)",
-   "town": "Helsinki",
-   "website": "https://ppj.fi/",
-   "tournaments_page": "https://ppj.fi/toiminta/ppjturnaukset/",
-   "platforms": [
-    "myclub",
-    "torneopal"
-   ],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "helsinki-kick-off-cup",
-    "jatkasaari-summer-cup",
-    "ppj-clash-royale-cup",
-    "ppj-girls-cup",
-    "ppj-jatka2020-cup",
-    "ppj-kielo-cup",
-    "ppj-syyscup",
-    "ppj-vaiski-cup"
-   ],
-   "note": "Sivu listaa kaikki PPJ:n ja sen joukkueiden turnaukset 2027"
-  },
-  {
-   "name": "Pallokerho Keski-Uusimaa (PKKU)",
-   "town": "Kerava",
-   "website": "https://www.pkku.fi/",
-   "tournaments_page": "https://pkku.fi/tapahtumat-ja-palvelut/turnaukset",
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "pkku-kotipizza-turnaus",
-    "pkku-loppiaisturnaus",
-    "pkku-talviliiga"
-   ],
-   "note": "Kevät- ja kesäturnauksella ei vielä nimeä sivulla"
-  },
-  {
-   "name": "Palloliitto Eteläinen alue",
-   "town": "Helsinki",
-   "website": "https://www.palloliitto.fi/kilpailut/turnaukset-ja-lopputurnaukset/lasten-karuselliturnaukset",
-   "tournaments_page": "https://www.palloliitto.fi/lasten-karuselliturnaukset",
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "etela-karuselli-kevat"
-   ]
-  },
-  {
-   "name": "Palloliitto Itäinen alue",
-   "town": "Lappeenranta",
-   "website": "https://www.palloliitto.fi/juniorijalkapallon-saimaa-turnaus",
-   "tournaments_page": "https://www.palloliitto.fi/juniorijalkapallon-saimaa-turnaus",
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "saimaa-turnaus"
-   ]
-  },
-  {
-   "name": "PK-35 Juniorit",
-   "town": "Helsinki",
-   "website": "https://juniorit.pk-35.fi/",
-   "tournaments_page": "https://juniorit.pk-35.fi/toiminta/turnaukset/",
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "helsinki-open-pk35"
-   ],
-   "note": "Turnaussivu ilman sisältöä tarkistushetkellä"
-  },
-  {
-   "name": "Puotinkylän Valtti",
-   "town": "Helsinki",
-   "website": "https://valtti.fi/",
-   "tournaments_page": null,
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "valtti-p17-kevatturnaus",
-    "valtti-p2019-kevatturnaus",
-    "valtti-spring-cup"
-   ],
-   "palloliitto_id": "10",
-   "note": "valtti.fi on eri organisaation (työpaja) sivusto; seuran oikea sivu etsittävä"
-  },
-  {
-   "name": "Riihimäen Palloseura (RiPS)",
-   "town": "Riihimäki",
-   "website": "https://www.riihimaenpalloseura.fi/turnaukset-ja-leirit/rips-cup/",
-   "tournaments_page": "https://www.riihimaenpalloseura.fi/turnaukset-ja-leirit/",
-   "platforms": [
-    "torneopal:ripscup",
-    "torneopal:ripskesa",
-    "torneopal:ripssyys"
-   ],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "rips-cup",
-    "rips-kesaturnaus",
-    "rips-syysturnaus"
-   ],
-   "note": "RiPS Cup, Kesäturnaus 12.6.2027 ja Syysturnaus 11.9.2027 jo datassa; turnaussivut luettu selaimella",
-   "depth": "deep",
-   "manual_check": null
-  },
-  {
-   "name": "Stadi Cup ry",
-   "town": "Helsinki",
-   "website": "https://stadicup.fi/",
-   "tournaments_page": "https://stadicup.fi/fi/turnausinfo/",
-   "platforms": [
-    "torneopal:stadicup"
-   ],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "stadi-cup"
-   ]
-  },
-  {
-   "name": "Suomen Palloliitto",
-   "town": "Espoo",
-   "website": "https://www.palloliitto.fi/kilpailut/turnaukset-ja-lopputurnaukset/simo-syrjavaara-futsal-cup",
-   "tournaments_page": "https://www.palloliitto.fi/simo-syrjavaara-futsal-cup",
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "simo-syrjavaara-futsal-cup"
-   ]
-  },
-  {
-   "name": "Tikkurilan Palloseura (TiPS)",
-   "town": "Vantaa",
-   "website": "https://www.tikkurilacup.fi/",
-   "tournaments_page": null,
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "one-day-challenge-cup",
-    "tikkurila-cup"
-   ],
-   "note": "Tikkurila Cup 30.7.–1.8.2027 jo datassa (one-day-challenge-cup / tikkurila-cup); tikkurilacup.fi ja tikkurilanpalloseura.fi Cloudflare-haasteen takana; verkkohaku: ei uutta | 2026-12-20: Checked from a normal connection: only Tikkurila Cup on /toiminta/turnaukset; team-run cups (T16-18 Cup 2025, RMK-Auto Cup 2024) have no newer edition. Watch https://tikkurilanpalloseura.fi/uutiset",
-   "depth": "deep",
-   "manual_check": null
-  },
-  {
-   "name": "Union Plaani",
-   "town": "Heinola",
-   "website": null,
-   "tournaments_page": null,
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "union-plaani-heinola-turnaus-elokuu",
-    "union-plaani-heinola-turnaus-kesa"
-   ],
-   "palloliitto_id": "3335",
-   "note": "Ei verkkosivua"
-  },
-  {
-   "name": "Vantaan Jalkapalloseura (VJS)",
-   "town": "Vantaa",
-   "website": "https://vjs.fi/",
-   "tournaments_page": "https://vjs.fi/",
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "talvi-vantaa-cup",
-    "vantaa-cup"
-   ]
-  },
-  {
-   "name": "AC Pelipaikka",
-   "short": null,
-   "town": "Helsinki",
-   "website": null,
-   "tournaments_page": null,
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "4370",
-   "note": "Ei verkkosivua; verkkohaku 'AC Pelipaikka turnaus 2027' ei tuottanut mitään.",
-   "depth": "deep"
-  },
-  {
-   "name": "ATW United",
-   "short": "ATW United",
-   "town": "Espoo",
-   "website": "https://www.atwunited.com",
-   "tournaments_page": null,
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "6140",
-   "note": "Etusivu ja uutiset tarkistettu, ei turnauksia; haku ei tuottanut mitään.",
-   "depth": "deep"
-  },
-  {
-   "name": "Askolan Urheilijat",
-   "short": "AskU",
-   "town": "Askola",
-   "website": "https://www.AskU.fi",
-   "tournaments_page": "https://www.asku.fi/tapahtumat/",
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "650",
-   "note": "Selaimella avattu: etusivu, /tapahtumat/ (ei tapahtumia), Palloilu; vain hippokisat ja seuran muut tapahtumat. Ei jalkapalloturnausta. Haettu myös nimellä + turnaus.",
-   "depth": "deep"
-  },
-  {
-   "name": "Athene Football Club",
-   "short": "Athene",
-   "town": "Porvoo",
-   "website": "https://www.athenefc.fi",
-   "tournaments_page": null,
-   "platforms": [
-    "jopox"
-   ],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "5794",
-   "note": "Etusivu, tapahtumakalenteri ja haku 'Athene Porvoo turnaus 2027' tarkistettu; ei omia turnauksia.",
-   "depth": "deep"
-  },
-  {
-   "name": "Atlantis FC Helsinki",
-   "short": "Atlantis FC",
-   "town": "Helsinki",
-   "website": "https://www.atlantisfc.fi/",
-   "tournaments_page": null,
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "187",
-   "note": "Sivusto on kehyssivusto; sisältökehyksessä ei turnauksia. Haku 'Atlantis FC turnaus 2027' ei tuottanut mitään.",
-   "depth": "deep"
-  },
-  {
-   "name": "Bollklubben -46",
-   "short": "BK-46",
-   "town": "Raasepori",
-   "website": "https://bk46.fi",
-   "tournaments_page": null,
-   "platforms": [
-    "jopox"
-   ],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "67",
-   "note": "Etusivu ja haku tarkistettu; vain talviliigaotteluita (Nups, Tups) ja leiri, ei omaa turnausta.",
-   "depth": "deep"
-  },
-  {
-   "name": "Borgå Akilles - Porvoon Akilles",
-   "short": "Akilles",
-   "town": "Porvoo",
-   "website": "https://www.akilles.fi/fotboll",
-   "tournaments_page": null,
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "290",
-   "note": "Jalkapallosivu ja joukkuesivut luettu, vain Instagram-mainintoja vieraista turnauksista (UJL, Sipoon talvisarja); oman turnauksen etsintä hauilla ei tuottanut mitään.",
-   "depth": "deep"
-  },
-  {
-   "name": "Ekenäs Idrottsförening",
-   "short": "EIF",
-   "town": "Raasepori",
-   "website": "https://eif.jopox.fi",
-   "tournaments_page": null,
-   "platforms": [
-    "jopox"
-   ],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "ekenas-santa-fe-cup"
-   ],
-   "palloliitto_id": "188",
-   "note": "Jopox-etusivu: vain tapahtumat (jalkapallokoulut) ja talvisarjaottelut; ei omia turnauksia. Haku 'EIF turnering 2027' ei tuonut mitään.",
-   "depth": "deep"
-  },
-  {
-   "name": "Elimäen Vauhti",
-   "short": "FC Villisiat",
-   "town": "Kouvola",
-   "website": "http://fcvillisiat.net/",
-   "tournaments_page": null,
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "3202",
-   "note": "Sivusto ei aukea (502 myös selaimella); verkkohaku ei löytänyt turnauksia | 2026-12-20: site works at http://fcvillisiat.net/ (wrong address or HTTPS certificate before); requeued.",
-   "manual_check": "Site has only 2011-2022 articles; news is on Facebook. Check Facebook for tournaments",
-   "depth": "deep"
-  },
-  {
-   "name": "Esbo Bollklubb",
-   "short": "EBK",
-   "town": "Espoo",
-   "website": "https://ebk.fi",
-   "tournaments_page": "https://www.ebk.fi/palvelut/tapahtumat/",
-   "platforms": [
-    "myclub"
-   ],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "34",
-   "note": "Tapahtumasivulla vain ottelukalenteri"
-  },
-  {
-   "name": "Espoon Palloseuran Jalkapallo",
-   "short": "EPS",
-   "town": "Espoo",
-   "website": "https://www.espoonpalloseura.fi",
-   "tournaments_page": "https://www.espoonpalloseura.fi/tapahtumat/turnaukset/",
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "espoon-talvisarja"
-   ],
-   "palloliitto_id": "69",
-   "note": "Sama kuin EPS, tarkistettu aiemmin"
-  },
-  {
-   "name": "Espoon Tikka",
-   "short": "Tikka",
-   "town": "Espoo",
-   "website": "https://www.espoontikka.fi",
-   "tournaments_page": null,
-   "platforms": [],
-   "last_checked": null,
-   "tournament_ids": [],
-   "palloliitto_id": "204",
-   "note": "Sivusto ei aukea (502 myös selaimella); verkkohaku ei löytänyt turnauksia | 2026-12-20: site works at https://www.espoontikka.fi (wrong address or HTTPS certificate before); requeued.",
-   "manual_check": null
-  },
-  {
-   "name": "Etelä-Espoon Pallo",
-   "short": "EsPa",
-   "town": "Espoo",
-   "website": "https://www.etelaespoonpallo.fi/",
-   "tournaments_page": "https://www.etelaespoonpallo.fi/espa-turnaus",
-   "platforms": [
-    "myclub"
-   ],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "espa-iso-omena-turnaus"
-   ],
-   "palloliitto_id": "169"
-  },
-  {
-   "name": "Etelä-Vantaan Urheilijat",
-   "short": "EVU",
-   "town": "Vantaa",
-   "website": "https://evu.fi",
-   "tournaments_page": "https://www.evu.fi/tapahtumat/",
-   "platforms": [
-    "myclub"
-   ],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "2261",
-   "note": "Vain sisäinen EVU Cup -toimihenkilöturnaus 20.12.; ei junioriturnauksia"
-  },
-  {
-   "name": "F.C. Heimo",
-   "short": "F.C. Heimo",
-   "town": "Espoo",
-   "website": "https://heimo.fi",
-   "tournaments_page": "https://heimo.fi/heimo/tapahtumat/",
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "4168",
-   "note": "Tapahtumissa vain edustusottelut"
-  },
-  {
-   "name": "FC 10 Helsinki",
-   "short": "FC 10",
-   "town": "Helsinki",
-   "website": "https://fc10.fi",
-   "tournaments_page": null,
-   "platforms": [
-    "nimenhuuto"
-   ],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "5716",
-   "note": "Etusivu ja Pelit & Treenit tarkistettu; vain futsal-sarjat, ei turnauksia.",
-   "depth": "deep"
-  },
-  {
-   "name": "FC Asikkala",
-   "short": "FCA",
-   "town": "Asikkala",
-   "website": "https://fcasikkala.fi",
-   "tournaments_page": "https://fcasikkala.fi/tapahtumat/",
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "3713",
-   "note": "Ei tulevia turnauksia; Pienten kuntien mestaruusturnaus pelattu 5.–6.9.2026"
-  },
-  {
-   "name": "FC Espoo",
-   "short": "FC Espoo",
-   "town": "Espoo",
-   "website": "https://www.fcespoo.fi",
-   "tournaments_page": null,
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "20",
-   "note": "Sivusto ei aukea (yhteys estetty); verkkohaku ei löytänyt turnauksia",
-   "depth": "deep",
-   "manual_check": "FC Espoo: sivusto ei aukea, turnaukset tarkistamatta, https://www.fcespoo.fi | 2026-12-20: domain fcespoo.fi does not resolve from a normal connection either (site gone, not blocked); look for a new site or social media"
-  },
-  {
-   "name": "FC Fortuna Helsinki",
-   "short": "FC Fortuna",
-   "town": "Helsinki",
-   "website": "https://fi.fcfortuna.fi",
-   "tournaments_page": null,
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "3641",
-   "note": "Etusivu ja haku tarkistettu; vain talviliigat (P12/P14/P15), ei omia turnauksia.",
-   "depth": "deep"
-  },
-  {
-   "name": "FC Futura Porvoo",
-   "short": "FC Futura",
-   "town": "Porvoo",
-   "website": "https://fcfutura.fi/",
-   "tournaments_page": null,
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "134",
-   "note": "Etusivu ja valikot: vain edustusuutisia (Suomen Cup, Regions' Cup), ei junioriturnauksia.",
-   "depth": "deep"
-  },
-  {
-   "name": "FC Germania Helsinki",
-   "short": "FC Germania",
-   "town": "Helsinki",
-   "website": "https://fcgermania.fi/en/home-english/",
-   "tournaments_page": null,
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "3678",
-   "note": "Selaimella avattu; sitemapin (196 URL) uutiset vain seuran uutiskirjeitä ja joukkueuutisia, ei turnausta. fudisturnaus.com ja Palloliitto: ei seuran turnausta.",
-   "depth": "deep"
-  },
-  {
-   "name": "FC Haxi",
-   "short": "FC Haxi",
-   "town": "Vantaa",
-   "website": null,
-   "tournaments_page": null,
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "5843",
-   "note": "Ei verkkosivua; verkkohaku 'FC Haxi turnaus 2027' ei löytänyt omaa turnausta.",
-   "depth": "deep"
-  },
-  {
-   "name": "FC Heimo",
-   "short": "FC Heimo",
-   "town": null,
-   "website": null,
-   "tournaments_page": null,
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "5974",
-   "note": "Ei verkkosivua. Haettu nimellä + turnaus, fudisturnaus.com ja Palloliiton rekisteri: ei turnauksia.",
-   "depth": "deep"
-  },
-  {
-   "name": "FC Honka",
-   "short": "FC Honka",
-   "town": "Espoo",
-   "website": "https://fchonka.fi",
-   "tournaments_page": "https://fchonka.fi/palvelut/tapahtumat/",
-   "platforms": [
-    "torneopal:honkakevatturnaus2027",
-    "torneopal:fchonkapelitallit"
-   ],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "honka-pelitallit",
-    "honka-stadium-kevatturnaus"
-   ],
-   "palloliitto_id": "74",
-   "note": "Espoon Liiga on sarja (ei lisätty)"
-  },
-  {
-   "name": "FC Jenga Team",
-   "short": "FC Jenga Team",
-   "town": "Iitti",
-   "website": "https://www.jengateam.fi/",
-   "tournaments_page": "https://www.jengateam.fi/uutiset/66778/iitti-cup-315",
-   "platforms": [
-    "jopox"
-   ],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "iitti-cup"
-   ],
-   "palloliitto_id": "5534"
-  },
-  {
-   "name": "FC KTP Kotka",
-   "short": "FC KTP Kotka",
-   "town": "Kotka",
-   "website": "https://fcktp.fi",
-   "tournaments_page": "https://fcktpjuniorit.fi/",
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "ktp-cup",
-    "ktp-tyttoturnaus"
-   ],
-   "palloliitto_id": "3437",
-   "note": "fcktp.fi 402; juniorisivu fcktpjuniorit.fi aukesi: KTP Cup 7.–8.8.2027 ja Tyttöturnaus 15.–16.5.2027, molemmat jo datassa. Ei uusia.",
-   "depth": "deep"
-  },
-  {
-   "name": "FC Kapina",
-   "short": "FC Kapina",
-   "town": "Mäntsälä",
-   "website": "https://fckapina.fi/",
-   "tournaments_page": null,
-   "platforms": [
-    "jopox",
-    "torneopal:sipoonenergiatalvisarja2526"
-   ],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "3675",
-   "note": "Uutiset, leiritoiminta ja etusivu luettu selaimella; ei turnauksia 2026–2027",
-   "depth": "deep",
-   "manual_check": null
-  },
-  {
-   "name": "FC Kasiysi Espoo",
-   "short": "Kasiysi",
-   "town": "Espoo",
-   "website": "https://www.fckasiysiespoo.fi",
-   "tournaments_page": "https://www.fckasiysiespoo.fi/tapahtumat-kasiysi/",
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "41",
-   "note": "Selaimella avattu: /tapahtumat-kasiysi/ ja /leirit/. Vain leirit (talvilomaleiri 22.–24.2.2027, kesäleirit 7.–18.6.2027) ja kevätrieha 8.5.2027; ei junioriturnausta. (Leirit eivät kuulu kalenteriin.)",
-   "depth": "deep"
-  },
-  {
-   "name": "FC Kirkkonummi FC Kyrkslätt",
-   "short": "FC Kirkkonummi",
-   "town": "Kirkkonummi",
-   "website": "https://fckirkkonummi.fi/",
-   "tournaments_page": "https://fckirkkonummi.fi/turnaukset/",
-   "platforms": [
-    "gameresultsonline"
-   ],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "fc-kirkkonummi-soraliike-lindberg-cup"
-   ],
-   "palloliitto_id": "4132",
-   "note": "Espoon Liiga -päivät ovat sarjapelejä"
-  },
-  {
-   "name": "FC Kontu",
-   "short": "FC Kontu",
-   "town": "Helsinki",
-   "website": "https://www.fckontu.fi",
-   "tournaments_page": "https://www.fckontu.fi/seura/3268/turnaukset",
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "171",
-   "note": "Turnaukset-sivu vain ohje turnauksen järjestämisestä, ei omia turnauksia; haku ei tuottanut mitään.",
-   "depth": "deep"
-  },
-  {
-   "name": "FC LAHTI",
-   "short": "FC Lahti",
-   "town": "Lahti",
-   "website": "https://www.fclahti.fi",
-   "tournaments_page": null,
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "fc-lahti-tytto-soccer"
-   ],
-   "palloliitto_id": "624",
-   "note": "Etusivu ja haku tarkistettu; sivulla ei junioriturnauksia (vain Liigacup-uutinen). Tytto Soccer on jo datassa.",
-   "depth": "deep"
-  },
-  {
-   "name": "FC LaPa",
-   "short": "FC LaPa",
-   "town": "Lappeenranta",
-   "website": "https://www.fclapa.fi/",
-   "tournaments_page": "https://www.fclapa.fi/",
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "kjp-joulupallo-cup"
-   ],
-   "palloliitto_id": "744",
-   "note": "Joulupallo Cup on KJP:n turnaus (Kouvola) jo datassa"
-  },
-  {
-   "name": "FC Loviisa FC Lovisa",
-   "short": "FC Loviisa",
-   "town": "Loviisa",
-   "website": "https://www.fcloviisa.fi",
-   "tournaments_page": null,
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "317",
-   "note": "Etusivu ja valikko tarkistettu; ei turnauksia. Lovariliiga on sarja, ei turnaus.",
-   "depth": "deep"
-  },
-  {
-   "name": "FC Länsi-Uusimaa",
-   "short": "FC L-U",
-   "town": "Lohja",
-   "website": "https://www.fc-lansi-uusimaa.fi",
-   "tournaments_page": null,
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "4204",
-   "note": "Sivusto avautui, valikossa vain joukkueet ja yhteystiedot; haku 'turnaus 2027' ei tuottanut mitään.",
-   "depth": "deep"
-  },
-  {
-   "name": "FC Peli-Karhut",
-   "short": "FC PeKa",
-   "town": "Kotka",
-   "website": "https://www.fcpelikarhut.fi",
-   "tournaments_page": null,
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "5928",
-   "note": "Etusivu ja valikko luettu; vain Talvilomaviikon futistapahtuma ja Tenavafutis 2026, ei turnausta 2027. Verkkohaku ei löytänyt turnausta.",
-   "depth": "deep"
-  },
-  {
-   "name": "FC Peltirumpu",
-   "short": "FC Peltirumpu",
-   "town": "Kouvola",
-   "website": "https://fcpeltirumpu.fi",
-   "tournaments_page": null,
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "3231",
-   "note": "Etusivu luettu; ei turnauksia; verkkohaku ei löytänyt",
-   "depth": "deep",
-   "manual_check": null
-  },
-  {
-   "name": "FC Ronaldo",
-   "short": null,
-   "town": "Helsinki",
-   "website": null,
-   "tournaments_page": null,
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "1290",
-   "note": "Ei verkkosivua; Palloliiton rekisterissä ja fudisturnaus.comissa ei seuran turnauksia.",
-   "depth": "deep"
-  },
-  {
-   "name": "FC Saukkolan Pallo",
-   "short": "FC SauPa",
-   "town": "Lohja",
-   "website": "https://www.saukkolanpallo.fi/",
-   "tournaments_page": null,
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "2349",
-   "note": "Selaimella avattu (MyClub-sivusto): etusivun uutiset (koko kylän fudispäivä 24.5.2026, joukkueet); sitemapissa 2 URL, ei turnaussivua. Ei kutsuturnausta.",
-   "depth": "deep"
-  },
-  {
-   "name": "FC Tuusula",
-   "short": "FC Tuusula",
-   "town": "Tuusula",
-   "website": "https://fctuusula.fi",
-   "tournaments_page": null,
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "2639",
-   "note": "Etusivu ja valikko tarkistettu, ei turnauksia; sitemap 404; haku ei tuottanut mitään.",
-   "depth": "deep"
-  },
-  {
-   "name": "FC WILD",
-   "short": "FC WILD",
-   "town": "Kirkkonummi",
-   "website": "https://www.fcwild.fi",
-   "tournaments_page": "https://www.fcwild.fi/tapahtumat/",
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "246",
-   "note": "Etusivu ja Tapahtumat-sivu ilman turnauslistausta (vain futisleirit); haut ei tuloksia. Ajankohtaista-sivua ei erikseen luettu.",
-   "depth": "deep"
-  },
-  {
-   "name": "Golden Futsal Team",
-   "short": "GFT",
-   "town": "Espoo",
-   "website": "https://gft.fi",
-   "tournaments_page": null,
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "2825",
-   "note": "Etusivu, uutiset ja haku tarkistettu; ei turnauksia.",
-   "depth": "deep"
-  },
-  {
-   "name": "GrIFK - Fotboll",
-   "short": "GrIFK",
-   "town": "Kauniainen",
-   "website": "https://www.grifkfotboll.fi",
-   "tournaments_page": null,
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "grifk-mcdonalds-talviliiga",
-    "kurre-cup",
-    "lansi-uudenmaan-liiga"
-   ],
-   "palloliitto_id": "86",
-   "note": "Sivusto ei avautunut tästä ympäristöstä (yhteys estetty/palvelin ei vastannut), ei kierretty. Haettu: '<seura> turnaus 2027' ja seuran nimi + junioriturnaus; Palloliiton rekisteri ja fudisturnaus.com -rajapinta (ei seuran turnauksia). Ei voitu varmistaa sivulta. Palloliiton rekisterissä seuralta Intersport Talvisarja 2026–2027 (GrIFK Areena, 19.10.2026–9.4.2027) ja McDonalds Talviliiga 2026–2027 (24.10.2026–4.4.2027); omaa sivua ei saatu auki, joten ei lisätty. | 2026-12-20: Checked from a normal connection: Talviliiga, Kurre Cup, Länsi-Uudenmaan Liiga added; Intersport Talvisarja is adult only.",
-   "depth": "deep",
-   "manual_check": null
-  },
-  {
-   "name": "HIFK Soccer",
-   "short": "HIFK",
-   "town": "Helsinki",
-   "website": "https://hifkfotboll.fi",
-   "tournaments_page": "https://hifkfotboll.fi/",
-   "platforms": [
-    "torneopal"
-   ],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "hifk-palis-cup"
-   ],
-   "palloliitto_id": "82",
-   "note": "Palis Cup on aikuisten turnaus"
-  },
-  {
-   "name": "Hait Karkkila",
-   "short": "Hait",
-   "town": "Karkkila",
-   "website": "https://fi-fi.facebook.com/hait.karkkila/",
-   "tournaments_page": null,
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "3759",
-   "note": "Vain Facebook-sivu (kirjautumisseinä, ei avattu). Haku \"Hait Karkkila jalkapallo turnaus 2027\": ei tuloksia. Ei voitu varmistaa.",
-   "depth": "deep",
-   "manual_check": "No readable website (Facebook only or none): check the club's own channels for tournaments https://fi-fi.facebook.com/hait.karkkila/"
-  },
-  {
-   "name": "Halkian Alku",
-   "short": "HAlku",
-   "town": "Pornainen",
-   "website": "https://halkianalku.com",
-   "tournaments_page": "https://halkianalku.com",
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "halkian-alku-nykanen-turnaus",
-    "halkian-alku-ohipotkut"
-   ],
-   "palloliitto_id": "388",
-   "note": "Selaimella avattu etusivu ja uutiset. Löytyi kaksi turnausta (molemmat 2026 syyskuussa, 2027 ei vielä): Ohipotkut (la 5.9.2026, Parkkojan nurmi, Pornainen) ja HAlku P1617 -joukkueen Kuljetus T&J Nykänen turnaus (su 6.9.2026). Lisätty tietokantaan.",
-   "depth": "deep"
-  },
-  {
-   "name": "Haminan Pallo-kissat",
-   "short": "HaPK",
-   "town": "Hamina",
-   "website": "https://hapk.fi/",
-   "tournaments_page": "https://hapk.fi/tapahtumat/",
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "2892",
-   "note": "Tapahtumakalenteri tyhjä, sitemap ja uutiset luettu; vain Nappulaliiga/perhefutis (ei turnaus)",
-   "depth": "deep",
-   "manual_check": null
-  },
-  {
-   "name": "Haukilahden Pallo HooGee Gäddviks Boll HooGee",
-   "short": "HooGee",
-   "town": "Espoo",
-   "website": "https://www.hoogee.fi/",
-   "tournaments_page": "https://www.hoogee.fi/",
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "hoogee-panda-cup"
-   ],
-   "palloliitto_id": "99"
-  },
-  {
-   "name": "Hausjärven Pallojuniorit",
-   "short": "HausPA",
-   "town": "Hausjärvi",
-   "website": "https://www.hauspa.fi/",
-   "tournaments_page": null,
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "2827",
-   "note": "Etusivu ja navigaatio tarkistettu, ei turnauksia; haku ei tuottanut mitään.",
-   "depth": "deep"
-  },
-  {
-   "name": "Heinolan Palloilijat -47",
-   "short": "HP-47",
-   "town": "Heinola",
-   "website": "https://www.hp47.fi",
-   "tournaments_page": null,
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "2893",
-   "note": "Selaimella avattu: sivusto on pääosin historiaa (turnaustuloksia 2012–2018), ei tulevia turnauksia; sitemap (320 URL) läpi.",
-   "depth": "deep"
-  },
-  {
-   "name": "Helsingin Jalkapalloklubi",
-   "short": "HJK",
-   "town": "Helsinki",
-   "website": "https://www.hjk-j.fi/",
-   "tournaments_page": "https://www.hjk-j.fi/palvelut/turnaukset-ja-sarjat/",
-   "platforms": [
-    "torneopal"
-   ],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "hjk-winterliiga",
-    "hjk-talviturnaus",
-    "hjk-syysturnaus",
-    "hjk-7v7-kevatturnaus"
-   ],
-   "palloliitto_id": "1",
-   "note": "Helsingin Liiga 2027 on sarja (ei lisätty)"
-  },
-  {
-   "name": "Helsingin Jalkapalloklubin Liiga-HJK",
-   "short": "HJK",
-   "town": "Helsinki",
-   "website": "https://hjk.fi",
-   "tournaments_page": "https://www.hjk-j.fi/palvelut/turnaukset-ja-sarjat/",
-   "platforms": [
-    "torneopal"
-   ],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "hjk-7v7-kevatturnaus",
-    "hjk-syysturnaus",
-    "hjk-talviturnaus",
-    "hjk-winterliiga",
-    "hjk-play-like-a-girl"
-   ],
-   "palloliitto_id": "2611",
-   "note": "Juniorisivu hjk-j.fi: 7v7, Talviturnaus 2027 (30.-31.1.), Syysturnaus, Winterliiga, PLAG ovat datassa. Helsingin Liiga 2027 on sarja (ei turnaus, jätetty pois erästä). HJK Cup (hjkcup.fi) ei ole datassa mutta sivu antoi 503 eikä 2027-tietoa löytynyt; ei voitu varmistaa.",
-   "depth": "deep"
-  },
-  {
-   "name": "Helsingin Palloseura",
-   "short": "HPS",
-   "town": "Helsinki",
-   "website": "https://www.hps.fi/",
-   "tournaments_page": "https://www.hps.fi/turnaukset/",
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "pakila-cup-p2018",
-    "pakila-cup-p2019",
-    "pakila-cup-t2015"
-   ],
-   "palloliitto_id": "5",
-   "note": "Selaimella avattu /turnaukset/: Pakila Cup -sarja. Lisätty Pakila Cup P2019 (23.5.2027), T2015 (15.5.2027) ja P2018 (2026 mennyt, 2027 ei julkaistu). Pakila Cup T2014 -sivu 404; päiväkotiturnaus keväällä 2027 ilman päivää (ei lisätty).",
-   "depth": "deep"
-  },
-  {
-   "name": "Helsingin Ponnistus",
-   "short": "Ponnistus",
-   "town": "Helsinki",
-   "website": "https://www.helsinginponnistus.fi",
-   "tournaments_page": "https://www.helsinginponnistus.fi/turnaukset/",
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "ponnari-cup-p2018",
-    "ponnari-cup-p2017"
-   ],
-   "palloliitto_id": "79"
-  },
-  {
-   "name": "HerTo",
-   "short": "HerTo",
-   "town": "Helsinki",
-   "website": "https://herto.fi",
-   "tournaments_page": null,
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "221",
-   "note": "Etusivu, ajankohtaista ja haku tarkistettu; vain kesäleirit, ei turnauksia.",
-   "depth": "deep"
-  },
-  {
-   "name": "Hyvinkään Palloseura",
-   "short": "HyPS",
-   "town": "Hyvinkää",
-   "website": "https://www.hyps.fi",
-   "tournaments_page": "https://www.hyps.fi/turnaukset-ja-tapahtumat/",
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "intersport-hyvinkaa-kevatturnaus",
-    "hyvinkaan-eloturnaus",
-    "hyvinkaan-5v5-eloturnaus"
-   ],
-   "palloliitto_id": "162"
-  },
-  {
-   "name": "Hämeenlinnan Jalkapalloseura",
-   "short": "HJS",
-   "town": "Hämeenlinna",
-   "website": "https://juniorit.hjs.fi",
-   "tournaments_page": "https://juniorit.hjs.fi",
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "hjs-stadium-turnaus",
-    "hjs-saastopankki-turnaus"
-   ],
-   "palloliitto_id": "2831",
-   "note": "Talviturnaukset 2026–2027 (talviturnaus.hjs.fi) ei tarkistettu tarkemmin"
-  },
-  {
-   "name": "IF Gnistan",
-   "short": "IF Gnistan",
-   "town": "Helsinki",
-   "website": "https://gnistan.fi",
-   "tournaments_page": "https://gnistan.fi/turnaukset/",
-   "platforms": [
-    "myclub"
-   ],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "14",
-   "note": "Turnaussivu listaa 6 turnausta, jokainen sivu tarkistettu. Vain Aktia Wapputurnaus on 2027-painos (1.-2.5.2027); muista 2026 (tai 2024) tiedot. Kaikki puuttuvat datasta.",
-   "depth": "deep"
-  },
-  {
-   "name": "IIF Fotboll/Jalkapallo",
-   "short": "IIF",
-   "town": "Inkoo",
-   "website": "https://www.iif-fotboll.fi",
-   "tournaments_page": null,
-   "platforms": [
-    "jopox"
-   ],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "3513",
-   "note": "Vain talvisarjaotteluita ja liikuntakilpailu 'IIF kesäkisa' (ei jalkapalloturnaus). Ei omia turnauksia.",
-   "depth": "deep"
-  },
-  {
-   "name": "Icehearts",
-   "short": "Suomen Icehearts",
-   "town": "Vantaa",
-   "website": "https://icehearts.fi",
-   "tournaments_page": null,
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "5349",
-   "note": "Etusivu luettu, ei jalkapalloturnauksia; verkkohaku ei tuottanut mitään. Sosiaalinen toimintamalli, ei turnausjärjestäjä.",
-   "depth": "deep"
-  },
-  {
-   "name": "Idrottsföreningen Sibbo-Vargarna",
-   "short": "Sibbo-Vargarna",
-   "town": "Sipoo",
-   "website": "https://sibbo-vargarna.fi/",
-   "tournaments_page": "https://sibbo-vargarna.fi/fi/jalkapallo/tapahtumat/",
-   "platforms": [
-    "myclub"
-   ],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "sibbo-cup",
-    "sipoon-kevatturnaus",
-    "vbo-syysturnaus-sipoossa"
-   ],
-   "palloliitto_id": "56",
-   "note": "Winterliga/Sibbo Energi Vinterserie ovat sarjoja (ei lisätty)"
-  },
-  {
-   "name": "Iittalan Pallo",
-   "short": "IPa",
-   "town": "Hämeenlinna",
-   "website": "https://iittalanpallo.fi",
-   "tournaments_page": "https://iittalanpallo.fi/menneet-tapahtumat",
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "2832",
-   "note": "Iittala Cup vain Menneet tapahtumat -osiossa (2020 peruttu, muistio 2026); ei ilmoitettua 2027-turnausta | 2026-12-20: Iittala Cup last mentioned 2020 (cancelled); subpages broken. Treated as discontinued.",
-   "depth": "deep",
-   "manual_check": null
-  },
-  {
-   "name": "Inter Nuuksio",
-   "short": "Football Club Internazionale Nuuksio",
-   "town": "Espoo",
-   "website": null,
-   "tournaments_page": null,
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "6137",
-   "note": "Ei verkkosivua. Haku nimellä + turnaus: ei tuloksia.",
-   "depth": "deep"
-  },
-  {
-   "name": "Itä-Hakkilan Kilpa",
-   "short": "I-HK",
-   "town": "Vantaa",
-   "website": "https://ita-hakkilankilpa.fi/",
-   "tournaments_page": "https://ita-hakkilankilpa.fi/",
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "i-hk-cup",
-    "i-hk-spring-rush",
-    "ihk-kevatturnaus"
-   ],
-   "palloliitto_id": "233"
-  },
-  {
-   "name": "JaPS Juniorit",
-   "short": "Jalkarannan Palloseura Juniorit",
-   "town": "Lahti",
-   "website": "https://www.jalkarannanpalloseura.fi",
-   "tournaments_page": null,
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "5995",
-   "note": "Sivusto (etusivu, juniorit) ei listaa omia turnauksia; haku ei tuottanut mitään.",
-   "depth": "deep"
-  },
-  {
-   "name": "Jalkarannan palloseura",
-   "short": "JAPS",
-   "town": "Lahti",
-   "website": "https://www.jalkarannanpalloseura.fi",
-   "tournaments_page": null,
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "3656",
-   "note": "Etusivu luettu; ei turnauksia; verkkohaku ei löytänyt",
-   "depth": "deep",
-   "manual_check": null
-  },
-  {
-   "name": "Jokelan Kisa",
-   "short": "JoKi",
-   "town": "Tuusula",
-   "website": "https://jokelankisa.net",
-   "tournaments_page": null,
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "491",
-   "note": "Tapahtumat-sivu tyhjä (2022-teksti); joukkuesivut: ei turnauksia",
-   "depth": "deep",
-   "manual_check": null
-  },
-  {
-   "name": "Jokerit Football Club",
-   "short": "Jokerit FC",
-   "town": "Helsinki",
-   "website": "https://www.jokeritfc.fi",
-   "tournaments_page": null,
-   "platforms": [
-    "GameResultsOnline"
-   ],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "846",
-   "note": "Etusivulla ei turnauksia; haut eivät löytäneet jalkapalloturnauksia 2027 (jääkiekko-osumia).",
-   "depth": "deep"
-  },
-  {
-   "name": "Joutsenon Kullervo",
-   "short": "Kultsu",
-   "town": "Lappeenranta",
-   "website": "https://joutsenonkullervo.yhdistysavain.fi/jalkapallo/",
-   "tournaments_page": "https://joutsenonkullervo.yhdistysavain.fi/jalkapallo/tapahtumat-2/",
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "2896",
-   "note": "Selaimella avattu jalkapallo-osio: tapahtumat-sivulla vain futsal-kauden 26/27 pelit; sitemapissa ei jalkapalloturnausta (muut lajit).",
-   "depth": "deep"
-  },
-  {
-   "name": "Jäntevä",
-   "short": "Jäntevä",
-   "town": "Kotka",
-   "website": "https://janteva.sporttisaitti.com/",
-   "tournaments_page": "https://janteva.sporttisaitti.com/tapahtumat/",
-   "platforms": [
-    "sporttisaitti"
-   ],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "2899",
-   "note": "Tapahtumat-sivu tyhjä selaimella; vain HESA CUP -uutinen 2023",
-   "depth": "deep",
-   "manual_check": null
-  },
-  {
-   "name": "Jäppärä",
-   "short": "Jäppärä",
-   "town": "Kärkölä",
-   "website": "https://jappara.fi",
-   "tournaments_page": "https://jappara.fi/turnaukset/",
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "758",
-   "note": "Tapahtumissa vain Katusähly 2020-2022 (salibandy); ei jalkapalloturnauksia 2026-27.",
-   "depth": "deep"
-  },
-  {
-   "name": "Järvenpään Palloseura",
-   "short": "JäPS",
-   "town": "Järvenpää",
-   "website": "https://www.japs.fi/",
-   "tournaments_page": "https://www.japs.fi/tapahtumat/turnaukset/",
-   "platforms": [
-    "myclub",
-    "torneopal:japstalviturnaukset",
-    "torneopal:jarvenpaacup"
-   ],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "japs-talviturnaukset",
-    "jarvenpaa-cup"
-   ],
-   "palloliitto_id": "72",
-   "note": "Selaimella avattu: Järvenpää Cup 21.–22.8.2027 ja JäPS Talviturnaukset (28.11.2026–20.3.2027), molemmat Torneopalissa. Lisätty. Muut: Uudenmaan junioriliiga (sarja), leirit.",
-   "depth": "deep"
-  },
-  {
-   "name": "Karkkilan Jalkapalloseura",
-   "short": "KJS",
-   "town": "Karkkila",
-   "website": "https://www.karkkilanjalkapalloseura.fi",
-   "tournaments_page": null,
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "281",
-   "note": "Sivusto ei aukea (502 myös selaimella); verkkohaku ei löytänyt turnauksia | 2026-12-20: site works at https://www.karkkilanjalkapalloseura.fi (wrong address or HTTPS certificate before); requeued.",
-   "manual_check": "KJS 17-18 Kevät cup (Ascension Day, 24 teams, at Harju) seen only on a 2025 page; check Facebook for a 2026/2027 edition https://www.karkkilanjalkapalloseura.fi/tiedotteet/kevaet-cup",
-   "depth": "deep"
-  },
-  {
-   "name": "Kauklahden Pyrintö",
-   "short": "KaPy",
-   "town": "Espoo",
-   "website": "https://www.kauklahdenpyrinto.fi/",
-   "tournaments_page": null,
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "217",
-   "note": "Selaimella avattu; sitemap (684 URL) ja joukkueiden tapahtumasivut: vain talvilomaleiri 2027 ja joukkuekohtaisia sisäisiä tapahtumia; ei turnausta.",
-   "depth": "deep"
-  },
-  {
-   "name": "Keimolan Kaiku",
-   "short": "KeiKa",
-   "town": "Vantaa",
-   "website": "https://keika.sporttisaitti.com/",
-   "tournaments_page": null,
-   "platforms": [
-    "sporttisaitti"
-   ],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "198",
-   "note": "Selaimella avattu (sporttisaitti): sitemap 272 URL; vain KeiKa-päivä 16.5.2026 ja kesäleirit; ei kutsuturnausta 2027.",
-   "depth": "deep"
-  },
-  {
-   "name": "Kellokosken Alku",
-   "short": "KelA",
-   "town": "Tuusula",
-   "website": "https://kellokoskenalku.sporttisaitti.com",
-   "tournaments_page": null,
-   "platforms": [
-    "sporttisaitti"
-   ],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "451",
-   "note": "Selaimella avattu: sivusto vain joukkuesivuja (2013–2020); joukkue pelaa NJS talvimini- ja Sipoon talvisarjassa, ei omaa turnausta.",
-   "depth": "deep"
-  },
-  {
-   "name": "Keravan Pallo-75",
-   "short": "KP-75",
-   "town": "Kerava",
-   "website": "https://kp-75.fi",
-   "tournaments_page": null,
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "213",
-   "note": "Sivun mukaan seuran toiminta päättyi 31.10.2026 ja jatkuu PK Keski-Uusimaassa (PKKU); ei turnauksia.",
-   "depth": "deep"
-  },
-  {
-   "name": "Koivukylän Palloseura",
-   "short": "KoiPS",
-   "town": "Vantaa",
-   "website": "https://www.koips.fi",
-   "tournaments_page": "https://koips.fi/tapahtumat/turnaukset",
-   "platforms": [
-    "torneopal",
-    "fudisturnaus.com"
-   ],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "156",
-   "note": "Turnaukset-sivulla kaksi turnausta (KoiPS P17 Tekova Cup 5.9.2026, U11 Boys Sujuva Cup 30.8.2026), puuttuvat datasta; lisätty erään.",
-   "depth": "deep"
-  },
-  {
-   "name": "Korson Palloseura",
-   "short": "KOPSE",
-   "town": "Vantaa",
-   "website": "https://kopse.org/",
-   "tournaments_page": "https://www.kopseturnaukset.com/",
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "kopse-kevatpotku-cup",
-    "kopse-futisfest"
-   ],
-   "palloliitto_id": "109",
-   "note": "Sivulla vain päivämäärät"
-  },
-  {
-   "name": "Kouvolan Jalkapallo",
-   "short": "KJP",
-   "town": "Kouvola",
-   "website": "https://www.kouvolanjalkapallo.fi/",
-   "tournaments_page": "https://www.kouvolanjalkapallo.fi",
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "kjp-kevat-cup",
-    "kjp-vappupallo-cup",
-    "kjp-tykkimaki-turnaus",
-    "kjp-joulupallo-cup"
-   ],
-   "palloliitto_id": "4290"
-  },
-  {
-   "name": "KuTi",
-   "short": "KuTi",
-   "town": "Nurmijärvi",
-   "website": "https://www.kuti.fi",
-   "tournaments_page": null,
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "5254",
-   "note": "Etusivu ja valikko: ei omia turnauksia.",
-   "depth": "deep"
-  },
-  {
-   "name": "Kulosaaren Jalkapalloseura Kulps2009",
-   "short": "Kulps",
-   "town": "Helsinki",
-   "website": "https://www.kulps.fi",
-   "tournaments_page": "https://www.kulps.fi/leirit-ja-tapahtumat/",
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "394",
-   "note": "Leirit ja tapahtumat -sivulla vain leirejä ja kilpatreenejä; ei turnauksia.",
-   "depth": "deep"
-  },
-  {
-   "name": "Käpylä United",
-   "short": "Käpylä United",
-   "town": "Helsinki",
-   "website": "https://www.kapylaunited.fi",
-   "tournaments_page": "https://kapylaunited.fi/turnaukset/",
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "kapyla-united-kevatturnaus",
-    "kapyla-united-u10-u11-kutsuturnaus",
-    "kapyla-united-syysturnaus"
-   ],
-   "palloliitto_id": "4259"
-  },
-  {
-   "name": "Käpylän Pallo",
-   "short": "KäPa",
-   "town": "Helsinki",
-   "website": "https://kapylanpallo.fi",
-   "tournaments_page": "https://kapylanpallo.fi/turnaukset",
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "hjk-winterliiga",
-    "kapa-kevatturnaus",
-    "pingviini-cup"
-   ],
-   "palloliitto_id": "13",
-   "note": "Turnaussivut luettu: Kevätturnaus, Pingviini Cup, Winterliiga 2026-27 (alk. 31.10.2026) ovat datassa. Päiväkoti Cup 2027 puuttui, lisätty batchiin (pvm ei vielä tiedossa). | 2026-12-20: Checked from a normal connection: Kevätturnaus 29.–30.5.2027 and Pingviini Cup 14.–15.8.2027 match our data; Winterliiga is with HJK (hjk-winterliiga).",
-   "depth": "deep",
-   "manual_check": null
-  },
-  {
-   "name": "LAUTP",
-   "short": "LAUTP",
-   "town": "Lappeenranta",
-   "website": "https://www.lautp.fi",
-   "tournaments_page": "https://www.lautp.fi",
-   "platforms": [
-    "gameresultsonline"
-   ],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "258",
-   "note": "Vain 80v-juhlavuoden kertaluonteiset tapahtumat 2026 (kevät, 10.10.); ei toistuvia turnauksia lisätty"
-  },
-  {
-   "name": "Laajasalon Palloseura LPS",
-   "short": "LPS",
-   "town": "Helsinki",
-   "website": "https://www.laajasalonpalloseura.fi",
-   "tournaments_page": "https://laajasalonpalloseura.fi/toiminta/tapahtumat/",
-   "platforms": [
-    "torneopal"
-   ],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "261",
-   "note": "Löytyi kaksi 2026-turnausta, ei datassa: LPS Syysturnaus 12.–13.9.2026 (P12/P13) ja LPS Elocup 29.–30.8.2026 (peruttu vähäisten ilmoittautumisten vuoksi). 2027-tietoja ei vielä. Lisätty batchiin.",
-   "depth": "deep"
-  },
-  {
-   "name": "Lammin Veto",
-   "short": "LaVe",
-   "town": "Hämeenlinna",
-   "website": "https://www.lamminveto.fi",
-   "tournaments_page": null,
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "2836",
-   "note": "Etusivu ja seuran kalenteri tarkistettu, ei turnauksia; haku ei tuottanut mitään.",
-   "depth": "deep"
-  },
-  {
-   "name": "Lappeenrannan Pallopantterit",
-   "short": "Pallopantterit",
-   "town": "Lappeenranta",
-   "website": "https://www.pallopantterit.fi",
-   "tournaments_page": "https://www.pallopantterit.fi/seura/4763/pantteriturnaus",
-   "platforms": [
-    "jopox"
-   ],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "6916",
-   "note": "Pantteriturnaus-sivu: \"tulee ensi kesänä\", ei päivämääriä eikä vuotta; ei lisätty dataan",
-   "depth": "deep",
-   "manual_check": "Pallopantterit: Pantteriturnaus \"ensi kesänä\" ilman päivämääriä ja vuotta, tarkista julkaistaanko tiedot, https://www.pallopantterit.fi/seura/4763/pantteriturnaus"
-  },
-  {
-   "name": "Leppävaaran Pallo",
-   "short": "LePa",
-   "town": "Espoo",
-   "website": "https://www.leppavaaranpallo.com/",
-   "tournaments_page": "https://www.leppavaaranpallo.com/turnaukset/",
-   "platforms": [
-    "yhdistysavain",
-    "fudisturnaus"
-   ],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "95",
-   "note": "Turnaukset-sivun Tulossa-lista tyhjä; ainoa turnaus P2015k syysturnaus 27.–28.9.2025 (mennyt, fudisturnaus.com)",
-   "depth": "deep",
-   "manual_check": null
-  },
-  {
-   "name": "Liljendal Idrottsklubb",
-   "short": "LIK",
-   "town": "Loviisa",
-   "website": "https://lik.idrott.fi",
-   "tournaments_page": "https://lik.idrott.fi/fotboll-3/tavling-4/",
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "2902",
-   "note": "Etusivu tarkistettu, ei turnauksia jalkapallossa; haku ei tuottanut mitään.",
-   "depth": "deep"
-  },
-  {
-   "name": "Lohjan Pallo",
-   "short": "LoPa",
-   "town": "Lohja",
-   "website": "https://www.lohjanpallo.fi",
-   "tournaments_page": "https://www.lohjanpallo.fi",
-   "platforms": [
-    "tourno"
-   ],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "poikien-op-lohja-cup",
-    "tyttojen-op-lohja-cup"
-   ],
-   "palloliitto_id": "294"
-  },
-  {
-   "name": "Malmin Palloseura",
-   "short": "MPS",
-   "town": "Helsinki",
-   "website": "https://malminpalloseura.fi",
-   "tournaments_page": "https://malminpalloseura.fi/tapahtumat/",
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "7",
-   "note": "Tapahtumat-sivulla vain vuosikellokuva 2026 (ei luettavissa) ja leirit; ei turnauksia. Sivulla epäilyttävä ulkoinen linkki (casinotest2.com) - seuran syytä tarkistaa.",
-   "depth": "deep"
-  },
-  {
-   "name": "Me-säätiö",
-   "short": "FC Meltsi",
-   "town": "Helsinki",
-   "website": null,
-   "tournaments_page": null,
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "5199",
-   "note": "Ei verkkosivua; verkkohaku ei löytänyt turnauksia.",
-   "depth": "deep"
-  },
-  {
-   "name": "Mäntsälän Urheilijat",
-   "short": "MU",
-   "town": "Mäntsälä",
-   "website": "https://www.mu-jalkapallo.fi",
-   "tournaments_page": null,
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "346",
-   "note": "Etusivu ja valikko: vain otteluita, ei omia turnauksia. Verkkohaku ei löytänyt.",
-   "depth": "deep"
-  },
-  {
-   "name": "Nummelan Palloseura",
-   "short": "NuPS",
-   "town": "Vihti",
-   "website": "https://www.nups.fi/",
-   "tournaments_page": "https://www.nups.fi/seura/tapahtumat",
-   "platforms": [
-    "fudisturnaus"
-   ],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "rosenstrom-cup-p2016"
-   ],
-   "palloliitto_id": "73"
-  },
-  {
-   "name": "Nurmijärven Jalkapalloseura",
-   "short": "NJS",
-   "town": "Nurmijärvi",
-   "website": "https://www.njs.fi",
-   "tournaments_page": "https://www.njs.fi/",
-   "platforms": [
-    "myclub"
-   ],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "njs-kevatturnaus",
-    "njs-k-citymarket-klaukkala-turnaus",
-    "njs-winter-cup"
-   ],
-   "palloliitto_id": "65"
-  },
-  {
-   "name": "PEPO Lappeenranta",
-   "short": "PEPO",
-   "town": "Lappeenranta",
-   "website": "https://www.pepofutis.net",
-   "tournaments_page": "https://www.pepofutis.net/huhtari-cup/",
-   "platforms": [
-    "gameresultsonline"
-   ],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "energinen-huhtari-cup"
-   ],
-   "palloliitto_id": "2908"
-  },
-  {
-   "name": "Pajamäen Pallo-Veikot",
-   "short": "PPV",
-   "town": "Helsinki",
-   "website": "https://www.ppv.fi/",
-   "tournaments_page": null,
-   "platforms": [
-    "jopox"
-   ],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "133",
-   "note": "Vain liigaotteluita; M50 SM-lopputurnaus 5.-6.9.2026 Talissa (ikämiehet, mennyt). Ei junioriturnauksia.",
-   "depth": "deep"
-  },
-  {
-   "name": "Pakkalan Palloseura",
-   "short": "PPS",
-   "town": "Vantaa",
-   "website": "https://www.pakkalanpalloseura.fi",
-   "tournaments_page": "https://www.pakkalanpalloseura.fi/tapahtumat",
-   "platforms": [
-    "myclub"
-   ],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "kartsi-cup-p2015",
-    "kartsi-cup-t1516",
-    "kartsi-cup-t2013-2014",
-    "kartsi-cup-t2017",
-    "kartsi-cup-t2018-2019",
-    "pps-wapputurnaus"
-   ],
-   "palloliitto_id": "189"
-  },
-  {
-   "name": "Pallo-Pojat Juniorit",
-   "short": "PPJ",
-   "town": "Helsinki",
-   "website": "https://ppj.fi",
-   "tournaments_page": "https://ppj.fi/toiminta/ppjturnaukset/",
-   "platforms": [
-    "torneopal"
-   ],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "helsinki-kick-off-cup",
-    "ppj-vaiski-cup",
-    "ppj-jatka2020-cup",
-    "ppj-kielo-cup",
-    "ppj-clash-royale-cup",
-    "ppj-girls-cup",
-    "ppj-syyscup"
-   ],
-   "palloliitto_id": "52",
-   "note": "PPJn turnaussivulla 8 turnausta 2027, 7 jo datassa. Jätkäsaari Summer Cup 2027 (22.8.2027) puuttui, lisätty batchiin sen Torneopal-sivun tiedoilla.",
-   "depth": "deep"
-  },
-  {
-   "name": "Pallokerho Keski-Uusimaa",
-   "short": "PKKU",
-   "town": "Kerava",
-   "website": "https://pkku.fi",
-   "tournaments_page": "https://pkku.fi/tapahtumat-ja-palvelut/turnaukset",
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "pkku-loppiaisturnaus",
-    "pkku-talviliiga",
-    "pkku-kotipizza-turnaus"
-   ],
-   "palloliitto_id": "63"
-  },
-  {
-   "name": "Pallokerho-35",
-   "short": "PK-35",
-   "town": "Helsinki",
-   "website": "https://pk-35.fi/",
-   "tournaments_page": "https://juniorit.pk-35.fi/toiminta/turnaukset/",
-   "platforms": [
-    "gameresultsonline"
-   ],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "helsinki-open-pk35"
-   ],
-   "palloliitto_id": "4",
-   "note": "Turnaussivu: Helsinki Open 17.–18.4. (8v8) ja 24.–25.4.2027 (5v5) jo datassa. Puuttuvat: Junioriapu-turnaus 29.8.2026 (lisätty batchiin), T11 Syysturnaus 3.–4.10.2026 (ei tietoja), aikuisten Martti Cup ja Huipennus Cup (ohitettu).",
-   "depth": "deep"
-  },
-  {
-   "name": "Pitäjänmäen Tarmo",
-   "short": "PiTa",
-   "town": "Helsinki",
-   "website": "https://www.pita.fi",
-   "tournaments_page": null,
-   "platforms": [
-    "Jopox"
-   ],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "524",
-   "note": "Etusivu ja jalkapallosivu tarkistettu (Jopox), ei omia turnauksia 2026–27 (vain futsal-sarja, kesäleiri); haku ei tuottanut mitään.",
-   "depth": "deep"
-  },
-  {
-   "name": "Pohjois-Espoon Ponsi",
-   "short": "PEP",
-   "town": "Espoo",
-   "website": "https://www.pep.fi",
-   "tournaments_page": "https://www.pep.fi/tapahtumat/",
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "93",
-   "note": "Selaimella avattu /tapahtumat/: Kouluturnaukset (\"tarkentuu myöhemmin\"), PEP Kevätrieha (ei päivää); ei tulevaa junioriturnausta.",
-   "depth": "deep"
-  },
-  {
-   "name": "Pohjois-Haagan Urheilijat FC POHU",
-   "short": "FC POHU",
-   "town": "Helsinki",
-   "website": "https://www.fcpohu.fi",
-   "tournaments_page": null,
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "fc-pohu-cup",
-    "fc-pohu-vappu-cup",
-    "hantta-cup",
-    "loistava-cup"
-   ],
-   "palloliitto_id": "2",
-   "note": "Sivusto ei aukea (502 myös selaimella); verkkohaku ei löytänyt turnauksia | 2026-12-20: site works at https://www.fcpohu.fi (wrong address or HTTPS certificate before); requeued. | 2026-12-20: Lassila Trophy (P2013, first held 9/2026) has no 2027 date yet.",
-   "manual_check": null,
-   "depth": "deep"
-  },
-  {
-   "name": "Puistolan Urheilijat",
-   "short": "PuiU",
-   "town": "Helsinki",
-   "website": "https://puistolanurheilijat.fi/jalkapallo",
-   "tournaments_page": "https://puistolanurheilijat.fi/jalkapallo/leirit-ja-turnaukset/",
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "3",
-   "note": "Leirit ja turnaukset -osiossa vain leirejä (syysloman tehotreeni 12.-14.10.2026, Day Camp 2026); ei turnauksia 2027.",
-   "depth": "deep"
-  },
-  {
-   "name": "Purha",
-   "short": "Purha",
-   "town": "Kouvola",
-   "website": "https://www.purha.fi",
-   "tournaments_page": null,
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "2895",
-   "note": "Etusivu ja haku tarkistettu; ei turnauksia.",
-   "depth": "deep"
-  },
-  {
-   "name": "RCDE jalkapalloakatemia",
-   "short": "RCDE",
-   "town": "Vantaa",
-   "website": null,
-   "tournaments_page": null,
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "5178",
-   "note": "Ei verkkosivua. Haku nimellä + turnaus: ei seuran turnauksia.",
-   "depth": "deep"
-  },
-  {
-   "name": "Rajamäen Kehitys",
-   "short": "RaKe",
-   "town": "Nurmijärvi",
-   "website": "https://www.rajamaenkehitys.net/",
-   "tournaments_page": null,
-   "platforms": [
-    "jopox"
-   ],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "397",
-   "note": "Vain futsal-sarjaotteluita ja uutinen vierasturnauksesta; ei omaa turnausta.",
-   "depth": "deep"
-  },
-  {
-   "name": "Riihimäen Palloseura",
-   "short": "RiPS",
-   "town": "Riihimäki",
-   "website": "https://www.riihimaenpalloseura.fi",
-   "tournaments_page": "https://www.riihimaenpalloseura.fi/turnaukset-ja-leirit/",
-   "platforms": [
-    "torneopal:ripscup",
-    "torneopal:ripskesa",
-    "torneopal:ripssyys"
-   ],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "rips-cup",
-    "rips-kesaturnaus",
-    "rips-syysturnaus"
-   ],
-   "palloliitto_id": "577",
-   "note": "Selaimella avattu: lisätty RiPS Kesäturnaus (12.6.2027) ja Syysturnaus (11.9.2027) 2017–2021 syntyneille (Torneopal); RiPS Cup (aikuiset) oli jo datassa.",
-   "depth": "deep"
-  },
-  {
-   "name": "SAPA",
-   "short": "SAPA",
-   "town": "Helsinki",
-   "website": "https://sapa.fi",
-   "tournaments_page": null,
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "15",
-   "note": "Etusivu, sitemap ja uutiset luettu; vain leirit ja futiskoulut, ei turnauksia",
-   "depth": "deep",
-   "manual_check": null
-  },
-  {
-   "name": "Siuntion Sisu",
-   "short": "SISU",
-   "town": "Siuntio",
-   "website": "https://siuntionsisu.fi",
-   "tournaments_page": null,
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "3714",
-   "note": "Etusivu ja navigaatio tarkistettu, ei turnauksia; haku ei tuottanut mitään.",
-   "depth": "deep"
-  },
-  {
-   "name": "Tikkurilan Palloseura",
-   "short": "TiPS",
-   "town": "Vantaa",
-   "website": "https://tikkurilanpalloseura.fi",
-   "tournaments_page": "https://tikkurilanpalloseura.fi/toiminta/turnaukset",
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "one-day-challenge-cup",
-    "tikkurila-cup"
-   ],
-   "palloliitto_id": "59",
-   "note": "Tikkurila Cup 2027 -ilmoittautuminen auki 7.12.2026 (tikkurilacup.fi); jo datassa. www.tips.fi ei avautunut (503). | 2026-12-20: Checked from a normal connection: only Tikkurila Cup on /toiminta/turnaukset; team-run cups (T16-18 Cup 2025, RMK-Auto Cup 2024) have no newer edition. Watch https://tikkurilanpalloseura.fi/uutiset",
-   "depth": "deep",
-   "manual_check": null
-  },
-  {
-   "name": "Tolkis Bollklubb",
-   "short": "ToBK",
-   "town": "Porvoo",
-   "website": "https://www.tobk.net",
-   "tournaments_page": "https://www.tobk.net/lajit",
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "3134",
-   "note": "Etusivu tarkistettu, ei turnauksia; haku ei tuottanut mitään.",
-   "depth": "deep"
-  },
-  {
-   "name": "Toukolan Teräs",
-   "short": "ToTe",
-   "town": "Helsinki",
-   "website": "https://www.toukolanteras.fi",
-   "tournaments_page": null,
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "210",
-   "note": "Etusivu, uutiset ja sitemap luettu; ei turnauksia",
-   "depth": "deep",
-   "manual_check": null
-  },
-  {
-   "name": "Tuusulan Palloseura",
-   "short": "TuPS",
-   "town": "Tuusula",
-   "website": "https://tups.fi",
-   "tournaments_page": null,
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "66",
-   "note": "Selaimella avattu; sitemap 454 URL: TuPS-turnaus ja Talviliiga vain vuosilta 2018–2019 (vanhoja uutisia), tapahtumasivut ilman tulevia päiviä; ei 2027-turnausta.",
-   "depth": "deep"
-  },
-  {
-   "name": "Vantaan Jalkapalloseura",
-   "short": "VJS",
-   "town": "Vantaa",
-   "website": "https://vjs.fi/",
-   "tournaments_page": "https://vjs.fi/vantaacup/",
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "vantaa-cup",
-    "talvi-vantaa-cup"
-   ],
-   "palloliitto_id": "35"
-  },
-  {
-   "name": "Viikin urheiluseura",
-   "short": "FC Viikki",
-   "town": "Helsinki",
-   "website": "https://www.fcviikki.fi",
-   "tournaments_page": null,
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "5187",
-   "note": "Sivulla vain futsal- ja ilmoittautumislinkit; ei turnauksia. Verkkohaku ei löytänyt.",
-   "depth": "deep"
-  },
-  {
-   "name": "Virkkalan Tarmo",
-   "short": "ViTa",
-   "town": "Lohja",
-   "website": "https://virkkalantarmo.fi",
-   "tournaments_page": null,
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "298",
-   "note": "Selaimella avattu: sivusto vain hallinto/sponsorit, ei jalkapalloturnauksia.",
-   "depth": "deep"
-  },
-  {
-   "name": "Virolahden Sampo",
-   "short": "ViSa",
-   "town": "Virolahti",
-   "website": "https://www.visafutis.net",
-   "tournaments_page": null,
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "2916",
-   "note": "Sivusto palauttaa 429/abortti; verkkohaku ei löytänyt turnauksia",
-   "depth": "deep",
-   "manual_check": "visafutis.net now redirects to an unrelated site; no club web presence found. Check Facebook or the municipality for tournaments"
-  },
-  {
-   "name": "Ylästön Urheilijat -59",
-   "short": "YU-59",
-   "town": "Vantaa",
-   "website": null,
-   "tournaments_page": null,
-   "platforms": [],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [],
-   "palloliitto_id": "5958",
-   "note": "Ei verkkosivua. Haku nimellä + turnaus: ei tuloksia.",
-   "depth": "deep"
-  },
-  {
-   "name": "Inkoo IF (IIF)",
-   "town": "Inkoo",
-   "website": null,
-   "tournaments_page": null,
-   "platforms": [
-    "fudisturnaus"
-   ],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "iif-minicup-talvi"
-   ],
-   "note": "Ei omaa sivustoa tiedossa; verkkohaku ei löytänyt uutta; minicup jo datassa",
-   "depth": "deep",
-   "manual_check": null
-  },
-  {
-   "name": "JaPS (Lahti)",
-   "town": "Lahti",
-   "website": null,
-   "tournaments_page": null,
-   "platforms": [
-    "fudisturnaus"
-   ],
-   "last_checked": "2026-12-20",
-   "tournament_ids": [
-    "japs-kevatturnaus-lahti",
-    "japs-talviturnaukset"
-   ],
-   "note": "Sama seura kuin Jalkarannan palloseura; JaPS-turnaukset jo datassa",
-   "depth": "deep",
-   "manual_check": null
-  }
- ]
+  "area": "etela",
+  "regions": [
+    "Uusimaa",
+    "Kymenlaakso",
+    "Etelä-Karjala",
+    "Päijät-Häme",
+    "Kanta-Häme"
+  ],
+  "note": "Clubs with junior teams in this area: Palloliitto's club directory (getClubs, clubs with Pojat/Tytöt teams, 2026-12-20) plus every organiser in our data. Kept by the monthly club check (RESEARCH_RUN.md).",
+  "clubs": [
+    {
+      "name": "Eerikkilä Sport & Outdoor Resort",
+      "town": "Tammela",
+      "website": "https://eerikkila.fi/tuote/eerikkila-challenger-jalkapalloturnaus/",
+      "tournaments_page": "https://eerikkila.fi/tuote/eerikkila-challenger-jalkapalloturnaus/",
+      "platforms": [
+        "torneopal"
+      ],
+      "last_checked": "2026-12-22",
+      "tournament_ids": [
+        "eerikkila-challenger-cup-pojat",
+        "eerikkila-challenger-cup-tytot"
+      ],
+      "note": "Challenger Cup 2027 page matches data (P10-P11 8.-9.5., T10-T11 22.-23.5., 195 EUR/team, registration via Torneopal to 28.2.2027). Sitemap and web search: no other junior tournaments.",
+      "depth": "deep",
+      "manual_check": null
+    },
+    {
+      "name": "Espoon Palloseura (EPS)",
+      "town": "Espoo",
+      "website": "https://www.espoonpalloseura.fi/tapahtumat/turnaukset/",
+      "tournaments_page": "https://www.espoonpalloseura.fi/tapahtumat/turnaukset/",
+      "platforms": [
+        "torneopal"
+      ],
+      "last_checked": "2026-12-22",
+      "tournament_ids": [
+        "eps-aikuisten-harrasteturnaus",
+        "eps-aikuisten-loppiaisturnaus",
+        "espoon-talvisarja",
+        "espoonlahti-cup-u10-u13",
+        "espoonlahti-cup-u6-u9",
+        "kivenlahti-cup"
+      ],
+      "depth": "deep",
+      "note": "Tournament page lists Talvisarja, Loppiaisturnaus 6.1., Espoonlahti Cup U10-U13 8.-9.5., adult 21.8., Espoonlahti Cup U6-U9 4.-5.9., Kivenlahti Cup 2.-3.10 and 9.-10.10.2027; all in data with matching dates. 3v3 Pikkujouluturnaus 18.12.2026 already past. Sitemaps checked.",
+      "manual_check": null
+    },
+    {
+      "name": "Etelä-Espoon Pallo (EsPa)",
+      "town": "Espoo",
+      "website": "https://www.etelaespoonpallo.fi/",
+      "tournaments_page": "https://www.etelaespoonpallo.fi/espa-turnaus",
+      "platforms": [
+        "myclub"
+      ],
+      "last_checked": "2026-12-22",
+      "tournament_ids": [
+        "espa-iso-omena-turnaus"
+      ],
+      "note": "EsPa-turnaus page: played Aug 2026, next Aug 2027, no dates. Sitemap (pages, blog) has no other tournaments; web search found nothing new.",
+      "depth": "deep",
+      "manual_check": null
+    },
+    {
+      "name": "FC Futura Juniorit",
+      "town": "Porvoo",
+      "website": "https://www.fcfj.fi/",
+      "tournaments_page": "https://www.fcfj.fi/turnaukset-ja-leirit/",
+      "platforms": [
+        "torneopal:porvoocup",
+        "torneopal:porvoocuptytot",
+        "myclub"
+      ],
+      "last_checked": "2026-12-22",
+      "tournament_ids": [
+        "porvoo-cup",
+        "porvoo-cup-tytot"
+      ],
+      "palloliitto_id": "110",
+      "note": "News post confirms Porvoo Cup 2027: girls 22.-23.5., boys 12.-13.6., early bird to 31.12.2026; matches data. Sitemap posts/pages checked, no other tournaments.",
+      "depth": "deep",
+      "manual_check": null
+    },
+    {
+      "name": "FC HIK",
+      "town": "Hanko",
+      "website": "https://fchik.fi/",
+      "tournaments_page": "https://fchik.yhdistysavain.fi/itameri-cup-ostersjo-cup/",
+      "platforms": [
+        "torneopal:itamericup"
+      ],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [
+        "itameri-cup"
+      ],
+      "palloliitto_id": "235",
+      "note": "Itämeri Cup 31.7.–1.8.2027 jo datassa; sivusto (Yhdistysavain) luettu selaimella; verkkohaut: ei muita turnauksia",
+      "depth": "deep",
+      "manual_check": null
+    },
+    {
+      "name": "FC KTP Juniorit",
+      "town": "Kotka",
+      "website": "https://fcktpjuniorit.fi/",
+      "tournaments_page": "https://fcktpjuniorit.fi/turnaukset/ktp-cup/",
+      "platforms": [
+        "myclub",
+        "turnauspolku"
+      ],
+      "last_checked": "2026-12-22",
+      "tournament_ids": [
+        "ktp-cup",
+        "ktp-tyttoturnaus"
+      ],
+      "palloliitto_id": "2900",
+      "note": "KTP Cup 7.-8.8.2027 (registration to 14.6.) and Tyttoturnaus 15.-16.5.2027 (to 18.4.) match data. Sitemap checked, only camps otherwise.",
+      "depth": "deep",
+      "manual_check": null
+    },
+    {
+      "name": "FC Lahti ry (juniorit)",
+      "town": "Lahti",
+      "website": "https://www.fclahtijuniorit.fi/",
+      "tournaments_page": "https://www.fclahtijuniorit.fi/",
+      "platforms": [
+        "jopox"
+      ],
+      "last_checked": "2026-12-22",
+      "tournament_ids": [
+        "fc-lahti-tytto-soccer",
+        "lahti-soccer",
+        "masto-cup",
+        "masto-cup-talvi-soveltava",
+        "masto-cup-talvi-t12",
+        "masto-cup-talvi-t13"
+      ],
+      "depth": "deep",
+      "note": "Jopox front page: Masto Cup 3.-4.7., Lahti Soccer 7.-8.8., Tytto Soccer 4.-5.9. and 18.-19.9.2027, winter Masto cups; all in data. LahenLiiga Talvi is a weekly activity, not a tournament. Web search found nothing new.",
+      "manual_check": null
+    },
+    {
+      "name": "FC Viikingit",
+      "town": "Helsinki",
+      "website": "https://www.fcviikingit.fi/",
+      "tournaments_page": "https://www.fcviikingit.fi/uutiset/151718/fc-viikinkien-kevatfestivaalit-222352027",
+      "platforms": [
+        "jopox",
+        "torneopal:kevatfestivaalit"
+      ],
+      "last_checked": "2026-12-22",
+      "tournament_ids": [
+        "fc-viikingit-kevatfestivaalit",
+        "fc-viikingit-syysfestivaalit"
+      ],
+      "palloliitto_id": "12",
+      "note": "Real site is https://www.fcviikingit.fi (old .com is a bot page/404). News 15.12.2026: Kevatfestivaalit 22.-23.5.2027 Vuosaari, registration kevatfestivaalit.torneopal.fi; matches data. Syysfestivaalit not announced on site. No sitemap; web search nothing new.",
+      "depth": "deep",
+      "manual_check": null
+    },
+    {
+      "name": "Flamingo United",
+      "town": "Lahti",
+      "website": null,
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": "2026-12-22",
+      "tournament_ids": [
+        "flambo-futsal-cup"
+      ],
+      "palloliitto_id": "5536",
+      "note": "No website found; web searches for the club and Flambo futsal cup returned only match listings, nothing on 2027. Not in the latest tulospalvelu list beyond existing data.",
+      "depth": "deep",
+      "manual_check": null
+    },
+    {
+      "name": "Haukilahden Pallo HooGee",
+      "town": "Espoo",
+      "website": "https://www.hoogee.fi/",
+      "tournaments_page": "https://pandacup.fi/",
+      "platforms": [],
+      "last_checked": "2026-12-22",
+      "tournament_ids": [
+        "hoogee-panda-cup"
+      ],
+      "note": "pandacup.fi: girls 16.-18.4.2027, boys 24.-25.4.2027, adult series; matches data. hoogee.fi sitemap checked: Panda Cup 2026/2027 pages and school/camp pages only.",
+      "depth": "deep",
+      "manual_check": null
+    },
+    {
+      "name": "Helsingin Jalkapalloklubi (HJK)",
+      "town": "Kerava",
+      "website": "https://www.hjk-j.fi/",
+      "tournaments_page": "https://www.hjk-j.fi/palvelut/turnaukset-ja-sarjat/",
+      "platforms": [
+        "torneopal:hjksyysturnaus",
+        "torneopal:hjktalvi",
+        "torneopal:plg2026"
+      ],
+      "last_checked": "2026-12-22",
+      "tournament_ids": [
+        "hjk-loppiaisturnaus-kerava",
+        "hjk-talviturnaus"
+      ],
+      "note": "Talviturnaus 30.-31.1.2027 matches data. Other HJK pages (Syysturnaus, PLG, 7v7, Winterliiga) already in data. Syysturnaus 2026 past, 2027 not announced. HJK Cup (academy invitational) moved to hjkcup.fi, whose certificate is expired; web search had no 2027 info.",
+      "depth": "deep",
+      "manual_check": "HJK Cup 2027 (academy invitational): hjkcup.fi has an expired certificate, unverified, https://hjkcup.fi/"
+    },
+    {
+      "name": "Helsinki Cup",
+      "town": "Helsinki",
+      "website": "https://helsinkicup.fi/",
+      "tournaments_page": "https://helsinkicup.fi/turnausinfo/",
+      "platforms": [
+        "torneopal:helsinkicup"
+      ],
+      "last_checked": "2026-12-22",
+      "tournament_ids": [
+        "helsinki-cup"
+      ],
+      "depth": "deep",
+      "note": "Site, sitemap, news and categories page read: 12.-17.7.2027, registration open to 30.4.2027, early bird to 31.12.2026; matches our data. No other events by the organiser. Web search '<club> turnaus 2027' done (nothing further); fudisturnaus.com public API and Palloliitto register 2026-12-21 scanned for the club's name, no extra 2027 events.",
+      "manual_check": null
+    },
+    {
+      "name": "HJK Juniorit",
+      "town": "Helsinki",
+      "website": "https://www.hjk-j.fi/palvelut/turnaukset-ja-sarjat/7v7-turnaukset/",
+      "tournaments_page": "https://www.hjk-j.fi/palvelut/turnaukset-ja-sarjat/",
+      "platforms": [
+        "torneopal:hjksyysturnaus",
+        "torneopal:hjktalvi",
+        "torneopal:hjkkevat",
+        "torneopal:winterliiga",
+        "torneopal:plg2026",
+        "myclub"
+      ],
+      "last_checked": "2026-12-22",
+      "tournament_ids": [
+        "hjk-7v7-kevatturnaus",
+        "hjk-play-like-a-girl",
+        "hjk-talviturnaus",
+        "hjk-syysturnaus",
+        "hjk-winterliiga",
+        "hjk-loppiaisturnaus-kerava",
+        "hjk-cup",
+        "hjk-challenger-cup"
+      ],
+      "note": "Tournament subpages, full sitemap news (2024-2026) and register read. Added HJK Cup (invitation, 4.-6.9.2026) and Challenger Cup (qualifier 22.8.2026) as series with no 2027 dates yet. Syysturnaus 2027 not announced. Pistemestariturnaus (3v3, own players, MyClub) and Laura Kalmari (academy) not added. Web search '<club> turnaus 2027' done (nothing further); fudisturnaus.com public API and Palloliitto register 2026-12-21 scanned for the club's name, no extra 2027 events.",
+      "depth": "deep",
+      "manual_check": "HJK Cup / Challenger Cup 2027 dates unverified: hjkcup.fi has an expired certificate (hjk-j.fi page redirects there), https://hjkcup.fi/"
+    },
+    {
+      "name": "Hyvinkään Palloseura (HyPS)",
+      "town": "Hyvinkää",
+      "website": "https://www.hyps.fi/",
+      "tournaments_page": "https://www.hyps.fi/turnaukset-ja-tapahtumat/",
+      "platforms": [
+        "myclub",
+        "torneopal:hypskevat",
+        "torneopal:eloturnaus",
+        "torneopal:5v5eloturnaus",
+        "torneopal:euroliiga"
+      ],
+      "last_checked": "2026-12-22",
+      "tournament_ids": [
+        "hyvinkaan-5v5-eloturnaus",
+        "hyvinkaan-eloturnaus",
+        "intersport-hyvinkaa-kevatturnaus"
+      ],
+      "depth": "deep",
+      "note": "Tournament pages, sitemap index, Euroliiga and Nostalgia Euroliiga pages read. Matches our three tournaments (5v5 Eloturnaus 21.-22.8.2027 page confirmed). OP Uusimaa Euroliiga (15.5.-5.9.2027, weekly league for 2016-2024 born, outside clubs 350 EUR) is a league/series so not added; Nostalgia Euroliiga is an adult event with no 2027 date. Web search '<club> turnaus 2027' done (nothing further); fudisturnaus.com public API and Palloliitto register 2026-12-21 scanned for the club's name, no extra 2027 events.",
+      "manual_check": null
+    },
+    {
+      "name": "Hämeenlinnan Jalkapalloseura (HJS)",
+      "town": "Hämeenlinna",
+      "website": "https://www.hjs.fi/",
+      "tournaments_page": "https://www.hjs.fi/",
+      "platforms": [
+        "torneopal:talviturnaus",
+        "torneopal:kevatturnaus"
+      ],
+      "last_checked": "2026-12-22",
+      "tournament_ids": [
+        "hjs-saastopankki-turnaus",
+        "hjs-stadium-turnaus"
+      ],
+      "depth": "deep",
+      "note": "Front page, Turnaukset menu (Stadium-turnaus 2027, Talviturnaukset 2026-27), news and register read; matches our data (Stadium 19.-20.6.2027). Site has no sitemap. No other tournaments found. Web search '<club> turnaus 2027' done (nothing further); fudisturnaus.com public API and Palloliitto register 2026-12-21 scanned for the club's name, no extra 2027 events.",
+      "manual_check": null
+    },
+    {
+      "name": "Kouvolan Jalkapallo (KJP)",
+      "town": "Kouvola",
+      "website": "https://www.kouvolanjalkapallo.fi/",
+      "tournaments_page": "https://www.kouvolanjalkapallo.fi/blog/categories/turnaukset",
+      "platforms": [
+        "torneopal:kevatcup",
+        "torneopal:vappupallocup",
+        "torneopal:tykkimakiturnaus",
+        "torneopal:joulupallocup"
+      ],
+      "last_checked": "2026-12-22",
+      "tournament_ids": [
+        "kjp-joulupallo-cup",
+        "kjp-kevat-cup",
+        "kjp-tykkimaki-turnaus",
+        "kjp-vappupallo-cup"
+      ],
+      "depth": "deep",
+      "note": "Wix site: pages and blog sitemaps, tournament category and posts read. Kevät Cup 17.-18.4.2027 and Vappupallo 2.5.2027 match data; Joulupallo and Tykkimäki 2027 not yet announced. No other tournaments. Web search '<club> turnaus 2027' done (nothing further); fudisturnaus.com public API and Palloliitto register 2026-12-21 scanned for the club's name, no extra 2027 events.",
+      "manual_check": null
+    },
+    {
+      "name": "Käpylä United ja Helsingin Talviliiga",
+      "town": "Helsinki",
+      "website": "https://kevatturnaus.fi/",
+      "tournaments_page": "https://kevatturnaus.fi/",
+      "platforms": [
+        "torneopal:unitedkevatturnaus"
+      ],
+      "last_checked": "2026-12-22",
+      "tournament_ids": [
+        "helsingin-kevatturnaus",
+        "kapyla-united-syysturnaus",
+        "kapyla-united-u10-u11-kutsuturnaus",
+        "kapyla-united-kevatturnaus"
+      ],
+      "note": "kevatturnaus.fi, syysturnaus.fi, kapylaunited.fi sitemap and u10u11turnaus page read: Kevätturnaus 15.-16.5.2027 and U10/U11 kutsuturnaus 30.-31.1.2027 match data; Syysturnaus 2027 not announced. Talviliiga is a league, not added. Web search '<club> turnaus 2027' done (nothing further); fudisturnaus.com public API and Palloliitto register 2026-12-21 scanned for the club's name, no extra 2027 events.",
+      "depth": "deep",
+      "manual_check": null
+    },
+    {
+      "name": "Käpylän Pallo (KäPa)",
+      "town": "Helsinki",
+      "website": "https://kapylanpallo.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [
+        "kapa-kevatturnaus",
+        "pingviini-cup"
+      ],
+      "note": "Sivusto Cloudflare-haasteen takana myös selaimella; verkkohaku ei löytänyt uusia turnauksia | 2026-12-20: Checked from a normal connection: Kevätturnaus 29.–30.5.2027 and Pingviini Cup 14.–15.8.2027 match our data; Winterliiga is with HJK (hjk-winterliiga).",
+      "depth": "deep",
+      "manual_check": null
+    },
+    {
+      "name": "Nastolan Nopsa",
+      "town": "Lahti",
+      "website": "https://nopsa.jopox.fi/",
+      "tournaments_page": "https://nopsa.jopox.fi/seura/4050/nopsa-cup-19-2062027",
+      "platforms": [
+        "jopox"
+      ],
+      "last_checked": "2026-12-22",
+      "tournament_ids": [
+        "nopsa-cup"
+      ],
+      "palloliitto_id": "310",
+      "note": "Found club site nopsa.jopox.fi (Jopox, was missing). Nopsa Cup 2027 pages read in headless browser: 19.-20.6.2027 Rakokivi Nastola, 2014-2020 mixed plus T2017-2018, fees 125-155 EUR, registration from 1.11.2026, contacts. Full record in batch. Web search '<club> turnaus 2027' done (nothing further); fudisturnaus.com public API and Palloliitto register 2026-12-21 scanned for the club's name, no extra 2027 events.",
+      "depth": "deep",
+      "manual_check": null
+    },
+    {
+      "name": "Nummelan Palloseura (NuPS)",
+      "town": "Vihti",
+      "website": "https://www.nups.fi/",
+      "tournaments_page": "https://www.nups.fi/seura/tapahtumat",
+      "platforms": [
+        "myclub",
+        "torneopal:talviliiga",
+        "fudisturnaus"
+      ],
+      "last_checked": "2026-12-22",
+      "tournament_ids": [
+        "lapin-kumi-cup",
+        "rosenstrom-cup-p2016"
+      ],
+      "note": "Wix site: events page, sitemaps and all news since 2024 read. Club events list has no own 2027 tournaments. P2016 team runs Rosenström Cup (31.1.2026 and 12.12.2026, fudisturnaus.com) and Huoltolaukku Junior Cup 29.11.2025; no 2027 edition announced. Web search '<club> turnaus 2027' done (nothing further); fudisturnaus.com public API and Palloliitto register 2026-12-21 scanned for the club's name, no extra 2027 events.",
+      "depth": "deep",
+      "manual_check": "Lapin Kumi Cup 16.1.2027 only in Palloliitto register, no NuPS page; 2027 Rosenström Cup not announced, https://www.nups.fi/uutiset"
+    },
+    {
+      "name": "Nurmijärven Jalkapalloseura (NJS)",
+      "town": "Nurmijärvi",
+      "website": "https://www.njs.fi/",
+      "tournaments_page": "https://www.njs.fi/",
+      "platforms": [
+        "jopox",
+        "torneopal:njswintercup",
+        "torneopal:nurmijarvicup",
+        "torneopal:njsminarit",
+        "torneopal:palokarkicup"
+      ],
+      "last_checked": "2026-12-22",
+      "tournament_ids": [
+        "njs-winter-cup",
+        "nurmijarvi-cup",
+        "njs-kevatturnaus",
+        "njs-minarit",
+        "njs-k-citymarket-klaukkala-turnaus"
+      ],
+      "depth": "deep",
+      "note": "Front page, Tapahtumat menu, Winter Cup 2027 (13.-14.2.2027) and Kevätturnaus pages read; matches data. Found Palokärki Cup (NJS P2014, 6.-7.6.2026, palokarkicup.torneopal.fi) not in our data; recurrence unconfirmed so not added. Kevätturnaus and K-Citymarket 2027 not announced. No sitemap. Web search '<club> turnaus 2027' done (nothing further); fudisturnaus.com public API and Palloliitto register 2026-12-21 scanned for the club's name, no extra 2027 events.",
+      "manual_check": "Palokärki Cup (NJS P2014 team, 6.-7.6.2026): 2027 edition unconfirmed, https://palokarkicup.torneopal.fi/"
+    },
+    {
+      "name": "Orimattilan Pedot",
+      "town": "Orimattila",
+      "website": "https://www.orimattilanpedot.fi/",
+      "tournaments_page": "https://www.orimattilanpedot.fi/petocup/",
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [
+        "orimattilan-pedot-peto-cup"
+      ],
+      "palloliitto_id": "117",
+      "note": "Peto Cup -sivu (60-vuotisjuhlaturnaus 22.–23.5.2027) jo datassa; uutiset ja sivusto luettu selaimella",
+      "depth": "deep",
+      "manual_check": null
+    },
+    {
+      "name": "Pallo-Pojat Juniorit (PPJ)",
+      "town": "Helsinki",
+      "website": "https://ppj.fi/",
+      "tournaments_page": "https://ppj.fi/toiminta/ppjturnaukset/",
+      "platforms": [
+        "myclub",
+        "torneopal:helsinkickoff",
+        "torneopal:vaiskicup",
+        "torneopal:jatka2020cup",
+        "torneopal:ppjkielocup2027",
+        "torneopal:ppjlaru2018",
+        "torneopal:ppjsummercup",
+        "torneopal:girlscup",
+        "torneopal:syyscup2027"
+      ],
+      "last_checked": "2026-12-22",
+      "tournament_ids": [
+        "helsinki-kick-off-cup",
+        "jatkasaari-summer-cup",
+        "ppj-clash-royale-cup",
+        "ppj-girls-cup",
+        "ppj-jatka2020-cup",
+        "ppj-kielo-cup",
+        "ppj-syyscup",
+        "ppj-vaiski-cup"
+      ],
+      "note": "PPJ tournament list (8 events 2027) compared with data: all present with matching dates. Sitemaps (posts, events, pages) and news searched; no other tournaments. Web search '<club> turnaus 2027' done (nothing further); fudisturnaus.com public API and Palloliitto register 2026-12-21 scanned for the club's name, no extra 2027 events.",
+      "depth": "deep",
+      "manual_check": null
+    },
+    {
+      "name": "Pallokerho Keski-Uusimaa (PKKU)",
+      "town": "Kerava",
+      "website": "https://www.pkku.fi/",
+      "tournaments_page": "https://pkku.fi/tapahtumat-ja-palvelut/turnaukset",
+      "platforms": [
+        "torneopal:kotipizzaturnaus"
+      ],
+      "last_checked": "2026-12-22",
+      "tournament_ids": [
+        "pkku-kotipizza-turnaus",
+        "pkku-loppiaisturnaus",
+        "pkku-talviliiga"
+      ],
+      "note": "Tournament page and sitemap read (site has only top-level sitemap, no news archive). Page lists Loppiaisturnaus 4.-5.1.2027, spring tournament April 2027 (Kotipizza 17.-18.4. on Torneopal), summer tournament 19.-20.6.2027 and August invitational for competitive teams, the last two without name or age groups. Talviliiga is a league. Web search '<club> turnaus 2027' done (nothing further); fudisturnaus.com public API and Palloliitto register 2026-12-21 scanned for the club's name, no extra 2027 events.",
+      "depth": "deep",
+      "manual_check": "PKKU kesäturnaus 19.-20.6.2027 and elokuun kilpaturnaus 2027 have no name/age groups on page, https://pkku.fi/tapahtumat-ja-palvelut/turnaukset"
+    },
+    {
+      "name": "Palloliitto Eteläinen alue",
+      "town": "Helsinki",
+      "website": "https://www.palloliitto.fi/kilpailut/turnaukset-ja-lopputurnaukset/lasten-karuselliturnaukset",
+      "tournaments_page": "https://www.palloliitto.fi/lasten-karuselliturnaukset",
+      "platforms": [],
+      "last_checked": "2026-12-22",
+      "tournament_ids": [
+        "etela-karuselli-kevat"
+      ],
+      "depth": "deep",
+      "note": "Read page and sitemap; Karuselli spring 8.-9.5.2027, registration ends 18.4. (matches data); site:palloliitto.fi searches; no other regional tournaments listed on page.",
+      "manual_check": null
+    },
+    {
+      "name": "Palloliitto Itäinen alue",
+      "town": "Lappeenranta",
+      "website": "https://www.palloliitto.fi/juniorijalkapallon-saimaa-turnaus",
+      "tournaments_page": "https://www.palloliitto.fi/juniorijalkapallon-saimaa-turnaus",
+      "platforms": [],
+      "last_checked": "2026-12-22",
+      "tournament_ids": [
+        "saimaa-turnaus"
+      ],
+      "depth": "deep",
+      "note": "Read page and sitemap; Saimaa Turnaus 2027 9.-10.10. now detailed (fees, series, deadline 31.8.), batch updates it; results on Palloliitto Tulospalvelu.",
+      "manual_check": null
+    },
+    {
+      "name": "PK-35 Juniorit",
+      "town": "Helsinki",
+      "website": "https://juniorit.pk-35.fi/",
+      "tournaments_page": "https://juniorit.pk-35.fi/toiminta/turnaukset/",
+      "platforms": [],
+      "last_checked": "2026-12-22",
+      "tournament_ids": [
+        "helsinki-open-pk35"
+      ],
+      "note": "Turnaukset page now has content (Helsinki Open 17.-18.4. + 24.-25.4.2027, matches data); sitemap + news 12 months checked (aikuisten harrastefutisturnaus 2025 only); site search and 'PK-35 turnaus 2027' search found nothing new.",
+      "depth": "deep",
+      "manual_check": null
+    },
+    {
+      "name": "Puotinkylän Valtti",
+      "town": "Helsinki",
+      "website": "https://valtti.myclub.fi/",
+      "tournaments_page": "https://valtti.myclub.fi/flow/events",
+      "platforms": [
+        "myclub",
+        "fudisturnaus"
+      ],
+      "last_checked": "2026-12-22",
+      "tournament_ids": [
+        "valtti-p17-kevatturnaus",
+        "valtti-p2019-kevatturnaus",
+        "valtti-spring-cup"
+      ],
+      "palloliitto_id": "10",
+      "note": "valtti.fi is another organisation's site; real club site is valtti.myclub.fi (MyClub, rendered in headless browser: events/notifications show no tournaments, only news). Our 3 tournaments come from fudisturnaus/Palloliitto; web searches for Valtti turnaus 2027 found nothing new.",
+      "depth": "deep",
+      "manual_check": "Club's own tournament pages not found; Valtti tournaments verified only via fudisturnaus.com and Palloliitto list"
+    },
+    {
+      "name": "Riihimäen Palloseura (RiPS)",
+      "town": "Riihimäki",
+      "website": "https://www.riihimaenpalloseura.fi/turnaukset-ja-leirit/rips-cup/",
+      "tournaments_page": "https://www.riihimaenpalloseura.fi/turnaukset-ja-leirit/",
+      "platforms": [
+        "torneopal:ripscup",
+        "torneopal:ripskesa",
+        "torneopal:ripssyys"
+      ],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [
+        "rips-cup",
+        "rips-kesaturnaus",
+        "rips-syysturnaus"
+      ],
+      "note": "RiPS Cup, Kesäturnaus 12.6.2027 ja Syysturnaus 11.9.2027 jo datassa; turnaussivut luettu selaimella",
+      "depth": "deep",
+      "manual_check": null
+    },
+    {
+      "name": "Stadi Cup ry",
+      "town": "Helsinki",
+      "website": "https://stadicup.fi/",
+      "tournaments_page": "https://stadicup.fi/fi/turnausinfo/",
+      "platforms": [
+        "torneopal:stadicup"
+      ],
+      "last_checked": "2026-12-22",
+      "tournament_ids": [
+        "stadi-cup"
+      ],
+      "depth": "deep",
+      "note": "Turnausinfo page matches data (T7-T18 + naiset, early bird to 31.12.2026); sitemap read; news page lists 'Stadi Cup 2027 mika muuttuu' (URL 404 when fetched); web search found nothing new.",
+      "manual_check": null
+    },
+    {
+      "name": "Suomen Palloliitto",
+      "town": "Espoo",
+      "website": "https://www.palloliitto.fi/kilpailut/turnaukset-ja-lopputurnaukset/simo-syrjavaara-futsal-cup",
+      "tournaments_page": "https://www.palloliitto.fi/simo-syrjavaara-futsal-cup",
+      "platforms": [],
+      "last_checked": "2026-12-22",
+      "tournament_ids": [
+        "simo-syrjavaara-futsal-cup"
+      ],
+      "depth": "deep",
+      "note": "Simo Syrjavaara Futsal Cup page 10.-11.4.2027 Esport Arena; late fee on page 280 EUR (data had 295), batch updates it; other national events not in this club entry.",
+      "manual_check": null
+    },
+    {
+      "name": "Tikkurilan Palloseura (TiPS)",
+      "town": "Vantaa",
+      "website": "https://www.tikkurilacup.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [
+        "one-day-challenge-cup",
+        "tikkurila-cup"
+      ],
+      "note": "Tikkurila Cup 30.7.–1.8.2027 jo datassa (one-day-challenge-cup / tikkurila-cup); tikkurilacup.fi ja tikkurilanpalloseura.fi Cloudflare-haasteen takana; verkkohaku: ei uutta | 2026-12-20: Checked from a normal connection: only Tikkurila Cup on /toiminta/turnaukset; team-run cups (T16-18 Cup 2025, RMK-Auto Cup 2024) have no newer edition. Watch https://tikkurilanpalloseura.fi/uutiset",
+      "depth": "deep",
+      "manual_check": null
+    },
+    {
+      "name": "Union Plaani",
+      "town": "Heinola",
+      "website": "https://unionplaani.com/",
+      "tournaments_page": "https://unionplaani.com/turnaukset/",
+      "platforms": [
+        "torneopal:paijathameliiga"
+      ],
+      "last_checked": "2026-12-22",
+      "tournament_ids": [
+        "heinola-3vs3-cup",
+        "union-plaani-heinola-turnaus-kesa",
+        "union-plaani-heinola-turnaus-elokuu"
+      ],
+      "palloliitto_id": "3335",
+      "note": "Found club site unionplaani.com. Turnaukset page lists 3vs3 Heinola 6.5.2027 (2020-2021 syntyneet), Heinola turnaus 19.-20.6.2027 (girls) and 21.-22.8.2027 (boys); full details put in batch. Paijat-Hame Liiga (7-11 v, paijathameliiga.torneopal.fi, 2027 info later) is a league, not a tournament. Web search found nothing else.",
+      "depth": "deep",
+      "manual_check": null
+    },
+    {
+      "name": "Vantaan Jalkapalloseura (VJS)",
+      "town": "Vantaa",
+      "website": "https://vjs.fi/",
+      "tournaments_page": "https://vjs.fi/vantaacup/",
+      "platforms": [
+        "torneopal:vantaacup",
+        "torneopal:talvivantaacup"
+      ],
+      "last_checked": "2026-12-22",
+      "tournament_ids": [
+        "talvi-vantaa-cup",
+        "vantaa-cup"
+      ],
+      "depth": "deep",
+      "note": "Vantaa Cup 19.-20.6. and 2.-4.7.2027 and Talvi Vantaa Cup 6.-7.2. and 5.-7.3.2027 pages match data; sitemap read (only 2024 3v3 harrastefutis side event, past); site search done; no new tournaments.",
+      "manual_check": null
+    },
+    {
+      "name": "AC Pelipaikka",
+      "short": null,
+      "town": "Helsinki",
+      "website": null,
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "4370",
+      "note": "Ei verkkosivua; verkkohaku 'AC Pelipaikka turnaus 2027' ei tuottanut mitään.",
+      "depth": "deep"
+    },
+    {
+      "name": "ATW United",
+      "short": "ATW United",
+      "town": "Espoo",
+      "website": "https://www.atwunited.com",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "6140",
+      "note": "Etusivu ja uutiset tarkistettu, ei turnauksia; haku ei tuottanut mitään.",
+      "depth": "deep"
+    },
+    {
+      "name": "Askolan Urheilijat",
+      "short": "AskU",
+      "town": "Askola",
+      "website": "https://www.AskU.fi",
+      "tournaments_page": "https://www.asku.fi/tapahtumat/",
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "650",
+      "note": "Selaimella avattu: etusivu, /tapahtumat/ (ei tapahtumia), Palloilu; vain hippokisat ja seuran muut tapahtumat. Ei jalkapalloturnausta. Haettu myös nimellä + turnaus.",
+      "depth": "deep"
+    },
+    {
+      "name": "Athene Football Club",
+      "short": "Athene",
+      "town": "Porvoo",
+      "website": "https://www.athenefc.fi",
+      "tournaments_page": null,
+      "platforms": [
+        "jopox"
+      ],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "5794",
+      "note": "Etusivu, tapahtumakalenteri ja haku 'Athene Porvoo turnaus 2027' tarkistettu; ei omia turnauksia.",
+      "depth": "deep"
+    },
+    {
+      "name": "Atlantis FC Helsinki",
+      "short": "Atlantis FC",
+      "town": "Helsinki",
+      "website": "https://www.atlantisfc.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "187",
+      "note": "Sivusto on kehyssivusto; sisältökehyksessä ei turnauksia. Haku 'Atlantis FC turnaus 2027' ei tuottanut mitään.",
+      "depth": "deep"
+    },
+    {
+      "name": "Bollklubben -46",
+      "short": "BK-46",
+      "town": "Raasepori",
+      "website": "https://bk46.fi",
+      "tournaments_page": null,
+      "platforms": [
+        "jopox"
+      ],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "67",
+      "note": "Etusivu ja haku tarkistettu; vain talviliigaotteluita (Nups, Tups) ja leiri, ei omaa turnausta.",
+      "depth": "deep"
+    },
+    {
+      "name": "Borgå Akilles - Porvoon Akilles",
+      "short": "Akilles",
+      "town": "Porvoo",
+      "website": "https://www.akilles.fi/fotboll",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "290",
+      "note": "Jalkapallosivu ja joukkuesivut luettu, vain Instagram-mainintoja vieraista turnauksista (UJL, Sipoon talvisarja); oman turnauksen etsintä hauilla ei tuottanut mitään.",
+      "depth": "deep"
+    },
+    {
+      "name": "Ekenäs Idrottsförening",
+      "short": "EIF",
+      "town": "Raasepori",
+      "website": "https://eif.jopox.fi",
+      "tournaments_page": null,
+      "platforms": [
+        "jopox"
+      ],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [
+        "ekenas-santa-fe-cup"
+      ],
+      "palloliitto_id": "188",
+      "note": "Jopox-etusivu: vain tapahtumat (jalkapallokoulut) ja talvisarjaottelut; ei omia turnauksia. Haku 'EIF turnering 2027' ei tuonut mitään.",
+      "depth": "deep"
+    },
+    {
+      "name": "Elimäen Vauhti",
+      "short": "FC Villisiat",
+      "town": "Kouvola",
+      "website": "http://fcvillisiat.net/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "3202",
+      "note": "Sivusto ei aukea (502 myös selaimella); verkkohaku ei löytänyt turnauksia | 2026-12-20: site works at http://fcvillisiat.net/ (wrong address or HTTPS certificate before); requeued.",
+      "manual_check": "Site has only 2011-2022 articles; news is on Facebook. Check Facebook for tournaments",
+      "depth": "deep"
+    },
+    {
+      "name": "Esbo Bollklubb",
+      "short": "EBK",
+      "town": "Espoo",
+      "website": "https://ebk.fi",
+      "tournaments_page": "https://www.ebk.fi/palvelut/tapahtumat/",
+      "platforms": [
+        "myclub"
+      ],
+      "last_checked": "2026-12-22",
+      "tournament_ids": [
+        "ebk-k-rauta-merituuli-turnaus"
+      ],
+      "palloliitto_id": "34",
+      "note": "Events page only has match calendar. Sitemap found news 'K-Rauta Merituuli -turnaus 10.10.2026' (EBK P14, Keski-Espoon urheilupuisto, past, 26 teams) -> added as series with 2027 unknown; 2027 date not announced. Team pages/news and web search found no other tournaments.",
+      "depth": "deep",
+      "manual_check": null
+    },
+    {
+      "name": "Espoon Palloseuran Jalkapallo",
+      "short": "EPS",
+      "town": "Espoo",
+      "website": "https://www.espoonpalloseura.fi",
+      "tournaments_page": "https://www.espoonpalloseura.fi/tapahtumat/turnaukset/",
+      "platforms": [
+        "torneopal:epsloppiasturnaus",
+        "torneopal:epsharrasteturnaus",
+        "torneopal:espoonlahticupu10_u13",
+        "torneopal:espoonlahticupu6_u9",
+        "torneopal:espoontalvisarja",
+        "torneopal:epspikkujouluturnaus"
+      ],
+      "last_checked": "2026-12-22",
+      "tournament_ids": [
+        "espoon-talvisarja",
+        "eps-aikuisten-loppiaisturnaus",
+        "eps-aikuisten-harrasteturnaus",
+        "espoonlahti-cup-u10-u13",
+        "espoonlahti-cup-u6-u9",
+        "kivenlahti-cup"
+      ],
+      "palloliitto_id": "69",
+      "note": "Turnaukset page lists Talvisarja 2026-27, 3v3 Pikkujouluturnaus 18.12.2026 (past, not added), Loppiaisturnaus 6.1.2027, Espoonlahti Cup U10-U13 8.-9.5., aikuisten harrasteturnaus 21.8., Espoonlahti Cup U6-U9 4.-5.9., Kivenlahti Cup 2.-3. & 9.-10.10.2027; all in data; sitemap/news checked.",
+      "depth": "deep",
+      "manual_check": null
+    },
+    {
+      "name": "Espoon Tikka",
+      "short": "Tikka",
+      "town": "Espoo",
+      "website": "https://www.espoontikka.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": "2026-12-22",
+      "tournament_ids": [],
+      "palloliitto_id": "204",
+      "note": "Site blocked: CloudFront 403 via curl, headless Chromium timed out, WebFetch empty. Sitemap readable: no tournament pages, news only old (youth tournaments 2011-2017). site: and name web searches found nothing for 2027.",
+      "manual_check": "Espoon Tikka: site blocks bots (CloudFront 403, headless timeout), 2027 tournaments unverified, https://www.espoontikka.fi/uutiset/",
+      "depth": "deep"
+    },
+    {
+      "name": "Etelä-Espoon Pallo",
+      "short": "EsPa",
+      "town": "Espoo",
+      "website": "https://www.etelaespoonpallo.fi/",
+      "tournaments_page": "https://www.etelaespoonpallo.fi/espa-turnaus",
+      "platforms": [
+        "myclub",
+        "wix"
+      ],
+      "last_checked": "2026-12-22",
+      "tournament_ids": [
+        "espa-iso-omena-turnaus"
+      ],
+      "palloliitto_id": "169",
+      "depth": "deep",
+      "note": "Headless render of espa-turnaus: only 'held Aug 2026, see you Aug 2027', no date yet; news list has no tournaments; web search found only a 22.8.2026 'Välkky on EsPa' free event (not a tournament).",
+      "manual_check": "EsPa-turnaus elokuu 2027: dates not published yet, recheck https://www.etelaespoonpallo.fi/espa-turnaus"
+    },
+    {
+      "name": "Etelä-Vantaan Urheilijat",
+      "short": "EVU",
+      "town": "Vantaa",
+      "website": "https://evu.fi",
+      "tournaments_page": "https://www.evu.fi/tapahtumat/",
+      "platforms": [
+        "myclub",
+        "jopox"
+      ],
+      "last_checked": "2026-12-22",
+      "tournament_ids": [],
+      "palloliitto_id": "2261",
+      "note": "Etelä-Vantaan Urheilijat is an ice hockey club: no football teams on site (no jalkapallo/futis mentions). Checked site, sitemaps, tapahtumat, news, web search, GameResultsOnline (EVU U12 Pääsiäisturnaus 27.-28.3.2027 is ice hockey, not added). Only internal staff EVU Cup 20.12.",
+      "depth": "deep",
+      "manual_check": null
+    },
+    {
+      "name": "F.C. Heimo",
+      "short": "F.C. Heimo",
+      "town": "Espoo",
+      "website": "https://heimo.fi",
+      "tournaments_page": "https://heimo.fi/jalkapallo/",
+      "platforms": [],
+      "last_checked": "2026-12-22",
+      "tournament_ids": [],
+      "palloliitto_id": "4168",
+      "note": "Checked site, all sitemaps (tapahtumat-sitemap = salibandy/e-urheilu matches only), 2026 news, football/specials pages, web search, Torneopal and GameResultsOnline (no org pages). No junior tournaments; old Tribal Cup posts are from 2013-2018.",
+      "depth": "deep",
+      "manual_check": null
+    },
+    {
+      "name": "FC 10 Helsinki",
+      "short": "FC 10",
+      "town": "Helsinki",
+      "website": "https://fc10.fi",
+      "tournaments_page": null,
+      "platforms": [
+        "nimenhuuto"
+      ],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "5716",
+      "note": "Etusivu ja Pelit & Treenit tarkistettu; vain futsal-sarjat, ei turnauksia.",
+      "depth": "deep"
+    },
+    {
+      "name": "FC Asikkala",
+      "short": "FCA",
+      "town": "Asikkala",
+      "website": "https://fcasikkala.fi",
+      "tournaments_page": "https://fcasikkala.fi/tapahtumat/",
+      "platforms": [],
+      "last_checked": "2026-12-22",
+      "tournament_ids": [],
+      "palloliitto_id": "3713",
+      "note": "Checked site, sitemaps, Tribe events API (only Päijät-Häme Liiga games and Pienten kuntien mestaruusturnaus 5.-6.9.2026), all posts, web search. No junior tournaments.",
+      "depth": "deep",
+      "manual_check": null
+    },
+    {
+      "name": "FC Espoo",
+      "short": "FC Espoo",
+      "town": "Espoo",
+      "website": "https://www.fcespoo.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "20",
+      "note": "Sivusto ei aukea (yhteys estetty); verkkohaku ei löytänyt turnauksia",
+      "depth": "deep",
+      "manual_check": "FC Espoo: sivusto ei aukea, turnaukset tarkistamatta, https://www.fcespoo.fi | 2026-12-20: domain fcespoo.fi does not resolve from a normal connection either (site gone, not blocked); look for a new site or social media"
+    },
+    {
+      "name": "FC Fortuna Helsinki",
+      "short": "FC Fortuna",
+      "town": "Helsinki",
+      "website": "https://fi.fcfortuna.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "3641",
+      "note": "Etusivu ja haku tarkistettu; vain talviliigat (P12/P14/P15), ei omia turnauksia.",
+      "depth": "deep"
+    },
+    {
+      "name": "FC Futura Porvoo",
+      "short": "FC Futura",
+      "town": "Porvoo",
+      "website": "https://fcfutura.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "134",
+      "note": "Etusivu ja valikot: vain edustusuutisia (Suomen Cup, Regions' Cup), ei junioriturnauksia.",
+      "depth": "deep"
+    },
+    {
+      "name": "FC Germania Helsinki",
+      "short": "FC Germania",
+      "town": "Helsinki",
+      "website": "https://fcgermania.fi/en/home-english/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "3678",
+      "note": "Selaimella avattu; sitemapin (196 URL) uutiset vain seuran uutiskirjeitä ja joukkueuutisia, ei turnausta. fudisturnaus.com ja Palloliitto: ei seuran turnausta.",
+      "depth": "deep"
+    },
+    {
+      "name": "FC Haxi",
+      "short": "FC Haxi",
+      "town": "Vantaa",
+      "website": null,
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "5843",
+      "note": "Ei verkkosivua; verkkohaku 'FC Haxi turnaus 2027' ei löytänyt omaa turnausta.",
+      "depth": "deep"
+    },
+    {
+      "name": "FC Heimo",
+      "short": "FC Heimo",
+      "town": null,
+      "website": null,
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "5974",
+      "note": "Ei verkkosivua. Haettu nimellä + turnaus, fudisturnaus.com ja Palloliiton rekisteri: ei turnauksia.",
+      "depth": "deep"
+    },
+    {
+      "name": "FC Honka",
+      "short": "FC Honka",
+      "town": "Espoo",
+      "website": "https://fchonka.fi",
+      "tournaments_page": "https://fchonka.fi/palvelut/tapahtumat/",
+      "platforms": [
+        "torneopal:honkakevatturnaus2027",
+        "torneopal:fchonkapelitallit",
+        "torneopal:ellopputurnaus2026"
+      ],
+      "last_checked": "2026-12-22",
+      "tournament_ids": [
+        "honka-pelitallit",
+        "honka-stadium-kevatturnaus"
+      ],
+      "palloliitto_id": "74",
+      "note": "Checked site, sitemaps, news 2025-2026, kevätturnaus (10.-11.4.2027, deadline 28.2.2027, matches data), Pelitällit, Espoon Liigan lopputurnaus (series final, not added), fchonka.torneopal.fi (only volunteers' tournament), web search.",
+      "depth": "deep",
+      "manual_check": null
+    },
+    {
+      "name": "FC Jenga Team",
+      "short": "FC Jenga Team",
+      "town": "Iitti",
+      "website": "https://www.jengateam.fi/",
+      "tournaments_page": "https://www.jengateam.fi/uutiset/66778/iitti-cup-315",
+      "platforms": [
+        "jopox"
+      ],
+      "last_checked": "2026-12-22",
+      "tournament_ids": [
+        "iitti-cup"
+      ],
+      "palloliitto_id": "5534",
+      "depth": "deep",
+      "note": "Checked site (no sitemap), news list (latest Iitti Cup 31.5.2026), event calendar, web search. No 2027 info yet.",
+      "manual_check": null
+    },
+    {
+      "name": "FC KTP Kotka",
+      "short": "FC KTP Kotka",
+      "town": "Kotka",
+      "website": "https://fcktp.fi",
+      "tournaments_page": "https://fcktpjuniorit.fi/",
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [
+        "ktp-cup",
+        "ktp-tyttoturnaus"
+      ],
+      "palloliitto_id": "3437",
+      "note": "fcktp.fi 402; juniorisivu fcktpjuniorit.fi aukesi: KTP Cup 7.–8.8.2027 ja Tyttöturnaus 15.–16.5.2027, molemmat jo datassa. Ei uusia.",
+      "depth": "deep"
+    },
+    {
+      "name": "FC Kapina",
+      "short": "FC Kapina",
+      "town": "Mäntsälä",
+      "website": "https://fckapina.fi/",
+      "tournaments_page": null,
+      "platforms": [
+        "jopox",
+        "torneopal:sipoonenergiatalvisarja2526"
+      ],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "3675",
+      "note": "Uutiset, leiritoiminta ja etusivu luettu selaimella; ei turnauksia 2026–2027",
+      "depth": "deep",
+      "manual_check": null
+    },
+    {
+      "name": "FC Kasiysi Espoo",
+      "short": "Kasiysi",
+      "town": "Espoo",
+      "website": "https://www.fckasiysiespoo.fi",
+      "tournaments_page": "https://www.fckasiysiespoo.fi/tapahtumat-kasiysi/",
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "41",
+      "note": "Selaimella avattu: /tapahtumat-kasiysi/ ja /leirit/. Vain leirit (talvilomaleiri 22.–24.2.2027, kesäleirit 7.–18.6.2027) ja kevätrieha 8.5.2027; ei junioriturnausta. (Leirit eivät kuulu kalenteriin.)",
+      "depth": "deep"
+    },
+    {
+      "name": "FC Kirkkonummi FC Kyrkslätt",
+      "short": "FC Kirkkonummi",
+      "town": "Kirkkonummi",
+      "website": "https://fckirkkonummi.fi/",
+      "tournaments_page": "https://fckirkkonummi.fi/tapahtumat/turnaukset/",
+      "platforms": [
+        "gameresultsonline"
+      ],
+      "last_checked": "2026-12-22",
+      "tournament_ids": [
+        "fc-kirkkonummi-soraliike-lindberg-cup"
+      ],
+      "palloliitto_id": "4132",
+      "note": "Checked site, sitemaps, turnaukset page (2026 list only; Espoon Liiga days are series), Lindberg Cup pages (old), news 2025-2026, GameResultsOnline, web search. No 2027 info yet.",
+      "depth": "deep",
+      "manual_check": null
+    },
+    {
+      "name": "FC Kontu",
+      "short": "FC Kontu",
+      "town": "Helsinki",
+      "website": "https://www.fckontu.fi",
+      "tournaments_page": "https://www.fckontu.fi/seura/3268/turnaukset",
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "171",
+      "note": "Turnaukset-sivu vain ohje turnauksen järjestämisestä, ei omia turnauksia; haku ei tuottanut mitään.",
+      "depth": "deep"
+    },
+    {
+      "name": "FC LAHTI",
+      "short": "FC Lahti",
+      "town": "Lahti",
+      "website": "https://www.fclahti.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [
+        "fc-lahti-tytto-soccer"
+      ],
+      "palloliitto_id": "624",
+      "note": "Etusivu ja haku tarkistettu; sivulla ei junioriturnauksia (vain Liigacup-uutinen). Tytto Soccer on jo datassa.",
+      "depth": "deep"
+    },
+    {
+      "name": "FC LaPa",
+      "short": "FC LaPa",
+      "town": "Lappeenranta",
+      "website": "https://www.fclapa.fi/",
+      "tournaments_page": "https://www.gameresultsonline.com/fc-lapa",
+      "platforms": [
+        "jopox",
+        "gameresultsonline"
+      ],
+      "last_checked": "2026-12-22",
+      "tournament_ids": [
+        "lapa-kevatturnaus",
+        "kjp-joulupallo-cup"
+      ],
+      "palloliitto_id": "744",
+      "note": "Checked site (Jopox), news archive, team pages, web search, GameResultsOnline: found LaPa kevätturnaus (2.-3.5.2026, 36 teams; 3.-4.5.2025, 20 teams) -> added as new series, 2027 not yet announced. Joulupallo Cup is KJP's (Kouvola).",
+      "depth": "deep",
+      "manual_check": "LaPa kevätturnaus 2027: no announcement found on fclapa.fi (Jopox); check news in early 2027, https://www.fclapa.fi/uutisarkisto"
+    },
+    {
+      "name": "FC Loviisa FC Lovisa",
+      "short": "FC Loviisa",
+      "town": "Loviisa",
+      "website": "https://www.fcloviisa.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "317",
+      "note": "Etusivu ja valikko tarkistettu; ei turnauksia. Lovariliiga on sarja, ei turnaus.",
+      "depth": "deep"
+    },
+    {
+      "name": "FC Länsi-Uusimaa",
+      "short": "FC L-U",
+      "town": "Lohja",
+      "website": "https://www.fc-lansi-uusimaa.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "4204",
+      "note": "Sivusto avautui, valikossa vain joukkueet ja yhteystiedot; haku 'turnaus 2027' ei tuottanut mitään.",
+      "depth": "deep"
+    },
+    {
+      "name": "FC Peli-Karhut",
+      "short": "FC PeKa",
+      "town": "Kotka",
+      "website": "https://www.fcpelikarhut.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "5928",
+      "note": "Etusivu ja valikko luettu; vain Talvilomaviikon futistapahtuma ja Tenavafutis 2026, ei turnausta 2027. Verkkohaku ei löytänyt turnausta.",
+      "depth": "deep"
+    },
+    {
+      "name": "FC Peltirumpu",
+      "short": "FC Peltirumpu",
+      "town": "Kouvola",
+      "website": "https://fcpeltirumpu.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "3231",
+      "note": "Etusivu luettu; ei turnauksia; verkkohaku ei löytänyt",
+      "depth": "deep",
+      "manual_check": null
+    },
+    {
+      "name": "FC Ronaldo",
+      "short": null,
+      "town": "Helsinki",
+      "website": null,
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "1290",
+      "note": "Ei verkkosivua; Palloliiton rekisterissä ja fudisturnaus.comissa ei seuran turnauksia.",
+      "depth": "deep"
+    },
+    {
+      "name": "FC Saukkolan Pallo",
+      "short": "FC SauPa",
+      "town": "Lohja",
+      "website": "https://www.saukkolanpallo.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "2349",
+      "note": "Selaimella avattu (MyClub-sivusto): etusivun uutiset (koko kylän fudispäivä 24.5.2026, joukkueet); sitemapissa 2 URL, ei turnaussivua. Ei kutsuturnausta.",
+      "depth": "deep"
+    },
+    {
+      "name": "FC Tuusula",
+      "short": "FC Tuusula",
+      "town": "Tuusula",
+      "website": "https://fctuusula.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "2639",
+      "note": "Etusivu ja valikko tarkistettu, ei turnauksia; sitemap 404; haku ei tuottanut mitään.",
+      "depth": "deep"
+    },
+    {
+      "name": "FC WILD",
+      "short": "FC WILD",
+      "town": "Kirkkonummi",
+      "website": "https://www.fcwild.fi",
+      "tournaments_page": "https://www.fcwild.fi/tapahtumat/",
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "246",
+      "note": "Etusivu ja Tapahtumat-sivu ilman turnauslistausta (vain futisleirit); haut ei tuloksia. Ajankohtaista-sivua ei erikseen luettu.",
+      "depth": "deep"
+    },
+    {
+      "name": "Golden Futsal Team",
+      "short": "GFT",
+      "town": "Espoo",
+      "website": "https://gft.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "2825",
+      "note": "Etusivu, uutiset ja haku tarkistettu; ei turnauksia.",
+      "depth": "deep"
+    },
+    {
+      "name": "GrIFK - Fotboll",
+      "short": "GrIFK",
+      "town": "Kauniainen",
+      "website": "https://www.grifkfotboll.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [
+        "grifk-mcdonalds-talviliiga",
+        "kurre-cup",
+        "lansi-uudenmaan-liiga"
+      ],
+      "palloliitto_id": "86",
+      "note": "Sivusto ei avautunut tästä ympäristöstä (yhteys estetty/palvelin ei vastannut), ei kierretty. Haettu: '<seura> turnaus 2027' ja seuran nimi + junioriturnaus; Palloliiton rekisteri ja fudisturnaus.com -rajapinta (ei seuran turnauksia). Ei voitu varmistaa sivulta. Palloliiton rekisterissä seuralta Intersport Talvisarja 2026–2027 (GrIFK Areena, 19.10.2026–9.4.2027) ja McDonalds Talviliiga 2026–2027 (24.10.2026–4.4.2027); omaa sivua ei saatu auki, joten ei lisätty. | 2026-12-20: Checked from a normal connection: Talviliiga, Kurre Cup, Länsi-Uudenmaan Liiga added; Intersport Talvisarja is adult only.",
+      "depth": "deep",
+      "manual_check": null
+    },
+    {
+      "name": "HIFK Soccer",
+      "short": "HIFK",
+      "town": "Helsinki",
+      "website": "https://hifkfotboll.fi",
+      "tournaments_page": "https://hifkfotboll.fi/",
+      "platforms": [
+        "torneopal"
+      ],
+      "last_checked": "2026-12-22",
+      "tournament_ids": [
+        "hifk-palis-cup"
+      ],
+      "palloliitto_id": "82",
+      "note": "Checked site, sitemaps, news 2025-2026, Palis Cup page (adult 7v7, 9.-10.10.2026), GameResultsOnline (old HIFK spring tournaments), web search. No junior tournaments for 2027.",
+      "depth": "deep",
+      "manual_check": null
+    },
+    {
+      "name": "Hait Karkkila",
+      "short": "Hait",
+      "town": "Karkkila",
+      "website": "https://fi-fi.facebook.com/hait.karkkila/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "3759",
+      "note": "Vain Facebook-sivu (kirjautumisseinä, ei avattu). Haku \"Hait Karkkila jalkapallo turnaus 2027\": ei tuloksia. Ei voitu varmistaa.",
+      "depth": "deep",
+      "manual_check": "No readable website (Facebook only or none): check the club's own channels for tournaments https://fi-fi.facebook.com/hait.karkkila/"
+    },
+    {
+      "name": "Halkian Alku",
+      "short": "HAlku",
+      "town": "Pornainen",
+      "website": "https://halkianalku.com",
+      "tournaments_page": "https://halkianalku.com",
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [
+        "halkian-alku-nykanen-turnaus",
+        "halkian-alku-ohipotkut"
+      ],
+      "palloliitto_id": "388",
+      "note": "Selaimella avattu etusivu ja uutiset. Löytyi kaksi turnausta (molemmat 2026 syyskuussa, 2027 ei vielä): Ohipotkut (la 5.9.2026, Parkkojan nurmi, Pornainen) ja HAlku P1617 -joukkueen Kuljetus T&J Nykänen turnaus (su 6.9.2026). Lisätty tietokantaan.",
+      "depth": "deep"
+    },
+    {
+      "name": "Haminan Pallo-kissat",
+      "short": "HaPK",
+      "town": "Hamina",
+      "website": "https://hapk.fi/",
+      "tournaments_page": "https://hapk.fi/tapahtumat/",
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "2892",
+      "note": "Tapahtumakalenteri tyhjä, sitemap ja uutiset luettu; vain Nappulaliiga/perhefutis (ei turnaus)",
+      "depth": "deep",
+      "manual_check": null
+    },
+    {
+      "name": "Haukilahden Pallo HooGee Gäddviks Boll HooGee",
+      "short": "HooGee",
+      "town": "Espoo",
+      "website": "https://www.hoogee.fi/",
+      "tournaments_page": "https://www.hoogee.fi/hoogee-panda-cup-20271.html",
+      "platforms": [
+        "gameresultsonline"
+      ],
+      "last_checked": "2026-12-22",
+      "tournament_ids": [
+        "hoogee-panda-cup"
+      ],
+      "palloliitto_id": "99",
+      "depth": "deep",
+      "note": "Checked site, sitemap (Panda Cup 2026/2027 pages, football school, Kyläliiga = series), GameResultsOnline (old Panda Cup 2024), web search. Panda Cup 2027 spring 17.-18.4. and 24.-25.4. consistent with data (pandacup.fi is the main source).",
+      "manual_check": null
+    },
+    {
+      "name": "Hausjärven Pallojuniorit",
+      "short": "HausPA",
+      "town": "Hausjärvi",
+      "website": "https://www.hauspa.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "2827",
+      "note": "Etusivu ja navigaatio tarkistettu, ei turnauksia; haku ei tuottanut mitään.",
+      "depth": "deep"
+    },
+    {
+      "name": "Heinolan Palloilijat -47",
+      "short": "HP-47",
+      "town": "Heinola",
+      "website": "https://www.hp47.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "2893",
+      "note": "Selaimella avattu: sivusto on pääosin historiaa (turnaustuloksia 2012–2018), ei tulevia turnauksia; sitemap (320 URL) läpi.",
+      "depth": "deep"
+    },
+    {
+      "name": "Helsingin Jalkapalloklubi",
+      "short": "HJK",
+      "town": "Helsinki",
+      "website": "https://www.hjk-j.fi/",
+      "tournaments_page": "https://www.hjk-j.fi/palvelut/turnaukset-ja-sarjat/",
+      "platforms": [
+        "torneopal:hjktalvi",
+        "torneopal:hjkkevat",
+        "torneopal:hjksyysturnaus",
+        "torneopal:plg2026",
+        "gameresultsonline"
+      ],
+      "last_checked": "2026-12-22",
+      "tournament_ids": [
+        "hjk-winterliiga",
+        "hjk-talviturnaus",
+        "hjk-syysturnaus",
+        "hjk-7v7-kevatturnaus",
+        "hjk-play-like-a-girl",
+        "hjk-cup"
+      ],
+      "palloliitto_id": "1",
+      "note": "Checked site, sitemap, news 2025-2026, all tournament pages (Talviturnaus 30.-31.1.2027, 7v7 kevät 3.-4.4.2027, Syysturnaus 2026, PLG, Winterliiga, Helsingin Liiga = series), GameResultsOnline, web search. Added HJK Cup (invitational) as new series with 2026 edition.",
+      "depth": "deep",
+      "manual_check": "HJK Cup 2027 (kutsuturnaus) and Challenger Cup qualifier: hjk-j.fi/.../hjk-cup/ and hjkcup.fi unreachable (TLS certificate expired / connection fails), https://www.hjk-j.fi/palvelut/turnaukset-ja-sarjat/hjk-cup/"
+    },
+    {
+      "name": "Helsingin Jalkapalloklubin Liiga-HJK",
+      "short": "HJK",
+      "town": "Helsinki",
+      "website": "https://hjk.fi",
+      "tournaments_page": "https://www.hjk-j.fi/palvelut/turnaukset-ja-sarjat/",
+      "platforms": [
+        "torneopal"
+      ],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [
+        "hjk-7v7-kevatturnaus",
+        "hjk-syysturnaus",
+        "hjk-talviturnaus",
+        "hjk-winterliiga",
+        "hjk-play-like-a-girl"
+      ],
+      "palloliitto_id": "2611",
+      "note": "Juniorisivu hjk-j.fi: 7v7, Talviturnaus 2027 (30.-31.1.), Syysturnaus, Winterliiga, PLAG ovat datassa. Helsingin Liiga 2027 on sarja (ei turnaus, jätetty pois erästä). HJK Cup (hjkcup.fi) ei ole datassa mutta sivu antoi 503 eikä 2027-tietoa löytynyt; ei voitu varmistaa.",
+      "depth": "deep"
+    },
+    {
+      "name": "Helsingin Palloseura",
+      "short": "HPS",
+      "town": "Helsinki",
+      "website": "https://www.hps.fi/",
+      "tournaments_page": "https://www.hps.fi/turnaukset/",
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [
+        "pakila-cup-p2018",
+        "pakila-cup-p2019",
+        "pakila-cup-t2015"
+      ],
+      "palloliitto_id": "5",
+      "note": "Selaimella avattu /turnaukset/: Pakila Cup -sarja. Lisätty Pakila Cup P2019 (23.5.2027), T2015 (15.5.2027) ja P2018 (2026 mennyt, 2027 ei julkaistu). Pakila Cup T2014 -sivu 404; päiväkotiturnaus keväällä 2027 ilman päivää (ei lisätty).",
+      "depth": "deep"
+    },
+    {
+      "name": "Helsingin Ponnistus",
+      "short": "Ponnistus",
+      "town": "Helsinki",
+      "website": "https://www.helsinginponnistus.fi",
+      "tournaments_page": "https://www.helsinginponnistus.fi/turnaukset/",
+      "platforms": [
+        "gameresultsonline"
+      ],
+      "last_checked": "2026-12-22",
+      "tournament_ids": [
+        "ponnari-cup-p2018",
+        "ponnari-cup-p2017"
+      ],
+      "palloliitto_id": "79",
+      "depth": "deep",
+      "note": "Checked site, sitemaps, turnaukset page, both Ponnari Cup pages and ponnistuscup.fi (P2017 17.4.2027 now published, 90 €; P2018 24.4.2027), news, GameResultsOnline, web search. Futsal KKI SM M60 2027 listed on site but its page returns 404 (adult, not added).",
+      "manual_check": null
+    },
+    {
+      "name": "HerTo",
+      "short": "HerTo",
+      "town": "Helsinki",
+      "website": "https://herto.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "221",
+      "note": "Etusivu, ajankohtaista ja haku tarkistettu; vain kesäleirit, ei turnauksia.",
+      "depth": "deep"
+    },
+    {
+      "name": "Hyvinkään Palloseura",
+      "short": "HyPS",
+      "town": "Hyvinkää",
+      "website": "https://www.hyps.fi",
+      "tournaments_page": "https://www.hyps.fi/turnaukset-ja-tapahtumat/",
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [
+        "intersport-hyvinkaa-kevatturnaus",
+        "hyvinkaan-eloturnaus",
+        "hyvinkaan-5v5-eloturnaus"
+      ],
+      "palloliitto_id": "162"
+    },
+    {
+      "name": "Hämeenlinnan Jalkapalloseura",
+      "short": "HJS",
+      "town": "Hämeenlinna",
+      "website": "https://juniorit.hjs.fi",
+      "tournaments_page": "https://juniorit.hjs.fi",
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [
+        "hjs-stadium-turnaus",
+        "hjs-saastopankki-turnaus"
+      ],
+      "palloliitto_id": "2831",
+      "note": "Talviturnaukset 2026–2027 (talviturnaus.hjs.fi) ei tarkistettu tarkemmin"
+    },
+    {
+      "name": "IF Gnistan",
+      "short": "IF Gnistan",
+      "town": "Helsinki",
+      "website": "https://gnistan.fi",
+      "tournaments_page": "https://gnistan.fi/turnaukset/",
+      "platforms": [
+        "myclub"
+      ],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "14",
+      "note": "Turnaussivu listaa 6 turnausta, jokainen sivu tarkistettu. Vain Aktia Wapputurnaus on 2027-painos (1.-2.5.2027); muista 2026 (tai 2024) tiedot. Kaikki puuttuvat datasta.",
+      "depth": "deep"
+    },
+    {
+      "name": "IIF Fotboll/Jalkapallo",
+      "short": "IIF",
+      "town": "Inkoo",
+      "website": "https://www.iif-fotboll.fi",
+      "tournaments_page": null,
+      "platforms": [
+        "jopox"
+      ],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "3513",
+      "note": "Vain talvisarjaotteluita ja liikuntakilpailu 'IIF kesäkisa' (ei jalkapalloturnaus). Ei omia turnauksia.",
+      "depth": "deep"
+    },
+    {
+      "name": "Icehearts",
+      "short": "Suomen Icehearts",
+      "town": "Vantaa",
+      "website": "https://icehearts.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "5349",
+      "note": "Etusivu luettu, ei jalkapalloturnauksia; verkkohaku ei tuottanut mitään. Sosiaalinen toimintamalli, ei turnausjärjestäjä.",
+      "depth": "deep"
+    },
+    {
+      "name": "Idrottsföreningen Sibbo-Vargarna",
+      "short": "Sibbo-Vargarna",
+      "town": "Sipoo",
+      "website": "https://sibbo-vargarna.fi/",
+      "tournaments_page": "https://sibbo-vargarna.fi/fi/jalkapallo/tapahtumat/",
+      "platforms": [
+        "myclub"
+      ],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [
+        "sibbo-cup",
+        "sipoon-kevatturnaus",
+        "vbo-syysturnaus-sipoossa"
+      ],
+      "palloliitto_id": "56",
+      "note": "Winterliga/Sibbo Energi Vinterserie ovat sarjoja (ei lisätty)"
+    },
+    {
+      "name": "Iittalan Pallo",
+      "short": "IPa",
+      "town": "Hämeenlinna",
+      "website": "https://iittalanpallo.fi",
+      "tournaments_page": "https://iittalanpallo.fi/menneet-tapahtumat",
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "2832",
+      "note": "Iittala Cup vain Menneet tapahtumat -osiossa (2020 peruttu, muistio 2026); ei ilmoitettua 2027-turnausta | 2026-12-20: Iittala Cup last mentioned 2020 (cancelled); subpages broken. Treated as discontinued.",
+      "depth": "deep",
+      "manual_check": null
+    },
+    {
+      "name": "Inter Nuuksio",
+      "short": "Football Club Internazionale Nuuksio",
+      "town": "Espoo",
+      "website": null,
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "6137",
+      "note": "Ei verkkosivua. Haku nimellä + turnaus: ei tuloksia.",
+      "depth": "deep"
+    },
+    {
+      "name": "Itä-Hakkilan Kilpa",
+      "short": "I-HK",
+      "town": "Vantaa",
+      "website": "https://ita-hakkilankilpa.fi/",
+      "tournaments_page": "https://ita-hakkilankilpa.fi/",
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [
+        "i-hk-cup",
+        "i-hk-spring-rush",
+        "ihk-kevatturnaus"
+      ],
+      "palloliitto_id": "233"
+    },
+    {
+      "name": "JaPS Juniorit",
+      "short": "Jalkarannan Palloseura Juniorit",
+      "town": "Lahti",
+      "website": "https://www.jalkarannanpalloseura.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "5995",
+      "note": "Sivusto (etusivu, juniorit) ei listaa omia turnauksia; haku ei tuottanut mitään.",
+      "depth": "deep"
+    },
+    {
+      "name": "Jalkarannan palloseura",
+      "short": "JAPS",
+      "town": "Lahti",
+      "website": "https://www.jalkarannanpalloseura.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "3656",
+      "note": "Etusivu luettu; ei turnauksia; verkkohaku ei löytänyt",
+      "depth": "deep",
+      "manual_check": null
+    },
+    {
+      "name": "Jokelan Kisa",
+      "short": "JoKi",
+      "town": "Tuusula",
+      "website": "https://jokelankisa.net",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "491",
+      "note": "Tapahtumat-sivu tyhjä (2022-teksti); joukkuesivut: ei turnauksia",
+      "depth": "deep",
+      "manual_check": null
+    },
+    {
+      "name": "Jokerit Football Club",
+      "short": "Jokerit FC",
+      "town": "Helsinki",
+      "website": "https://www.jokeritfc.fi",
+      "tournaments_page": null,
+      "platforms": [
+        "GameResultsOnline"
+      ],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "846",
+      "note": "Etusivulla ei turnauksia; haut eivät löytäneet jalkapalloturnauksia 2027 (jääkiekko-osumia).",
+      "depth": "deep"
+    },
+    {
+      "name": "Joutsenon Kullervo",
+      "short": "Kultsu",
+      "town": "Lappeenranta",
+      "website": "https://joutsenonkullervo.yhdistysavain.fi/jalkapallo/",
+      "tournaments_page": "https://joutsenonkullervo.yhdistysavain.fi/jalkapallo/tapahtumat-2/",
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "2896",
+      "note": "Selaimella avattu jalkapallo-osio: tapahtumat-sivulla vain futsal-kauden 26/27 pelit; sitemapissa ei jalkapalloturnausta (muut lajit).",
+      "depth": "deep"
+    },
+    {
+      "name": "Jäntevä",
+      "short": "Jäntevä",
+      "town": "Kotka",
+      "website": "https://janteva.sporttisaitti.com/",
+      "tournaments_page": "https://janteva.sporttisaitti.com/tapahtumat/",
+      "platforms": [
+        "sporttisaitti"
+      ],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "2899",
+      "note": "Tapahtumat-sivu tyhjä selaimella; vain HESA CUP -uutinen 2023",
+      "depth": "deep",
+      "manual_check": null
+    },
+    {
+      "name": "Jäppärä",
+      "short": "Jäppärä",
+      "town": "Kärkölä",
+      "website": "https://jappara.fi",
+      "tournaments_page": "https://jappara.fi/turnaukset/",
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "758",
+      "note": "Tapahtumissa vain Katusähly 2020-2022 (salibandy); ei jalkapalloturnauksia 2026-27.",
+      "depth": "deep"
+    },
+    {
+      "name": "Järvenpään Palloseura",
+      "short": "JäPS",
+      "town": "Järvenpää",
+      "website": "https://www.japs.fi/",
+      "tournaments_page": "https://www.japs.fi/tapahtumat/turnaukset/",
+      "platforms": [
+        "myclub",
+        "torneopal:japstalviturnaukset",
+        "torneopal:jarvenpaacup"
+      ],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [
+        "japs-talviturnaukset",
+        "jarvenpaa-cup"
+      ],
+      "palloliitto_id": "72",
+      "note": "Selaimella avattu: Järvenpää Cup 21.–22.8.2027 ja JäPS Talviturnaukset (28.11.2026–20.3.2027), molemmat Torneopalissa. Lisätty. Muut: Uudenmaan junioriliiga (sarja), leirit.",
+      "depth": "deep"
+    },
+    {
+      "name": "Karkkilan Jalkapalloseura",
+      "short": "KJS",
+      "town": "Karkkila",
+      "website": "https://www.karkkilanjalkapalloseura.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "281",
+      "note": "Sivusto ei aukea (502 myös selaimella); verkkohaku ei löytänyt turnauksia | 2026-12-20: site works at https://www.karkkilanjalkapalloseura.fi (wrong address or HTTPS certificate before); requeued.",
+      "manual_check": "KJS 17-18 Kevät cup (Ascension Day, 24 teams, at Harju) seen only on a 2025 page; check Facebook for a 2026/2027 edition https://www.karkkilanjalkapalloseura.fi/tiedotteet/kevaet-cup",
+      "depth": "deep"
+    },
+    {
+      "name": "Kauklahden Pyrintö",
+      "short": "KaPy",
+      "town": "Espoo",
+      "website": "https://www.kauklahdenpyrinto.fi/",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "217",
+      "note": "Selaimella avattu; sitemap (684 URL) ja joukkueiden tapahtumasivut: vain talvilomaleiri 2027 ja joukkuekohtaisia sisäisiä tapahtumia; ei turnausta.",
+      "depth": "deep"
+    },
+    {
+      "name": "Keimolan Kaiku",
+      "short": "KeiKa",
+      "town": "Vantaa",
+      "website": "https://keika.sporttisaitti.com/",
+      "tournaments_page": null,
+      "platforms": [
+        "sporttisaitti"
+      ],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "198",
+      "note": "Selaimella avattu (sporttisaitti): sitemap 272 URL; vain KeiKa-päivä 16.5.2026 ja kesäleirit; ei kutsuturnausta 2027.",
+      "depth": "deep"
+    },
+    {
+      "name": "Kellokosken Alku",
+      "short": "KelA",
+      "town": "Tuusula",
+      "website": "https://kellokoskenalku.sporttisaitti.com",
+      "tournaments_page": null,
+      "platforms": [
+        "sporttisaitti"
+      ],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "451",
+      "note": "Selaimella avattu: sivusto vain joukkuesivuja (2013–2020); joukkue pelaa NJS talvimini- ja Sipoon talvisarjassa, ei omaa turnausta.",
+      "depth": "deep"
+    },
+    {
+      "name": "Keravan Pallo-75",
+      "short": "KP-75",
+      "town": "Kerava",
+      "website": "https://kp-75.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "213",
+      "note": "Sivun mukaan seuran toiminta päättyi 31.10.2026 ja jatkuu PK Keski-Uusimaassa (PKKU); ei turnauksia.",
+      "depth": "deep"
+    },
+    {
+      "name": "Koivukylän Palloseura",
+      "short": "KoiPS",
+      "town": "Vantaa",
+      "website": "https://www.koips.fi",
+      "tournaments_page": "https://koips.fi/tapahtumat/turnaukset",
+      "platforms": [
+        "torneopal",
+        "fudisturnaus.com"
+      ],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "156",
+      "note": "Turnaukset-sivulla kaksi turnausta (KoiPS P17 Tekova Cup 5.9.2026, U11 Boys Sujuva Cup 30.8.2026), puuttuvat datasta; lisätty erään.",
+      "depth": "deep"
+    },
+    {
+      "name": "Korson Palloseura",
+      "short": "KOPSE",
+      "town": "Vantaa",
+      "website": "https://kopse.org/",
+      "tournaments_page": "https://www.kopseturnaukset.com/",
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [
+        "kopse-kevatpotku-cup",
+        "kopse-futisfest"
+      ],
+      "palloliitto_id": "109",
+      "note": "Sivulla vain päivämäärät"
+    },
+    {
+      "name": "Kouvolan Jalkapallo",
+      "short": "KJP",
+      "town": "Kouvola",
+      "website": "https://www.kouvolanjalkapallo.fi/",
+      "tournaments_page": "https://www.kouvolanjalkapallo.fi",
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [
+        "kjp-kevat-cup",
+        "kjp-vappupallo-cup",
+        "kjp-tykkimaki-turnaus",
+        "kjp-joulupallo-cup"
+      ],
+      "palloliitto_id": "4290"
+    },
+    {
+      "name": "KuTi",
+      "short": "KuTi",
+      "town": "Nurmijärvi",
+      "website": "https://www.kuti.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "5254",
+      "note": "Etusivu ja valikko: ei omia turnauksia.",
+      "depth": "deep"
+    },
+    {
+      "name": "Kulosaaren Jalkapalloseura Kulps2009",
+      "short": "Kulps",
+      "town": "Helsinki",
+      "website": "https://www.kulps.fi",
+      "tournaments_page": "https://www.kulps.fi/leirit-ja-tapahtumat/",
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "394",
+      "note": "Leirit ja tapahtumat -sivulla vain leirejä ja kilpatreenejä; ei turnauksia.",
+      "depth": "deep"
+    },
+    {
+      "name": "Käpylä United",
+      "short": "Käpylä United",
+      "town": "Helsinki",
+      "website": "https://www.kapylaunited.fi",
+      "tournaments_page": "https://kapylaunited.fi/turnaukset/",
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [
+        "kapyla-united-kevatturnaus",
+        "kapyla-united-u10-u11-kutsuturnaus",
+        "kapyla-united-syysturnaus"
+      ],
+      "palloliitto_id": "4259"
+    },
+    {
+      "name": "Käpylän Pallo",
+      "short": "KäPa",
+      "town": "Helsinki",
+      "website": "https://kapylanpallo.fi",
+      "tournaments_page": "https://kapylanpallo.fi/turnaukset",
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [
+        "hjk-winterliiga",
+        "kapa-kevatturnaus",
+        "pingviini-cup"
+      ],
+      "palloliitto_id": "13",
+      "note": "Turnaussivut luettu: Kevätturnaus, Pingviini Cup, Winterliiga 2026-27 (alk. 31.10.2026) ovat datassa. Päiväkoti Cup 2027 puuttui, lisätty batchiin (pvm ei vielä tiedossa). | 2026-12-20: Checked from a normal connection: Kevätturnaus 29.–30.5.2027 and Pingviini Cup 14.–15.8.2027 match our data; Winterliiga is with HJK (hjk-winterliiga).",
+      "depth": "deep",
+      "manual_check": null
+    },
+    {
+      "name": "LAUTP",
+      "short": "LAUTP",
+      "town": "Lappeenranta",
+      "website": "https://www.lautp.fi",
+      "tournaments_page": "https://www.lautp.fi",
+      "platforms": [
+        "gameresultsonline"
+      ],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "258",
+      "note": "Vain 80v-juhlavuoden kertaluonteiset tapahtumat 2026 (kevät, 10.10.); ei toistuvia turnauksia lisätty"
+    },
+    {
+      "name": "Laajasalon Palloseura LPS",
+      "short": "LPS",
+      "town": "Helsinki",
+      "website": "https://www.laajasalonpalloseura.fi",
+      "tournaments_page": "https://laajasalonpalloseura.fi/toiminta/tapahtumat/",
+      "platforms": [
+        "torneopal"
+      ],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "261",
+      "note": "Löytyi kaksi 2026-turnausta, ei datassa: LPS Syysturnaus 12.–13.9.2026 (P12/P13) ja LPS Elocup 29.–30.8.2026 (peruttu vähäisten ilmoittautumisten vuoksi). 2027-tietoja ei vielä. Lisätty batchiin.",
+      "depth": "deep"
+    },
+    {
+      "name": "Lammin Veto",
+      "short": "LaVe",
+      "town": "Hämeenlinna",
+      "website": "https://www.lamminveto.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "2836",
+      "note": "Etusivu ja seuran kalenteri tarkistettu, ei turnauksia; haku ei tuottanut mitään.",
+      "depth": "deep"
+    },
+    {
+      "name": "Lappeenrannan Pallopantterit",
+      "short": "Pallopantterit",
+      "town": "Lappeenranta",
+      "website": "https://www.pallopantterit.fi",
+      "tournaments_page": "https://www.pallopantterit.fi/seura/4763/pantteriturnaus",
+      "platforms": [
+        "jopox"
+      ],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "6916",
+      "note": "Pantteriturnaus-sivu: \"tulee ensi kesänä\", ei päivämääriä eikä vuotta; ei lisätty dataan",
+      "depth": "deep",
+      "manual_check": "Pallopantterit: Pantteriturnaus \"ensi kesänä\" ilman päivämääriä ja vuotta, tarkista julkaistaanko tiedot, https://www.pallopantterit.fi/seura/4763/pantteriturnaus"
+    },
+    {
+      "name": "Leppävaaran Pallo",
+      "short": "LePa",
+      "town": "Espoo",
+      "website": "https://www.leppavaaranpallo.com/",
+      "tournaments_page": "https://www.leppavaaranpallo.com/turnaukset/",
+      "platforms": [
+        "yhdistysavain",
+        "fudisturnaus"
+      ],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "95",
+      "note": "Turnaukset-sivun Tulossa-lista tyhjä; ainoa turnaus P2015k syysturnaus 27.–28.9.2025 (mennyt, fudisturnaus.com)",
+      "depth": "deep",
+      "manual_check": null
+    },
+    {
+      "name": "Liljendal Idrottsklubb",
+      "short": "LIK",
+      "town": "Loviisa",
+      "website": "https://lik.idrott.fi",
+      "tournaments_page": "https://lik.idrott.fi/fotboll-3/tavling-4/",
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "2902",
+      "note": "Etusivu tarkistettu, ei turnauksia jalkapallossa; haku ei tuottanut mitään.",
+      "depth": "deep"
+    },
+    {
+      "name": "Lohjan Pallo",
+      "short": "LoPa",
+      "town": "Lohja",
+      "website": "https://www.lohjanpallo.fi",
+      "tournaments_page": "https://www.lohjanpallo.fi",
+      "platforms": [
+        "tourno"
+      ],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [
+        "poikien-op-lohja-cup",
+        "tyttojen-op-lohja-cup"
+      ],
+      "palloliitto_id": "294"
+    },
+    {
+      "name": "Malmin Palloseura",
+      "short": "MPS",
+      "town": "Helsinki",
+      "website": "https://malminpalloseura.fi",
+      "tournaments_page": "https://malminpalloseura.fi/tapahtumat/",
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "7",
+      "note": "Tapahtumat-sivulla vain vuosikellokuva 2026 (ei luettavissa) ja leirit; ei turnauksia. Sivulla epäilyttävä ulkoinen linkki (casinotest2.com) - seuran syytä tarkistaa.",
+      "depth": "deep"
+    },
+    {
+      "name": "Me-säätiö",
+      "short": "FC Meltsi",
+      "town": "Helsinki",
+      "website": null,
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "5199",
+      "note": "Ei verkkosivua; verkkohaku ei löytänyt turnauksia.",
+      "depth": "deep"
+    },
+    {
+      "name": "Mäntsälän Urheilijat",
+      "short": "MU",
+      "town": "Mäntsälä",
+      "website": "https://www.mu-jalkapallo.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "346",
+      "note": "Etusivu ja valikko: vain otteluita, ei omia turnauksia. Verkkohaku ei löytänyt.",
+      "depth": "deep"
+    },
+    {
+      "name": "Nummelan Palloseura",
+      "short": "NuPS",
+      "town": "Vihti",
+      "website": "https://www.nups.fi/",
+      "tournaments_page": "https://www.nups.fi/seura/tapahtumat",
+      "platforms": [
+        "fudisturnaus"
+      ],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [
+        "rosenstrom-cup-p2016"
+      ],
+      "palloliitto_id": "73"
+    },
+    {
+      "name": "Nurmijärven Jalkapalloseura",
+      "short": "NJS",
+      "town": "Nurmijärvi",
+      "website": "https://www.njs.fi",
+      "tournaments_page": "https://www.njs.fi/",
+      "platforms": [
+        "myclub"
+      ],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [
+        "njs-kevatturnaus",
+        "njs-k-citymarket-klaukkala-turnaus",
+        "njs-winter-cup"
+      ],
+      "palloliitto_id": "65"
+    },
+    {
+      "name": "PEPO Lappeenranta",
+      "short": "PEPO",
+      "town": "Lappeenranta",
+      "website": "https://www.pepofutis.net",
+      "tournaments_page": "https://www.pepofutis.net/huhtari-cup/",
+      "platforms": [
+        "gameresultsonline"
+      ],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [
+        "energinen-huhtari-cup"
+      ],
+      "palloliitto_id": "2908"
+    },
+    {
+      "name": "Pajamäen Pallo-Veikot",
+      "short": "PPV",
+      "town": "Helsinki",
+      "website": "https://www.ppv.fi/",
+      "tournaments_page": null,
+      "platforms": [
+        "jopox"
+      ],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "133",
+      "note": "Vain liigaotteluita; M50 SM-lopputurnaus 5.-6.9.2026 Talissa (ikämiehet, mennyt). Ei junioriturnauksia.",
+      "depth": "deep"
+    },
+    {
+      "name": "Pakkalan Palloseura",
+      "short": "PPS",
+      "town": "Vantaa",
+      "website": "https://www.pakkalanpalloseura.fi",
+      "tournaments_page": "https://www.pakkalanpalloseura.fi/tapahtumat",
+      "platforms": [
+        "myclub"
+      ],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [
+        "kartsi-cup-p2015",
+        "kartsi-cup-t1516",
+        "kartsi-cup-t2013-2014",
+        "kartsi-cup-t2017",
+        "kartsi-cup-t2018-2019",
+        "pps-wapputurnaus"
+      ],
+      "palloliitto_id": "189"
+    },
+    {
+      "name": "Pallo-Pojat Juniorit",
+      "short": "PPJ",
+      "town": "Helsinki",
+      "website": "https://ppj.fi",
+      "tournaments_page": "https://ppj.fi/toiminta/ppjturnaukset/",
+      "platforms": [
+        "torneopal"
+      ],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [
+        "helsinki-kick-off-cup",
+        "ppj-vaiski-cup",
+        "ppj-jatka2020-cup",
+        "ppj-kielo-cup",
+        "ppj-clash-royale-cup",
+        "ppj-girls-cup",
+        "ppj-syyscup"
+      ],
+      "palloliitto_id": "52",
+      "note": "PPJn turnaussivulla 8 turnausta 2027, 7 jo datassa. Jätkäsaari Summer Cup 2027 (22.8.2027) puuttui, lisätty batchiin sen Torneopal-sivun tiedoilla.",
+      "depth": "deep"
+    },
+    {
+      "name": "Pallokerho Keski-Uusimaa",
+      "short": "PKKU",
+      "town": "Kerava",
+      "website": "https://pkku.fi",
+      "tournaments_page": "https://pkku.fi/tapahtumat-ja-palvelut/turnaukset",
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [
+        "pkku-loppiaisturnaus",
+        "pkku-talviliiga",
+        "pkku-kotipizza-turnaus"
+      ],
+      "palloliitto_id": "63"
+    },
+    {
+      "name": "Pallokerho-35",
+      "short": "PK-35",
+      "town": "Helsinki",
+      "website": "https://pk-35.fi/",
+      "tournaments_page": "https://juniorit.pk-35.fi/toiminta/turnaukset/",
+      "platforms": [
+        "gameresultsonline"
+      ],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [
+        "helsinki-open-pk35"
+      ],
+      "palloliitto_id": "4",
+      "note": "Turnaussivu: Helsinki Open 17.–18.4. (8v8) ja 24.–25.4.2027 (5v5) jo datassa. Puuttuvat: Junioriapu-turnaus 29.8.2026 (lisätty batchiin), T11 Syysturnaus 3.–4.10.2026 (ei tietoja), aikuisten Martti Cup ja Huipennus Cup (ohitettu).",
+      "depth": "deep"
+    },
+    {
+      "name": "Pitäjänmäen Tarmo",
+      "short": "PiTa",
+      "town": "Helsinki",
+      "website": "https://www.pita.fi",
+      "tournaments_page": null,
+      "platforms": [
+        "Jopox"
+      ],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "524",
+      "note": "Etusivu ja jalkapallosivu tarkistettu (Jopox), ei omia turnauksia 2026–27 (vain futsal-sarja, kesäleiri); haku ei tuottanut mitään.",
+      "depth": "deep"
+    },
+    {
+      "name": "Pohjois-Espoon Ponsi",
+      "short": "PEP",
+      "town": "Espoo",
+      "website": "https://www.pep.fi",
+      "tournaments_page": "https://www.pep.fi/tapahtumat/",
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "93",
+      "note": "Selaimella avattu /tapahtumat/: Kouluturnaukset (\"tarkentuu myöhemmin\"), PEP Kevätrieha (ei päivää); ei tulevaa junioriturnausta.",
+      "depth": "deep"
+    },
+    {
+      "name": "Pohjois-Haagan Urheilijat FC POHU",
+      "short": "FC POHU",
+      "town": "Helsinki",
+      "website": "https://www.fcpohu.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [
+        "fc-pohu-cup",
+        "fc-pohu-vappu-cup",
+        "hantta-cup",
+        "loistava-cup"
+      ],
+      "palloliitto_id": "2",
+      "note": "Sivusto ei aukea (502 myös selaimella); verkkohaku ei löytänyt turnauksia | 2026-12-20: site works at https://www.fcpohu.fi (wrong address or HTTPS certificate before); requeued. | 2026-12-20: Lassila Trophy (P2013, first held 9/2026) has no 2027 date yet.",
+      "manual_check": null,
+      "depth": "deep"
+    },
+    {
+      "name": "Puistolan Urheilijat",
+      "short": "PuiU",
+      "town": "Helsinki",
+      "website": "https://puistolanurheilijat.fi/jalkapallo",
+      "tournaments_page": "https://puistolanurheilijat.fi/jalkapallo/leirit-ja-turnaukset/",
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "3",
+      "note": "Leirit ja turnaukset -osiossa vain leirejä (syysloman tehotreeni 12.-14.10.2026, Day Camp 2026); ei turnauksia 2027.",
+      "depth": "deep"
+    },
+    {
+      "name": "Purha",
+      "short": "Purha",
+      "town": "Kouvola",
+      "website": "https://www.purha.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "2895",
+      "note": "Etusivu ja haku tarkistettu; ei turnauksia.",
+      "depth": "deep"
+    },
+    {
+      "name": "RCDE jalkapalloakatemia",
+      "short": "RCDE",
+      "town": "Vantaa",
+      "website": null,
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "5178",
+      "note": "Ei verkkosivua. Haku nimellä + turnaus: ei seuran turnauksia.",
+      "depth": "deep"
+    },
+    {
+      "name": "Rajamäen Kehitys",
+      "short": "RaKe",
+      "town": "Nurmijärvi",
+      "website": "https://www.rajamaenkehitys.net/",
+      "tournaments_page": null,
+      "platforms": [
+        "jopox"
+      ],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "397",
+      "note": "Vain futsal-sarjaotteluita ja uutinen vierasturnauksesta; ei omaa turnausta.",
+      "depth": "deep"
+    },
+    {
+      "name": "Riihimäen Palloseura",
+      "short": "RiPS",
+      "town": "Riihimäki",
+      "website": "https://www.riihimaenpalloseura.fi",
+      "tournaments_page": "https://www.riihimaenpalloseura.fi/turnaukset-ja-leirit/",
+      "platforms": [
+        "torneopal:ripscup",
+        "torneopal:ripskesa",
+        "torneopal:ripssyys"
+      ],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [
+        "rips-cup",
+        "rips-kesaturnaus",
+        "rips-syysturnaus"
+      ],
+      "palloliitto_id": "577",
+      "note": "Selaimella avattu: lisätty RiPS Kesäturnaus (12.6.2027) ja Syysturnaus (11.9.2027) 2017–2021 syntyneille (Torneopal); RiPS Cup (aikuiset) oli jo datassa.",
+      "depth": "deep"
+    },
+    {
+      "name": "SAPA",
+      "short": "SAPA",
+      "town": "Helsinki",
+      "website": "https://sapa.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "15",
+      "note": "Etusivu, sitemap ja uutiset luettu; vain leirit ja futiskoulut, ei turnauksia",
+      "depth": "deep",
+      "manual_check": null
+    },
+    {
+      "name": "Siuntion Sisu",
+      "short": "SISU",
+      "town": "Siuntio",
+      "website": "https://siuntionsisu.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "3714",
+      "note": "Etusivu ja navigaatio tarkistettu, ei turnauksia; haku ei tuottanut mitään.",
+      "depth": "deep"
+    },
+    {
+      "name": "Tikkurilan Palloseura",
+      "short": "TiPS",
+      "town": "Vantaa",
+      "website": "https://tikkurilanpalloseura.fi",
+      "tournaments_page": "https://tikkurilanpalloseura.fi/toiminta/turnaukset",
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [
+        "one-day-challenge-cup",
+        "tikkurila-cup"
+      ],
+      "palloliitto_id": "59",
+      "note": "Tikkurila Cup 2027 -ilmoittautuminen auki 7.12.2026 (tikkurilacup.fi); jo datassa. www.tips.fi ei avautunut (503). | 2026-12-20: Checked from a normal connection: only Tikkurila Cup on /toiminta/turnaukset; team-run cups (T16-18 Cup 2025, RMK-Auto Cup 2024) have no newer edition. Watch https://tikkurilanpalloseura.fi/uutiset",
+      "depth": "deep",
+      "manual_check": null
+    },
+    {
+      "name": "Tolkis Bollklubb",
+      "short": "ToBK",
+      "town": "Porvoo",
+      "website": "https://www.tobk.net",
+      "tournaments_page": "https://www.tobk.net/lajit",
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "3134",
+      "note": "Etusivu tarkistettu, ei turnauksia; haku ei tuottanut mitään.",
+      "depth": "deep"
+    },
+    {
+      "name": "Toukolan Teräs",
+      "short": "ToTe",
+      "town": "Helsinki",
+      "website": "https://www.toukolanteras.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "210",
+      "note": "Etusivu, uutiset ja sitemap luettu; ei turnauksia",
+      "depth": "deep",
+      "manual_check": null
+    },
+    {
+      "name": "Tuusulan Palloseura",
+      "short": "TuPS",
+      "town": "Tuusula",
+      "website": "https://tups.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "66",
+      "note": "Selaimella avattu; sitemap 454 URL: TuPS-turnaus ja Talviliiga vain vuosilta 2018–2019 (vanhoja uutisia), tapahtumasivut ilman tulevia päiviä; ei 2027-turnausta.",
+      "depth": "deep"
+    },
+    {
+      "name": "Vantaan Jalkapalloseura",
+      "short": "VJS",
+      "town": "Vantaa",
+      "website": "https://vjs.fi/",
+      "tournaments_page": "https://vjs.fi/vantaacup/",
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [
+        "vantaa-cup",
+        "talvi-vantaa-cup"
+      ],
+      "palloliitto_id": "35"
+    },
+    {
+      "name": "Viikin urheiluseura",
+      "short": "FC Viikki",
+      "town": "Helsinki",
+      "website": "https://www.fcviikki.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "5187",
+      "note": "Sivulla vain futsal- ja ilmoittautumislinkit; ei turnauksia. Verkkohaku ei löytänyt.",
+      "depth": "deep"
+    },
+    {
+      "name": "Virkkalan Tarmo",
+      "short": "ViTa",
+      "town": "Lohja",
+      "website": "https://virkkalantarmo.fi",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "298",
+      "note": "Selaimella avattu: sivusto vain hallinto/sponsorit, ei jalkapalloturnauksia.",
+      "depth": "deep"
+    },
+    {
+      "name": "Virolahden Sampo",
+      "short": "ViSa",
+      "town": "Virolahti",
+      "website": "https://www.visafutis.net",
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "2916",
+      "note": "Sivusto palauttaa 429/abortti; verkkohaku ei löytänyt turnauksia",
+      "depth": "deep",
+      "manual_check": "visafutis.net now redirects to an unrelated site; no club web presence found. Check Facebook or the municipality for tournaments"
+    },
+    {
+      "name": "Ylästön Urheilijat -59",
+      "short": "YU-59",
+      "town": "Vantaa",
+      "website": null,
+      "tournaments_page": null,
+      "platforms": [],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [],
+      "palloliitto_id": "5958",
+      "note": "Ei verkkosivua. Haku nimellä + turnaus: ei tuloksia.",
+      "depth": "deep"
+    },
+    {
+      "name": "Inkoo IF (IIF)",
+      "town": "Inkoo",
+      "website": null,
+      "tournaments_page": null,
+      "platforms": [
+        "fudisturnaus"
+      ],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [
+        "iif-minicup-talvi"
+      ],
+      "note": "Ei omaa sivustoa tiedossa; verkkohaku ei löytänyt uutta; minicup jo datassa",
+      "depth": "deep",
+      "manual_check": null
+    },
+    {
+      "name": "JaPS (Lahti)",
+      "town": "Lahti",
+      "website": null,
+      "tournaments_page": null,
+      "platforms": [
+        "fudisturnaus"
+      ],
+      "last_checked": "2026-12-20",
+      "tournament_ids": [
+        "japs-kevatturnaus-lahti",
+        "japs-talviturnaukset"
+      ],
+      "note": "Sama seura kuin Jalkarannan palloseura; JaPS-turnaukset jo datassa",
+      "depth": "deep",
+      "manual_check": null
+    }
+  ]
 }

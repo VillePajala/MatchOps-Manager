@@ -1,14 +1,14 @@
 {
   "id": "heinola-3vs3-cup",
-  "name": "3vs3 Cup (Heinola)",
+  "name": "Union Plaanin 3vs3 Heinola turnaus",
   "organizer": {
-    "name": null,
-    "website": null
+    "name": "Union Plaani",
+    "website": "https://unionplaani.com/"
   },
   "city": "Heinola",
   "region": "Päijät-Häme",
   "venues": [
-    "Heinolan urheilupuisto"
+    "Heinolan tekonurmi"
   ],
   "surface": "outdoor",
   "recurring": true,
@@ -21,22 +21,58 @@
       "end_date": "2027-05-06",
       "registration_opens": null,
       "registration_deadline": null,
-      "categories": [],
-      "categories_text": null,
-      "fee_text": null,
-      "fee_min_eur": null,
-      "fee_max_eur": null,
+      "categories": [
+        {
+          "gender": "S",
+          "birth_year": 2020,
+          "level": null,
+          "format": "3v3"
+        },
+        {
+          "gender": "S",
+          "birth_year": 2021,
+          "level": null,
+          "format": "3v3"
+        }
+      ],
+      "categories_text": "2020 ja 2021 syntyneet tytöt ja pojat 3v3 ilman maalivahteja",
+      "fee_text": "60 €/peliryhmä; 50 €/peliryhmä ennakkoilmoittautuminen 31.12.2026 mennessä",
+      "fee_min_eur": 50,
+      "fee_max_eur": 60,
       "packages_text": null,
-      "team_count_text": null,
-      "registration_url": null,
-      "official_url": null,
-      "status": "announced",
-      "confidence": "low",
-      "notes": "Löytyi vain Palloliiton tulospalvelun turnauslistalta (6.5.2027 Heinolan urheilupuisto); järjestäjää ei mainittu.",
+      "level_text": null,
+      "games_text": "3 ottelua/peliryhmä; 1 × 12 min; kenttä 20 × 15 m; maalit 1,20 × 0,80 m",
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": "16 peliryhmää/ikäluokka; enintään 4 peliryhmää/seura/ikäluokka",
+      "registration_url": "https://unionplaani.com/3vs3heinolaturnaus/",
+      "official_url": "https://unionplaani.com/3vs3heinolaturnaus/",
+      "contacts": [],
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "Helatorstai. Osallistumismitali kaikille pelaajille.",
       "sources": [
         {
           "url": "https://tulospalvelu.palloliitto.fi/tournaments",
           "accessed": "2026-12-19",
+          "supports": [
+            "dates"
+          ]
+        },
+        {
+          "url": "https://unionplaani.com/3vs3heinolaturnaus/",
+          "accessed": "2026-12-22",
+          "supports": [
+            "dates",
+            "fee",
+            "categories",
+            "games",
+            "registration_url"
+          ]
+        },
+        {
+          "url": "https://unionplaani.com/turnaukset/",
+          "accessed": "2026-12-22",
           "supports": [
             "dates"
           ]

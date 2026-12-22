@@ -3,12 +3,12 @@
   "name": "Nopsa Cup",
   "organizer": {
     "name": "Nastolan Nopsa",
-    "website": null
+    "website": "https://nopsa.jopox.fi/"
   },
   "city": "Lahti",
   "region": "Päijät-Häme",
   "venues": [
-    "Nastolan urheilukeskus"
+    "Rakokiven urheilukeskus, Urheilutie 4, Nastola"
   ],
   "surface": "outdoor",
   "recurring": true,
@@ -19,24 +19,138 @@
       "year": 2027,
       "start_date": "2027-06-19",
       "end_date": "2027-06-20",
-      "registration_opens": null,
+      "registration_opens": "2026-11-01",
       "registration_deadline": null,
-      "categories": [],
-      "categories_text": null,
-      "fee_text": null,
-      "fee_min_eur": null,
-      "fee_max_eur": null,
+      "categories": [
+        {
+          "gender": "S",
+          "birth_year": 2014,
+          "level": "harraste",
+          "format": null
+        },
+        {
+          "gender": "S",
+          "birth_year": 2015,
+          "level": "harraste",
+          "format": null
+        },
+        {
+          "gender": "S",
+          "birth_year": 2016,
+          "level": "harraste",
+          "format": null
+        },
+        {
+          "gender": "S",
+          "birth_year": 2017,
+          "level": "harraste",
+          "format": null
+        },
+        {
+          "gender": "S",
+          "birth_year": 2018,
+          "level": "harraste",
+          "format": null
+        },
+        {
+          "gender": "S",
+          "birth_year": 2019,
+          "level": "harraste",
+          "format": null
+        },
+        {
+          "gender": "S",
+          "birth_year": 2020,
+          "level": "harraste",
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": "harraste",
+          "format": null
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": "harraste",
+          "format": null
+        }
+      ],
+      "categories_text": "Sekasarjat: 2014–2020; Tytöt: T2017–2018; 19.6. 2019, 2020, 2015, 2016; 20.6. 2017, 2018, T2017–2018, 2014",
+      "fee_text": "2014–2017 (1/2 kenttä): 155 €/joukkue; 2018–2020 ja T2017–2018 (1/4 kenttä): 125 €/joukkue",
+      "fee_min_eur": 125,
+      "fee_max_eur": 155,
       "packages_text": null,
+      "level_text": "Harrastetason turnaus",
+      "games_text": "4 ottelua/joukkue; Pelit molempina päivinä noin klo 9–18",
+      "results_text": null,
+      "terms_text": "Enintään 2 joukkuetta/seura/sarja; Osallistumismaksut laskutetaan pian ilmoittautumisen päätyttyä; Osallistumismaksuja ei palauteta",
       "team_count_text": null,
-      "registration_url": null,
-      "official_url": null,
-      "status": "announced",
-      "confidence": "low",
+      "registration_url": "https://nopsa.jopox.fi/seura/2942/ilmoittautuminen-nopsa-cup-2027",
+      "official_url": "https://nopsa.jopox.fi/seura/4050/nopsa-cup-19-2062027",
+      "contacts": [
+        {
+          "name": "Terhi Kauko",
+          "role": "Yhteyshenkilö, 2019 ja 2020",
+          "email": "terhi.kauko@outlook.com",
+          "phone": null
+        },
+        {
+          "name": "Marika Kopponen",
+          "role": "Yhteyshenkilö, 2017 ja 2018",
+          "email": "marika.kopponen@nastolannopsa.fi",
+          "phone": null
+        },
+        {
+          "name": "Timppa Hakonen",
+          "role": "Yhteyshenkilö, 2015 ja 2016",
+          "email": "timo.hakonen@nastolannopsa.fi",
+          "phone": null
+        },
+        {
+          "name": "Sami Raatikainen",
+          "role": "Yhteyshenkilö, 2014",
+          "email": "nopsa2013_2014@nastolannopsa.fi",
+          "phone": null
+        }
+      ],
+      "status": "registration_open",
+      "confidence": "high",
       "notes": "Löytyi vain Palloliiton tulospalvelun turnauslistalta (19.–20.6.2027 Nastolan urheilukeskus); järjestäjän sivua ei löytynyt.",
       "sources": [
         {
           "url": "https://tulospalvelu.palloliitto.fi/tournaments",
           "accessed": "2026-12-19",
+          "supports": [
+            "dates"
+          ]
+        },
+        {
+          "url": "https://nopsa.jopox.fi/seura/4050/nopsa-cup-19-2062027",
+          "accessed": "2026-12-22",
+          "supports": [
+            "dates",
+            "categories",
+            "fee",
+            "games",
+            "contacts",
+            "venue",
+            "registration_opens"
+          ]
+        },
+        {
+          "url": "https://nopsa.jopox.fi/seura/2942/ilmoittautuminen-nopsa-cup-2027",
+          "accessed": "2026-12-22",
+          "supports": [
+            "registration",
+            "terms",
+            "categories"
+          ]
+        },
+        {
+          "url": "https://nopsa.jopox.fi/uutiset/146351/nopsa-cup-2027",
+          "accessed": "2026-12-22",
           "supports": [
             "dates"
           ]

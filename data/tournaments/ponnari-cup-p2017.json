@@ -50,8 +50,8 @@
     },
     {
       "year": 2027,
-      "start_date": null,
-      "end_date": null,
+      "start_date": "2027-04-17",
+      "end_date": "2027-04-17",
       "registration_opens": null,
       "registration_deadline": null,
       "categories": [
@@ -62,28 +62,55 @@
           "format": "5v5"
         }
       ],
-      "categories_text": null,
-      "fee_text": null,
-      "fee_min_eur": null,
-      "fee_max_eur": null,
+      "categories_text": "Pojat 2017: kilpa 9.55–14.50; haaste 9.30–14.00; harraste 13.15–17.45; 8 joukkuetta/sarja",
+      "fee_text": "90 €/joukkue",
+      "fee_min_eur": 90,
+      "fee_max_eur": 90,
       "packages_text": null,
-      "level_text": null,
-      "games_text": null,
+      "level_text": "Kilpa; haaste; harraste",
+      "games_text": "4 ottelua: 3 alkulohkopeliä ja ratkaisuottelu; 5v5, 1 × 20 min",
       "results_text": null,
       "terms_text": null,
-      "team_count_text": null,
-      "registration_url": null,
-      "official_url": "https://www.helsinginponnistus.fi/turnaukset/2027-ponnari-cup-p2017/",
-      "contacts": [],
-      "status": "unknown",
-      "confidence": "low",
-      "notes": "2026: 90 €/joukkue; 5v5 1 × 20 min; kolme alkulohkopeliä ja ratkaisuottelu. 2027 päivämäärää ei vielä julkaistu.",
+      "team_count_text": "24 joukkuetta (3 sarjaa × 8)",
+      "registration_url": "https://docs.google.com/forms/d/17kiXXUcMNmKEOiL9Nc52Mgxcb0yvenDgAUbNDaeKpP4/viewform",
+      "official_url": "https://ponnistuscup.fi",
+      "contacts": [
+        {
+          "name": "Saku-Pekka Sundelin",
+          "role": "Turnausvastaava",
+          "email": null,
+          "phone": "050 564 9676"
+        },
+        {
+          "name": null,
+          "role": "Turnauksen sähköposti",
+          "email": "helsinginponnistus.pojat2017@gmail.com",
+          "phone": null
+        }
+      ],
+      "status": "announced",
+      "confidence": "high",
+      "notes": "Kutsuturnaus: seuroja on kutsuttu Helsingin ja pääkaupunkiseudun lisäksi myös muualta Suomesta. Yksi peliryhmä yhteen sarjaan.",
       "sources": [
         {
           "url": "https://www.helsinginponnistus.fi/turnaukset/2027-ponnari-cup-p2017/",
-          "accessed": "2026-12-20",
+          "accessed": "2026-12-22",
           "supports": [
-            "past edition"
+            "dates",
+            "fee",
+            "games"
+          ]
+        },
+        {
+          "url": "https://ponnistuscup.fi",
+          "accessed": "2026-12-22",
+          "supports": [
+            "dates",
+            "fee",
+            "categories",
+            "games",
+            "contacts",
+            "registration_url"
           ]
         }
       ]
