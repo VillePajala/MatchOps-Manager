@@ -94,14 +94,15 @@
    "website": "https://www.fckangasala.fi/",
    "tournaments_page": null,
    "platforms": [],
-   "last_checked": "2026-12-20",
+   "last_checked": "2026-12-23",
    "tournament_ids": [
     "fc-kangasala-intersport-turnaus",
     "fc-kangasala-kangasalan-sanomat-turnaus",
     "fc-kangasala-turnaus"
    ],
    "palloliitto_id": "412",
-   "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
+   "note": "2026-12-23: etusivu selaimella ja verkkohaku; ei turnauksia näkyvissä",
+   "depth": "deep"
   },
   {
    "name": "FC Rauma",
@@ -111,12 +112,14 @@
    "platforms": [
     "jopox"
    ],
-   "last_checked": "2026-12-20",
+   "last_checked": "2026-12-23",
    "tournament_ids": [
     "fc-rauma-finn-lamex-turnaus",
     "fc-rauma-syysturnaus"
    ],
-   "palloliitto_id": "87"
+   "palloliitto_id": "87",
+   "depth": "deep",
+   "note": "2026-12-23: etusivu ja turnaussivut luettu; sitemap; Puulaakiturnaus 11.7.2026 on aikuisten 5v5, ei lisätty"
   },
   {
    "name": "FC Sport Vaasa ry",
@@ -217,7 +220,7 @@
    "platforms": [
     "torneopal"
    ],
-   "last_checked": "2026-12-20",
+   "last_checked": "2026-12-23",
    "tournament_ids": [
     "fun-tampere",
     "ilves-cup",
@@ -225,7 +228,9 @@
     "ilves-syysturnaus",
     "ilves-tyttojen-talviturnaus",
     "pirkanmaan-talvisarja"
-   ]
+   ],
+   "depth": "deep",
+   "note": "2026-12-23: turnaussivu luettu selaimella; kaikki turnaukset jo datassa"
   },
   {
    "name": "Jalkapalloseura Tampere United",
@@ -248,11 +253,13 @@
     "jopox",
     "torneopal"
    ],
-   "last_checked": "2026-12-20",
+   "last_checked": "2026-12-23",
    "tournament_ids": [
     "kaapo-mcdonalds-cup",
     "kaarina-turnaus"
-   ]
+   ],
+   "depth": "deep",
+   "note": "2026-12-23: etusivu ja turnaussivut luettu; Kaikki pelaa -koulujen turnaus (touko 2027, ei päivää) ei lisätty"
   },
   {
    "name": "Kauhajoen Karhu",
@@ -260,13 +267,14 @@
    "website": null,
    "tournaments_page": null,
    "platforms": [],
-   "last_checked": "2026-12-20",
+   "last_checked": "2026-12-23",
    "tournament_ids": [
     "kauhajoen-talviturnaukset",
     "messucup-kauhajoki"
    ],
    "palloliitto_id": "3097",
-   "note": "Ei verkkosivua Palloliiton seurahakemistossa"
+   "note": "2026-12-23: etusivu, tapahtumat ja myClub-tapahtumat luettu selaimella; ei uusia turnauksia",
+   "depth": "deep"
   },
   {
    "name": "Lauttakylän Luja",
@@ -274,11 +282,13 @@
    "website": "https://www.lauttakylanluja.fi/",
    "tournaments_page": null,
    "platforms": [],
-   "last_checked": "2026-12-20",
+   "last_checked": "2026-12-23",
    "tournament_ids": [
     "lauttakylan-luja-craft-turnaus"
    ],
-   "palloliitto_id": "3053"
+   "palloliitto_id": "3053",
+   "depth": "deep",
+   "note": "2026-12-23: etusivu luettu selaimella; ei uusia turnauksia"
   },
   {
    "name": "Littoisten Työväen Urheilijat (LTU)",
@@ -286,10 +296,14 @@
    "website": "https://www.littoistentu.net/",
    "tournaments_page": null,
    "platforms": [],
-   "last_checked": "2026-12-20",
+   "last_checked": "2026-12-23",
    "tournament_ids": [
-    "kultanummiturnaus"
-   ]
+    "kultanummiturnaus",
+    "litsa-cup",
+    "ltu-futsal-cup"
+   ],
+   "depth": "deep",
+   "note": "2026-12-23: etusivu, tapahtumasivut ja 2025-turnaussivut luettu; Litsa Cup ja LTU Futsal Cup lisätty (vain 2025 tiedossa)"
   },
   {
    "name": "Loimaan Palloseura (LoPS)",
@@ -312,11 +326,13 @@
    "platforms": [
     "myclub"
    ],
-   "last_checked": "2026-12-20",
+   "last_checked": "2026-12-23",
    "tournament_ids": [
     "porin-paivan-turnaus"
    ],
-   "palloliitto_id": "3057"
+   "palloliitto_id": "3057",
+   "depth": "deep",
+   "note": "2026-12-23: turnaussivu luettu selaimella; ei uusia turnauksia"
   },
   {
    "name": "Musan Salama (MuSa)",
@@ -326,12 +342,14 @@
    "platforms": [
     "myclub"
    ],
-   "last_checked": "2026-12-20",
+   "last_checked": "2026-12-23",
    "tournament_ids": [
     "musa-loppiaisturnaus",
     "musa-paasiaisturnaus",
     "musa-tyrannosaurus"
-   ]
+   ],
+   "depth": "deep",
+   "note": "2026-12-23: turnaussivu luettu selaimella; ei uusia turnauksia"
   },
   {
    "name": "Pallo-Iirot",
@@ -341,13 +359,15 @@
    "platforms": [
     "jopox"
    ],
-   "last_checked": "2026-12-20",
+   "last_checked": "2026-12-23",
    "tournament_ids": [
     "pallo-iirot-marrasturnaus",
     "pallo-iirot-otanlahti-turnaus",
     "rauman-futisfestivaalit"
    ],
-   "palloliitto_id": "3061"
+   "palloliitto_id": "3061",
+   "depth": "deep",
+   "note": "2026-12-23: etusivu ja Itäpoiju-turnaus (28.–29.11.2026) luettu; ei uusia turnauksia"
   },
   {
    "name": "Salon Wilpas",
@@ -355,11 +375,13 @@
    "website": "https://wilpas.fi/",
    "tournaments_page": null,
    "platforms": [],
-   "last_checked": "2026-12-20",
+   "last_checked": "2026-12-23",
    "tournament_ids": [
     "salon-wilpas-junnuliiga"
    ],
-   "palloliitto_id": "2878"
+   "palloliitto_id": "2878",
+   "depth": "deep",
+   "note": "2026-12-23: etusivu selaimella ja verkkohaku; ei turnaussivua"
   },
   {
    "name": "Salon Wilpas (jalkapallo)",
@@ -367,10 +389,12 @@
    "website": "https://wilpas.fi/",
    "tournaments_page": null,
    "platforms": [],
-   "last_checked": "2026-12-20",
+   "last_checked": "2026-12-23",
    "tournament_ids": [
     "hymysta-hymyyn"
-   ]
+   ],
+   "depth": "deep",
+   "note": "2026-12-23: etusivu selaimella ja verkkohaku; ei turnaussivua"
   },
   {
    "name": "SJK-juniorit ry",
@@ -426,16 +450,18 @@
    "website": "https://www.turunnappulaliiga.fi/",
    "tournaments_page": null,
    "platforms": [],
-   "last_checked": "2026-12-20",
+   "last_checked": "2026-12-23",
    "tournament_ids": [
     "reijo-pihl-nappula-cup",
     "tunl-joni-kauko-coaching-cup",
     "tunl-jukka-paatelo-turnaus",
     "tunl-kevatturnaus",
-    "tunl-loppiaisturnaus"
+    "tunl-loppiaisturnaus",
+    "tunl-hirvi-cup"
    ],
    "palloliitto_id": "2883",
-   "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
+   "note": "2026-12-23: turnaussivut luettu selaimella; Hirvi Cup lisätty, Jukka Paatelo 2026 päivitetty; Iskä ja Leidi Cup 24.10.2026 (vanhempien turnaus) ei lisätty",
+   "depth": "deep"
   },
   {
    "name": "Turun Nappulaliiga (Runosmäen aluejoukkueet)",
@@ -443,11 +469,12 @@
    "website": "https://www.turunnappulaliiga.fi/",
    "tournaments_page": null,
    "platforms": [],
-   "last_checked": "2026-12-20",
+   "last_checked": "2026-12-23",
    "tournament_ids": [
     "tunl-hradecky-cup"
    ],
-   "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
+   "note": "2026-12-23: sama sivusto kuin Turun Nappulaliiga, turnaussivut luettu selaimella",
+   "depth": "deep"
   },
   {
    "name": "Turun Pallokerho (TPK)",
@@ -457,10 +484,12 @@
    "platforms": [
     "jopox"
    ],
-   "last_checked": "2026-12-20",
+   "last_checked": "2026-12-23",
    "tournament_ids": [
     "tpk-soccer-cup"
-   ]
+   ],
+   "depth": "deep",
+   "note": "2026-12-23: etusivu ja TPK Soccer Cup 2027 -sivut havaittu; ei uusia turnauksia"
   },
   {
    "name": "VPS Juniorit ry",
@@ -1394,13 +1423,14 @@
    "website": "https://www.kaapo.fi/",
    "tournaments_page": null,
    "platforms": [],
-   "last_checked": "2026-12-20",
+   "last_checked": "2026-12-23",
    "tournament_ids": [
     "kaapo-mcdonalds-cup",
     "kaarina-turnaus"
    ],
    "palloliitto_id": "2862",
-   "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20; ei turnaussivua eikä turnauksia näkyvissä"
+   "note": "2026-12-23: etusivu ja turnaussivut luettu; Kaikki pelaa -koulujen turnaus (touko 2027, ei päivää) ei lisätty",
+   "depth": "deep"
   },
   {
    "name": "Kankaanpään Pallo",
@@ -1692,12 +1722,15 @@
    "website": "https://www.littoistentu.net/jalkapallo",
    "tournaments_page": "https://www.littoistentu.net/jalkapallo/jaosto/7581/kultanummiturnaus-2027",
    "platforms": [],
-   "last_checked": "2026-12-20",
+   "last_checked": "2026-12-23",
    "tournament_ids": [
-    "kultanummiturnaus"
+    "kultanummiturnaus",
+    "litsa-cup",
+    "ltu-futsal-cup"
    ],
    "palloliitto_id": "2866",
-   "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20"
+   "note": "2026-12-23: etusivu, tapahtumasivut ja 2025-turnaussivut luettu; Litsa Cup ja LTU Futsal Cup lisätty (vain 2025 tiedossa)",
+   "depth": "deep"
   },
   {
    "name": "Loimaan Palloseura",
@@ -2545,10 +2578,11 @@
    "website": "https://www.tp-49.fi",
    "tournaments_page": "https://www.tp-49.fi/index.php/turnaukset/",
    "platforms": [],
-   "last_checked": "2026-12-20",
+   "last_checked": "2026-12-23",
    "tournament_ids": [],
    "palloliitto_id": "2853",
-   "note": "Etusivu ja turnauslinkit tarkistettu 2026-12-20"
+   "note": "2026-12-23: turnaussivu selaimella ja verkkohaku; ei junioriturnauksia",
+   "depth": "deep"
   },
   {
    "name": "Turun Kisa-Veikot",

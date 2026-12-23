@@ -1,0 +1,91 @@
+{
+  "id": "ltu-futsal-cup",
+  "name": "LTU Futsal Cup",
+  "organizer": {
+    "name": "Littoisten Työväen Urheilijat (LTU)",
+    "website": "https://www.littoistentu.net/"
+  },
+  "city": "Kaarina",
+  "region": "Varsinais-Suomi",
+  "venues": [
+    "Samppalinnan Palloiluhalli",
+    "Littoisten monitoimitalo",
+    "Piikkiön liikuntahalli"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2025,
+      "start_date": "2025-10-25",
+      "end_date": "2025-10-26",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": "8 joukkuetta / sarja",
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.littoistentu.net/jalkapallo/jaosto/6162/ltu-futsal-cup-2025",
+          "accessed": "2026-12-23",
+          "supports": [
+            "dates",
+            "fee",
+            "categories"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.littoistentu.net/jalkapallo/jaosto/6162/ltu-futsal-cup-2025",
+      "contacts": [],
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "futsal. Järjestävät yhdessä TPK ja LTU. 2025: P17, P15 (2011–2012), 2013 ja 2014 syntyneet; 8 joukkuetta/sarja, 5 ottelua/joukkue; 150 €/joukkue. Vuoden 2027 tietoja ei ole julkaistu.",
+      "sources": [
+        {
+          "url": "https://www.littoistentu.net/jalkapallo/jaosto/6162/ltu-futsal-cup-2025",
+          "accessed": "2026-12-23",
+          "supports": [
+            "dates",
+            "fee",
+            "categories"
+          ]
+        }
+      ]
+    }
+  ]
+}

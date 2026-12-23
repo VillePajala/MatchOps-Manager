@@ -1,0 +1,89 @@
+{
+  "id": "tunl-hirvi-cup",
+  "name": "Hirvi Cup",
+  "organizer": {
+    "name": "Turun Nappulaliiga (Hirvensalon aluejoukkueet)",
+    "website": "https://www.turunnappulaliiga.fi/"
+  },
+  "city": "Turku",
+  "region": "Varsinais-Suomi",
+  "venues": [
+    "Terveystalo Areena (Peltola)"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-05-09",
+      "end_date": "2026-05-09",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.turunnappulaliiga.fi/toiminta/turnaukset/hirvi-cup-7-9-2024-2/",
+          "accessed": "2026-12-23",
+          "supports": [
+            "dates",
+            "fee",
+            "categories"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.turunnappulaliiga.fi/toiminta/turnaukset/hirvi-cup-7-9-2024-2/",
+      "contacts": [],
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "Hirvensalon 2016- ja 2017-joukkueiden järjestämä turnaus 2016 ja 2017 syntyneille; 5v5; 2026: 100 €/joukkue, 80 €/joukkue kun samalta alueelta/seuralta ikäluokasta kaksi joukkuetta; ilmoittautuminen päättyi 8.4.2026. Vuoden 2027 tietoja ei ole julkaistu.",
+      "sources": [
+        {
+          "url": "https://www.turunnappulaliiga.fi/toiminta/turnaukset/hirvi-cup-7-9-2024-2/",
+          "accessed": "2026-12-23",
+          "supports": [
+            "dates",
+            "fee",
+            "categories"
+          ]
+        }
+      ]
+    }
+  ]
+}
