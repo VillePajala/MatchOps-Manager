@@ -1,0 +1,240 @@
+[
+ {
+  "series_id": "litsa-cup",
+  "name": "Litsa Cup",
+  "organizer": {
+   "name": "Littoisten Työväen Urheilijat (LTU)",
+   "website": "https://www.littoistentu.net/"
+  },
+  "city": "Kaarina",
+  "region": "Varsinais-Suomi",
+  "venues": [
+   "Littoisten KHT-kenttä"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": null,
+   "end_date": null,
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [],
+   "categories_text": null,
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": null,
+   "results_text": null,
+   "terms_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": "https://www.littoistentu.net/jalkapallo/jaosto/6161/litsa-cup-2025",
+   "contacts": [],
+   "status": "unknown"
+  },
+  "past_editions_seen": [
+   {
+    "year": 2025,
+    "start_date": "2025-08-30",
+    "end_date": "2025-08-30",
+    "team_count_text": null
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.littoistentu.net/jalkapallo/jaosto/6161/litsa-cup-2025",
+    "accessed": "2026-12-23",
+    "supports": [
+     "dates",
+     "fee",
+     "format"
+    ]
+   }
+  ],
+  "confidence": "low",
+  "notes": "Perinteinen turnaus, vuonna 2025 pelattiin 27. kerran; 7v7, 1 × 25 min, osallistumismaksu 150 €/joukkue (2025). Ikäluokkia sivu ei mainitse. Vuoden 2027 tietoja ei ole julkaistu."
+ },
+ {
+  "series_id": "ltu-futsal-cup",
+  "name": "LTU Futsal Cup",
+  "organizer": {
+   "name": "Littoisten Työväen Urheilijat (LTU)",
+   "website": "https://www.littoistentu.net/"
+  },
+  "city": "Kaarina",
+  "region": "Varsinais-Suomi",
+  "venues": [
+   "Samppalinnan Palloiluhalli",
+   "Littoisten monitoimitalo",
+   "Piikkiön liikuntahalli"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": null,
+   "end_date": null,
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [],
+   "categories_text": null,
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": null,
+   "results_text": null,
+   "terms_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": "https://www.littoistentu.net/jalkapallo/jaosto/6162/ltu-futsal-cup-2025",
+   "contacts": [],
+   "status": "unknown"
+  },
+  "past_editions_seen": [
+   {
+    "year": 2025,
+    "start_date": "2025-10-25",
+    "end_date": "2025-10-26",
+    "team_count_text": "8 joukkuetta / sarja"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.littoistentu.net/jalkapallo/jaosto/6162/ltu-futsal-cup-2025",
+    "accessed": "2026-12-23",
+    "supports": [
+     "dates",
+     "fee",
+     "categories"
+    ]
+   }
+  ],
+  "confidence": "low",
+  "notes": "futsal. Järjestävät yhdessä TPK ja LTU. 2025: P17, P15 (2011–2012), 2013 ja 2014 syntyneet; 8 joukkuetta/sarja, 5 ottelua/joukkue; 150 €/joukkue. Vuoden 2027 tietoja ei ole julkaistu."
+ },
+ {
+  "series_id": "tunl-hirvi-cup",
+  "name": "Hirvi Cup",
+  "organizer": {
+   "name": "Turun Nappulaliiga (Hirvensalon aluejoukkueet)",
+   "website": "https://www.turunnappulaliiga.fi/"
+  },
+  "city": "Turku",
+  "region": "Varsinais-Suomi",
+  "venues": [
+   "Terveystalo Areena (Peltola)"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": null,
+   "end_date": null,
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [],
+   "categories_text": null,
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": null,
+   "results_text": null,
+   "terms_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": "https://www.turunnappulaliiga.fi/toiminta/turnaukset/hirvi-cup-7-9-2024-2/",
+   "contacts": [],
+   "status": "unknown"
+  },
+  "past_editions_seen": [
+   {
+    "year": 2026,
+    "start_date": "2026-05-09",
+    "end_date": "2026-05-09",
+    "team_count_text": null
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.turunnappulaliiga.fi/toiminta/turnaukset/hirvi-cup-7-9-2024-2/",
+    "accessed": "2026-12-23",
+    "supports": [
+     "dates",
+     "fee",
+     "categories"
+    ]
+   }
+  ],
+  "confidence": "low",
+  "notes": "Hirvensalon 2016- ja 2017-joukkueiden järjestämä turnaus 2016 ja 2017 syntyneille; 5v5; 2026: 100 €/joukkue, 80 €/joukkue kun samalta alueelta/seuralta ikäluokasta kaksi joukkuetta; ilmoittautuminen päättyi 8.4.2026. Vuoden 2027 tietoja ei ole julkaistu."
+ },
+ {
+  "series_id": "tunl-jukka-paatelo-turnaus",
+  "name": "Jukka Paatelo -turnaus",
+  "organizer": {
+   "name": "Turun Nappulaliiga",
+   "website": "https://www.turunnappulaliiga.fi/"
+  },
+  "city": "Turku",
+  "region": "Varsinais-Suomi",
+  "venues": [
+   "Impivaara"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2026,
+   "start_date": "2026-09-12",
+   "end_date": "2026-09-13",
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [
+    {
+     "gender": "S",
+     "birth_year": 2015,
+     "level": null,
+     "format": "8v8"
+    }
+   ],
+   "categories_text": "2015 syntyneet; Turun Nappulaliigan sisäinen turnaus",
+   "fee_text": "Ei osallistumismaksua",
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": "8v8; 2 × 15 min",
+   "results_text": null,
+   "terms_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": "https://www.turunnappulaliiga.fi/toiminta/turnaukset/22-jukka-paatelo-turnaus-2024-20/",
+   "contacts": [],
+   "status": "finished"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://www.turunnappulaliiga.fi/toiminta/turnaukset/22-jukka-paatelo-turnaus-2024-20/",
+    "accessed": "2026-12-23",
+    "supports": [
+     "dates",
+     "categories",
+     "fee"
+    ]
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Kauden 2026 turnaus pelattiin Impivaarassa 12.–13.9.2026; vain Turun Nappulaliigan joukkueille."
+ }
+]

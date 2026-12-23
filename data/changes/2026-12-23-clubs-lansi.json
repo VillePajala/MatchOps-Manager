@@ -1,0 +1,60 @@
+[
+  {
+    "date": "2026-12-23",
+    "id": "litsa-cup",
+    "name": "Litsa Cup",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-23",
+    "id": "ltu-futsal-cup",
+    "name": "LTU Futsal Cup",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-23",
+    "id": "tunl-hirvi-cup",
+    "name": "Hirvi Cup",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-23",
+    "id": "tunl-jukka-paatelo-turnaus",
+    "name": "Jukka Paatelo -turnaus",
+    "kind": "updated",
+    "year": 2026,
+    "fields": [
+      {
+        "field": "start_date",
+        "old": null,
+        "new": "2026-09-12"
+      },
+      {
+        "field": "end_date",
+        "old": null,
+        "new": "2026-09-13"
+      },
+      {
+        "field": "fee_text",
+        "old": null,
+        "new": "Ei osallistumismaksua"
+      },
+      {
+        "field": "categories_text",
+        "old": null,
+        "new": "2015 syntyneet; Turun Nappulaliigan sisäinen turnaus"
+      },
+      {
+        "field": "official_url",
+        "old": null,
+        "new": "https://www.turunnappulaliiga.fi/toiminta/turnaukset/22-jukka-paatelo-turnaus-2024-20/"
+      }
+    ]
+  }
+]
