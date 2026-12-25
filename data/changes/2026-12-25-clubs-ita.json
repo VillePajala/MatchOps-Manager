@@ -1,0 +1,34 @@
+[
+  {
+    "date": "2026-12-25",
+    "id": "jalakapallo-peijjaiset",
+    "name": "Jalakapallo Peijjaiset",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-25",
+    "id": "ahooy-beachfutis-kuopio",
+    "name": "Ahooy Beachfutis turnaus",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-25",
+    "id": "pienet-pihapelit-kuopio",
+    "name": "PIENET Pihapelit",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-25",
+    "id": "puulaakifutis-turnaus",
+    "name": "Puulaakifutis-turnaus",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  }
+]

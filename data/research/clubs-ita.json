@@ -15,7 +15,7 @@
       "website": "https://fcvaajakoski.fi/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": "2026-12-25",
       "tournament_ids": [
         "fc-vaajakoski-3v3-minisoccer"
       ],
@@ -153,7 +153,7 @@
       "website": "https://jypk.fi/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": "2026-12-25",
       "tournament_ids": [
         "hippo-turnaus",
         "huhta-cup",
@@ -169,7 +169,7 @@
       "platforms": [
         "gameresultsonline"
       ],
-      "last_checked": "2026-12-20",
+      "last_checked": "2026-12-25",
       "tournament_ids": [
         "keupa-fiilis-tyttoturnaus",
         "keupa-megacup"
@@ -261,11 +261,14 @@
       "website": "https://www.jalkapallokuopio.fi/",
       "tournaments_page": "https://www.jalkapallokuopio.fi/jalkapallotapahtumat/",
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": "2026-12-25",
       "tournament_ids": [
+        "ahooy-beachfutis-kuopio",
+        "jalakapallo-peijjaiset",
         "kuopio-cup",
-        "ronaltiina",
-        "kups-girls-power-cup"
+        "kups-girls-power-cup",
+        "pienet-pihapelit-kuopio",
+        "ronaltiina"
       ]
     },
     {
@@ -274,7 +277,7 @@
       "website": "https://mikkelinpallokissat.fi/",
       "tournaments_page": "https://mikkelinpallokissat.fi/tapahtumat/",
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": "2026-12-25",
       "tournament_ids": [
         "mikkeliturnaus",
         "mipk-halliturnaus-2014-2015",
@@ -289,7 +292,7 @@
       "website": "https://mikkelinpalloilijat.fi/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": "2026-12-25",
       "tournament_ids": [
         "mp-halliturnaukset",
         "mp-kesaturnaus-mikkeli"
@@ -371,10 +374,11 @@
       "website": "https://www.huimajuniorijalkapallo.fi/",
       "tournaments_page": "https://www.huimajuniorijalkapallo.fi/seura/1347/timantti-turnaukset-2026-2027-halli",
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": "2026-12-25",
       "tournament_ids": [
         "huima-timantti-halliturnaukset",
-        "huima-timantti-turnaukset"
+        "huima-timantti-turnaukset",
+        "puulaakifutis-turnaus"
       ]
     },
     {
@@ -421,7 +425,7 @@
       "website": "https://rivervuoksi.fi",
       "tournaments_page": "https://rivervuoksi.fi/turnaukset.html",
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": "2026-12-25",
       "tournament_ids": [],
       "palloliitto_id": "5138",
       "note": "Vain suunnitteilla olevia futsal-turnauksia ilman päivämääriä (aikuiset, P/T9 2018); ei lisätty."
@@ -549,7 +553,7 @@
       "platforms": [
         "myclub"
       ],
-      "last_checked": "2026-12-20",
+      "last_checked": "2026-12-25",
       "tournament_ids": [
         "ips-talviturnaukset"
       ],
@@ -638,7 +642,7 @@
       "website": "https://josepa1975.fi",
       "tournaments_page": "https://josepa1975.fi/seura/3802/turnaukset",
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": "2026-12-25",
       "tournament_ids": [],
       "palloliitto_id": "3025",
       "note": "Turnaukset-sivulla vain ohje luvista; ei turnauksia."
@@ -767,7 +771,7 @@
         "torneopal:hippoturnaus",
         "winterjkl.com"
       ],
-      "last_checked": "2026-12-20",
+      "last_checked": "2026-12-25",
       "tournament_ids": [
         "hippo-turnaus",
         "jypk-winter-girls-elite-cup"
@@ -801,11 +805,11 @@
       "website": "https://www.jamsankoskenilves.fi/jalkapallo",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-25",
       "tournament_ids": [],
       "palloliitto_id": "3022",
-      "note": "Site returns HTTP 500 on all paths (plain and headless, 2026-12-20); web searches (club + turnaus 2027) found no tournament.",
-      "manual_check": "Sivusto jamsankoskenilves.fi palauttaa 500 (myös headless): https://www.jamsankoskenilves.fi/jalkapallo"
+      "note": "Sivusto avautuu 25.12.2026 (HTTP 200), mutta sivustolla ei ole jalkapallo-osiota (/jalkapallo 404; valikossa jääkiekko, uinti, yleisurheilu); web-haku ei löytänyt turnausta.",
+      "manual_check": null
     },
     {
       "name": "Kangasniemen Palloilijat",
@@ -827,7 +831,7 @@
       "website": "https://www.keuruunpallo.fi",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": "2026-12-25",
       "tournament_ids": [
         "keupa-megacup"
       ],
@@ -903,8 +907,10 @@
         "gameresultsonline:kups-*",
         "wordpress:jalkapallokuopio.fi"
       ],
-      "last_checked": "2026-12-20",
+      "last_checked": "2026-12-25",
       "tournament_ids": [
+        "ahooy-beachfutis-kuopio",
+        "jalakapallo-peijjaiset",
         "kuopio-cup",
         "kups-girls-power-cup",
         "kups-p12-tammiturnaus",
@@ -913,6 +919,7 @@
         "kups-p2016-vesileppis-turnaus",
         "kups-p2017-talviturnaus",
         "kups-p2017-vesileppis-kevatturnaus",
+        "pienet-pihapelit-kuopio",
         "ronaltiina",
         "rytina-cup"
       ],
@@ -957,10 +964,10 @@
       "website": "https://lehpa.com/",
       "tournaments_page": null,
       "platforms": [],
-      "last_checked": null,
+      "last_checked": "2026-12-25",
       "tournament_ids": [],
       "palloliitto_id": "2966",
-      "note": "lehpa.com unreachable (proxy tunnel failed, plain and headless); web searches found no club tournament.",
+      "note": "lehpa.com unreachable (proxy tunnel failed, plain and headless); web searches found no club tournament. Uusi web-haku 2026-12-25: ei turnausta.",
       "manual_check": "lehpa.com ei avautunut (ERR_TUNNEL_CONNECTION_FAILED): https://lehpa.com/ | 2026-12-20: domain lehpa.com does not resolve from a normal connection either (site gone, not blocked); look for a new site or social media"
     },
     {
@@ -1002,7 +1009,7 @@
       "website": "https://www.mikkelinpallokissat.fi/",
       "tournaments_page": "https://mikkelinpallokissat.fi/tapahtumat/",
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": "2026-12-25",
       "tournament_ids": [
         "mikkeliturnaus",
         "mipk-halliturnaus-2014-2015",
@@ -1022,7 +1029,7 @@
       "platforms": [
         "gameresultsonline:mikkelin-palloilijat"
       ],
-      "last_checked": "2026-12-20",
+      "last_checked": "2026-12-25",
       "tournament_ids": [
         "lansi-savo-turnaus"
       ],
@@ -1146,7 +1153,7 @@
       "platforms": [
         "gameresultsonline:petajaveden-petajaiset"
       ],
-      "last_checked": "2026-12-20",
+      "last_checked": "2026-12-25",
       "tournament_ids": [
         "kylaseppa-cup"
       ],
@@ -1160,7 +1167,7 @@
       "website": "https://pops78.fi",
       "tournaments_page": "https://pops78.fi/jalkapallo/jarjestetyt-turnaukset/",
       "platforms": [],
-      "last_checked": "2026-12-20",
+      "last_checked": "2026-12-25",
       "tournament_ids": [],
       "palloliitto_id": "3227",
       "note": "Järjestetyt turnaukset -sivulla vain vuosien 2012–2019 Polvijärvi Cup ja futsal/salibandy; ei tulevia."
@@ -1412,10 +1419,11 @@
         "jopox",
         "torneopal:huimaastimantti"
       ],
-      "last_checked": "2026-12-20",
+      "last_checked": "2026-12-25",
       "tournament_ids": [
         "huima-timantti-halliturnaukset",
-        "huima-timantti-turnaukset"
+        "huima-timantti-turnaukset",
+        "puulaakifutis-turnaus"
       ],
       "palloliitto_id": "3017",
       "note": "Turnaukset-valikko (Timantti halli 2026–27, Huima AS-Timantti 19.–20.6.2027, Puulaakifutis 8.8.2026, Avauspotku/Loppuvihellys), uutisarkisto, Torneopal ja Jopox luettu. Molemmat Timantti-sarjat jo datassa; päivitykset kesäturnauksen päiväkohtaisiin sarjoihin ja yhteystietoihin sekä hallin hintoihin. Puulaakifutis (aikuisten avoin 7v7, 180 €/joukkue, 2026) ja Avauspotku/Loppuvihellys (harjoitusottelutapahtumia) jätetty pois.",

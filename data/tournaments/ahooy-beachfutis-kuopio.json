@@ -1,0 +1,53 @@
+{
+  "id": "ahooy-beachfutis-kuopio",
+  "name": "Ahooy Beachfutis turnaus",
+  "organizer": {
+    "name": "KuPS ry",
+    "website": "https://www.jalkapallokuopio.fi/"
+  },
+  "city": "Kuopio",
+  "region": "Pohjois-Savo",
+  "venues": [
+    "Väinölänniemen uimaranta"
+  ],
+  "surface": "outdoor",
+  "recurring": false,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-06-12",
+      "end_date": "2027-06-12",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": "Työporukat ja kaverijoukkueet; 3 pelaajaa kentällä, joukkueen koko 5–7 pelaajaa",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.jalkapallokuopio.fi/tapahtumat/beachfutis-turnaus/",
+      "contacts": [],
+      "status": "announced",
+      "confidence": "medium",
+      "notes": "Aikuisten ja työporukoiden turnaus, ei junioriturnaus. Ilmoittautuminen aukeaa lähempänä tapahtumaa.",
+      "sources": [
+        {
+          "url": "https://www.jalkapallokuopio.fi/tapahtumat/beachfutis-turnaus/",
+          "accessed": "2026-12-25",
+          "supports": [
+            "dates",
+            "categories"
+          ]
+        }
+      ]
+    }
+  ]
+}
