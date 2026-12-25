@@ -1,0 +1,93 @@
+{
+  "id": "jalakapallo-peijjaiset",
+  "name": "Jalakapallo Peijjaiset",
+  "organizer": {
+    "name": "KuPS ry",
+    "website": "https://www.jalkapallokuopio.fi/"
+  },
+  "city": "Kuopio",
+  "region": "Pohjois-Savo",
+  "venues": [
+    "Kuopio-halli"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-12-03",
+      "end_date": "2027-12-06",
+      "registration_opens": "2027-04-29",
+      "registration_deadline": "2027-10-30",
+      "categories": [
+        {
+          "gender": "N",
+          "birth_year": null,
+          "level": null,
+          "format": "6v6"
+        },
+        {
+          "gender": "S",
+          "birth_year": null,
+          "level": null,
+          "format": "6v6"
+        },
+        {
+          "gender": "M",
+          "birth_year": null,
+          "level": "kilpa",
+          "format": "6v6"
+        },
+        {
+          "gender": "M",
+          "birth_year": null,
+          "level": "harraste",
+          "format": "6v6"
+        }
+      ],
+      "categories_text": "Naisten sarja; Sekasarja; Kilpasarja; Harrastesarja; Fair-play-sarja; Ikämiesten sarja",
+      "fee_text": "29.4.–8.7. 259 €/joukkue; 9.7.–30.10. 299 €/joukkue",
+      "fee_min_eur": 259,
+      "fee_max_eur": 299,
+      "packages_text": null,
+      "level_text": "Kilpasarja; Harrastesarja; Fair-play-sarja",
+      "games_text": "6v6; 1 × 25 min",
+      "results_text": null,
+      "terms_text": "Ilmoittautumisen voi peruuttaa 30.10. asti",
+      "team_count_text": null,
+      "registration_url": "https://www.jalkapallokuopio.fi/tapahtumat/kuopio-peijaiset/ilmoittautuminen-ja-maksut/",
+      "official_url": "https://www.jalkapallokuopio.fi/tapahtumat/kuopio-peijaiset/",
+      "contacts": [],
+      "status": "announced",
+      "confidence": "high",
+      "notes": "Aikuisten pienpelitapahtuma, ei junioriturnaus. Maanantain 6.12. pelit pelataan vain, jos ilmoittautuu vähintään 105 joukkuetta.",
+      "sources": [
+        {
+          "url": "https://www.jalkapallokuopio.fi/tapahtumat/kuopio-peijaiset/",
+          "accessed": "2026-12-25",
+          "supports": [
+            "dates"
+          ]
+        },
+        {
+          "url": "https://www.jalkapallokuopio.fi/tapahtumat/kuopio-peijaiset/turnaus/sarjat/",
+          "accessed": "2026-12-25",
+          "supports": [
+            "categories",
+            "games"
+          ]
+        },
+        {
+          "url": "https://www.jalkapallokuopio.fi/tapahtumat/kuopio-peijaiset/ilmoittautuminen-ja-maksut/",
+          "accessed": "2026-12-25",
+          "supports": [
+            "fee",
+            "registration"
+          ]
+        }
+      ]
+    }
+  ]
+}

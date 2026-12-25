@@ -1,0 +1,52 @@
+{
+  "id": "pienet-pihapelit-kuopio",
+  "name": "PIENET Pihapelit",
+  "organizer": {
+    "name": "KuPS ry",
+    "website": "https://www.jalkapallokuopio.fi/"
+  },
+  "city": "Kuopio",
+  "region": "Pohjois-Savo",
+  "venues": [
+    "Väinölänniemen stadion"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": 2023,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-08-13",
+      "end_date": "2027-08-13",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": "Aikuisten yhteistyökumppanien pelipäivä",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.jalkapallokuopio.fi/tapahtumat/pienet-pihapelit/",
+      "contacts": [],
+      "status": "announced",
+      "confidence": "medium",
+      "notes": "Aikuisten hyväntekeväisyystapahtuma, tuotto kuopiolaiseen juniorijalkapalloon. Ei junioriturnaus.",
+      "sources": [
+        {
+          "url": "https://www.jalkapallokuopio.fi/tapahtumat/pienet-pihapelit/",
+          "accessed": "2026-12-25",
+          "supports": [
+            "dates"
+          ]
+        }
+      ]
+    }
+  ]
+}
