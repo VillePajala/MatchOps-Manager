@@ -186,3 +186,9 @@ last checked). The monthly club check in RESEARCH_RUN.md keeps them up to date.
 - peu.fi, laitilanjyske.fi, nops.fi, oulaistenhuima.fi answer automated requests with a CloudFront 403, and sporttisaitti.com sites with an empty bot-challenge page; these clubs stay unchecked (not worked around). PeU's sitemap lists a recurring Nappulafutsal event (2023–2026) whose 2027 edition could not be read.
 - fudisturnaus.com `/api/v1/public/tournaments/<id>` surfaced small club events missing from the Palloliitto list (Noormarkku Cup, Pomarkku Cup, Mainio-turnaus, GP-Cup Masku); web search for these clubs returned mostly generic results.
 - laihianluja.fi works only with the `www.` prefix.
+
+## Club check findings (pohjoinen, 2026-12-26)
+- KPV (kpv.fi, Jopox) runs three yearly indoor tournaments for 4v4/5v5 age groups at Kippari-halli: Mehiläinen Helmicup, Villi Kevätturnaus, POP Pankki Lakeus Cup. Info (`/seura/<id>/info`) and registration (`/seura/<id>/ilmoittautuminen`) subpages hold dates, fees and games; the parent menu page only says "Tiedot ja ilmoittautuminen omilla alasivuillaan".
+- WordPress club sites expose `/wp-sitemap.xml` (an index; open the child sitemaps) and answer plain curl; Jopox sites list tournaments in the left menu. otp.fi only has the 2025 Jouluturnaus invitation online.
+- League-style series (Kempele Talviliiga, Tervarit Junnuliiga/Miniliiga, Kainuun Nappulaliiga, Santa Claus Liiga) are not added as tournaments.
+- fudisturnaus.com list: no new Pohjoinen events beyond Ajax Kinkunsulatteluturnaus (26.12.2026, past).

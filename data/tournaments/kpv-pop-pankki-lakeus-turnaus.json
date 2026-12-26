@@ -1,6 +1,6 @@
 {
   "id": "kpv-pop-pankki-lakeus-turnaus",
-  "name": "POP Pankki Lakeus -turnaus",
+  "name": "POP Pankki Lakeus Cup",
   "organizer": {
     "name": "Kokkolan Pallo-Veikot (KPV)",
     "website": "https://www.kpv.fi/"
@@ -8,11 +8,9 @@
   "city": "Kokkola",
   "region": "Keski-Pohjanmaa",
   "venues": [
-    "Keskuskenttä",
-    "Santahaka",
-    "Kipparihalli"
+    "Kippari-halli, Santahaan urheilupuisto"
   ],
-  "surface": "outdoor",
+  "surface": "indoor",
   "recurring": true,
   "first_held_year": null,
   "notes": null,
@@ -62,27 +60,71 @@
     },
     {
       "year": 2027,
-      "start_date": null,
-      "end_date": null,
+      "start_date": "2027-10-30",
+      "end_date": "2027-10-31",
       "registration_opens": null,
       "registration_deadline": null,
-      "categories": [],
-      "categories_text": null,
-      "fee_text": null,
-      "fee_min_eur": null,
-      "fee_max_eur": null,
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2019,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2020,
+          "level": null,
+          "format": "5v5"
+        }
+      ],
+      "categories_text": "30.10. P2017 8v8; 31.10. T2017 8v8; 31.10. P2019 ja T2019 5v5; 30.10. P2020 ja nuoremmat sekä T2020 ja nuoremmat 5v5",
+      "fee_text": "P2017 ja T2017 8v8: 220 €/joukkue; P2019 ja T2019 5v5: 120 €/joukkue; P2020 ja T2020 5v5: 100 €/joukkue",
+      "fee_min_eur": 100,
+      "fee_max_eur": 220,
       "packages_text": null,
       "level_text": null,
-      "games_text": null,
+      "games_text": "P2017 ja T2017 8v8: 1 × 25 min, viisi peliä; P2019 ja T2019 5v5: 1 × 25 min, neljä peliä; P2020 ja T2020 5v5: 1 × 20 min, neljä peliä",
       "results_text": null,
       "terms_text": null,
       "team_count_text": null,
-      "registration_url": null,
-      "official_url": "https://www.kpv.fi/",
-      "contacts": [],
-      "status": "unknown",
-      "confidence": "low",
-      "notes": "KPV:n perinteinen syksyn junioriturnaus Kokkolan kentillä ja Kipparihallissa. Vuonna 2026 sarjoina mm. T2013 ja P2016; nuorimmat 2019–2020 syntyneet pelasivat Kipparihallissa. Nuoremmissa ikäluokissa sijoituksia ei lasketa.",
+      "registration_url": "https://www.kpv.fi/seura/3203/ilmoittautuminen",
+      "official_url": "https://www.kpv.fi/seura/3197/info",
+      "contacts": [
+        {
+          "name": "Tuomas Rinne",
+          "role": "Turnausvastaava",
+          "email": "tuomas.rinne@edu.kokkola.fi",
+          "phone": null
+        }
+      ],
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "KPV:n kolme vuosittaista halliturnausta 4v4- ja 5v5-ikäluokille; kaikki sarjat ovat yksipäiväisiä; osallistumismaksu maksetaan heti ilmoittautumisen yhteydessä",
       "sources": [
         {
           "url": "https://www.kpv.fi/uutiset/151130/pop-pankki-lakeus-turnaus-kaynnissa",
@@ -99,6 +141,26 @@
           "supports": [
             "team_count",
             "results"
+          ]
+        },
+        {
+          "url": "https://www.kpv.fi/seura/3197/info",
+          "accessed": "2026-12-26",
+          "supports": [
+            "dates",
+            "fee",
+            "categories",
+            "games",
+            "contacts"
+          ]
+        },
+        {
+          "url": "https://www.kpv.fi/seura/3203/ilmoittautuminen",
+          "accessed": "2026-12-26",
+          "supports": [
+            "fee",
+            "categories",
+            "registration"
           ]
         }
       ]

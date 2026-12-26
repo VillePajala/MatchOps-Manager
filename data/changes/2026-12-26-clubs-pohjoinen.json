@@ -1,0 +1,70 @@
+[
+  {
+    "date": "2026-12-26",
+    "id": "kpv-mehilainen-helmicup",
+    "name": "Mehiläinen Helmicup",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-26",
+    "id": "kpv-villi-kevatturnaus",
+    "name": "Villi Kevätturnaus",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-26",
+    "id": "kpv-pop-pankki-lakeus-turnaus",
+    "name": "POP Pankki Lakeus Cup",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "start_date",
+        "old": null,
+        "new": "2027-10-30"
+      },
+      {
+        "field": "end_date",
+        "old": null,
+        "new": "2027-10-31"
+      },
+      {
+        "field": "registration_url",
+        "old": null,
+        "new": "https://www.kpv.fi/seura/3203/ilmoittautuminen"
+      },
+      {
+        "field": "status",
+        "old": "unknown",
+        "new": "registration_open"
+      },
+      {
+        "field": "fee_text",
+        "old": null,
+        "new": "P2017 ja T2017 8v8: 220 €/joukkue; P2019 ja T2019 5v5: 120 €/joukkue; P2020 ja T2020 5v5: 100 €/joukkue"
+      },
+      {
+        "field": "categories_text",
+        "old": null,
+        "new": "30.10. P2017 8v8; 31.10. T2017 8v8; 31.10. P2019 ja T2019 5v5; 30.10. P2020 ja nuoremmat sekä T2020 ja nuoremmat 5v5"
+      },
+      {
+        "field": "official_url",
+        "old": "https://www.kpv.fi/",
+        "new": "https://www.kpv.fi/seura/3197/info"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "id": "otp-jouluturnaus",
+    "name": "OTP-Jouluturnaus",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  }
+]
