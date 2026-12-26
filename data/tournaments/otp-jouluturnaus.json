@@ -1,0 +1,87 @@
+{
+  "id": "otp-jouluturnaus",
+  "name": "OTP-Jouluturnaus",
+  "organizer": {
+    "name": "Oulun Työväen Palloilijat Juniorit (OTP)",
+    "website": "https://www.otp.fi/"
+  },
+  "city": "Oulu",
+  "region": "Pohjois-Pohjanmaa",
+  "venues": [
+    "Heinäpään Palloiluhalli"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2025,
+      "start_date": "2025-11-29",
+      "end_date": "2025-11-30",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.otp.fi/jouluturnaus/",
+          "accessed": "2026-12-26",
+          "supports": [
+            "dates",
+            "venue"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.otp.fi/jouluturnaus/",
+      "contacts": [],
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "2025: T/P8–T/P12 (2013–2017 syntyneet), 5v5 ja 8v8, vähintään neljä ottelua, 140–240 €/joukkue; ilmoittautuminen sähköpostilla; sivulla on vain vuoden 2025 kutsu",
+      "sources": [
+        {
+          "url": "https://www.otp.fi/jouluturnaus/",
+          "accessed": "2026-12-26",
+          "supports": [
+            "dates",
+            "venue"
+          ]
+        }
+      ]
+    }
+  ]
+}
