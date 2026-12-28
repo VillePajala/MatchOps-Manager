@@ -1,0 +1,78 @@
+[
+ {
+  "series_id": "masto-cup-talvi-t12",
+  "name": "Masto Cup T12 (2015) Talviturnaus",
+  "organizer": {
+   "name": "FC Lahti ry (juniorit)",
+   "website": "https://fclahtijuniorit.fi/seura/4182/talvi-masto-cupit"
+  },
+  "city": "Lahti",
+  "region": "Päijät-Häme",
+  "venues": [
+   "Liikuntakeskus Pajulahti (halli)"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-02-06",
+   "end_date": "2027-02-07",
+   "registration_deadline": "2026-12-27",
+   "registration_url": "https://mastocup2027talvi-t12.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=fclahti_0031",
+   "official_url": "https://mastocup2027talvi-t12.torneopal.fi/",
+   "status": "registration_closed"
+  },
+  "sources": [
+   {
+    "url": "https://mastocup2027talvi-t12.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=fclahti_0031",
+    "accessed": "2026-12-28",
+    "supports": [
+     "status",
+     "dates",
+     "categories"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "series_id": "masto-cup-talvi-t13",
+  "name": "Masto Cup T13 (2014) Talviturnaus",
+  "organizer": {
+   "name": "FC Lahti ry (juniorit)",
+   "website": "https://fclahtijuniorit.fi/seura/4182/talvi-masto-cupit"
+  },
+  "city": "Lahti",
+  "region": "Päijät-Häme",
+  "venues": [
+   "Liikuntakeskus Pajulahti (halli)"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-02-20",
+   "end_date": "2027-02-21",
+   "registration_deadline": "2026-12-27",
+   "registration_url": "https://mastocup2027talvi-t13.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=fclahti_0032",
+   "official_url": "https://mastocup2027talvi-t13.torneopal.fi/",
+   "status": "registration_closed"
+  },
+  "sources": [
+   {
+    "url": "https://mastocup2027talvi-t13.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=fclahti_0032",
+    "accessed": "2026-12-28",
+    "supports": [
+     "status",
+     "dates",
+     "categories"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": null
+ }
+]

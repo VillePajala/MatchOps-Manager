@@ -110,7 +110,7 @@
           "phone": "+358 44 242 3069"
         }
       ],
-      "status": "registration_open",
+      "status": "registration_closed",
       "confidence": "high",
       "notes": "Pajulahti-hallin tekonurmi (n. +19 °C). Ilmoittautuminen päättyy 27.12.2026. Veloituksetta mukana 1–2 × 30 min opiston oheistoimintaa/joukkue ja kokoustilat; perjantaina saapuville treenivuoro. Ottelut alkavat la noin klo 9, su pelit päättyvät klo 17 mennessä.",
       "sources": [
@@ -143,6 +143,15 @@
           "supports": [
             "results",
             "games"
+          ]
+        },
+        {
+          "url": "https://mastocup2027talvi-t13.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=fclahti_0032",
+          "accessed": "2026-12-28",
+          "supports": [
+            "status",
+            "dates",
+            "categories"
           ]
         }
       ]
