@@ -1,0 +1,30 @@
+[
+  {
+    "date": "2026-12-28",
+    "id": "masto-cup-talvi-t12",
+    "name": "Masto Cup T12 (2015) Talviturnaus",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "status",
+        "old": "registration_open",
+        "new": "registration_closed"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "id": "masto-cup-talvi-t13",
+    "name": "Masto Cup T13 (2014) Talviturnaus",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "status",
+        "old": "registration_open",
+        "new": "registration_closed"
+      }
+    ]
+  }
+]
