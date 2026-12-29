@@ -8,17 +8,17 @@
   "city": "Kauniainen",
   "region": "Uusimaa",
   "venues": [
-    "GrIFK Areena"
+    "GrIFK Areena (Vanha Turuntie 42)"
   ],
-  "surface": "unknown",
+  "surface": "indoor",
   "recurring": true,
   "first_held_year": null,
   "notes": null,
   "editions": [
     {
-      "year": 2026,
-      "start_date": "2026-12-06",
-      "end_date": "2026-12-06",
+      "year": 2025,
+      "start_date": "2025-12-06",
+      "end_date": "2025-12-06",
       "registration_opens": null,
       "registration_deadline": null,
       "categories": [],
@@ -36,15 +36,119 @@
       "official_url": null,
       "contacts": [],
       "status": "finished",
-      "confidence": "low",
+      "confidence": "high",
       "notes": null,
       "sources": [
         {
           "url": "https://grifkfotboll.fi/toiminta/turnaukset/",
-          "accessed": "2026-12-20",
+          "accessed": "2026-12-29",
           "supports": [
-            "past_edition",
-            "categories"
+            "dates",
+            "categories",
+            "games",
+            "contacts",
+            "team_count"
+          ]
+        },
+        {
+          "url": "https://grifkfotboll.fi/ajankohtaista/kurre-cup-6-12-2025-ilmoittautuminen-on-kaynnissa/",
+          "accessed": "2026-12-29",
+          "supports": [
+            "past_editions"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2026,
+      "start_date": "2026-12-06",
+      "end_date": "2026-12-06",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "EP",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "VP",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": "EP",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": "VP",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": "EP",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": "VP",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2021,
+          "level": null,
+          "format": "5v5"
+        }
+      ],
+      "categories_text": "Pojat: P2018, P2019, P2020 (EP ja VP) ja P2021 5v5. Tytöt voivat osallistua poikien sarjoihin",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": "EP (enemmän pelanneet); VP (vähemmän pelanneet)",
+      "games_text": "5v5: 4 ottelua/joukkue; 17 min",
+      "results_text": null,
+      "terms_text": "Jokainen pelaaja saa osallistujamitalin (enintään 9/joukkue); jokainen joukkue saa tsempparipalkinnon",
+      "team_count_text": "P2018 EP 6/6; P2018 VP 4/6; P2019 EP 8/8; P2019 VP 8/8; P2020 EP 8/8; P2020 VP 8/8; P2021 8/8",
+      "registration_url": null,
+      "official_url": "https://grifkfotboll.fi/toiminta/turnaukset/",
+      "contacts": [
+        {
+          "name": "Jukka Aakko",
+          "role": "Turnausvastaava",
+          "email": "jukka.aakko@grifkfotboll.fi",
+          "phone": null
+        }
+      ],
+      "status": "finished",
+      "confidence": "high",
+      "notes": "Itsenäisyyspäivän 5v5-turnaus GrIFK Areenalla. 2025 pelattiin myös tyttöjen Kurre Cup loppiaisena 6.1.2026; 2026 tytöt voivat pelata poikien sarjoissa.",
+      "sources": [
+        {
+          "url": "https://grifkfotboll.fi/toiminta/turnaukset/",
+          "accessed": "2026-12-29",
+          "supports": [
+            "dates",
+            "categories",
+            "games",
+            "contacts",
+            "team_count"
+          ]
+        },
+        {
+          "url": "https://grifkfotboll.fi/ajankohtaista/kurre-cup-6-12-2025-ilmoittautuminen-on-kaynnissa/",
+          "accessed": "2026-12-29",
+          "supports": [
+            "past_editions"
           ]
         }
       ]

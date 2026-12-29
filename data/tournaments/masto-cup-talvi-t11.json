@@ -1,0 +1,101 @@
+{
+  "id": "masto-cup-talvi-t11",
+  "name": "Masto Cup T11 (2016) Talviturnaus",
+  "organizer": {
+    "name": "FC Lahti ry (juniorit)",
+    "website": "https://www.fclahtijuniorit.fi/"
+  },
+  "city": "Lahti",
+  "region": "Päijät-Häme",
+  "venues": [
+    "Liikuntakeskus Pajulahti (halli)"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-12-05",
+      "end_date": "2026-12-06",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://tulospalvelu.palloliitto.fi/tournaments/%C2%A7624_0024/info",
+          "accessed": "2026-12-29",
+          "supports": [
+            "past_edition",
+            "fee"
+          ]
+        },
+        {
+          "url": "https://mastocup2026talvi-t11.torneopal.fi",
+          "accessed": "2026-12-29",
+          "supports": [
+            "past_edition"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.fclahtijuniorit.fi/seura/4182/talvi-masto-cupit-2026-2027",
+      "contacts": [],
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "Vuoden 2026 turnaus: sarjatasot kilpa, haaste ja harraste, 8v8, 1 × 30 min, 5 peliä/joukkue; 249 €/joukkue; majoitus Pajulahdessa.",
+      "sources": [
+        {
+          "url": "https://tulospalvelu.palloliitto.fi/tournaments/%C2%A7624_0024/info",
+          "accessed": "2026-12-29",
+          "supports": [
+            "past_edition",
+            "fee"
+          ]
+        },
+        {
+          "url": "https://mastocup2026talvi-t11.torneopal.fi",
+          "accessed": "2026-12-29",
+          "supports": [
+            "past_edition"
+          ]
+        }
+      ]
+    }
+  ]
+}

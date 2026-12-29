@@ -41,19 +41,25 @@
       "team_count_text": null,
       "registration_url": "https://www.hps.fi/turnaukset/pakila-cup-p2019/pakila-cup-p2019-ilmoittautuminen/",
       "official_url": "https://www.hps.fi/turnaukset/pakila-cup-p2019/",
-      "contacts": [],
+      "contacts": [
+        {
+          "name": null,
+          "role": "HPS P2019 joukkueenjohtaja",
+          "email": "p2019@hps.fi",
+          "phone": null
+        }
+      ],
       "status": "registration_open",
       "confidence": "high",
       "notes": "Kaikki pelaajat palkitaan mitaleilla (enintään 10 pelaajaa/peliryhmä). Ilmoittautuminen täyttöjärjestyksessä.",
       "sources": [
         {
           "url": "https://www.hps.fi/turnaukset/pakila-cup-p2019/",
-          "accessed": "2026-12-20",
+          "accessed": "2026-12-29",
           "supports": [
             "dates",
             "fee",
-            "categories",
-            "registration"
+            "contacts"
           ]
         },
         {

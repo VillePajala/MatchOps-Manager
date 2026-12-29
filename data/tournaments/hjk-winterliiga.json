@@ -2,8 +2,8 @@
   "id": "hjk-winterliiga",
   "name": "Winterliiga",
   "organizer": {
-    "name": "HJK Juniorit",
-    "website": "https://www.hjk-j.fi"
+    "name": "HJK Juniorit ja Käpylän Pallo",
+    "website": "https://winterliiga.fi/"
   },
   "city": "Helsinki",
   "region": "Uusimaa",
@@ -19,25 +19,32 @@
       "year": 2026,
       "start_date": "2026-10-31",
       "end_date": null,
-      "registration_opens": null,
-      "registration_deadline": null,
+      "registration_opens": "2026-06-01",
+      "registration_deadline": "2026-09-13",
       "categories": [],
-      "categories_text": null,
-      "fee_text": null,
+      "categories_text": "Pojat C15–F8, G7 ja H6; Tytöt C15–14, D13, D12, E11, E10, F9, F8, G7 ja H6; Naiset ja Miehet 7v7",
+      "fee_text": "C15–C14 11v11 745 € (hallissa 1 100 €); D13 8v8 660 € (hallissa 850 €); D12–E10 8v8 495 € (hallissa 690 €); F9–H6 345 € (kaikki sarjat hallissa); Aikuiset 7v7 395 € (1 × 25 min) tai 500 € (2 × 25 min, kilpa)",
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
-      "level_text": null,
-      "games_text": "7–15 ottelua tasolohkoissa",
+      "level_text": "Elite (pojat); kilpa; haaste; harraste",
+      "games_text": "C15–C14 vähintään 7 ottelua 2 × 25 min; D13 vähintään 7 ottelua 2 × 25 min; D12–E10 vähintään 10 ottelua 1 × 25 min; F9–H6 vähintään 15 ottelua 1 × 25 min; Aikuiset vähintään 7 ottelua",
       "results_text": null,
       "terms_text": null,
       "team_count_text": null,
       "registration_url": null,
-      "official_url": "https://www.hjk-j.fi/palvelut/turnaukset-ja-sarjat/winterliiga/",
-      "contacts": [],
+      "official_url": "https://winterliiga.fi/",
+      "contacts": [
+        {
+          "name": "Ile Rantanen",
+          "role": "Toiminnanjohtaja, Käpylän Pallo",
+          "email": null,
+          "phone": "+358 50 592 3927"
+        }
+      ],
       "status": "registration_closed",
       "confidence": "medium",
-      "notes": "Talvisarja kaikille lapsille, nuorille ja aikuisille; järjestetään seitsemättä kertaa 31.10.2026 alkaen ja päättyy maaliskuussa. Pelit lämmitetyillä kentillä ja kolmessa hallissa pääkaupunkiseudulla.",
+      "notes": "Järjestäjinä Käpylän Pallo ja HJK; ilmoittautuminen Torneopalissa; ottelukaavio julkaistu 13.10.2026.",
       "sources": [
         {
           "url": "https://www.hjk-j.fi/palvelut/turnaukset-ja-sarjat/winterliiga/",
@@ -45,6 +52,17 @@
           "supports": [
             "dates",
             "format"
+          ]
+        },
+        {
+          "url": "https://winterliiga.fi/",
+          "accessed": "2026-12-29",
+          "supports": [
+            "fee",
+            "categories",
+            "registration_dates",
+            "organizer",
+            "contacts"
           ]
         }
       ]

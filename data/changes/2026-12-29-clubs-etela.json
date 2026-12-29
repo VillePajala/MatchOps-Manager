@@ -1,0 +1,273 @@
+[
+  {
+    "date": "2026-12-29",
+    "id": "pingviini-cup",
+    "name": "Pingviini Cup",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "fee_text",
+        "old": "Site lists e.g. 8v8 395 €, 7v7/8v8 elite 220 €, 5v5 one play group 390 €, two 555 €, three 700 €, and a 310 € fee (exact mapping unclear from source)",
+        "new": "8v8 310 €; 7v7 ja 8v8 elite 395 €; 5v5 yksi peliryhmä/joukkue 220 €, kaksi 390 €, kolme 555 €, neljä 700 € (samasta seurasta samaan ikäluokkaan)"
+      },
+      {
+        "field": "categories_text",
+        "old": "Boys P2013–P2019, girls T2013–T2019, plus a series for 2020–2021 born; levels elite, kilpa, haaste, harraste; 8v8 or 5v5 (site lists players born 2014–2022 in another place).",
+        "new": "Pojat: P2013 kilpa, haaste, harraste 8v8; P2014–P2016 elite, kilpa, haaste, harraste 8v8; P2017 elite 7v7, kilpa, haaste, harraste 5v5; P2018–P2019 kilpa, haaste, harraste 5v5; Tytöt: T2013–T2014 ja T2015–T2016 kilpa, haaste/harraste 8v8; T2017–T2018 kilpa, haaste/harraste 5v5; T2019 haaste, harraste 5v5; 2020–2021 syntyneet: kilpa, haaste, harraste 5v5"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "id": "kapa-kevatturnaus",
+    "name": "Kevätturnaus",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "fee_text",
+        "old": null,
+        "new": "8v8 305 €; 7v7 ja 8v8 elite/kilpa 7v7 395 €; 4v4/5v5 yksi peliryhmä/joukkue 220 €, kaksi 380 €, kolme 555 €, neljä 700 € (samasta seurasta samaan ikäluokkaan)"
+      },
+      {
+        "field": "official_url",
+        "old": "https://kapylanpallo.fi/turnaukset/kevatturnaus",
+        "new": "https://kevatturnaus.com/"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "id": "hjk-winterliiga",
+    "name": "Winterliiga",
+    "kind": "updated",
+    "year": 2026,
+    "fields": [
+      {
+        "field": "registration_opens",
+        "old": null,
+        "new": "2026-06-01"
+      },
+      {
+        "field": "registration_deadline",
+        "old": null,
+        "new": "2026-09-13"
+      },
+      {
+        "field": "fee_text",
+        "old": null,
+        "new": "C15–C14 11v11 745 € (hallissa 1 100 €); D13 8v8 660 € (hallissa 850 €); D12–E10 8v8 495 € (hallissa 690 €); F9–H6 345 € (kaikki sarjat hallissa); Aikuiset 7v7 395 € (1 × 25 min) tai 500 € (2 × 25 min, kilpa)"
+      },
+      {
+        "field": "categories_text",
+        "old": null,
+        "new": "Pojat C15–F8, G7 ja H6; Tytöt C15–14, D13, D12, E11, E10, F9, F8, G7 ja H6; Naiset ja Miehet 7v7"
+      },
+      {
+        "field": "official_url",
+        "old": "https://www.hjk-j.fi/palvelut/turnaukset-ja-sarjat/winterliiga/",
+        "new": "https://winterliiga.fi/"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "id": "orimattilan-pedot-peto-cup",
+    "name": "Petojen 60-vuotisjuhlaturnaus (VI Peto Cup)",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "official_url",
+        "old": null,
+        "new": "https://www.orimattilanpedot.fi/petocup/"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "id": "eif-wappenturnering",
+    "name": "Wappenturnering",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-29",
+    "id": "fc-kontu-italiiga",
+    "name": "Itäliiga (FC Kontu)",
+    "kind": "new",
+    "year": 2026,
+    "fields": []
+  },
+  {
+    "date": "2026-12-29",
+    "id": "fc-kontu-talviturnaus-t2020-21",
+    "name": "Talviturnaus T20-21 (FC Kontu)",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-29",
+    "id": "fc-kontu-talviturnaus-p2020-ep",
+    "name": "Talviturnaus P2020 EP (FC Kontu)",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-29",
+    "id": "fc-kontu-talviturnaus-p2021",
+    "name": "Talviturnaus P2021 (FC Kontu)",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-29",
+    "id": "fc-kontu-talviturnaus-p2020-vp",
+    "name": "Talviturnaus P2020 VP (FC Kontu)",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-29",
+    "id": "fc-kontu-joy-cup",
+    "name": "Joy Cup (FC Kontu)",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-29",
+    "id": "fc-kontu-fpt-toukoturnaus",
+    "name": "FC Kontu FPT Toukoturnaus",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-29",
+    "id": "masto-cup-talvi-t14",
+    "name": "Masto Cup T14 (2013) Talviturnaus",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-29",
+    "id": "masto-cup-talvi-p14",
+    "name": "Masto Cup P14 (2013) Talviturnaus",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-29",
+    "id": "masto-cup-talvi-p12",
+    "name": "Masto Cup P12 (2015) Talviturnaus",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-29",
+    "id": "masto-cup-talvi-t11",
+    "name": "Masto Cup T11 (2016) Talviturnaus",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-29",
+    "id": "fc-lahti-pajuturnaus",
+    "name": "Pajuturnaus",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-29",
+    "id": "kurre-cup",
+    "name": "Kurre Cup",
+    "kind": "updated",
+    "year": 2026,
+    "fields": [
+      {
+        "field": "categories_text",
+        "old": null,
+        "new": "Pojat: P2018, P2019, P2020 (EP ja VP) ja P2021 5v5. Tytöt voivat osallistua poikien sarjoihin"
+      },
+      {
+        "field": "official_url",
+        "old": null,
+        "new": "https://grifkfotboll.fi/toiminta/turnaukset/"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "id": "intersport-talvisarja-grifk",
+    "name": "Intersport Talvisarja",
+    "kind": "new",
+    "year": 2026,
+    "fields": []
+  },
+  {
+    "date": "2026-12-29",
+    "id": "velmo-cup",
+    "name": "Velmo Cup",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-29",
+    "id": "fc-peka-maalisturnaus",
+    "name": "Maalisturnaus",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-29",
+    "id": "hjk-talviturnaus",
+    "name": "HJK Talviturnaus",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "registration_deadline",
+        "old": null,
+        "new": "2027-01-08"
+      },
+      {
+        "field": "fee_text",
+        "old": "Early Bird 105 €/joukkue 15.11.2026 asti; Normaalihinta 125 €/joukkue 16.11.2026 alkaen",
+        "new": "125 €/joukkue"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "id": "pakila-cup-t2015",
+    "name": "Pakila Cup T2015",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "registration_url",
+        "old": null,
+        "new": "https://www.hps.fi/turnaukset/pakila-cup-t2015/pakila-cup-t2015-ilmoittautuminen/"
+      },
+      {
+        "field": "fee_text",
+        "old": "160 €/peliryhmä; Early Bird 31.1.2027 asti 140 €",
+        "new": "160 €/peliryhmä; Early Bird 31.1.2027 asti 140 €/peliryhmä"
+      }
+    ]
+  }
+]

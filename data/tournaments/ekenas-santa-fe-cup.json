@@ -3,7 +3,7 @@
   "name": "Ekenäs Santa Fé Cup",
   "organizer": {
     "name": "Ekenäs IF (EIF)",
-    "website": null
+    "website": "https://eif.jopox.fi"
   },
   "city": "Tammisaari",
   "region": "Uusimaa",
@@ -15,6 +15,50 @@
   "first_held_year": null,
   "notes": null,
   "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-04-11",
+      "end_date": "2026-04-12",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "finished",
+      "confidence": "medium",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.fudisturnaus.com/t/ekenas-santa-fe-cup-2027-p2016",
+          "accessed": "2026-12-29",
+          "supports": [
+            "dates",
+            "fee",
+            "categories",
+            "contacts",
+            "registration"
+          ]
+        },
+        {
+          "url": "https://www.fudisturnaus.com/t/ekenas-santa-fe-cup-2026-p2016",
+          "accessed": "2026-12-29",
+          "supports": [
+            "past_edition"
+          ]
+        }
+      ]
+    },
     {
       "year": 2027,
       "start_date": "2027-04-17",
@@ -41,18 +85,34 @@
       "team_count_text": null,
       "registration_url": null,
       "official_url": "https://www.fudisturnaus.com/t/ekenas-santa-fe-cup-2027-p2016",
-      "contacts": [],
+      "contacts": [
+        {
+          "name": null,
+          "role": "Ilmoittautuminen sähköpostitse",
+          "email": "the_patte@hotmail.com",
+          "phone": null
+        }
+      ],
       "status": "registration_open",
       "confidence": "medium",
-      "notes": "Kauden avausturnaus; ilmoittautuminen avattu. Pelataan Ekenäsissä, Latokartanonkatu 12 (Raasepori).",
+      "notes": "Kauden avausturnaus; ilmoittautuminen sähköpostitse. Pelataan Tammisaaressa, Latokartanonkatu 12 (Raasepori). Vuonna 2026 turnaus pelattiin kahtena päivänä (kilpa lauantaina, haaste ja harraste sunnuntaina).",
       "sources": [
         {
           "url": "https://www.fudisturnaus.com/t/ekenas-santa-fe-cup-2027-p2016",
-          "accessed": "2026-12-20",
+          "accessed": "2026-12-29",
           "supports": [
             "dates",
             "fee",
-            "categories"
+            "categories",
+            "contacts",
+            "registration"
+          ]
+        },
+        {
+          "url": "https://www.fudisturnaus.com/t/ekenas-santa-fe-cup-2026-p2016",
+          "accessed": "2026-12-29",
+          "supports": [
+            "past_edition"
           ]
         }
       ]
