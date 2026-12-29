@@ -1,0 +1,145 @@
+{
+  "id": "velmo-cup",
+  "name": "Velmo Cup",
+  "organizer": {
+    "name": "FC WILD",
+    "website": "https://www.fcwild.fi"
+  },
+  "city": "Kirkkonummi",
+  "region": "Uusimaa",
+  "venues": [
+    "Veikkolan Futiskenttä (Eerikinkartanontie 5, Veikkola)"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2024,
+      "start_date": "2024-09-15",
+      "end_date": "2024-09-15",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://fudisturnaus.com/api/v1/public/tournaments/velmo-cup-cb732a9c-f51c-4877-99a0-d0a4cb4df56d",
+          "accessed": "2026-12-29",
+          "supports": [
+            "past_editions",
+            "categories",
+            "fee"
+          ]
+        },
+        {
+          "url": "https://fudisturnaus.com/api/v1/public/tournaments/velmo-cup",
+          "accessed": "2026-12-29",
+          "supports": [
+            "past_editions"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "start_date": "2025-09-14",
+      "end_date": "2025-09-14",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://fudisturnaus.com/api/v1/public/tournaments/velmo-cup-cb732a9c-f51c-4877-99a0-d0a4cb4df56d",
+          "accessed": "2026-12-29",
+          "supports": [
+            "past_editions",
+            "categories",
+            "fee"
+          ]
+        },
+        {
+          "url": "https://fudisturnaus.com/api/v1/public/tournaments/velmo-cup",
+          "accessed": "2026-12-29",
+          "supports": [
+            "past_editions"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.fcwild.fi/",
+      "contacts": [],
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "Syyskuun sunnuntain 5v5-junioriturnaus, jonka järjestää FC WILDin joukkue. 2025: P16 kilpa, haaste ja harraste sekä P17 haaste ja harraste; 3 ottelua/peliryhmä, 1 × 25 min; 95 €/peliryhmä. Vuoden 2026 painosta ei löytynyt.",
+      "sources": [
+        {
+          "url": "https://fudisturnaus.com/api/v1/public/tournaments/velmo-cup-cb732a9c-f51c-4877-99a0-d0a4cb4df56d",
+          "accessed": "2026-12-29",
+          "supports": [
+            "past_editions",
+            "categories",
+            "fee"
+          ]
+        },
+        {
+          "url": "https://fudisturnaus.com/api/v1/public/tournaments/velmo-cup",
+          "accessed": "2026-12-29",
+          "supports": [
+            "past_editions"
+          ]
+        }
+      ]
+    }
+  ]
+}

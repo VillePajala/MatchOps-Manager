@@ -1,0 +1,93 @@
+{
+  "id": "intersport-talvisarja-grifk",
+  "name": "Intersport Talvisarja",
+  "organizer": {
+    "name": "GrIFK Fotboll",
+    "website": "https://grifkfotboll.fi"
+  },
+  "city": "Kauniainen",
+  "region": "Uusimaa",
+  "venues": [
+    "GrIFK Areena (Vanha Turuntie 42)"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-10-19",
+      "end_date": "2027-04-16",
+      "registration_opens": null,
+      "registration_deadline": "2026-09-15",
+      "categories": [
+        {
+          "gender": "N",
+          "birth_year": null,
+          "level": "harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "M",
+          "birth_year": null,
+          "level": "harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "S",
+          "birth_year": null,
+          "level": "höntsä",
+          "format": "8v8"
+        }
+      ],
+      "categories_text": "Naisten harrastesarja; Miesten harrastesarja; Höntsäsarja (yritykset, sekajoukkueet, alemman tason harrastejoukkueet)",
+      "fee_text": "600 €/joukkue",
+      "fee_min_eur": 600,
+      "fee_max_eur": 600,
+      "packages_text": null,
+      "level_text": "Harraste; Höntsä",
+      "games_text": "8v8: vähintään 6 ottelua; 2 × 25 min; arki-iltaisin klo 21.05 tai 21.35, noin kolmen viikon välein",
+      "results_text": "Kolme parasta palkitaan mitaleilla ja pokaaleilla",
+      "terms_text": "Maksuton peruutus 15.9.2026 asti; sen jälkeen 50 % laskusta; otteluohjelman julkaisun jälkeen koko summa; ei pelejä 18.12.2026–10.1.2027 eikä viikolla 8. Miesten harraste- ja höntsäsarjan ilmoittautumista jatkettu 11.10.2026 asti",
+      "team_count_text": null,
+      "registration_url": "https://intersporttalvisarja.torneopal.fi",
+      "official_url": "https://grifkfotboll.fi/ajankohtaista/intersport-talvisarja-aikuisten-joukkueille/",
+      "contacts": [
+        {
+          "name": "Jukka Aakko",
+          "role": "Harrastepäällikkö",
+          "email": "jukka.aakko@grifkfotboll.fi",
+          "phone": "+358 50 557 0012"
+        }
+      ],
+      "status": "registration_closed",
+      "confidence": "high",
+      "notes": "Aikuisten sarja (ei junioreille); ottelut GrIFK Areenalla.",
+      "sources": [
+        {
+          "url": "https://intersporttalvisarja.torneopal.fi/",
+          "accessed": "2026-12-29",
+          "supports": [
+            "dates",
+            "categories",
+            "fee",
+            "games",
+            "terms",
+            "contacts"
+          ]
+        },
+        {
+          "url": "https://grifkfotboll.fi/ajankohtaista/intersport-talvisarja-aikuisten-joukkueille/",
+          "accessed": "2026-12-29",
+          "supports": [
+            "dates",
+            "categories",
+            "fee",
+            "games"
+          ]
+        }
+      ]
+    }
+  ]
+}

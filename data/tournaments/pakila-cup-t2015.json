@@ -30,29 +30,52 @@
         }
       ],
       "categories_text": "T2015 8v8",
-      "fee_text": "160 €/peliryhmä; Early Bird 31.1.2027 asti 140 €",
+      "fee_text": "160 €/peliryhmä; Early Bird 31.1.2027 asti 140 €/peliryhmä",
       "fee_min_eur": 140,
       "fee_max_eur": 160,
       "packages_text": null,
       "level_text": "Kilpa, haaste, harraste",
       "games_text": "Vähintään 3 ottelua/joukkue; 25 min/ottelu",
       "results_text": "Alkulohkot, sijoitusottelut, finaali ja pronssiottelu",
-      "terms_text": null,
+      "terms_text": "Peruutus viimeistään 45 kalenteripäivää ennen turnausta; myöhemmin peruttaessa osallistumismaksu veloitetaan; Peruutus sähköpostitse turnausvastaavalle",
       "team_count_text": "Kilpa ja haaste 8 paikkaa/sarja; harraste 12 paikkaa",
-      "registration_url": null,
+      "registration_url": "https://www.hps.fi/turnaukset/pakila-cup-t2015/pakila-cup-t2015-ilmoittautuminen/",
       "official_url": "https://www.hps.fi/turnaukset/pakila-cup-t2015/",
-      "contacts": [],
+      "contacts": [
+        {
+          "name": "Katariina Peltonen",
+          "role": "Turnausvastaava",
+          "email": "katariina.aalto@gmail.com",
+          "phone": null
+        },
+        {
+          "name": "Jonna Nummela",
+          "role": "Joukkueenjohtaja",
+          "email": "jonna.m.nummela@gmail.com",
+          "phone": null
+        }
+      ],
       "status": "registration_open",
       "confidence": "high",
       "notes": "Pelataan HPS:n Briotech Arenalla Paloheinässä (Pakilantie 86). Palkitaan kolme parasta joukkuetta mitaleilla.",
       "sources": [
         {
           "url": "https://www.hps.fi/turnaukset/pakila-cup-t2015/",
-          "accessed": "2026-12-20",
+          "accessed": "2026-12-29",
           "supports": [
             "dates",
             "fee",
-            "categories"
+            "categories",
+            "contacts"
+          ]
+        },
+        {
+          "url": "https://www.hps.fi/turnaukset/pakila-cup-t2015/pakila-cup-t2015-ilmoittautuminen/",
+          "accessed": "2026-12-29",
+          "supports": [
+            "registration_url",
+            "fee",
+            "terms"
           ]
         }
       ]

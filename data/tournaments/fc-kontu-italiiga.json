@@ -1,0 +1,138 @@
+{
+  "id": "fc-kontu-italiiga",
+  "name": "Itäliiga (FC Kontu)",
+  "organizer": {
+    "name": "FC Kontu",
+    "website": "https://www.fckontu.fi"
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [
+    "Jakomäen kuplahalli (Jakomäki Areena)"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-11-07",
+      "end_date": "2027-04-03",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "T",
+          "birth_year": 2020,
+          "level": "enemmän/vähemmän pelanneet",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2021,
+          "level": "enemmän/vähemmän pelanneet",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2021,
+          "level": "enemmän/vähemmän pelanneet",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2020,
+          "level": "enemmän/vähemmän pelanneet",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2019,
+          "level": "enemmän/vähemmän pelanneet",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": "kilpa/haaste/harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": "enemmän/vähemmän pelanneet",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "kilpa/haaste/harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": "enemmän/vähemmän pelanneet",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": "haaste/harraste; kilpa 7v7",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": "enemmän/vähemmän pelanneet",
+          "format": "8v8"
+        }
+      ],
+      "categories_text": "Pelipäivät lauantaisin: T2020–2021 5v5: 12.12., 6.2., 3.4.; P2021 5v5: 5.12., 30.1., 20.3.; P2020 5v5: 5.12., 30.1., 20.3.; T2019 5v5: 21.11., 16.1., 6.3.; P2019 5v5: 28.11., 23.1., 13.3.; T2018 5v5: 21.11., 16.1., 6.3.; P2018 5v5: 14.11., 9.1., 20.2.; T2017 5v5: 12.12., 6.2., 3.4.; P2017 5v5: 7.11., 19.12., 13.2.; T2016 8v8: 12.12., 6.2., 3.4.",
+      "fee_text": "65 €/joukkue/pelipäivä",
+      "fee_min_eur": 65,
+      "fee_max_eur": 65,
+      "packages_text": null,
+      "level_text": "T2016–T2021 ja P2020–P2021: enemmän ja vähemmän pelanneet; P2018–P2019: kilpa, haaste ja harraste; P2017: haaste ja harraste 5v5, kilpa 7v7",
+      "games_text": "2 peliä/joukkue/pelipäivä; 1 × 25 min",
+      "results_text": "Palloliiton Kaikki pelaa -säännöt",
+      "terms_text": "Voi osallistua yhdelle tai kaikille pelipäiville",
+      "team_count_text": "yli 100 joukkuetta",
+      "registration_url": "https://docs.google.com/forms/d/e/1FAIpQLSdGEv5-gXscrsC7v8F-H0U-9CZ7x-_lZ_WRnyvdQvb6N4VHSQ/viewform",
+      "official_url": "https://www.fckontu.fi/seura/3293/italiiga",
+      "contacts": [
+        {
+          "name": null,
+          "role": "Lisätiedot",
+          "email": "toimisto@fckontu.fi",
+          "phone": null
+        }
+      ],
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "Talvikauden pelipäiväsarja nuoremmille ikäluokille lämmitetyssä kuplahallissa tekonurmella; pelit lauantaisin klo 12–21. Otteluohjelmat julkaistaan noin kaksi viikkoa ennen pelipäivää. Ilmoittautuneet joukkueet listattu seuran sivulla.",
+      "sources": [
+        {
+          "url": "https://www.fckontu.fi/seura/3293/italiiga",
+          "accessed": "2026-12-29",
+          "supports": [
+            "dates",
+            "fee",
+            "categories",
+            "registration_url",
+            "contacts"
+          ]
+        },
+        {
+          "url": "https://www.fckontu.fi/seura/3294/sarjat-ja-pelipaivat",
+          "accessed": "2026-12-29",
+          "supports": [
+            "dates",
+            "categories"
+          ]
+        }
+      ]
+    }
+  ]
+}

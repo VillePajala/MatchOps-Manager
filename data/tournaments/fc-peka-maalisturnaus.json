@@ -1,0 +1,105 @@
+{
+  "id": "fc-peka-maalisturnaus",
+  "name": "Maalisturnaus",
+  "organizer": {
+    "name": "FC Peli-Karhut",
+    "website": "https://www.fcpelikarhut.fi"
+  },
+  "city": "Kotka",
+  "region": "Kymenlaakso",
+  "venues": [
+    "Ruonalan urheiluhalli (Mussalontie 280)"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-03-07",
+      "end_date": "2026-03-07",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://fudisturnaus.com/api/v1/public/tournaments/maalisturnaus",
+          "accessed": "2026-12-29",
+          "supports": [
+            "past_editions",
+            "categories",
+            "games"
+          ]
+        },
+        {
+          "url": "https://fudisturnaus.com/api/v1/public/tournaments/maalisturnaus-bd47eb74-e729-41f3-8b20-e8facead757f",
+          "accessed": "2026-12-29",
+          "supports": [
+            "past_editions",
+            "categories"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.fcpelikarhut.fi/",
+      "contacts": [],
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "FC Peli-Karhujen hallituurnaus Ruonalan hallissa. 2026: P10 ja P11 haaste, 8v8, 3 ottelua/joukkue. Seura on järjestänyt Ruonalassa myös FC PeKan TalviCupin 16.2.2025 ja SyysCupin 11.10.2025 (P9–P10). Vuoden 2027 päivämääriä ei vielä julkaistu.",
+      "sources": [
+        {
+          "url": "https://fudisturnaus.com/api/v1/public/tournaments/maalisturnaus",
+          "accessed": "2026-12-29",
+          "supports": [
+            "past_editions",
+            "categories",
+            "games"
+          ]
+        },
+        {
+          "url": "https://fudisturnaus.com/api/v1/public/tournaments/maalisturnaus-bd47eb74-e729-41f3-8b20-e8facead757f",
+          "accessed": "2026-12-29",
+          "supports": [
+            "past_editions",
+            "categories"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -192,3 +192,10 @@ last checked). The monthly club check in RESEARCH_RUN.md keeps them up to date.
 - WordPress club sites expose `/wp-sitemap.xml` (an index; open the child sitemaps) and answer plain curl; Jopox sites list tournaments in the left menu. otp.fi only has the 2025 Jouluturnaus invitation online.
 - League-style series (Kempele Talviliiga, Tervarit Junnuliiga/Miniliiga, Kainuun Nappulaliiga, Santa Claus Liiga) are not added as tournaments.
 - fudisturnaus.com list: no new Pohjoinen events beyond Ajax Kinkunsulatteluturnaus (26.12.2026, past).
+
+## Palloliitto per-tournament info pages (found 2026-12-29)
+`https://tulospalvelu.palloliitto.fi/tournaments/%C2%A7<clubId>_<nnnn>/info` lists a club's registered tournaments;
+numbering runs sequentially per club, so a club's tournaments can be enumerated, and the page text carries the
+organiser's description. Worked for some clubs (FC Kontu, FC Lahti, Loviisa); others return nothing.
+Headless Chromium here needs `executablePath` (e.g. /opt/pw-browsers/chromium-1243/chrome-linux64/chrome).
+Cloudflare-protected club sites (kapylanpallo.fi, tikkurilacup.fi, pingviinicup.fi) were readable with WebFetch.

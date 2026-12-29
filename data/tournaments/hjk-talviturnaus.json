@@ -21,7 +21,7 @@
       "start_date": "2027-01-30",
       "end_date": "2027-01-31",
       "registration_opens": null,
-      "registration_deadline": null,
+      "registration_deadline": "2027-01-08",
       "categories": [
         {
           "gender": "P",
@@ -121,7 +121,7 @@
         }
       ],
       "categories_text": "Pojat ja tytöt omissa sarjoissaan: 30.1. Töölön kuplahalli 2018 kilpa-, haaste- ja harrastesarjat sekä 2017 harrastesarja 5v5; 30.1. Pajamäen kuplahalli 2019 kilpa-, haaste- ja harrastesarjat 4v4; 31.1. Pajamäen kuplahalli 2020–2021 syntyneet 4v4",
-      "fee_text": "Early Bird 105 €/joukkue 15.11.2026 asti; Normaalihinta 125 €/joukkue 16.11.2026 alkaen",
+      "fee_text": "125 €/joukkue",
       "fee_min_eur": 125,
       "fee_max_eur": 125,
       "packages_text": null,
@@ -139,12 +139,12 @@
       "sources": [
         {
           "url": "https://www.hjk-j.fi/palvelut/turnaukset-ja-sarjat/talviturnaus/",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-29",
           "supports": [
             "dates",
             "fee",
-            "categories",
-            "venues"
+            "registration_deadline",
+            "terms"
           ]
         },
         {

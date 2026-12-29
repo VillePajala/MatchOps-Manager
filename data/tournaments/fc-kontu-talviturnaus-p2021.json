@@ -1,0 +1,62 @@
+{
+  "id": "fc-kontu-talviturnaus-p2021",
+  "name": "Talviturnaus P2021 (FC Kontu)",
+  "organizer": {
+    "name": "FC Kontu",
+    "website": "https://www.fckontu.fi"
+  },
+  "city": "Helsinki",
+  "region": "Uusimaa",
+  "venues": [
+    "Jakomäki Areena (Jakomäen kuplahalli)"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-02-13",
+      "end_date": "2027-02-13",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2021,
+          "level": null,
+          "format": null
+        }
+      ],
+      "categories_text": "P2021; pelataan yleissarjana, erillisiä EP- ja VP-sarjoja ei järjestetä",
+      "fee_text": "70 €/peliryhmä",
+      "fee_min_eur": 70,
+      "fee_max_eur": 70,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": "Vähintään 3 peliä/joukkue",
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": "enintään 12 joukkuetta",
+      "registration_url": "https://docs.google.com/forms/d/e/1FAIpQLSdGEv5-gXscrsC7v8F-H0U-9CZ7x-_lZ_WRnyvdQvb6N4VHSQ/viewform",
+      "official_url": "https://tulospalvelu.palloliitto.fi/tournaments/%C2%A7171_0014/info",
+      "contacts": [],
+      "status": "announced",
+      "confidence": "medium",
+      "notes": "Jokainen peliryhmä ilmoitetaan erikseen. Osallistumismaksuilla katetaan hallivuokrat ja pelinohjaajien palkkiot.",
+      "sources": [
+        {
+          "url": "https://tulospalvelu.palloliitto.fi/tournaments/%C2%A7171_0014/info",
+          "accessed": "2026-12-29",
+          "supports": [
+            "dates",
+            "fee",
+            "categories",
+            "registration_url"
+          ]
+        }
+      ]
+    }
+  ]
+}
