@@ -1,0 +1,672 @@
+[
+ {
+  "series_id": "kinkku-palaa-loppiaisturnaus",
+  "name": "Kinkku palaa -loppiaisturnaus (naiset)",
+  "organizer": {
+   "name": "FC Haka juniorit",
+   "website": "https://www.fchakajuniorit.fi/"
+  },
+  "city": "Valkeakoski",
+  "region": "Pirkanmaa",
+  "venues": [
+   "Valkeakosken Palloiluhalli"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-01-06",
+   "end_date": "2027-01-06",
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [
+    {
+     "gender": "N",
+     "birth_year": null,
+     "level": "harraste",
+     "format": "7v7"
+    }
+   ],
+   "categories_text": "Naisten joukkueet, ensisijaisesti alimmat divisioonat ja harrastesarjat; 7v7",
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": null,
+   "results_text": null,
+   "terms_text": null,
+   "team_count_text": null,
+   "registration_url": "https://kinkkupalaa.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=kinkkupalaa",
+   "official_url": "https://kinkkupalaa.torneopal.fi/",
+   "contacts": [
+    {
+     "name": "Sanna Salonen",
+     "role": "Turnauspäällikkö",
+     "email": "naiset@fchakajuniorit.fi",
+     "phone": "044 2746479"
+    }
+   ],
+   "status": "registration_closed"
+  },
+  "past_editions_seen": [
+   {
+    "year": 2026,
+    "start_date": "2026-01-06",
+    "end_date": "2026-01-06",
+    "team_count_text": "Max 16 joukkuetta"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://kinkkupalaa.torneopal.fi/",
+    "accessed": "2026-12-30",
+    "supports": [
+     "dates",
+     "venue",
+     "contacts",
+     "status",
+     "categories"
+    ]
+   },
+   {
+    "url": "https://www.fchakajuniorit.fi/turnaukset/naisten-harrasteturnaus/",
+    "accessed": "2026-12-30",
+    "supports": [
+     "past_dates",
+     "fee",
+     "format"
+    ]
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Aikuisten naisten turnaus; hinta vuonna 2026 275 €/joukkue."
+ },
+ {
+  "series_id": "fc-ulvila-eurooppaturnaus",
+  "name": "Eurooppaturnaus",
+  "organizer": {
+   "name": "FC Ulvila",
+   "website": "https://www.fculvila.fi/"
+  },
+  "city": "Ulvila",
+  "region": "Satakunta",
+  "venues": [],
+  "surface": "unknown",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": null,
+   "end_date": null,
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [],
+   "categories_text": "Seuran P/T6–P/T9 -juniorit sekajoukkueissa",
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": null,
+   "results_text": null,
+   "terms_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": "https://www.fculvila.fi/seura/1292/eurooppaturnaus",
+   "contacts": [],
+   "status": "announced"
+  },
+  "past_editions_seen": [
+   {
+    "year": 2026,
+    "start_date": "2026-08-22",
+    "end_date": "2026-08-22",
+    "team_count_text": null
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.fculvila.fi/seura/1292/eurooppaturnaus",
+    "accessed": "2026-12-30",
+    "supports": [
+     "past_dates",
+     "categories"
+    ]
+   }
+  ],
+  "confidence": "low",
+  "notes": "Seuran oma perinneturnaus omille junioreille (P/T6–P/T9); pelattu 1990-luvulta lähtien. Ilmoittautuminen avautuu kesäkuussa."
+ },
+ {
+  "series_id": "fc-ulvila-maailmaturnaus",
+  "name": "Maailmaturnaus",
+  "organizer": {
+   "name": "FC Ulvila",
+   "website": "https://www.fculvila.fi/"
+  },
+  "city": "Ulvila",
+  "region": "Satakunta",
+  "venues": [],
+  "surface": "unknown",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": null,
+   "end_date": null,
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [],
+   "categories_text": "Seuran P10–P14 -juniorit sekajoukkueissa",
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": null,
+   "results_text": null,
+   "terms_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": "https://www.fculvila.fi/seura/1293/maailmaturnaus",
+   "contacts": [],
+   "status": "announced"
+  },
+  "past_editions_seen": [
+   {
+    "year": 2026,
+    "start_date": "2026-08-23",
+    "end_date": "2026-08-23",
+    "team_count_text": null
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.fculvila.fi/seura/1293/maailmaturnaus",
+    "accessed": "2026-12-30",
+    "supports": [
+     "past_dates",
+     "categories"
+    ]
+   }
+  ],
+  "confidence": "low",
+  "notes": "Seuran oma perinneturnaus omille junioreille (P10–P14). Ilmoittautuminen avautuu kesäkuussa."
+ },
+ {
+  "series_id": "mariehamn-cup-syksy",
+  "name": "Mariehamn Cup (syksy)",
+  "organizer": {
+   "name": "IFK Mariehamn",
+   "website": "https://fotboll.ifkmariehamn.com/"
+  },
+  "city": "Maarianhamina (Mariehamn)",
+  "region": "Ahvenanmaa",
+  "venues": [],
+  "surface": "unknown",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-10-09",
+   "end_date": "2027-10-10",
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [
+    {
+     "gender": "S",
+     "birth_year": 2013,
+     "level": null,
+     "format": null
+    }
+   ],
+   "categories_text": "T2013 ja P2013",
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": null,
+   "results_text": null,
+   "terms_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": "https://fotboll.ifkmariehamn.com/turneringar",
+   "contacts": [],
+   "status": "announced"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://fotboll.ifkmariehamn.com/turneringar",
+    "accessed": "2026-12-30",
+    "supports": [
+     "dates",
+     "categories"
+    ]
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Samasta turnauksesta on myös kevätpainos; syyspainos on eri ikäluokille."
+ },
+ {
+  "series_id": "alandstidningen-cup-syksy",
+  "name": "Ålandstidningen Cup (syksy)",
+  "organizer": {
+   "name": "IFK Mariehamn",
+   "website": "https://fotboll.ifkmariehamn.com/"
+  },
+  "city": "Maarianhamina (Mariehamn)",
+  "region": "Ahvenanmaa",
+  "venues": [],
+  "surface": "unknown",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-10-02",
+   "end_date": "2027-10-03",
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [
+    {
+     "gender": "S",
+     "birth_year": 2015,
+     "level": null,
+     "format": null
+    }
+   ],
+   "categories_text": "T2015 ja P2015",
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": null,
+   "results_text": null,
+   "terms_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": "https://fotboll.ifkmariehamn.com/turneringar",
+   "contacts": [],
+   "status": "announced"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://fotboll.ifkmariehamn.com/turneringar",
+    "accessed": "2026-12-30",
+    "supports": [
+     "dates",
+     "categories"
+    ]
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Samasta turnauksesta on myös kevätpainos; syyspainos on eri ikäluokille."
+ },
+ {
+  "series_id": "eckero-linjen-cup-syksy",
+  "name": "Eckerö Linjen Cup (syksy)",
+  "organizer": {
+   "name": "IFK Mariehamn",
+   "website": "https://fotboll.ifkmariehamn.com/"
+  },
+  "city": "Maarianhamina (Mariehamn)",
+  "region": "Ahvenanmaa",
+  "venues": [],
+  "surface": "unknown",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-10-16",
+   "end_date": "2027-10-17",
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [
+    {
+     "gender": "S",
+     "birth_year": 2016,
+     "level": null,
+     "format": null
+    },
+    {
+     "gender": "S",
+     "birth_year": 2014,
+     "level": null,
+     "format": null
+    }
+   ],
+   "categories_text": "T2016 ja P2016; T2014 ja P2014",
+   "fee_text": null,
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": null,
+   "results_text": null,
+   "terms_text": null,
+   "team_count_text": null,
+   "registration_url": null,
+   "official_url": "https://fotboll.ifkmariehamn.com/turneringar",
+   "contacts": [],
+   "status": "announced"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://fotboll.ifkmariehamn.com/turneringar",
+    "accessed": "2026-12-30",
+    "supports": [
+     "dates",
+     "categories"
+    ]
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Samasta turnauksesta on myös kevätpainos; syyspainos on eri ikäluokille."
+ },
+ {
+  "series_id": "fc-sport-kevatturnaus",
+  "name": "FC Sportin Kevätturnaus",
+  "organizer": {
+   "name": "FC Sport Vaasa ry",
+   "website": "https://fcsport.fi/"
+  },
+  "city": "Vaasa",
+  "region": "Pohjanmaa",
+  "venues": [
+   "Variskan tekonurmi",
+   "Isolahden tekonurmi"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-04-24",
+   "end_date": "2027-04-25",
+   "registration_opens": null,
+   "registration_deadline": null,
+   "categories": [
+    {
+     "gender": "T",
+     "birth_year": 2014,
+     "level": "Haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2014,
+     "level": "Harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2015,
+     "level": "Haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2015,
+     "level": "Harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2016,
+     "level": "Haaste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2016,
+     "level": "Harraste",
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2017,
+     "level": "Haaste",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2017,
+     "level": "Harraste",
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2018,
+     "level": null,
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2019,
+     "level": null,
+     "format": "5v5"
+    }
+   ],
+   "categories_text": "Tytöt: 2014–2016 8v8 (haaste ja harraste); 2017 5v5 (haaste ja harraste); 2018 ja nuoremmat 5v5",
+   "fee_text": "2016 ja vanhemmat 8v8: 220 €/joukkue, 12/26 alkaen 260 €/joukkue; 2017 5v5: 200 €/joukkue, 12/26 alkaen 220 €/joukkue; 2018 ja nuoremmat 5v5: 180 €/joukkue, 2/27 alkaen 195 €/joukkue",
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": "2018 ja nuoremmat: vähintään 3 ottelua, 2 × 15 min; 2014–2017: vähintään 4 ottelua, 2 × 15 min",
+   "results_text": "2018 ja nuoremmat: tulokseton; 2017 ja vanhemmat: kolme parasta palkitaan",
+   "terms_text": "Early bird -maksu 30.11.2026 mennessä; osallistumismaksu viimeistään 31.3.2027; Maksua ei palauteta, jos joukkue peruu alle kuukautta ennen turnausta",
+   "team_count_text": null,
+   "registration_url": "https://www.gameresultsonline.com/fc-sport-vaasa-ry/fc-sport-kevatturnaus-2027/join",
+   "official_url": "https://fcsport.fi/turnaus/",
+   "contacts": [
+    {
+     "name": null,
+     "role": "Turnauksen sähköposti",
+     "email": "turnaus@fcsport.fi",
+     "phone": null
+    }
+   ],
+   "status": "registration_open"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://www.gameresultsonline.com/fc-sport-vaasa-ry/fc-sport-kevatturnaus-2027",
+    "accessed": "2026-12-30",
+    "supports": [
+     "dates",
+     "venues",
+     "categories",
+     "registration_url"
+    ]
+   },
+   {
+    "url": "https://www.gameresultsonline.com/fc-sport-vaasa-ry/fc-sport-kevatturnaus-2027/pages/info",
+    "accessed": "2026-12-30",
+    "supports": [
+     "fee",
+     "categories",
+     "games"
+    ]
+   },
+   {
+    "url": "https://www.gameresultsonline.com/fc-sport-vaasa-ry/fc-sport-kevatturnaus-2027/pages/maksaminen",
+    "accessed": "2026-12-30",
+    "supports": [
+     "fee",
+     "terms"
+    ]
+   },
+   {
+    "url": "https://fcsport.fi/turnaus/",
+    "accessed": "2026-12-30",
+    "supports": [
+     "organizer",
+     "recurring"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Tyttöjen turnaus. Early bird -hinta 30.11.2026 asti. Maksu viimeistään 31.3.2027."
+ },
+ {
+  "series_id": "ylivieska-cup",
+  "name": "Mehiläinen Ylivieska Cup",
+  "organizer": {
+   "name": "FC Ylivieska",
+   "website": "https://www.fcylivieska.fi/"
+  },
+  "city": "Ylivieska",
+  "region": "Pohjois-Pohjanmaa",
+  "venues": [],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "edition": {
+   "year": 2027,
+   "start_date": "2027-05-29",
+   "end_date": "2027-05-30",
+   "registration_opens": null,
+   "registration_deadline": "2027-04-23",
+   "categories": [
+    {
+     "gender": "P",
+     "birth_year": 2014,
+     "level": null,
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2014,
+     "level": null,
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2015,
+     "level": null,
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2015,
+     "level": null,
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2016,
+     "level": null,
+     "format": "8v8"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2016,
+     "level": null,
+     "format": "8v8"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2017,
+     "level": null,
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2017,
+     "level": null,
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2018,
+     "level": null,
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2018,
+     "level": null,
+     "format": "5v5"
+    },
+    {
+     "gender": "P",
+     "birth_year": 2019,
+     "level": null,
+     "format": "5v5"
+    },
+    {
+     "gender": "T",
+     "birth_year": 2019,
+     "level": null,
+     "format": "5v5"
+    }
+   ],
+   "categories_text": "P ja T 2014–2016 8v8; P ja T 2017–2019 5v5",
+   "fee_text": "8v8 (2014–2016): 160 €/joukkue; 5v5 (2017–2019): 130 €/joukkue",
+   "fee_min_eur": null,
+   "fee_max_eur": null,
+   "packages_text": null,
+   "level_text": null,
+   "games_text": "8v8: alkulohkot ja sijoitusottelut, 1 × 25 min; 5v5: 4 ottelua, 1 × 20 min",
+   "results_text": "8v8-sarjoissa kolme parasta palkitaan; 5v5-sarjoissa ei lasketa sarjasijoituksia",
+   "terms_text": null,
+   "team_count_text": null,
+   "registration_url": "https://ylivieskacup.cupmanager.net/j/public/reg",
+   "official_url": "https://ylivieskacup.cupmanager.net/start",
+   "contacts": [
+    {
+     "name": "Petra Ukonsaari",
+     "role": "Turnauspäällikkö",
+     "email": "petra.ukonsaari@fcylivieska.fi",
+     "phone": "0405708568"
+    },
+    {
+     "name": null,
+     "role": "Turnausten sähköposti",
+     "email": "turnaukset@fcylivieska.fi",
+     "phone": null
+    }
+   ],
+   "status": "registration_open"
+  },
+  "past_editions_seen": [],
+  "sources": [
+   {
+    "url": "https://ylivieskacup.cupmanager.net/start",
+    "accessed": "2026-12-30",
+    "supports": [
+     "dates",
+     "registration_deadline",
+     "status"
+    ]
+   },
+   {
+    "url": "https://ylivieskacup.cupmanager.net/turnaus-info",
+    "accessed": "2026-12-30",
+    "supports": [
+     "categories",
+     "fee",
+     "games",
+     "results"
+    ]
+   },
+   {
+    "url": "https://ylivieskacup.cupmanager.net/sarjat",
+    "accessed": "2026-12-30",
+    "supports": [
+     "contacts"
+    ]
+   }
+  ],
+  "confidence": "high",
+  "notes": "Cup Manager -turnaussivusto; aiempien vuosien tulokset (2025, 2026) samalla sivustolla."
+ }
+]

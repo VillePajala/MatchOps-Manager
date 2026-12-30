@@ -1,0 +1,155 @@
+{
+  "id": "ylivieska-cup",
+  "name": "Mehiläinen Ylivieska Cup",
+  "organizer": {
+    "name": "FC Ylivieska",
+    "website": "https://www.fcylivieska.fi/"
+  },
+  "city": "Ylivieska",
+  "region": "Pohjois-Pohjanmaa",
+  "venues": [],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-05-29",
+      "end_date": "2027-05-30",
+      "registration_opens": null,
+      "registration_deadline": "2027-04-23",
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2014,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2015,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2016,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": null,
+          "format": "8v8"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2017,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2019,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2019,
+          "level": null,
+          "format": "5v5"
+        }
+      ],
+      "categories_text": "P ja T 2014–2016 8v8; P ja T 2017–2019 5v5",
+      "fee_text": "8v8 (2014–2016): 160 €/joukkue; 5v5 (2017–2019): 130 €/joukkue",
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": "8v8: alkulohkot ja sijoitusottelut, 1 × 25 min; 5v5: 4 ottelua, 1 × 20 min",
+      "results_text": "8v8-sarjoissa kolme parasta palkitaan; 5v5-sarjoissa ei lasketa sarjasijoituksia",
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": "https://ylivieskacup.cupmanager.net/j/public/reg",
+      "official_url": "https://ylivieskacup.cupmanager.net/start",
+      "contacts": [
+        {
+          "name": "Petra Ukonsaari",
+          "role": "Turnauspäällikkö",
+          "email": "petra.ukonsaari@fcylivieska.fi",
+          "phone": "0405708568"
+        },
+        {
+          "name": null,
+          "role": "Turnausten sähköposti",
+          "email": "turnaukset@fcylivieska.fi",
+          "phone": null
+        }
+      ],
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "Cup Manager -turnaussivusto; aiempien vuosien tulokset (2025, 2026) samalla sivustolla.",
+      "sources": [
+        {
+          "url": "https://ylivieskacup.cupmanager.net/start",
+          "accessed": "2026-12-30",
+          "supports": [
+            "dates",
+            "registration_deadline",
+            "status"
+          ]
+        },
+        {
+          "url": "https://ylivieskacup.cupmanager.net/turnaus-info",
+          "accessed": "2026-12-30",
+          "supports": [
+            "categories",
+            "fee",
+            "games",
+            "results"
+          ]
+        },
+        {
+          "url": "https://ylivieskacup.cupmanager.net/sarjat",
+          "accessed": "2026-12-30",
+          "supports": [
+            "contacts"
+          ]
+        }
+      ]
+    }
+  ]
+}

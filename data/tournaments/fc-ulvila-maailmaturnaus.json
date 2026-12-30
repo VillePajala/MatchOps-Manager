@@ -1,0 +1,85 @@
+{
+  "id": "fc-ulvila-maailmaturnaus",
+  "name": "Maailmaturnaus",
+  "organizer": {
+    "name": "FC Ulvila",
+    "website": "https://www.fculvila.fi/"
+  },
+  "city": "Ulvila",
+  "region": "Satakunta",
+  "venues": [],
+  "surface": "unknown",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-08-23",
+      "end_date": "2026-08-23",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.fculvila.fi/seura/1293/maailmaturnaus",
+          "accessed": "2026-12-30",
+          "supports": [
+            "past_dates",
+            "categories"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": "Seuran P10–P14 -juniorit sekajoukkueissa",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.fculvila.fi/seura/1293/maailmaturnaus",
+      "contacts": [],
+      "status": "announced",
+      "confidence": "low",
+      "notes": "Seuran oma perinneturnaus omille junioreille (P10–P14). Ilmoittautuminen avautuu kesäkuussa.",
+      "sources": [
+        {
+          "url": "https://www.fculvila.fi/seura/1293/maailmaturnaus",
+          "accessed": "2026-12-30",
+          "supports": [
+            "past_dates",
+            "categories"
+          ]
+        }
+      ]
+    }
+  ]
+}

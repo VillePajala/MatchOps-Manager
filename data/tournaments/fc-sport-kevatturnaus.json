@@ -9,8 +9,7 @@
   "region": "Pohjanmaa",
   "venues": [
     "Variskan tekonurmi",
-    "Isolahden tekonurmi",
-    "Kamratvallen"
+    "Isolahden tekonurmi"
   ],
   "surface": "outdoor",
   "recurring": true,
@@ -105,27 +104,95 @@
     },
     {
       "year": 2027,
-      "start_date": null,
-      "end_date": null,
+      "start_date": "2027-04-24",
+      "end_date": "2027-04-25",
       "registration_opens": null,
       "registration_deadline": null,
-      "categories": [],
-      "categories_text": null,
-      "fee_text": null,
+      "categories": [
+        {
+          "gender": "T",
+          "birth_year": 2014,
+          "level": "Haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2014,
+          "level": "Harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2015,
+          "level": "Haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2015,
+          "level": "Harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": "Haaste",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2016,
+          "level": "Harraste",
+          "format": "8v8"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": "Haaste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2017,
+          "level": "Harraste",
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2018,
+          "level": null,
+          "format": "5v5"
+        },
+        {
+          "gender": "T",
+          "birth_year": 2019,
+          "level": null,
+          "format": "5v5"
+        }
+      ],
+      "categories_text": "Tytöt: 2014–2016 8v8 (haaste ja harraste); 2017 5v5 (haaste ja harraste); 2018 ja nuoremmat 5v5",
+      "fee_text": "2016 ja vanhemmat 8v8: 220 €/joukkue, 12/26 alkaen 260 €/joukkue; 2017 5v5: 200 €/joukkue, 12/26 alkaen 220 €/joukkue; 2018 ja nuoremmat 5v5: 180 €/joukkue, 2/27 alkaen 195 €/joukkue",
       "fee_min_eur": null,
       "fee_max_eur": null,
       "packages_text": null,
       "level_text": null,
-      "games_text": null,
-      "results_text": null,
-      "terms_text": null,
+      "games_text": "2018 ja nuoremmat: vähintään 3 ottelua, 2 × 15 min; 2014–2017: vähintään 4 ottelua, 2 × 15 min",
+      "results_text": "2018 ja nuoremmat: tulokseton; 2017 ja vanhemmat: kolme parasta palkitaan",
+      "terms_text": "Early bird -maksu 30.11.2026 mennessä; osallistumismaksu viimeistään 31.3.2027; Maksua ei palauteta, jos joukkue peruu alle kuukautta ennen turnausta",
       "team_count_text": "80 joukkuetta",
-      "registration_url": null,
+      "registration_url": "https://www.gameresultsonline.com/fc-sport-vaasa-ry/fc-sport-kevatturnaus-2027/join",
       "official_url": "https://fcsport.fi/turnaus/",
-      "contacts": [],
-      "status": "unknown",
-      "confidence": "medium",
-      "notes": "Seuran mukaan kevätturnaus pelataan vuosittain huhtikuun lopulla; vuoden 2027 päiviä ei ole julkaistu. Vuoden 2026 turnaus 25.–26.4.2026, 80 joukkuetta.",
+      "contacts": [
+        {
+          "name": null,
+          "role": "Turnauksen sähköposti",
+          "email": "turnaus@fcsport.fi",
+          "phone": null
+        }
+      ],
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "Tyttöjen turnaus. Early bird -hinta 30.11.2026 asti. Maksu viimeistään 31.3.2027.",
       "sources": [
         {
           "url": "https://www.gameresultsonline.com/",
@@ -146,10 +213,10 @@
         },
         {
           "url": "https://fcsport.fi/turnaus/",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-30",
           "supports": [
-            "recurring",
-            "timing"
+            "organizer",
+            "recurring"
           ]
         },
         {
@@ -159,6 +226,33 @@
             "past_dates",
             "categories",
             "team_count"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/fc-sport-vaasa-ry/fc-sport-kevatturnaus-2027",
+          "accessed": "2026-12-30",
+          "supports": [
+            "dates",
+            "venues",
+            "categories",
+            "registration_url"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/fc-sport-vaasa-ry/fc-sport-kevatturnaus-2027/pages/info",
+          "accessed": "2026-12-30",
+          "supports": [
+            "fee",
+            "categories",
+            "games"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/fc-sport-vaasa-ry/fc-sport-kevatturnaus-2027/pages/maksaminen",
+          "accessed": "2026-12-30",
+          "supports": [
+            "fee",
+            "terms"
           ]
         }
       ]

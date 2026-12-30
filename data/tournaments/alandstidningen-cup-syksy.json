@@ -1,0 +1,58 @@
+{
+  "id": "alandstidningen-cup-syksy",
+  "name": "Ålandstidningen Cup (syksy)",
+  "organizer": {
+    "name": "IFK Mariehamn",
+    "website": "https://fotboll.ifkmariehamn.com/"
+  },
+  "city": "Maarianhamina (Mariehamn)",
+  "region": "Ahvenanmaa",
+  "venues": [],
+  "surface": "unknown",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-10-02",
+      "end_date": "2027-10-03",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "S",
+          "birth_year": 2015,
+          "level": null,
+          "format": null
+        }
+      ],
+      "categories_text": "T2015 ja P2015",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://fotboll.ifkmariehamn.com/turneringar",
+      "contacts": [],
+      "status": "announced",
+      "confidence": "medium",
+      "notes": "Samasta turnauksesta on myös kevätpainos; syyspainos on eri ikäluokille.",
+      "sources": [
+        {
+          "url": "https://fotboll.ifkmariehamn.com/turneringar",
+          "accessed": "2026-12-30",
+          "supports": [
+            "dates",
+            "categories"
+          ]
+        }
+      ]
+    }
+  ]
+}
