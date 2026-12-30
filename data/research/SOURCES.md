@@ -199,3 +199,9 @@ numbering runs sequentially per club, so a club's tournaments can be enumerated,
 organiser's description. Worked for some clubs (FC Kontu, FC Lahti, Loviisa); others return nothing.
 Headless Chromium here needs `executablePath` (e.g. /opt/pw-browsers/chromium-1243/chrome-linux64/chrome).
 Cloudflare-protected club sites (kapylanpallo.fi, tikkurilacup.fi, pingviinicup.fi) were readable with WebFetch.
+
+## Platform notes from the club check, länsi, 2026-12-30
+- Cup Manager sites (`<name>.cupmanager.net`, often fronted by `<name>.cups.nu`): the "Turnausinfo" page lists every series with day, fee and match length, and "Sarjat" the contacts. Worked in a headless browser; found Ylivieska Cup 2027, which was on no list.
+- GameResultsOnline club pages (`gameresultsonline.com/<club-slug>`) list every tournament of a club, but also ice hockey etc.: check the sport before adding (Vaasan Sport's Eagles Cup is ice hockey).
+- fudisturnaus.com public API compared with our data on 2026-12-30: no west-area tournament missing.
+- Torneopal tournament sites (`kinkkupalaa.torneopal.fi`) can hold an adult tournament that the organiser's club page lists only for the past year.

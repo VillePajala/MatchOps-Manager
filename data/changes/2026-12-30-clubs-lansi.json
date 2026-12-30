@@ -1,0 +1,97 @@
+[
+  {
+    "date": "2026-12-30",
+    "id": "kinkku-palaa-loppiaisturnaus",
+    "name": "Kinkku palaa -loppiaisturnaus (naiset)",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-30",
+    "id": "fc-ulvila-eurooppaturnaus",
+    "name": "Eurooppaturnaus",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-30",
+    "id": "fc-ulvila-maailmaturnaus",
+    "name": "Maailmaturnaus",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-30",
+    "id": "mariehamn-cup-syksy",
+    "name": "Mariehamn Cup (syksy)",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-30",
+    "id": "alandstidningen-cup-syksy",
+    "name": "Ålandstidningen Cup (syksy)",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-30",
+    "id": "eckero-linjen-cup-syksy",
+    "name": "Eckerö Linjen Cup (syksy)",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2026-12-30",
+    "id": "fc-sport-kevatturnaus",
+    "name": "FC Sportin Kevätturnaus",
+    "kind": "updated",
+    "year": 2027,
+    "fields": [
+      {
+        "field": "start_date",
+        "old": null,
+        "new": "2027-04-24"
+      },
+      {
+        "field": "end_date",
+        "old": null,
+        "new": "2027-04-25"
+      },
+      {
+        "field": "registration_url",
+        "old": null,
+        "new": "https://www.gameresultsonline.com/fc-sport-vaasa-ry/fc-sport-kevatturnaus-2027/join"
+      },
+      {
+        "field": "status",
+        "old": "unknown",
+        "new": "registration_open"
+      },
+      {
+        "field": "fee_text",
+        "old": null,
+        "new": "2016 ja vanhemmat 8v8: 220 €/joukkue, 12/26 alkaen 260 €/joukkue; 2017 5v5: 200 €/joukkue, 12/26 alkaen 220 €/joukkue; 2018 ja nuoremmat 5v5: 180 €/joukkue, 2/27 alkaen 195 €/joukkue"
+      },
+      {
+        "field": "categories_text",
+        "old": null,
+        "new": "Tytöt: 2014–2016 8v8 (haaste ja harraste); 2017 5v5 (haaste ja harraste); 2018 ja nuoremmat 5v5"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "id": "ylivieska-cup",
+    "name": "Mehiläinen Ylivieska Cup",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  }
+]

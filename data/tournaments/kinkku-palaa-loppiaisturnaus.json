@@ -1,0 +1,125 @@
+{
+  "id": "kinkku-palaa-loppiaisturnaus",
+  "name": "Kinkku palaa -loppiaisturnaus (naiset)",
+  "organizer": {
+    "name": "FC Haka juniorit",
+    "website": "https://www.fchakajuniorit.fi/"
+  },
+  "city": "Valkeakoski",
+  "region": "Pirkanmaa",
+  "venues": [
+    "Valkeakosken Palloiluhalli"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-01-06",
+      "end_date": "2026-01-06",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": "Max 16 joukkuetta",
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "finished",
+      "confidence": "medium",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://kinkkupalaa.torneopal.fi/",
+          "accessed": "2026-12-30",
+          "supports": [
+            "dates",
+            "venue",
+            "contacts",
+            "status",
+            "categories"
+          ]
+        },
+        {
+          "url": "https://www.fchakajuniorit.fi/turnaukset/naisten-harrasteturnaus/",
+          "accessed": "2026-12-30",
+          "supports": [
+            "past_dates",
+            "fee",
+            "format"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": "2027-01-06",
+      "end_date": "2027-01-06",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "N",
+          "birth_year": null,
+          "level": "harraste",
+          "format": "7v7"
+        }
+      ],
+      "categories_text": "Naisten joukkueet, ensisijaisesti alimmat divisioonat ja harrastesarjat; 7v7",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": "https://kinkkupalaa.torneopal.fi/taso/ilmoitajoukkue.php?turnaus=kinkkupalaa",
+      "official_url": "https://kinkkupalaa.torneopal.fi/",
+      "contacts": [
+        {
+          "name": "Sanna Salonen",
+          "role": "Turnauspäällikkö",
+          "email": "naiset@fchakajuniorit.fi",
+          "phone": "044 2746479"
+        }
+      ],
+      "status": "registration_closed",
+      "confidence": "medium",
+      "notes": "Aikuisten naisten turnaus; hinta vuonna 2026 275 €/joukkue.",
+      "sources": [
+        {
+          "url": "https://kinkkupalaa.torneopal.fi/",
+          "accessed": "2026-12-30",
+          "supports": [
+            "dates",
+            "venue",
+            "contacts",
+            "status",
+            "categories"
+          ]
+        },
+        {
+          "url": "https://www.fchakajuniorit.fi/turnaukset/naisten-harrasteturnaus/",
+          "accessed": "2026-12-30",
+          "supports": [
+            "past_dates",
+            "fee",
+            "format"
+          ]
+        }
+      ]
+    }
+  ]
+}
