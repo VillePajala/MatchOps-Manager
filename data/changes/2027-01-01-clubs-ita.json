@@ -1,0 +1,90 @@
+[
+  {
+    "date": "2027-01-01",
+    "id": "jjk-mekipa-cup",
+    "name": "JJK Mekipa Cup",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2027-01-01",
+    "id": "stps-elite-cup",
+    "name": "STPS Elite Cup",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2027-01-01",
+    "id": "kups-p2018-pakkasturnaus",
+    "name": "KuPS P2018 Pakkasturnaus",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2027-01-01",
+    "id": "kuura-cup",
+    "name": "Kuura Cup",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2027-01-01",
+    "id": "kuopion-elo-joulukuun-halliturnaus",
+    "name": "Kuopion Elon halliturnaus (joulukuu)",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2027-01-01",
+    "id": "palokan-riento-talviheina-p2016",
+    "name": "Talviheinä P2016",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2027-01-01",
+    "id": "ac-barca-hippo-turnaus",
+    "name": "HIPPO-turnaus (AC Barca)",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2027-01-01",
+    "id": "pu-62-tammiturnaus",
+    "name": "PU-62 T16/15 Tammiturnaus",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2027-01-01",
+    "id": "juurikkasaari-cup",
+    "name": "Juurikkasaari Cup",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2027-01-01",
+    "id": "heipallo-cup",
+    "name": "HeiPallo Cup",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  },
+  {
+    "date": "2027-01-01",
+    "id": "eskarifutis-jyvaskyla",
+    "name": "Eskarifutis 2027",
+    "kind": "new",
+    "year": 2027,
+    "fields": []
+  }
+]

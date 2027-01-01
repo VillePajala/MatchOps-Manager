@@ -1,0 +1,837 @@
+[
+  {
+    "series_id": "jjk-mekipa-cup",
+    "name": "JJK Mekipa Cup",
+    "organizer": {
+      "name": "JJK (P2015-joukkue)",
+      "website": "https://juniorit.jjk.fi/"
+    },
+    "city": "Jyväskylä",
+    "region": "Keski-Suomi",
+    "venues": [
+      "Huhtahalli"
+    ],
+    "surface": "indoor",
+    "recurring": true,
+    "first_held_year": null,
+    "edition": {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "unknown"
+    },
+    "past_editions_seen": [
+      {
+        "year": 2026,
+        "start_date": "2026-09-19",
+        "end_date": "2026-09-19",
+        "team_count_text": "12 joukkuetta"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.gameresultsonline.com/jjk/jjk-syysturnaus",
+        "accessed": "2027-01-01",
+        "supports": [
+          "existence",
+          "past edition",
+          "venue"
+        ]
+      },
+      {
+        "url": "https://www.gameresultsonline.com/jjk",
+        "accessed": "2027-01-01",
+        "supports": [
+          "past edition"
+        ]
+      }
+    ],
+    "confidence": "low",
+    "notes": "Syysturnaus 2015-ikäluokan kilpa- ja haastejoukkueille Jyväskylän Huhtahallissa (la 19.9.2026, pelit klo 9–19); ruokailumahdollisuus turnauksessa."
+  },
+  {
+    "series_id": "stps-elite-cup",
+    "name": "STPS Elite Cup",
+    "organizer": {
+      "name": "Juniori-STPS (P2014-joukkue)",
+      "website": "https://www.gameresultsonline.com/stps-2014"
+    },
+    "city": "Savonlinna",
+    "region": "Etelä-Savo",
+    "venues": [
+      "Savonlinnan jalkapallohalli, Tanhuvaara"
+    ],
+    "surface": "indoor",
+    "recurring": true,
+    "first_held_year": null,
+    "edition": {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "unknown"
+    },
+    "past_editions_seen": [
+      {
+        "year": 2026,
+        "start_date": "2026-04-04",
+        "end_date": "2026-04-04",
+        "team_count_text": "16 joukkuetta"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.gameresultsonline.com/stps-2014/elite-cup-p2014",
+        "accessed": "2027-01-01",
+        "supports": [
+          "existence",
+          "past edition",
+          "venue",
+          "categories"
+        ]
+      },
+      {
+        "url": "https://www.gameresultsonline.com/stps-2014",
+        "accessed": "2027-01-01",
+        "supports": [
+          "past edition"
+        ]
+      }
+    ],
+    "confidence": "low",
+    "notes": "Kauden avaus Savonlinnan jalkapallohallissa Tanhuvaarassa (la 4.4.2026). P2014 kilpa- sekä haaste/harrastejoukkueet; kilpasarjaan voivat osallistua myös 2013-syntyneet haastejoukkueet, haastesarjaan 2015-syntyneet kilpajoukkueet ja tytöissä jopa kaksi vuotta vanhemmat joukkueet. Kaksi sarjaa: Elite-Kilpa ja Elite-Haaste."
+  },
+  {
+    "series_id": "kups-p2018-pakkasturnaus",
+    "name": "KuPS P2018 Pakkasturnaus",
+    "organizer": {
+      "name": "KuPS (P2018-joukkue)",
+      "website": "https://www.juniorikups.fi/"
+    },
+    "city": "Kuopio",
+    "region": "Pohjois-Savo",
+    "venues": [
+      "Kuopio-halli"
+    ],
+    "surface": "indoor",
+    "recurring": null,
+    "first_held_year": null,
+    "edition": {
+      "year": 2027,
+      "start_date": "2027-01-23",
+      "end_date": "2027-01-23",
+      "registration_opens": null,
+      "registration_deadline": "2026-12-20",
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "kilpa",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "haaste",
+          "format": "5v5"
+        }
+      ],
+      "categories_text": "P2018 kilpa 5v5 (kutsuturnaus); P2018 haaste 5v5 (avoin ilmoittautuminen)",
+      "fee_text": "140 €/joukkue",
+      "fee_min_eur": 140,
+      "fee_max_eur": 140,
+      "packages_text": "Turnausruokailu 10 €/lapsi; Turnausruokailu 12 €/aikuinen",
+      "level_text": "Kilpa; Haaste",
+      "games_text": "Jokainen joukkue pelaa 5 ottelua; 1 × 20 min",
+      "results_text": "Kilpa- ja haastesarjojen kolme parasta joukkuetta palkitaan mitaleilla; Voittajat saavat pokaalin",
+      "terms_text": "Peruutuksesta 20.12.2026 jälkeen turnausmaksu veloitetaan täysimääräisenä",
+      "team_count_text": "22 joukkuetta",
+      "registration_url": null,
+      "official_url": "https://www.gameresultsonline.com/juniori-kups/pakkasturnaus",
+      "contacts": [
+        {
+          "name": null,
+          "role": "Turnauksen sähköposti",
+          "email": "kupsp2018@gmail.com",
+          "phone": null
+        }
+      ],
+      "status": "full"
+    },
+    "past_editions_seen": [],
+    "sources": [
+      {
+        "url": "https://www.gameresultsonline.com/juniori-kups/pakkasturnaus/pages/info",
+        "accessed": "2027-01-01",
+        "supports": [
+          "dates",
+          "fee",
+          "categories",
+          "registration_deadline",
+          "contacts",
+          "status",
+          "packages",
+          "games"
+        ]
+      },
+      {
+        "url": "https://www.gameresultsonline.com/juniori-kups/pakkasturnaus/pages/pelitapa-ja-saannot",
+        "accessed": "2027-01-01",
+        "supports": [
+          "results"
+        ]
+      },
+      {
+        "url": "https://www.gameresultsonline.com/juniori-kups/pakkasturnaus/pages/ilmoittautuneet-joukkueet",
+        "accessed": "2027-01-01",
+        "supports": [
+          "team_count"
+        ]
+      },
+      {
+        "url": "https://www.gameresultsonline.com/juniori-kups",
+        "accessed": "2027-01-01",
+        "supports": [
+          "venue",
+          "team_count"
+        ]
+      }
+    ],
+    "confidence": "high",
+    "notes": "Yksipäiväinen turnaus la 23.1.2027 klo 9–18 Kuopio-hallissa (Opistotie 4). Molemmat sarjat täynnä. Sama joukkue järjesti isänpäiväturnauksen 8.11.2026."
+  },
+  {
+    "series_id": "kuura-cup",
+    "name": "Kuura Cup",
+    "organizer": {
+      "name": "KuPS (P2017-joukkue)",
+      "website": "https://www.juniorikups.fi/"
+    },
+    "city": "Kuopio",
+    "region": "Pohjois-Savo",
+    "venues": [
+      "Kuopio-halli"
+    ],
+    "surface": "indoor",
+    "recurring": true,
+    "first_held_year": null,
+    "edition": {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.gameresultsonline.com/juniorikups/kuura-cup",
+      "contacts": [],
+      "status": "unknown"
+    },
+    "past_editions_seen": [
+      {
+        "year": 2025,
+        "start_date": "2025-11-15",
+        "end_date": "2025-11-15",
+        "team_count_text": "30 joukkuetta"
+      },
+      {
+        "year": 2026,
+        "start_date": "2026-11-07",
+        "end_date": "2026-11-07",
+        "team_count_text": null
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.gameresultsonline.com/juniorikups/kuura-cup",
+        "accessed": "2027-01-01",
+        "supports": [
+          "past_edition",
+          "venue"
+        ]
+      },
+      {
+        "url": "https://www.gameresultsonline.com/juniori-kups/kipinacup",
+        "accessed": "2027-01-01",
+        "supports": [
+          "past_edition"
+        ]
+      }
+    ],
+    "confidence": "low",
+    "notes": "Marraskuinen yksipäiväinen turnaus Kuopio-hallissa. 2026: P2017 kilpa 7v7, haaste 5v5 ja harraste 5v5, 25 min, 4 ottelua, 160 €/joukkue (kilpa) ja 140 €/joukkue (haaste, harraste). 2025 turnaus oli nimellä Kuura Cup 2016–2017 syntyneille."
+  },
+  {
+    "series_id": "kuopion-elo-joulukuun-halliturnaus",
+    "name": "Kuopion Elon halliturnaus (joulukuu)",
+    "organizer": {
+      "name": "Kuopion Elo (Männistön Elo)",
+      "website": "https://www.kuopionelo.fi/"
+    },
+    "city": "Kuopio",
+    "region": "Pohjois-Savo",
+    "venues": [
+      "Kuopio-halli"
+    ],
+    "surface": "indoor",
+    "recurring": null,
+    "first_held_year": null,
+    "edition": {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.kuopionelo.fi/",
+      "contacts": [],
+      "status": "unknown"
+    },
+    "past_editions_seen": [
+      {
+        "year": 2026,
+        "start_date": "2026-12-12",
+        "end_date": "2026-12-13",
+        "team_count_text": null
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+        "accessed": "2027-01-01",
+        "supports": [
+          "past_edition",
+          "venue"
+        ]
+      },
+      {
+        "url": "https://www.kuopionelo.fi/joukkueet/16933/uutiset/151707/molemmat-joukkueet-finaaliin-elon-halliturnauksessa",
+        "accessed": "2027-01-01",
+        "supports": [
+          "past_edition"
+        ]
+      }
+    ],
+    "confidence": "low",
+    "notes": "2026: 12.–13.12. Kuopio-hallissa, kutsu 2017–2018 syntyneille tytöille (T9, T8) ja 2016–2019 syntyneille pojille."
+  },
+  {
+    "series_id": "palokan-riento-talviheina-p2016",
+    "name": "Talviheinä P2016",
+    "organizer": {
+      "name": "Palokan Riento",
+      "website": "https://www.heinacup.fi/"
+    },
+    "city": "Kannonkoski",
+    "region": "Keski-Suomi",
+    "venues": [
+      "Piispala"
+    ],
+    "surface": "unknown",
+    "recurring": null,
+    "first_held_year": null,
+    "edition": {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.gameresultsonline.com/palokan-riento/talviheina-p2016",
+      "contacts": [],
+      "status": "unknown"
+    },
+    "past_editions_seen": [
+      {
+        "year": 2026,
+        "start_date": "2026-12-05",
+        "end_date": "2026-12-06",
+        "team_count_text": "11 joukkuetta"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.gameresultsonline.com/palokan-riento/talviheina-p2016",
+        "accessed": "2027-01-01",
+        "supports": [
+          "past_edition",
+          "venue",
+          "categories"
+        ]
+      },
+      {
+        "url": "https://www.gameresultsonline.com/palokan-riento",
+        "accessed": "2027-01-01",
+        "supports": [
+          "past_edition",
+          "team_count"
+        ]
+      }
+    ],
+    "confidence": "low",
+    "notes": "2026: 5.–6.12. Kannonkoski, Piispala; sarjat P2016 kilpa ja P2016 haaste."
+  },
+  {
+    "series_id": "ac-barca-hippo-turnaus",
+    "name": "HIPPO-turnaus (AC Barca)",
+    "organizer": {
+      "name": "AC Barca ry",
+      "website": "https://acbarca.fi"
+    },
+    "city": "Kuopio",
+    "region": "Pohjois-Savo",
+    "venues": [
+      "Vartialan nurmikenttä, Joensuuntie 2065, Riistavesi"
+    ],
+    "surface": "outdoor",
+    "recurring": true,
+    "first_held_year": null,
+    "edition": {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://acbarca.fi/hippo-turnaus-2026",
+      "contacts": [],
+      "status": "unknown"
+    },
+    "past_editions_seen": [
+      {
+        "year": 2026,
+        "start_date": "2026-06-06",
+        "end_date": "2026-06-07",
+        "team_count_text": null
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://acbarca.fi/hippo-turnaus-2026",
+        "accessed": "2027-01-01",
+        "supports": [
+          "dates",
+          "categories",
+          "venue"
+        ]
+      },
+      {
+        "url": "https://acbarca.fi/tapahtumat",
+        "accessed": "2027-01-01",
+        "supports": [
+          "dates"
+        ]
+      },
+      {
+        "url": "https://www.fudisturnaus.com/t/hippo-turnaus-2026",
+        "accessed": "2027-01-01",
+        "supports": [
+          "categories"
+        ]
+      }
+    ],
+    "confidence": "low",
+    "notes": "Vuoden 2026 turnaus 6.–7.6. Vartialan nurmikentällä yhdessä Sydän-Savon Osuuspankin kanssa: 6.6. U8 (2018) 5v5, U9 (2017) 5v5, U10 (2016) 8v8; 7.6. U11 (2015) 8v8, U12 (2014) 8v8. Lohkopelit ja sijoitusottelut; U8 ja U9 tulokseton; jokainen pelaaja saa mitalin. Lasku lähetetään huhtikuussa. Vuoden 2027 tietoja ei ole vielä julkaistu."
+  },
+  {
+    "series_id": "pu-62-tammiturnaus",
+    "name": "PU-62 T16/15 Tammiturnaus",
+    "organizer": {
+      "name": "Porrassalmen Urheilijat -62 ry (PU-62)",
+      "website": "https://pu62.fi"
+    },
+    "city": "Mikkeli",
+    "region": "Etelä-Savo",
+    "venues": [
+      "Mikkelin jalkapallohalli, Raviradantie 24"
+    ],
+    "surface": "indoor",
+    "recurring": null,
+    "first_held_year": null,
+    "edition": {
+      "year": 2027,
+      "start_date": "2027-01-24",
+      "end_date": "2027-01-24",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "T",
+          "birth_year": null,
+          "level": null,
+          "format": "11v11"
+        }
+      ],
+      "categories_text": "T16/15 11v11",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": "Pelimuoto 11v11; Peliaika 2 × 20 min; Alkulohkot: voitosta 3 pistettä, tasapelistä 1 piste; Sijoitusottelut: tasapelin jälkeen rangaistuspotkukilpailu",
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": "6 joukkuetta; 2 lohkoa",
+      "registration_url": null,
+      "official_url": "https://www.fudisturnaus.com/t/pu-62-t16-15-tammiturnaus",
+      "contacts": [],
+      "status": "announced"
+    },
+    "past_editions_seen": [],
+    "sources": [
+      {
+        "url": "https://www.fudisturnaus.com/t/pu-62-t16-15-tammiturnaus",
+        "accessed": "2027-01-01",
+        "supports": [
+          "dates",
+          "categories",
+          "games",
+          "team_count"
+        ]
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Su 24.1.2027 Mikkelin jalkapallohallissa; alkulohkojen pelit klo 9.00–13.10. Joukkueet: FC Lahti T15, FC Lahti T16, FC WILD/LoPa YJ, I-HK, PU-62, PaRi. Jokainen joukkue huolehtii itse ensiaputarvikkeista ja pelaajien vakuutuksista."
+  },
+  {
+    "series_id": "juurikkasaari-cup",
+    "name": "Juurikkasaari Cup",
+    "organizer": {
+      "name": "Holstin Dynamo (HoDy 14 ja HoDy 15)",
+      "website": "https://holstindynamo.fi/"
+    },
+    "city": "Jyväskylä",
+    "region": "Keski-Suomi",
+    "venues": [
+      "Viitaniemen tekonurmi"
+    ],
+    "surface": "outdoor",
+    "recurring": true,
+    "first_held_year": null,
+    "edition": {
+      "year": 2027,
+      "start_date": "2027-04-24",
+      "end_date": "2027-04-25",
+      "registration_opens": null,
+      "registration_deadline": "2027-02-28",
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": "kilpa",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": "haaste",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "kilpa",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "haaste",
+          "format": null
+        }
+      ],
+      "categories_text": "24.4. P2014 kilpa- ja haastesarja; 25.4. P2015 kilpa- ja haastesarja",
+      "fee_text": "249 €/joukkue; Ruokailupaketti 180 €/15 hlöä; Yhteensä 429 €/joukkue",
+      "fee_min_eur": 249,
+      "fee_max_eur": 429,
+      "packages_text": "Ruokailupaketti 180 €/15 hlöä",
+      "level_text": "Kilpasarjat: ilmoittautuminen kutsulla; Haastesarjat: vapaa ilmoittautuminen",
+      "games_text": "Pelit alkavat klo 9 ja päättyvät finaaleihin klo 18 mennessä",
+      "results_text": null,
+      "terms_text": "Ilmoittautuminen sitova 28.2.2027 jälkeen; Osallistumismaksut laskutetaan 28.2.2027",
+      "team_count_text": null,
+      "registration_url": "https://www.gameresultsonline.com/holstin-dynamo/juurikkasaari-cup-ii/join",
+      "official_url": "https://www.gameresultsonline.com/holstin-dynamo/juurikkasaari-cup-ii",
+      "contacts": [
+        {
+          "name": "Ville Mansikkamäki",
+          "role": "Turnausvastaava",
+          "email": null,
+          "phone": "040 750 1497"
+        },
+        {
+          "name": "Venni Sykiäinen",
+          "role": "Joukkueenjohtaja HoDy14",
+          "email": null,
+          "phone": "045 886 6337"
+        },
+        {
+          "name": "Katja Tuomaala",
+          "role": "Joukkueenjohtaja HoDy15",
+          "email": null,
+          "phone": "045 843 3014"
+        }
+      ],
+      "status": "registration_open"
+    },
+    "past_editions_seen": [
+      {
+        "year": 2026,
+        "start_date": "2026-04-25",
+        "end_date": "2026-04-26",
+        "team_count_text": "32 joukkuetta"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.gameresultsonline.com/holstin-dynamo/juurikkasaari-cup-ii",
+        "accessed": "2027-01-01",
+        "supports": [
+          "dates",
+          "fee",
+          "categories",
+          "games",
+          "contacts",
+          "registration",
+          "venue"
+        ]
+      },
+      {
+        "url": "https://www.gameresultsonline.com/holstin-dynamo/juurikkasaari-cup-p12",
+        "accessed": "2027-01-01",
+        "supports": [
+          "past_editions"
+        ]
+      }
+    ],
+    "confidence": "high",
+    "notes": "P2014 pelataan lauantaina 24.4. ja P2015 sunnuntaina 25.4. Viitaniemen urheilupuistossa, Kisakatu 17. Vuonna 2026 turnaus pelattiin Huhtahallissa."
+  },
+  {
+    "series_id": "heipallo-cup",
+    "name": "HeiPallo Cup",
+    "organizer": {
+      "name": "Heinäveden Palloseura",
+      "website": "https://www.gameresultsonline.com/heipa"
+    },
+    "city": "Heinävesi",
+    "region": "Pohjois-Karjala",
+    "venues": [
+      "Heinäveden urheilukenttä, Kenttätie 1"
+    ],
+    "surface": "outdoor",
+    "recurring": true,
+    "first_held_year": null,
+    "edition": {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.gameresultsonline.com/heipa",
+      "contacts": [],
+      "status": "unknown"
+    },
+    "past_editions_seen": [
+      {
+        "year": 2025,
+        "start_date": "2025-05-03",
+        "end_date": "2025-05-03",
+        "team_count_text": "16 joukkuetta"
+      },
+      {
+        "year": 2025,
+        "start_date": "2025-10-04",
+        "end_date": "2025-10-04",
+        "team_count_text": "16 joukkuetta"
+      },
+      {
+        "year": 2026,
+        "start_date": "2026-08-22",
+        "end_date": "2026-08-22",
+        "team_count_text": "12 joukkuetta"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.gameresultsonline.com/heipa",
+        "accessed": "2027-01-01",
+        "supports": [
+          "past_editions"
+        ]
+      },
+      {
+        "url": "https://www.gameresultsonline.com/heipa/heipallo-cup-26",
+        "accessed": "2027-01-01",
+        "supports": [
+          "past_editions"
+        ]
+      }
+    ],
+    "confidence": "low",
+    "notes": "Vuoden 2026 turnauksessa 22.8. P10 (klo 9–14) ja P12 (klo 14–19) sarjat, kuusi joukkuetta kummassakin; osallistumismaksu 140 €/joukkue; 4–5 peliä; peliaika 1 × 25 min; kolme parasta palkitaan. Vuoden 2027 ajankohta ei ole vielä julkaistu."
+  },
+  {
+    "series_id": "eskarifutis-jyvaskyla",
+    "name": "Eskarifutis 2027",
+    "organizer": {
+      "name": "Jyväskylän Kortteliliiga (JyPK-JJK Juniorit ja FC Vaajakoski)",
+      "website": "https://kortteliliiga.fi"
+    },
+    "city": "Jyväskylä",
+    "region": "Keski-Suomi",
+    "venues": [
+      "Viitaniemen tekonurmi"
+    ],
+    "surface": "outdoor",
+    "recurring": true,
+    "first_held_year": null,
+    "edition": {
+      "year": 2027,
+      "start_date": "2027-04-26",
+      "end_date": "2027-04-27",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": "Päiväkoti- ja esiopetusryhmien joukkueet; sekajoukkueet",
+      "fee_text": "Osallistuminen maksutonta",
+      "fee_min_eur": 0,
+      "fee_max_eur": 0,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": "Vähintään 2 ottelua/joukkue; 4 × 5 min jaksoa; kentällä 4 pelaajaa ja maalivahti",
+      "results_text": "Sijoituksia ei ratkaista; ottelutuloksia ei kirjata",
+      "terms_text": "Joukkueet muodostetaan päiväkoti- tai esiopetusryhmän lapsista; samasta ryhmästä voi osallistua useita joukkueita; suositeltu joukkuekoko noin 10 pelaajaa",
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://kortteliliiga.fi/eskarifutis/",
+      "contacts": [
+        {
+          "name": "Jere Knaapila",
+          "role": "Lisätiedot",
+          "email": "jere.knaapila@jjk.fi",
+          "phone": "0503383793"
+        }
+      ],
+      "status": "announced"
+    },
+    "past_editions_seen": [
+      {
+        "year": 2026,
+        "start_date": null,
+        "end_date": null,
+        "team_count_text": "Noin 75 peliryhmää; lähes 1000 lasta"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://kortteliliiga.fi/eskarifutis/",
+        "accessed": "2027-01-01",
+        "supports": [
+          "dates",
+          "fee",
+          "categories",
+          "games",
+          "results",
+          "contacts",
+          "venue"
+        ]
+      },
+      {
+        "url": "https://juniorit.jjk.fi/uutiset/146534/tapahtumat",
+        "accessed": "2027-01-01",
+        "supports": [
+          "dates"
+        ]
+      }
+    ],
+    "confidence": "high",
+    "notes": "Ilmoittautuminen aukeaa tammikuussa 2027. Tapahtuma on tarkoitettu esikouluikäisille ja päiväkotiryhmille. Puku-, kahvio- ja katsomotilat käytössä."
+  }
+]

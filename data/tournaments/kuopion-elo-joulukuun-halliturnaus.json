@@ -1,0 +1,101 @@
+{
+  "id": "kuopion-elo-joulukuun-halliturnaus",
+  "name": "Kuopion Elon halliturnaus (joulukuu)",
+  "organizer": {
+    "name": "Kuopion Elo (Männistön Elo)",
+    "website": "https://www.kuopionelo.fi/"
+  },
+  "city": "Kuopio",
+  "region": "Pohjois-Savo",
+  "venues": [
+    "Kuopio-halli"
+  ],
+  "surface": "indoor",
+  "recurring": null,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-12-12",
+      "end_date": "2026-12-13",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+          "accessed": "2027-01-01",
+          "supports": [
+            "past_edition",
+            "venue"
+          ]
+        },
+        {
+          "url": "https://www.kuopionelo.fi/joukkueet/16933/uutiset/151707/molemmat-joukkueet-finaaliin-elon-halliturnauksessa",
+          "accessed": "2027-01-01",
+          "supports": [
+            "past_edition"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.kuopionelo.fi/",
+      "contacts": [],
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "2026: 12.–13.12. Kuopio-hallissa, kutsu 2017–2018 syntyneille tytöille (T9, T8) ja 2016–2019 syntyneille pojille.",
+      "sources": [
+        {
+          "url": "https://tulospalvelu.palloliitto.fi/tournaments",
+          "accessed": "2027-01-01",
+          "supports": [
+            "past_edition",
+            "venue"
+          ]
+        },
+        {
+          "url": "https://www.kuopionelo.fi/joukkueet/16933/uutiset/151707/molemmat-joukkueet-finaaliin-elon-halliturnauksessa",
+          "accessed": "2027-01-01",
+          "supports": [
+            "past_edition"
+          ]
+        }
+      ]
+    }
+  ]
+}
