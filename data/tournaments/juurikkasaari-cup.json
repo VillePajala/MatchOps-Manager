@@ -1,0 +1,155 @@
+{
+  "id": "juurikkasaari-cup",
+  "name": "Juurikkasaari Cup",
+  "organizer": {
+    "name": "Holstin Dynamo (HoDy 14 ja HoDy 15)",
+    "website": "https://holstindynamo.fi/"
+  },
+  "city": "Jyväskylä",
+  "region": "Keski-Suomi",
+  "venues": [
+    "Viitaniemen tekonurmi"
+  ],
+  "surface": "outdoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-04-25",
+      "end_date": "2026-04-26",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": "32 joukkuetta",
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "finished",
+      "confidence": "high",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.gameresultsonline.com/holstin-dynamo/juurikkasaari-cup-ii",
+          "accessed": "2027-01-01",
+          "supports": [
+            "dates",
+            "fee",
+            "categories",
+            "games",
+            "contacts",
+            "registration",
+            "venue"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/holstin-dynamo/juurikkasaari-cup-p12",
+          "accessed": "2027-01-01",
+          "supports": [
+            "past_editions"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": "2027-04-24",
+      "end_date": "2027-04-25",
+      "registration_opens": null,
+      "registration_deadline": "2027-02-28",
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": "kilpa",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2014,
+          "level": "haaste",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "kilpa",
+          "format": null
+        },
+        {
+          "gender": "P",
+          "birth_year": 2015,
+          "level": "haaste",
+          "format": null
+        }
+      ],
+      "categories_text": "24.4. P2014 kilpa- ja haastesarja; 25.4. P2015 kilpa- ja haastesarja",
+      "fee_text": "249 €/joukkue; Ruokailupaketti 180 €/15 hlöä; Yhteensä 429 €/joukkue",
+      "fee_min_eur": 249,
+      "fee_max_eur": 429,
+      "packages_text": "Ruokailupaketti 180 €/15 hlöä",
+      "level_text": "Kilpasarjat: ilmoittautuminen kutsulla; Haastesarjat: vapaa ilmoittautuminen",
+      "games_text": "Pelit alkavat klo 9 ja päättyvät finaaleihin klo 18 mennessä",
+      "results_text": null,
+      "terms_text": "Ilmoittautuminen sitova 28.2.2027 jälkeen; Osallistumismaksut laskutetaan 28.2.2027",
+      "team_count_text": null,
+      "registration_url": "https://www.gameresultsonline.com/holstin-dynamo/juurikkasaari-cup-ii/join",
+      "official_url": "https://www.gameresultsonline.com/holstin-dynamo/juurikkasaari-cup-ii",
+      "contacts": [
+        {
+          "name": "Ville Mansikkamäki",
+          "role": "Turnausvastaava",
+          "email": null,
+          "phone": "040 750 1497"
+        },
+        {
+          "name": "Venni Sykiäinen",
+          "role": "Joukkueenjohtaja HoDy14",
+          "email": null,
+          "phone": "045 886 6337"
+        },
+        {
+          "name": "Katja Tuomaala",
+          "role": "Joukkueenjohtaja HoDy15",
+          "email": null,
+          "phone": "045 843 3014"
+        }
+      ],
+      "status": "registration_open",
+      "confidence": "high",
+      "notes": "P2014 pelataan lauantaina 24.4. ja P2015 sunnuntaina 25.4. Viitaniemen urheilupuistossa, Kisakatu 17. Vuonna 2026 turnaus pelattiin Huhtahallissa.",
+      "sources": [
+        {
+          "url": "https://www.gameresultsonline.com/holstin-dynamo/juurikkasaari-cup-ii",
+          "accessed": "2027-01-01",
+          "supports": [
+            "dates",
+            "fee",
+            "categories",
+            "games",
+            "contacts",
+            "registration",
+            "venue"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/holstin-dynamo/juurikkasaari-cup-p12",
+          "accessed": "2027-01-01",
+          "supports": [
+            "past_editions"
+          ]
+        }
+      ]
+    }
+  ]
+}

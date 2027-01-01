@@ -1,0 +1,105 @@
+{
+  "id": "stps-elite-cup",
+  "name": "STPS Elite Cup",
+  "organizer": {
+    "name": "Juniori-STPS (P2014-joukkue)",
+    "website": "https://www.gameresultsonline.com/stps-2014"
+  },
+  "city": "Savonlinna",
+  "region": "Etelä-Savo",
+  "venues": [
+    "Savonlinnan jalkapallohalli, Tanhuvaara"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-04-04",
+      "end_date": "2026-04-04",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": "16 joukkuetta",
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.gameresultsonline.com/stps-2014/elite-cup-p2014",
+          "accessed": "2027-01-01",
+          "supports": [
+            "existence",
+            "past edition",
+            "venue",
+            "categories"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/stps-2014",
+          "accessed": "2027-01-01",
+          "supports": [
+            "past edition"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "Kauden avaus Savonlinnan jalkapallohallissa Tanhuvaarassa (la 4.4.2026). P2014 kilpa- sekä haaste/harrastejoukkueet; kilpasarjaan voivat osallistua myös 2013-syntyneet haastejoukkueet, haastesarjaan 2015-syntyneet kilpajoukkueet ja tytöissä jopa kaksi vuotta vanhemmat joukkueet. Kaksi sarjaa: Elite-Kilpa ja Elite-Haaste.",
+      "sources": [
+        {
+          "url": "https://www.gameresultsonline.com/stps-2014/elite-cup-p2014",
+          "accessed": "2027-01-01",
+          "supports": [
+            "existence",
+            "past edition",
+            "venue",
+            "categories"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/stps-2014",
+          "accessed": "2027-01-01",
+          "supports": [
+            "past edition"
+          ]
+        }
+      ]
+    }
+  ]
+}

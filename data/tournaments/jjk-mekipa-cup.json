@@ -1,0 +1,103 @@
+{
+  "id": "jjk-mekipa-cup",
+  "name": "JJK Mekipa Cup",
+  "organizer": {
+    "name": "JJK (P2015-joukkue)",
+    "website": "https://juniorit.jjk.fi/"
+  },
+  "city": "Jyväskylä",
+  "region": "Keski-Suomi",
+  "venues": [
+    "Huhtahalli"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-09-19",
+      "end_date": "2026-09-19",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": "12 joukkuetta",
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.gameresultsonline.com/jjk/jjk-syysturnaus",
+          "accessed": "2027-01-01",
+          "supports": [
+            "existence",
+            "past edition",
+            "venue"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/jjk",
+          "accessed": "2027-01-01",
+          "supports": [
+            "past edition"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "Syysturnaus 2015-ikäluokan kilpa- ja haastejoukkueille Jyväskylän Huhtahallissa (la 19.9.2026, pelit klo 9–19); ruokailumahdollisuus turnauksessa.",
+      "sources": [
+        {
+          "url": "https://www.gameresultsonline.com/jjk/jjk-syysturnaus",
+          "accessed": "2027-01-01",
+          "supports": [
+            "existence",
+            "past edition",
+            "venue"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/jjk",
+          "accessed": "2027-01-01",
+          "supports": [
+            "past edition"
+          ]
+        }
+      ]
+    }
+  ]
+}

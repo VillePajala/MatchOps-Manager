@@ -1,0 +1,142 @@
+{
+  "id": "kuura-cup",
+  "name": "Kuura Cup",
+  "organizer": {
+    "name": "KuPS (P2017-joukkue)",
+    "website": "https://www.juniorikups.fi/"
+  },
+  "city": "Kuopio",
+  "region": "Pohjois-Savo",
+  "venues": [
+    "Kuopio-halli"
+  ],
+  "surface": "indoor",
+  "recurring": true,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2025,
+      "start_date": "2025-11-15",
+      "end_date": "2025-11-15",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": "30 joukkuetta",
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.gameresultsonline.com/juniorikups/kuura-cup",
+          "accessed": "2027-01-01",
+          "supports": [
+            "past_edition",
+            "venue"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/juniori-kups/kipinacup",
+          "accessed": "2027-01-01",
+          "supports": [
+            "past_edition"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2026,
+      "start_date": "2026-11-07",
+      "end_date": "2026-11-07",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.gameresultsonline.com/juniorikups/kuura-cup",
+          "accessed": "2027-01-01",
+          "supports": [
+            "past_edition",
+            "venue"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/juniori-kups/kipinacup",
+          "accessed": "2027-01-01",
+          "supports": [
+            "past_edition"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.gameresultsonline.com/juniorikups/kuura-cup",
+      "contacts": [],
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "Marraskuinen yksipäiväinen turnaus Kuopio-hallissa. 2026: P2017 kilpa 7v7, haaste 5v5 ja harraste 5v5, 25 min, 4 ottelua, 160 €/joukkue (kilpa) ja 140 €/joukkue (haaste, harraste). 2025 turnaus oli nimellä Kuura Cup 2016–2017 syntyneille.",
+      "sources": [
+        {
+          "url": "https://www.gameresultsonline.com/juniorikups/kuura-cup",
+          "accessed": "2027-01-01",
+          "supports": [
+            "past_edition",
+            "venue"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/juniori-kups/kipinacup",
+          "accessed": "2027-01-01",
+          "supports": [
+            "past_edition"
+          ]
+        }
+      ]
+    }
+  ]
+}

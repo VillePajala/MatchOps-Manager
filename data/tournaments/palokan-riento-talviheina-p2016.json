@@ -1,0 +1,105 @@
+{
+  "id": "palokan-riento-talviheina-p2016",
+  "name": "Talviheinä P2016",
+  "organizer": {
+    "name": "Palokan Riento",
+    "website": "https://www.heinacup.fi/"
+  },
+  "city": "Kannonkoski",
+  "region": "Keski-Suomi",
+  "venues": [
+    "Piispala"
+  ],
+  "surface": "unknown",
+  "recurring": null,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2026,
+      "start_date": "2026-12-05",
+      "end_date": "2026-12-06",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": "11 joukkuetta",
+      "registration_url": null,
+      "official_url": null,
+      "contacts": [],
+      "status": "finished",
+      "confidence": "low",
+      "notes": null,
+      "sources": [
+        {
+          "url": "https://www.gameresultsonline.com/palokan-riento/talviheina-p2016",
+          "accessed": "2027-01-01",
+          "supports": [
+            "past_edition",
+            "venue",
+            "categories"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/palokan-riento",
+          "accessed": "2027-01-01",
+          "supports": [
+            "past_edition",
+            "team_count"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "start_date": null,
+      "end_date": null,
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [],
+      "categories_text": null,
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": null,
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": null,
+      "registration_url": null,
+      "official_url": "https://www.gameresultsonline.com/palokan-riento/talviheina-p2016",
+      "contacts": [],
+      "status": "unknown",
+      "confidence": "low",
+      "notes": "2026: 5.–6.12. Kannonkoski, Piispala; sarjat P2016 kilpa ja P2016 haaste.",
+      "sources": [
+        {
+          "url": "https://www.gameresultsonline.com/palokan-riento/talviheina-p2016",
+          "accessed": "2027-01-01",
+          "supports": [
+            "past_edition",
+            "venue",
+            "categories"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/palokan-riento",
+          "accessed": "2027-01-01",
+          "supports": [
+            "past_edition",
+            "team_count"
+          ]
+        }
+      ]
+    }
+  ]
+}

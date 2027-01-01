@@ -1,0 +1,62 @@
+{
+  "id": "pu-62-tammiturnaus",
+  "name": "PU-62 T16/15 Tammiturnaus",
+  "organizer": {
+    "name": "Porrassalmen Urheilijat -62 ry (PU-62)",
+    "website": "https://pu62.fi"
+  },
+  "city": "Mikkeli",
+  "region": "Etelä-Savo",
+  "venues": [
+    "Mikkelin jalkapallohalli, Raviradantie 24"
+  ],
+  "surface": "indoor",
+  "recurring": null,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-01-24",
+      "end_date": "2027-01-24",
+      "registration_opens": null,
+      "registration_deadline": null,
+      "categories": [
+        {
+          "gender": "T",
+          "birth_year": null,
+          "level": null,
+          "format": "11v11"
+        }
+      ],
+      "categories_text": "T16/15 11v11",
+      "fee_text": null,
+      "fee_min_eur": null,
+      "fee_max_eur": null,
+      "packages_text": null,
+      "level_text": null,
+      "games_text": "Pelimuoto 11v11; Peliaika 2 × 20 min; Alkulohkot: voitosta 3 pistettä, tasapelistä 1 piste; Sijoitusottelut: tasapelin jälkeen rangaistuspotkukilpailu",
+      "results_text": null,
+      "terms_text": null,
+      "team_count_text": "6 joukkuetta; 2 lohkoa",
+      "registration_url": null,
+      "official_url": "https://www.fudisturnaus.com/t/pu-62-t16-15-tammiturnaus",
+      "contacts": [],
+      "status": "announced",
+      "confidence": "medium",
+      "notes": "Su 24.1.2027 Mikkelin jalkapallohallissa; alkulohkojen pelit klo 9.00–13.10. Joukkueet: FC Lahti T15, FC Lahti T16, FC WILD/LoPa YJ, I-HK, PU-62, PaRi. Jokainen joukkue huolehtii itse ensiaputarvikkeista ja pelaajien vakuutuksista.",
+      "sources": [
+        {
+          "url": "https://www.fudisturnaus.com/t/pu-62-t16-15-tammiturnaus",
+          "accessed": "2027-01-01",
+          "supports": [
+            "dates",
+            "categories",
+            "games",
+            "team_count"
+          ]
+        }
+      ]
+    }
+  ]
+}

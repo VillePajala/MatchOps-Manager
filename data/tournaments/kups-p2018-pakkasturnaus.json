@@ -1,0 +1,101 @@
+{
+  "id": "kups-p2018-pakkasturnaus",
+  "name": "KuPS P2018 Pakkasturnaus",
+  "organizer": {
+    "name": "KuPS (P2018-joukkue)",
+    "website": "https://www.juniorikups.fi/"
+  },
+  "city": "Kuopio",
+  "region": "Pohjois-Savo",
+  "venues": [
+    "Kuopio-halli"
+  ],
+  "surface": "indoor",
+  "recurring": null,
+  "first_held_year": null,
+  "notes": null,
+  "editions": [
+    {
+      "year": 2027,
+      "start_date": "2027-01-23",
+      "end_date": "2027-01-23",
+      "registration_opens": null,
+      "registration_deadline": "2026-12-20",
+      "categories": [
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "kilpa",
+          "format": "5v5"
+        },
+        {
+          "gender": "P",
+          "birth_year": 2018,
+          "level": "haaste",
+          "format": "5v5"
+        }
+      ],
+      "categories_text": "P2018 kilpa 5v5 (kutsuturnaus); P2018 haaste 5v5 (avoin ilmoittautuminen)",
+      "fee_text": "140 €/joukkue",
+      "fee_min_eur": 140,
+      "fee_max_eur": 140,
+      "packages_text": "Turnausruokailu 10 €/lapsi; Turnausruokailu 12 €/aikuinen",
+      "level_text": "Kilpa; Haaste",
+      "games_text": "Jokainen joukkue pelaa 5 ottelua; 1 × 20 min",
+      "results_text": "Kilpa- ja haastesarjojen kolme parasta joukkuetta palkitaan mitaleilla; Voittajat saavat pokaalin",
+      "terms_text": "Peruutuksesta 20.12.2026 jälkeen turnausmaksu veloitetaan täysimääräisenä",
+      "team_count_text": "22 joukkuetta",
+      "registration_url": null,
+      "official_url": "https://www.gameresultsonline.com/juniori-kups/pakkasturnaus",
+      "contacts": [
+        {
+          "name": null,
+          "role": "Turnauksen sähköposti",
+          "email": "kupsp2018@gmail.com",
+          "phone": null
+        }
+      ],
+      "status": "full",
+      "confidence": "high",
+      "notes": "Yksipäiväinen turnaus la 23.1.2027 klo 9–18 Kuopio-hallissa (Opistotie 4). Molemmat sarjat täynnä. Sama joukkue järjesti isänpäiväturnauksen 8.11.2026.",
+      "sources": [
+        {
+          "url": "https://www.gameresultsonline.com/juniori-kups/pakkasturnaus/pages/info",
+          "accessed": "2027-01-01",
+          "supports": [
+            "dates",
+            "fee",
+            "categories",
+            "registration_deadline",
+            "contacts",
+            "status",
+            "packages",
+            "games"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/juniori-kups/pakkasturnaus/pages/pelitapa-ja-saannot",
+          "accessed": "2027-01-01",
+          "supports": [
+            "results"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/juniori-kups/pakkasturnaus/pages/ilmoittautuneet-joukkueet",
+          "accessed": "2027-01-01",
+          "supports": [
+            "team_count"
+          ]
+        },
+        {
+          "url": "https://www.gameresultsonline.com/juniori-kups",
+          "accessed": "2027-01-01",
+          "supports": [
+            "venue",
+            "team_count"
+          ]
+        }
+      ]
+    }
+  ]
+}
